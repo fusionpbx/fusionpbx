@@ -485,8 +485,17 @@ class active_calls_service extends service implements websocket_service_interfac
 		$count = count($calls);
 		$this->debug("Sending calls in progress ($count)");
 
+		// Use the subscribers permissions to filter out the event keys not permitted
+		$filter = filter_chain::or_link([new permission_filter(self::PERMISSION_MAP, $websocket_message->permissions())]);
+
 		/** @var event_message $event */
 		foreach ($calls as $event) {
+			// Remove keys that are not permitted by filter
+			$event->apply_filter($filter);
+			// The payload must be an array so the subscriber filter chain (domain and
+			// extension filters) applied by the web socket server can inspect it. When
+			// an object is used the filters are skipped and calls belonging to other
+			// domains or extensions would be sent to the subscriber.
 			$response['payload'] = $event->to_array();
 			$response['topic'] = $event->name;
 			$websocket_response = new websocket_message($response);
