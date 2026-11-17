@@ -88,7 +88,7 @@
 	}
 
 //add the search term
-	$search = strtolower($_GET["search"] ?? '');
+	$search = strtolower(is_string($_GET["search"] ?? null) ? $_GET["search"] : '');
 
 //build the query string
 	$query_string = '';
