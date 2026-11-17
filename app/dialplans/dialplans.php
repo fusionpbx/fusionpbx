@@ -112,7 +112,7 @@
 	}
 
 //get order and order by and sanitize the values
-	$order_by = (!empty($_GET["order_by"])) ? $_GET["order_by"] : '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
 	$order = (!empty($_GET["order"])) ? $_GET["order"] : '';
 
 //make sure all dialplans with context of public have the inbound route app_uuid
@@ -126,9 +126,9 @@
 	}
 
 //set additional variables
-	$context = !empty($_GET["context"]) ? $_GET["context"] : '';
-	$search = !empty($_GET["search"]) ? $_GET["search"] : '';
-	$show = !empty($_GET["show"]) ? $_GET["show"] : '';
+	$context = is_string($_GET["context"] ?? null) ? $_GET["context"] : '';
+	$search = is_string($_GET["search"] ?? null) ? $_GET["search"] : '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
 
 //set from session variables
 	$list_row_edit_button = $settings->get('theme', 'list_row_edit_button', false);
@@ -460,14 +460,14 @@
 		if (!empty($dialplan_contexts) && is_array($dialplan_contexts) && @sizeof($dialplan_contexts) != 0) {
 			foreach ($dialplan_contexts as $dialplan_context => $dialplan_subcontexts) {
 				if (is_array($dialplan_subcontexts) && @sizeof($dialplan_subcontexts) != 0) {
-					echo "<option value='".$dialplan_context."' ".($context == $dialplan_context ? "selected='selected'" : null).">".escape($dialplan_context)."</option>\n";
+					echo "<option value='".escape($dialplan_context)."' ".($context == $dialplan_context ? "selected='selected'" : null).">".escape($dialplan_context)."</option>\n";
 					foreach ($dialplan_subcontexts as $dialplan_subcontext) {
-						echo "<option value='".$dialplan_subcontext."@".$dialplan_context."' ".($context == $dialplan_subcontext."@".$dialplan_context ? "selected='selected'" : null).">&nbsp;&nbsp;&nbsp;".escape($dialplan_subcontext)."@</option>\n";
+						echo "<option value='".escape($dialplan_subcontext)."@".escape($dialplan_context)."' ".($context == $dialplan_subcontext."@".$dialplan_context ? "selected='selected'" : null).">&nbsp;&nbsp;&nbsp;".escape($dialplan_subcontext)."@</option>\n";
 					}
 				}
 				else {
 					$dialplan_context_label = in_array($dialplan_context, ['global','public']) ? ucwords($dialplan_context) : $dialplan_context;
-					echo "<option value='".$dialplan_context."' ".($context == $dialplan_context ? "selected='selected'" : null).">".escape($dialplan_context_label)."</option>\n";
+					echo "<option value='".escape($dialplan_context)."' ".($context == $dialplan_context ? "selected='selected'" : null).">".escape($dialplan_context_label)."</option>\n";
 				}
 			}
 		}
