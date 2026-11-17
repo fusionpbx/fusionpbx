@@ -59,8 +59,14 @@
 	$dialplan_text = $language->get($settings->get('domain', 'language', 'en-us'), 'app/dialplans');
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? '';
-	$order = $_GET["order"] ?? '';
+	$order_by = is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '';
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : '';
+
+	//limit the order by to the columns shown in the report, sorting on any other
+	//column (for example dialplan_xml) would disclose its values to users without permission to view them
+	if (!in_array($order_by, ['dialplan_number', 'dialplan_name'], true)) {
+		$order_by = '';
+	}
 
 //get feature codes from dialplans
 	$sql = "SELECT dialplan_uuid, dialplan_name, dialplan_number, dialplan_description ";
