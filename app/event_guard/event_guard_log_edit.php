@@ -46,13 +46,13 @@
 
 //get http post variables and set them to php variables
 	if (!empty($_POST) && is_array($_POST)) {
-		$hostname = $_POST["hostname"];
-		$log_date = $_POST["log_date"];
-		$filter = $_POST["filter"];
-		$ip_address = $_POST["ip_address"];
-		$extension = $_POST["extension"];
-		$user_agent = $_POST["user_agent"];
-		$log_status = $_POST["log_status"];
+		$hostname = is_string($_POST["hostname"] ?? null) ? $_POST["hostname"] : '';
+		$log_date = is_string($_POST["log_date"] ?? null) ? $_POST["log_date"] : '';
+		$filter = is_string($_POST["filter"] ?? null) ? $_POST["filter"] : '';
+		$ip_address = is_string($_POST["ip_address"] ?? null) ? $_POST["ip_address"] : '';
+		$extension = is_string($_POST["extension"] ?? null) ? $_POST["extension"] : '';
+		$user_agent = is_string($_POST["user_agent"] ?? null) ? $_POST["user_agent"] : '';
+		$log_status = is_string($_POST["log_status"] ?? null) ? $_POST["log_status"] : '';
 	}
 
 //process the user data and save it to the database

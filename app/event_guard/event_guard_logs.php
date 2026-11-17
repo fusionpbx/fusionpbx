@@ -40,9 +40,8 @@
 
 //get the http post data
 	if (!empty($_POST['event_guard_logs']) && is_array($_POST['event_guard_logs'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
-		$event_guard_logs = $_POST['event_guard_logs'];
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';		$event_guard_logs = $_POST['event_guard_logs'];
 	}
 
 //process the http post data by action
@@ -75,11 +74,11 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? null;
-	$order = $_GET["order"] ?? null;
+	$order_by = is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : null;
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : null;
 
 //add the search
-	if (!empty($_GET["search"])) {
+	if (!empty($_GET["search"]) && is_string($_GET["search"])) {
 		$search = $_GET["search"];
 	}
 
@@ -98,7 +97,7 @@
 		$sql .= ") ";
 		$parameters['search'] = '%'.strtolower($search).'%';
 	}
-	if (isset($_GET["filter"]) && $_GET["filter"] != '') {
+	if (isset($_GET["filter"]) && is_string($_GET["filter"]) && $_GET["filter"] != '') {
 		$sql .= "and filter = :filter ";
 		$parameters['filter'] = $_GET["filter"];
 	}
