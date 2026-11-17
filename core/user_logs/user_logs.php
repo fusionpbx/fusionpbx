@@ -53,8 +53,8 @@
 
 //get the http post data
 	if (!empty($_POST['user_logs']) && is_array($_POST['user_logs'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 		$user_logs = $_POST['user_logs'];
 	}
 
@@ -123,8 +123,17 @@
 	$hostname = gethostname();
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? null;
-	$order = $_GET["order"] ?? null;
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : '';
+
+	//limit the order by to the columns shown in the list
+	$allowed_order_by = ['domain_name', 'username', 'type', 'result', 'remote_address', 'user_agent', 'timestamp'];
+	if ($has_column_detail) {
+		$allowed_order_by[] = 'detail';
+	}
+	if (!in_array($order_by, $allowed_order_by, true)) {
+		$order_by = '';
+	}
 
 //define the variables
 	$search = '';
@@ -132,7 +141,7 @@
 
 //add the search variable
 	if (!empty($_GET["search"])) {
-		$search = strtolower($_GET["search"]);
+		$search = strtolower(is_string($_GET["search"]) ? $_GET["search"] : '');
 	}
 
 //add the show variable
@@ -316,10 +325,11 @@
 	if (!empty($user_logs) && is_array($user_logs) && @sizeof($user_logs) != 0) {
 		$x = 0;
 		foreach ($user_logs as $row) {
-			//check the session status
+			//check the session status, validate the session id before using it as a file name
+			$session_status = '';
 			$session_file = 'sess_'.$row['session_id'];
 			if (!empty($row['result']) && $row['result'] == 'success') {
-				$session_status = (!empty($row['session_id']) && file_exists($session_path.'/'.$session_file)) ? 'active' : 'inactive';
+				$session_status = (!empty($row['session_id']) && preg_match('/^[a-zA-Z0-9,-]+$/', $row['session_id']) && file_exists($session_path.'/'.$session_file)) ? 'active' : 'inactive';
 			}
 			elseif (!empty($row['result']) && $row['result'] == 'failure') {
 				$session_status = 'failed';

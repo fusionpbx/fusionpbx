@@ -110,8 +110,8 @@ class user_logs {
 		$array['user_logs'][0]["username"]       = $result['username'];
 		$array['user_logs'][0]["hostname"]       = gethostname();
 		$array['user_logs'][0]["type"]           = $result['type'] ?? 'login';
-		$array['user_logs'][0]["remote_address"] = $_SERVER['REMOTE_ADDR'];
-		$array['user_logs'][0]["user_agent"]     = $_SERVER['HTTP_USER_AGENT'];
+		$array['user_logs'][0]["remote_address"] = $_SERVER['REMOTE_ADDR'] ?? '';
+		$array['user_logs'][0]["user_agent"]     = $_SERVER['HTTP_USER_AGENT'] ?? '';
 		$array['user_logs'][0]["session_id"]     = session_id();
 		if ($result["authorized"]) {
 			$array['user_logs'][0]["result"] = 'success';
