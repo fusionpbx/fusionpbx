@@ -44,8 +44,8 @@
 
 //get the http post data
 	if (!empty($_POST['fifo']) && is_array($_POST['fifo'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 		$fifo = $_POST['fifo'];
 	}
 
@@ -88,8 +88,8 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? null;
-	$order = $_GET["order"] ?? null;
+	$order_by = is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : null;
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : null;
 
 //define the variables
 	$search = '';
@@ -97,7 +97,7 @@
 	$list_row_url = '';
 
 //add the search variable
-	if (!empty($_GET["search"])) {
+	if (!empty($_GET["search"]) && is_string($_GET["search"])) {
 		$search = strtolower($_GET["search"]);
 	}
 
