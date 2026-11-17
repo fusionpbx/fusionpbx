@@ -39,10 +39,10 @@
 	$text = $language->get();
 
 //get order and order by, page
-	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', ($_REQUEST["order_by"] ?? ''));
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_REQUEST["order_by"] ?? null) ? $_REQUEST["order_by"] : '');
 	$order = $_REQUEST["order"] ?? 'asc';
 	$page = isset($_REQUEST['page']) && is_numeric($_REQUEST['page']) ? $_REQUEST['page'] : 0;
-	$search = $_REQUEST['search'] ?? null;
+	$search = is_string($_REQUEST['search'] ?? null) ? $_REQUEST['search'] : null;
 
 //action add or update
 	if (!empty($_REQUEST["id"])) {

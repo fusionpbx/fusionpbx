@@ -46,6 +46,32 @@
 		$gateways = $_POST['gateways'] ?? '';
 	}
 
+// Set variables from http GET parameters
+	$page = is_numeric($_GET['page'] ?? '') ? $_GET['page'] : 0;
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET['order_by'] ?? null) ? $_GET['order_by'] : '');
+	$order = ($_GET['order'] ?? '') === 'desc' ? 'desc' : 'asc';
+	$search = is_string($_GET['search'] ?? null) ? $_GET['search'] : '';
+	$show = $_GET['show'] ?? '';
+
+// Build the query string
+	$url_params = [];
+	if (!empty($page)) {
+		$url_params['page'] = $page;
+	}
+	if (!empty($_GET['order_by'])) {
+		$url_params['order_by'] = $order_by;
+	}
+	if (!empty($_GET['order'])) {
+		$url_params['order'] = $order;
+	}
+	if (!empty($search)) {
+		$url_params['search'] = $search;
+	}
+	if (!empty($show) && $show == 'all' && permission_exists('gateway_all')) {
+		$url_params['show'] = $show;
+	}
+	$query_string = http_build_query($url_params);
+
 //get total gateway count from the database, check limit, if defined
 	if (!empty($action) && $action == 'copy' && !empty($settings->get('limit', 'gateways'))) {
 		$sql = "select count(gateway_uuid) from v_gateways ";
@@ -80,6 +106,7 @@
 					$obj = new gateways;
 					$obj->delete($gateways);
 				}
+				break;
 			case 'start':
 				$esl = event_socket::create();
 				if ($esl && permission_exists('gateway_edit')) {
@@ -139,11 +166,11 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
 	$order = $_GET["order"] ?? '';
 
 //set additional variables
-	$search = !empty($_GET["search"]) ? $_GET["search"] : '';
+	$search = !empty($_GET["search"]) && is_string($_GET["search"]) ? $_GET["search"] : '';
 	$show = !empty($_GET["show"]) ? $_GET["show"] : '';
 
 //set from session variables
@@ -156,7 +183,7 @@
 		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
 	}
 	if (!empty($search)) {
-		$search = strtolower($_GET["search"]);
+		$search = strtolower(is_string($_GET["search"]) ? $_GET["search"] : '');
 		$sql .= "and (";
 		$sql .= "lower(gateway) like :search ";
 		$sql .= "or lower(username) like :search ";
@@ -221,7 +248,7 @@
 		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
 	}
 	if (!empty($search)) {
-		$search = strtolower($_GET["search"]);
+		$search = strtolower(is_string($_GET["search"]) ? $_GET["search"] : '');
 		$sql .= "and (";
 		$sql .= "lower(gateway) like :search ";
 		$sql .= "or lower(username) like :search ";
