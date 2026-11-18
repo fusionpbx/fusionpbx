@@ -43,7 +43,7 @@
 	$order_by = $_REQUEST["order_by"] ?? '';
 	$order = $_REQUEST["order"] ?? '';
 	$page = !empty($_REQUEST['page']) && is_numeric($_REQUEST['page']) ? $_REQUEST['page'] : 0;
-	$search = $_REQUEST["search"] ?? '';
+	$search = is_string($_REQUEST["search"] ?? null) ? $_REQUEST["search"] : '';
 	$show = $_REQUEST["show"] ?? '';
 	$context = $_REQUEST["context"] ?? '';
 
@@ -101,7 +101,7 @@
 
 //add the search string
 	if (!empty($search)) {
-		$search =  strtolower($_GET["search"]);
+		$search =  strtolower(is_string($_GET["search"]) ? $_GET["search"] : '');
 		$sql_search = " (";
 		$sql_search .= "	lower(username) like :search ";
 		$sql_search .= "	or lower(group_names) like :search ";
