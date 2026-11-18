@@ -45,14 +45,14 @@
 	$transcribe_engine = $settings->get('transcribe', 'engine', '');
 
 //set additional variables
-	$search = $_GET["search"] ?? '';
-	$show = $_GET["show"] ?? '';
+	$search = is_string($_GET["search"] ?? null) ? $_GET["search"] : '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
 	$result_count = 0;
 
 //get the http post data
 	if (!empty($_POST['call_recordings']) && is_array($_POST['call_recordings'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 		$call_recordings = $_POST['call_recordings'];
 	}
 
@@ -85,12 +85,17 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? '';
-	$order = $_GET["order"] ?? '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
+	//limit the order by to the columns shown in the list
+	$allowed_order_by = ['domain_name', 'caller_id_name', 'caller_id_number', 'caller_destination', 'destination_number', 'call_recording_name', 'call_recording_length', 'call_recording_date', 'call_direction'];
+	if (!in_array($order_by, $allowed_order_by, true)) {
+		$order_by = '';
+	}
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : '';
 
 //add the search string
 	if (!empty($search)) {
-		$search =  strtolower($_GET["search"]);
+		$search =  strtolower(is_string($_GET["search"]) ? $_GET["search"] : '');
 	}
 
 //prepare some of the paging values
