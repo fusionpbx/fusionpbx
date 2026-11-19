@@ -100,9 +100,10 @@
 
 //prepare some of the paging values
 	$rows_per_page = $settings->get('domain', 'paging', 50);
+	if (!is_numeric($rows_per_page) || $rows_per_page < 1) { $rows_per_page = 50; }
 	$page = $_GET['page'] ?? '';
 	if (empty($page)) { $page = 0; $_GET['page'] = 0; }
-	$offset = $rows_per_page * $page;
+	$offset = intval($rows_per_page) * intval($page);
 
 //set the time zone
 	$time_zone = $settings->get('domain', 'time_zone', date_default_timezone_get());
@@ -146,6 +147,9 @@
 	$parameters['time_zone'] = $time_zone;
 	$call_recordings = $database->select($sql, $parameters ?? null, 'all');
 	unset($sql, $parameters);
+
+//set the result count, used to disable the next page button when this is the last page
+	$result_count = is_array($call_recordings) ? sizeof($call_recordings) : 0;
 
 //detect if any transcriptions available
 	if ($transcribe_enabled && !empty($transcribe_engine) && !empty($call_recordings) && is_array($call_recordings)) {
@@ -249,13 +253,18 @@
 	echo th_order_by('call_recording_date', $text['label-call_recording_date'], $order_by, $order, null, "class='pct-20 center'");
 	echo th_order_by('call_direction', $text['label-call_direction'], $order_by, $order, null, "class='hide-sm-dn shrink'");
 	if (permission_exists('xml_cdr_details')) {
-		echo "	<td class='action-button'>&nbsp;</td>\n";
+		echo "	<th class='action-button'>&nbsp;</th>\n";
+		$col_count++;
 	}
 	echo "</tr>\n";
 
 	if (is_array($call_recordings) && @sizeof($call_recordings) != 0) {
 		$x = 0;
 		foreach ($call_recordings as $row) {
+			//reset the row url, prevents a previous row's url being reused when
+			//the current row does not have the play permission
+			$list_row_url = '';
+
 			//playback progress bar
 			if (permission_exists('call_recording_play')) {
 				echo "<tr class='list-row' id='recording_progress_bar_".escape($row['call_recording_uuid'])."' style='display: none;' onclick=\"recording_seek(event,'".escape($row['call_recording_uuid'])."')\"><td id='playback_progress_bar_background_".escape($row['call_recording_uuid'])."' class='playback_progress_bar_background' colspan='".$col_count."'><span class='playback_progress_bar' id='recording_progress_".escape($row['call_recording_uuid'])."'></span></td>".(permission_exists('xml_cdr_details') ? "<td class='action-button' style='border-bottom: none !important;'></td>" : null)."</tr>\n";
