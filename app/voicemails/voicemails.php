@@ -49,12 +49,12 @@
 	$settings = new settings(['database' => $database, 'domain_uuid' => $_SESSION['domain_uuid'] ?? '', 'user_uuid' => $_SESSION['user_uuid'] ?? '']);
 
 //get the http post data
-	$action = $_POST['action'] ?? '';
-	$search = $_POST['search'] ?? '';
+	$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+	$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 	$voicemails = $_POST['voicemails'] ?? [];
 
 //process the http post data by action
-	if (!empty($action) && !empty($voicemails)) {
+	if (!empty($action) && !empty($voicemails) && is_array($voicemails)) {
 		switch ($action) {
 			case 'toggle':
 				if (permission_exists('voicemail_edit')) {
@@ -94,8 +94,8 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? 'voicemail_id';
-	$order = $_GET["order"] ?? 'asc';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : 'voicemail_id');
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : 'asc';
 	$sort = $order_by == 'voicemail_id' ? 'natural' : '';
 
 //set additional variables
@@ -105,7 +105,7 @@
 	$list_row_edit_button = $settings->get('theme', 'list_row_edit_button', false);
 
 //add the search string
-	$search = strtolower($_GET["search"] ?? '');
+	$search = strtolower(is_string($_GET["search"] ?? null) ? $_GET["search"] : '');
 	if (!empty($search)) {
 		$sql_search = "and (";
 		$sql_search .= "	lower(cast(voicemail_id as text)) like :search ";
