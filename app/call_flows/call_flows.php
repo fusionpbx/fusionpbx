@@ -40,19 +40,19 @@
 	$text = $language->get();
 
 //set additional variables
-	$show = $_GET["show"] ?? '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
 
 //set from session variables
 	$list_row_edit_button = $settings->get('theme', 'list_row_edit_button', false);
 
 //get search
-	$search = $_REQUEST['search'] ?? '';
+	$search = is_string($_REQUEST['search'] ?? null) ? $_REQUEST['search'] : '';
 
 //get posted data
-	if (!empty($_POST['call_flows'])) {
-		$action = $_POST['action'];
+	if (!empty($_POST['call_flows']) && is_array($_POST['call_flows'])) {
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
 		$call_flows = $_POST['call_flows'];
-		$toggle_field = $_POST['toggle_field'];
+		$toggle_field = is_string($_POST['toggle_field'] ?? null) ? $_POST['toggle_field'] : '';
 	}
 
 //process the http post data by action
@@ -84,7 +84,12 @@
 	}
 
 //get variables used to control the order
-	$order_by = $_GET["order_by"] ?? '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
+
+	//limit the order by to the columns shown in the list
+	if (!in_array($order_by, ['domain_name', 'call_flow_name', 'call_flow_extension', 'call_flow_feature_code', 'call_flow_status', 'call_flow_context', 'call_flow_enabled', 'call_flow_description'], true)) {
+		$order_by = '';
+	}
 	$order = $_GET["order"] ?? '';
 	$sort = $order_by == 'call_flow_extension' ? 'natural' : null;
 
