@@ -45,7 +45,7 @@
 //get posted data
 	if (!empty($_POST['call_center_agents'])) {
 		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 		$call_center_agents = $_POST['call_center_agents'];
 	}
 
@@ -65,12 +65,23 @@
 	}
 
 //get http variables and set them to php variables
-	$order_by = $_GET["order_by"] ?? '';
-	$order = $_GET["order"] ?? '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : '';
 
 //add the search and show variables
-	$search = $_GET["search"] ?? '';
-	$show = $_GET["show"] ?? '';
+	$search = is_string($_GET["search"] ?? null) ? $_GET["search"] : '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
+
+	//limit the order by to the columns shown in the list
+	if (!in_array($order_by, ['domain_name', 'agent_name', 'agent_id', 'agent_type', 'agent_call_timeout', 'agent_contact', 'agent_max_no_answer', 'agent_status'], true)) {
+		$order_by = '';
+	}
+
+	//listing agents across domains requires the call center all permission
+	if ($show == 'all' && !permission_exists('call_center_all')) {
+		echo "access denied";
+		exit;
+	}
 
 //get total call center agent count from the database
 	$sql = "select count(*) from v_call_center_agents ";
