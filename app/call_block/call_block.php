@@ -43,17 +43,17 @@
 	$text = $language->get();
 
 //set additional variables
-	$search = $_GET["search"] ?? '';
-	$show = $_GET["show"] ?? '';
+	$search = is_string($_GET["search"] ?? null) ? $_GET["search"] : '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
 
 //set from session variables
 	$list_row_edit_button = $settings->get('theme', 'list_row_edit_button', false);
 
 //get posted data
 	if (!empty($_POST['call_blocks'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
-		$call_blocks = $_POST['call_blocks'];
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
+		$call_blocks = is_array($_POST['call_blocks']) ? $_POST['call_blocks'] : [];
 	}
 
 //process the http post data by action
@@ -84,11 +84,11 @@
 	}
 
 //get variables used to control the order
-	$order_by = $_GET["order_by"] ?? '';
-	$order = $_GET["order"] ?? '';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : '');
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : '';
 
 //add the search term
-	if (!empty($_GET["search"])) {
+	if (!empty($_GET["search"]) && is_string($_GET["search"])) {
 		$search = strtolower($_GET["search"]);
 	}
 
