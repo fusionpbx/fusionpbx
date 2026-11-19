@@ -41,15 +41,15 @@
 	$text = $language->get();
 
 //set additional variables
-	$show = $_GET["show"] ?? '';
+	$show = is_string($_GET["show"] ?? null) ? $_GET["show"] : '';
 
 //set the defaults
 	$search = '';
 
 //get posted data
-	if (!empty($_POST['ring_groups'])) {
-		$action = $_POST['action'];
-		$search = $_POST['search'] ?? '';
+	if (!empty($_POST['ring_groups']) && is_array($_POST['ring_groups'])) {
+		$action = is_string($_POST['action'] ?? null) ? $_POST['action'] : '';
+		$search = is_string($_POST['search'] ?? null) ? $_POST['search'] : '';
 		$ring_groups = $_POST['ring_groups'];
 	}
 
@@ -90,12 +90,16 @@
 	}
 
 //get order and order by
-	$order_by = $_GET["order_by"] ?? 'ring_group_name';
-	$order = $_GET["order"] ?? 'asc';
+	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', is_string($_GET["order_by"] ?? null) ? $_GET["order_by"] : 'ring_group_name');
+	//limit the order by to the columns shown in the list
+	if (!in_array($order_by, ['domain_name', 'ring_group_name', 'ring_group_extension', 'ring_group_strategy', 'ring_group_forward_enabled', 'ring_group_enabled', 'ring_group_description'], true)) {
+		$order_by = 'ring_group_name';
+	}
+	$order = is_string($_GET["order"] ?? null) ? $_GET["order"] : 'asc';
 	$sort = $order_by == 'ring_group_extension' ? 'natural' : null;
 
 //add the search term
-	if (isset($_GET["search"])) {
+	if (isset($_GET["search"]) && is_string($_GET["search"])) {
 		$search = strtolower($_GET["search"]);
 	}
 
