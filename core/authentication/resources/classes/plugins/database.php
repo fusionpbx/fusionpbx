@@ -170,12 +170,20 @@ class plugin_database {
 			exit;
 		}
 
-		//validate the token
-		$token = new token;
-		if (!$token->validate('login')) {
-			message::add($text['message-invalid_token'],'negative');
-			header('Location: ' . PROJECT_PATH . '/login.php');
-			exit;
+		//get the api key, an api key request does not come from the login form so it never carries the login token
+		if (isset($_REQUEST["key"]) && is_string($_REQUEST["key"])) {
+			$this->key = $_REQUEST["key"];
+		}
+
+		//validate the token for form logins, an api key request authenticates with the api key itself later in this plugin
+		$key_login = isset($this->key) && is_string($this->key) && strlen($this->key) > 30;
+		if (!$key_login) {
+			$token = new token;
+			if (!$token->validate('login')) {
+				message::add($text['message-invalid_token'],'negative');
+				header('Location: ' . PROJECT_PATH . '/login.php');
+				exit;
+			}
 		}
 
 		//add the authentication details
@@ -185,9 +193,6 @@ class plugin_database {
 		}
 		if (isset($_REQUEST["password"])) {
 			$this->password = $_REQUEST["password"];
-		}
-		if (isset($_REQUEST["key"])) {
-			$this->key = $_REQUEST["key"];
 		}
 		if (isset($_REQUEST["domain_name"])) {
 			$domain_name       = $_REQUEST["domain_name"];
@@ -232,8 +237,8 @@ class plugin_database {
 		$sql .= "		user_type = 'default' ";
 		$sql .= "		or user_type is null";
 		$sql .= "	) ";
-		if (isset($this->key) && strlen($this->key) > 30) {
-			$sql                   .= "and u.api_key = :api_key ";
+		if ($key_login) {
+			$sql .= "and u.api_key = :api_key ";
 			$parameters['api_key'] = $this->key;
 		} else {
 			$sql                    .= "and (\n";
@@ -255,7 +260,7 @@ class plugin_database {
 
 			//validate the password
 			$valid_password = false;
-			if (isset($this->key) && strlen($this->key) > 30 && hash_equals((string)$row["api_key"], (string)$this->key)) {
+			if ($key_login && strlen($this->key) > 30 && hash_equals((string)$row["api_key"], (string)$this->key)) {
 				$valid_password = true;
 			} elseif (substr($row["password"], 0, 1) === '$') {
 				if (isset($this->password) && !empty($this->password)) {
