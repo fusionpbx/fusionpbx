@@ -25,6 +25,8 @@
 	James Rose <james.o.rose@gmail.com>
 */
 
+global $database, $settings;
+
 //includes files
 require_once dirname(__DIR__, 2) . "/resources/require.php";
 require_once "resources/functions/object_to_array.php";
@@ -96,17 +98,20 @@ if (!empty($result) && @sizeof($result) != 0) {
 		if(empty($fax_cover_font)) {
 			$fax_cover_font = $fax_cover_font_default;
 		}
-		
+
 		//get the allowed file extensions
-		$fax_allowed_extension_default = arr_to_map($settings->get('fax','allowed_extension'));
+		$allowed = $settings->get('fax','allowed_extension');
+		$fax_allowed_extension_default = arr_to_map($allowed);
 		if($fax_allowed_extension_default == false){
 			$tmp = array('.pdf', '.tiff', '.tif');
 			$fax_allowed_extension_default = arr_to_map($tmp);
 		}
-		$fax_allowed_extension = arr_to_map($settings->get('fax','allowed_extension'));
+		$fax_allowed_extension = arr_to_map($allowed);
 		if($fax_allowed_extension == false) {
 			$fax_allowed_extension = $fax_allowed_extension_default;
 		}
+		//clean up temporary variable that prevents "cannot pass by reference" PHP warning
+		unset($allowed);
 
 		//set needed variables
 		$fax_page_size = $settings->get('fax','page_size');
@@ -141,8 +146,8 @@ if (!empty($result) && @sizeof($result) != 0) {
 			}
 
 			//sort the emails as oldest first
-			sort($emails); 
-			
+			sort($emails);
+
 			//send information to the console
 			echo "   Number of Emails: ".count($emails)."\n";
 
@@ -156,15 +161,15 @@ if (!empty($result) && @sizeof($result) != 0) {
 				//$tmp = object_to_array(imap_rfc822_parse_adrlist($metadata[0]['from'], null));
 				//$metadata[0]['from'] = strtolower($tmp[0]['mailbox']."@".$tmp[0]['host']);
 				//$sender_email = $metadata[0]['from'];
-	
-				//get the sender email address	
+
+				//get the sender email address
 				if (strstr($metadata[0]['from'], '<') && strstr($metadata[0]['from'], '>')) {
 					$sender_email = preg_match('/^.*<(.+)>/', $metadata[0]['from'], $matches) ? strtolower($matches[1]) : '';
 				}
 				else {
 					$sender_email = strtolower($metadata[0]['from']);
 				}
- 
+
 				//check sender
 				$sender_domain = explode('@', $sender_email)[1];
 				$sender_authorized = in_array($sender_email, $authorized_senders) || in_array($sender_domain, $authorized_senders) ? true : false;
@@ -242,19 +247,18 @@ if (!empty($result) && @sizeof($result) != 0) {
 							if (!$fax_allowed_extension['.' . $fax_file_extension]) { continue; }
 
 							//support only attachments
-							//if($attachment['disposition'] != 'attachment'){ continue; } 
+							//if($attachment['disposition'] != 'attachment'){ continue; }
 
 							//store attachment in local fax temp folder
-							$uuid_filename = uuid();
-							$safe_attachment_name = preg_replace('/[\/\\]/', '', $attachment['name']);
-							$local_filepath = $fax_dir.'/'.$fax_extension.'/temp/'.$uuid_filename."-".$safe_attachment_name;
+							$uuid_filename = uuid() . '.' . $fax_file_extension;
+							$local_filepath = $fax_dir.'/'.$fax_extension.'/temp/'.$uuid_filename;
 							file_put_contents($local_filepath, $attachment['data']);
 
 							//load files array with attachments
 							$emailed_files['error'][] = 0;
 							$emailed_files['size'][] = $attachment['size'];
-							$emailed_files['tmp_name'][] = $uuid_filename."-".$safe_attachment_name;
-							$emailed_files['name'][] = $uuid_filename."-".$safe_attachment_name;
+							$emailed_files['tmp_name'][] = $uuid_filename;
+							$emailed_files['name'][] = $uuid_filename;
 						}
 					}
 
@@ -297,5 +301,3 @@ if (!empty($result) && @sizeof($result) != 0) {
 		echo "\n";
 	}
 }
-
-?>
