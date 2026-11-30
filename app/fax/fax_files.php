@@ -35,6 +35,9 @@
 		exit;
 	}
 
+//add global variables
+	global $database, $settings;
+
 //add multi-lingual support
 	$language = new text;
 	$text = $language->get();
@@ -293,10 +296,13 @@
 		$dir_fax = $dir_fax_sent ?? null;
 	}
 
+//get the fax storage type, fax files are stored in the database as base64 only when it is set to base64
+	$fax_storage_type = $settings->get('fax', 'storage_type');
+
 //find the rows on this page that are missing their file on disk and still have a base64 copy in the database
 	//one small query per page replaces one query per row, because selecting the blob for every row exhausts memory
 	$fax_base64_uuids = [];
-	if (!empty($dir_fax) && is_array($fax_files)) {
+	if ($fax_storage_type == 'base64' && !empty($dir_fax) && is_array($fax_files)) {
 		$fax_file_uuids = [];
 		foreach ($fax_files as $fax_file) {
 			if (!empty($fax_file['fax_file_uuid']) && !file_exists($dir_fax.'/'.basename($fax_file['fax_file_path']))) {
@@ -461,7 +467,7 @@
 			}
 			//restore the file from the database only when it is missing from disk
 			//the base64 is fetched for one row at a time because selecting it for every row on the page exhausted memory
-			if (!empty($dir_fax) && !file_exists($dir_fax.'/'.$file) && !empty($fax_base64_uuids[$row['fax_file_uuid']])) {
+			if ($fax_storage_type == 'base64' && !empty($dir_fax) && !file_exists($dir_fax.'/'.$file) && !empty($fax_base64_uuids[$row['fax_file_uuid']])) {
 				$sql = "select fax_base64 from v_fax_files ";
 				$sql .= "where fax_file_uuid = :fax_file_uuid ";
 				$sql .= "and domain_uuid = :domain_uuid";
