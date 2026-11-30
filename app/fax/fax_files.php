@@ -284,6 +284,50 @@
 	$fax_files = $database->select($sql, $parameters, 'all');
 	unset($sql, $parameters);
 
+//set the fax directory for the box being viewed, it does not change per row
+	$dir_fax = null;
+	if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
+		$dir_fax = $dir_fax_inbox ?? null;
+	}
+	if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
+		$dir_fax = $dir_fax_sent ?? null;
+	}
+
+//find the rows on this page that are missing their file on disk and still have a base64 copy in the database
+	//one small query per page replaces one query per row, because selecting the blob for every row exhausts memory
+	$fax_base64_uuids = [];
+	if (!empty($dir_fax) && is_array($fax_files)) {
+		$fax_file_uuids = [];
+		foreach ($fax_files as $fax_file) {
+			if (!empty($fax_file['fax_file_uuid']) && !file_exists($dir_fax.'/'.basename($fax_file['fax_file_path']))) {
+				$fax_file_uuids[] = $fax_file['fax_file_uuid'];
+			}
+		}
+		if (@sizeof($fax_file_uuids) != 0) {
+			$sql = "select fax_file_uuid from v_fax_files ";
+			$sql .= "where domain_uuid = :domain_uuid ";
+			$sql .= "and fax_base64 is not null and fax_base64 <> '' ";
+			$sql .= "and fax_file_uuid in (";
+			foreach ($fax_file_uuids as $i => $fax_file_uuid) {
+				if ($i > 0) {
+					$sql .= ", ";
+				}
+				$sql .= ":fax_file_uuid_".$i;
+				$parameters['fax_file_uuid_'.$i] = $fax_file_uuid;
+			}
+			$sql .= ")";
+			$parameters['domain_uuid'] = $domain_uuid;
+			$rows = $database->select($sql, $parameters, 'all');
+			if (is_array($rows)) {
+				foreach ($rows as $base64_row) {
+					$fax_base64_uuids[$base64_row['fax_file_uuid']] = true;
+				}
+			}
+			unset($sql, $parameters, $rows);
+		}
+		unset($fax_file_uuids);
+	}
+
 //create token
 	$object = new token;
 	$token = $object->create($_SERVER['PHP_SELF']);
@@ -415,48 +459,24 @@
 			if (strtolower(substr($file, -3)) == "tif" || strtolower(substr($file, -3)) == "pdf") {
 				$file_name = substr($file, 0, (strlen($file) -4));
 			}
-			$file_ext = $row['fax_file_type'];
-
 			//restore the file from the database only when it is missing from disk
-			//the base64 is fetched per row because selecting it for every row on the page exhausted memory
-			$dir_restore = '';
-			if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
-				if (!file_exists($dir_fax_inbox.'/'.$file)) {
-					$dir_restore = $dir_fax_inbox;
-				}
-			}
-			if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
-				if (!file_exists($dir_fax_sent.'/'.$file)) {
-					$dir_restore = $dir_fax_sent;
-				}
-			}
-			if (!empty($dir_restore) && !empty($row['fax_file_uuid'])) {
-				$sql_fax_base64 = "select fax_base64 from v_fax_files ";
-				$sql_fax_base64 .= "where fax_file_uuid = :fax_file_uuid ";
-				$sql_fax_base64 .= "and domain_uuid = :domain_uuid";
-				$parameters_fax_base64['fax_file_uuid'] = $row['fax_file_uuid'];
-				$parameters_fax_base64['domain_uuid'] = $row['domain_uuid'];
-				$fax_base64 = $database->select($sql_fax_base64, $parameters_fax_base64, 'column');
-				unset($sql_fax_base64, $parameters_fax_base64);
+			//the base64 is fetched for one row at a time because selecting it for every row on the page exhausted memory
+			if (!empty($dir_fax) && !file_exists($dir_fax.'/'.$file) && !empty($fax_base64_uuids[$row['fax_file_uuid']])) {
+				$sql = "select fax_base64 from v_fax_files ";
+				$sql .= "where fax_file_uuid = :fax_file_uuid ";
+				$sql .= "and domain_uuid = :domain_uuid";
+				$parameters['fax_file_uuid'] = $row['fax_file_uuid'];
+				$parameters['domain_uuid'] = $row['domain_uuid'];
+				$fax_base64 = $database->select($sql, $parameters, 'column');
+				unset($sql, $parameters);
 				if (!empty($fax_base64)) {
-					file_put_contents($dir_restore.'/'.$file, base64_decode($fax_base64));
+					file_put_contents($dir_fax.'/'.$file, base64_decode($fax_base64));
 				}
+				unset($fax_base64);
 			}
-			unset($fax_base64, $dir_restore);
 
 			//convert the tif to pdf
-			unset($dir_fax);
-			if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
-				if (!file_exists($dir_fax_inbox.'/'.$file_name.".pdf")) {
-					$dir_fax = $dir_fax_inbox;
-				}
-			}
-			if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
-				if (!file_exists($dir_fax_sent.'/'.$file_name.".pdf")) {
-					$dir_fax = $dir_fax_sent;
-				}
-			}
-			if (!empty($dir_fax)) {
+			if (!empty($dir_fax) && !file_exists($dir_fax.'/'.$file_name.".pdf")) {
 				//change the working directory
 				chdir($dir_fax);
 
@@ -548,13 +568,7 @@
 				echo "	</td>\n";
 			}
 			echo "  <td class='no-link' style='".$bold."'>\n";
-			if ($_REQUEST['box'] == 'inbox') {
-				$dir_fax = $dir_fax_inbox;
-			}
-			if ($_REQUEST['box'] == 'sent') {
-				$dir_fax = $dir_fax_sent;
-			}
-			if ((permission_exists('fax_inbox_view') || permission_exists('fax_sent_view')) && file_exists($dir_fax.'/'.$file_name.".pdf")) {
+			if (!empty($dir_fax) && file_exists($dir_fax.'/'.$file_name.".pdf")) {
 				echo "		<a href=\"javascript:void(0);\" onclick=\"fade_in('pdf-container', '".substr(str_replace("&t=bin", "", $list_row_url), 0, -4).".pdf');\">View</a>\n";
 				echo "		&nbsp;&nbsp;\n";
 				echo "		<a href=\"".substr($list_row_url, 0, -4).".pdf\">PDF</a>\n";
@@ -565,6 +579,7 @@
 			$x++;
 		}
 	}
+	unset($dir_fax, $fax_base64_uuids);
 
 	echo "</table>\n";
 	echo "</div>\n";
