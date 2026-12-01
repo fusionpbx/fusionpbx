@@ -472,6 +472,31 @@
 		$apps[$x]['default_settings'][$y]['default_setting_value'] = "default";
 		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "true";
 		$apps[$x]['default_settings'][$y]['default_setting_description'] = "Sets the default value for the 'Type' field when adding a new extension. Options: default, virtual";
+		$y++;
+		$apps[$x]['default_settings'][$y]['default_setting_uuid'] = "6c8f0a51-2b7e-4c3a-9d16-7f5a8e4b3c21";
+		$apps[$x]['default_settings'][$y]['default_setting_category'] = "extension";
+		$apps[$x]['default_settings'][$y]['default_setting_subcategory'] = "form_layout";
+		$apps[$x]['default_settings'][$y]['default_setting_name'] = "text";
+		$apps[$x]['default_settings'][$y]['default_setting_value'] = "list";
+		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "true";
+		$apps[$x]['default_settings'][$y]['default_setting_description'] = "Layout of the grouped settings on the extension edit form. \nOptions: list, grid, tabs. \ngrid - panels fill the width side by side \nlist - all panels stacked in one column \ntabs - one panel shown at a time.";
+		$y++;
+		$apps[$x]['default_settings'][$y]['default_setting_uuid'] = "8d2b47c3-9e15-4a6f-b038-2c61d9f4a57e";
+		$apps[$x]['default_settings'][$y]['default_setting_category'] = "theme";
+		$apps[$x]['default_settings'][$y]['default_setting_subcategory'] = "extension_form_column_width_wide";
+		$apps[$x]['default_settings'][$y]['default_setting_name'] = "text";
+		$apps[$x]['default_settings'][$y]['default_setting_value'] = "560px";
+		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "false";
+		$apps[$x]['default_settings'][$y]['default_setting_description'] = "Minimum pixel width of each settings panel when the form layout is grid, on large screens (1850px and wider). Ignored by the list and tabs layouts.";
+		$y++;
+		$apps[$x]['default_settings'][$y]['default_setting_uuid'] = "76354fe1-261c-4d13-bb73-b2adadbaf372";
+		$apps[$x]['default_settings'][$y]['default_setting_category'] = "theme";
+		$apps[$x]['default_settings'][$y]['default_setting_subcategory'] = "extension_form_narrow_field_width";
+		$apps[$x]['default_settings'][$y]['default_setting_name'] = "text";
+		$apps[$x]['default_settings'][$y]['default_setting_value'] = "500px";
+		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "false";
+		$apps[$x]['default_settings'][$y]['default_setting_description'] = "Maximum pixel width of the assigned users list and the device provisioning rows when the form layout is list or tabs. Those panels fill the whole content area, so without a cap the lists stretch edge to edge. Ignored by the grid layout, where panels are already narrow.";
+		$y++;
 
 	//cache details
 		$apps[$x]['cache']['key'] = "directory.\${extension}@\${domain_name}";
