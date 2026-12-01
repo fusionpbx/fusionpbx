@@ -22,6 +22,23 @@ if (!defined('OP_READONLY')) {
 	define('OP_NOHEADER', 2);
 	define('OP_VERBOSE', 4);
 }
+
+//connection options used by the options parameter of imap_open()
+if (!defined('OP_HALFOPEN')) {
+	define('OP_HALFOPEN', 4);
+	define('OP_EXPUNGE', 8);
+	define('OP_SECURE', 16);
+	define('CL_EXPUNGE', 32768);
+}
+
+//mailbox attributes returned by imap_list()
+if (!defined('LATT_NOINFERIORS')) {
+	define('LATT_NOINFERIORS', 1);
+	define('LATT_NOSELECT', 2);
+	define('LATT_MARKED', 4);
+	define('LATT_UNMARKED', 8);
+}
+
 if (!defined('FT_UID')) {
 	define('FT_UID', 16);
 	define('FT_PREFETCHBODY', 2);
@@ -724,7 +741,7 @@ class imap {
 			$range = (string)$message_number;
 		}
 
-		$command = (($options & FT_UID) ? 'UID FETCH ' : 'FETCH ') . $range . ' (FLAGS INTERNALDATE UID BODY.PEEK[HEADER])';
+		$command = (($options & FT_UID) ? 'UID FETCH ' : 'FETCH ') . $range . ' (FLAGS INTERNALDATE RFC822.SIZE UID BODY.PEEK[HEADER])';
 		$response = $this->send($command);
 		if ($response['status'] !== 'OK') {
 			$this->raise_error('FETCH headers failed: ' . $response['response']);
@@ -788,6 +805,12 @@ class imap {
 		$overview->subject = null;
 		$overview->in_reply_to = null;
 		$overview->references = null;
+		$overview->size = 0;
+		$overview->flags = '';
+		$overview->recent = 0;
+		$overview->answered = 0;
+		$overview->deleted = 0;
+		$overview->drafted = 0;
 
 		//message flags
 		if (isset($data['FLAGS']) && is_array($data['FLAGS'])) {
@@ -812,6 +835,22 @@ class imap {
 		$overview->subject = $this->decode_header(isset($headers['subject']) ? $headers['subject'] : null);
 		$overview->in_reply_to = isset($headers['in-reply-to']) ? $headers['in-reply-to'] : null;
 		$overview->references = isset($headers['references']) ? $headers['references'] : null;
+
+		//the message size and the flag string used by the PHP imap extension overviews
+		if (isset($data['RFC822.SIZE'])) {
+			$overview->size = (int)$data['RFC822.SIZE'];
+		}
+		if (isset($data['FLAGS']) && is_array($data['FLAGS'])) {
+			$flags = array();
+			foreach ($data['FLAGS'] as $flag) {
+				$name = strtolower(ltrim((string)$flag, '\\'));
+				if ($name === 'answered') { $overview->answered = 1; }
+				if ($name === 'deleted') { $overview->deleted = 1; }
+				if ($name === 'drafted') { $overview->drafted = 1; }
+				$flags[] = (string)$flag;
+			}
+			$overview->flags = implode(' ', $flags);
+		}
 		return $overview;
 	}
 
@@ -1713,6 +1752,328 @@ class imap {
 	}
 
 	/**
+	 * Lists the mailboxes on the server.
+	 * Replaces imap_list().
+	 *
+	 * @param string $reference Mailbox reference, usually empty or the mailbox root
+	 * @param string $pattern   Mailbox pattern, '*' lists every mailbox
+	 *
+	 * @return array|false Array of mailbox objects (name, fullname, delimiter,
+	 *                     attributes, flags) or false on failure
+	 */
+	public function list_mailboxes($reference = '', $pattern = '*') {
+		if (!$this->opened) {
+			return false;
+		}
+
+		//POP3 provides a single mailbox
+		if ($this->type === 'pop3') {
+			return array($this->build_mailbox('INBOX', '/', array()));
+		}
+
+		//ask the server for the mailbox list
+		$response = $this->send('LIST ' . $this->quote((string)$reference) . ' ' . $this->quote((string)$pattern));
+		if ($response['status'] !== 'OK') {
+			$this->raise_error('LIST failed: ' . $response['response']);
+			return false;
+		}
+
+		//parse the "* LIST (\HasNoChildren) "/" "INBOX"" responses
+		$mailboxes = array();
+		foreach ($response['untagged'] as $line) {
+			if (!preg_match('/^\* LIST\s+(.*)$/s', $line, $matches)) {
+				continue;
+			}
+			$rest = trim($matches[1]);
+
+			//read the attributes held in parentheses
+			$attributes = array();
+			if (strpos($rest, '(') === 0) {
+				$end = strpos($rest, ')');
+				if ($end === false) {
+					continue;
+				}
+				$attributes = preg_split('/\s+/', trim(substr($rest, 1, $end - 1)), -1, PREG_SPLIT_NO_EMPTY);
+				$rest = trim(substr($rest, $end + 1));
+			}
+
+			//the remaining tokens are the delimiter and the mailbox name
+			$tokens = $this->parse_list_tokens($rest);
+			if (sizeof($tokens) < 2) {
+				continue;
+			}
+			$delimiter = (string)$tokens[sizeof($tokens) - 2];
+			$name = (string)$tokens[sizeof($tokens) - 1];
+			if ($name === '') {
+				continue;
+			}
+			$mailboxes[] = $this->build_mailbox($name, $delimiter, $attributes);
+		}
+		return $mailboxes;
+	}
+
+	/**
+	 * Builds a mailbox object from the values returned by the LIST command.
+	 *
+	 * @param string $name       Mailbox name as returned by the server
+	 * @param string $delimiter  hierarchy delimiter used by the server
+	 * @param array  $attributes mailbox attributes such as \HasNoChildren
+	 *
+	 * @return object Mailbox object matching the shape returned by imap_list()
+	 */
+	private function build_mailbox($name, $delimiter, $attributes) {
+		$mailbox = new stdClass();
+		$mailbox->name = (string)$name;
+		$mailbox->fullname = (string)$name;
+		$mailbox->delimiter = (string)$delimiter;
+		$mailbox->attributes = array_values((array)$attributes);
+
+		//map the attributes to the bitmask used by the PHP imap extension
+		$flags = 0;
+		foreach ($mailbox->attributes as $attribute) {
+			switch (strtolower(ltrim((string)$attribute, '\\'))) {
+				case 'noinferiors':
+					$flags |= LATT_NOINFERIORS;
+					break;
+				case 'noselect':
+					$flags |= LATT_NOSELECT;
+					break;
+				case 'marked':
+					$flags |= LATT_MARKED;
+					break;
+				case 'unmarked':
+					$flags |= LATT_UNMARKED;
+					break;
+			}
+		}
+		$mailbox->flags = $flags;
+		return $mailbox;
+	}
+
+	/**
+	 * Splits the delimiter and mailbox name of a LIST response into tokens.
+	 * Both values are returned quoted by most servers but atoms are accepted too.
+	 *
+	 * @param string $data Remaining text of a LIST response line
+	 *
+	 * @return array Array of the tokens found
+	 */
+	private function parse_list_tokens($data) {
+		$tokens = array();
+		$data = (string)$data;
+		$length = strlen($data);
+		$position = 0;
+		while ($position < $length) {
+			//skip the spaces between tokens
+			while ($position < $length && strpos(" \t", $data[$position]) !== false) {
+				$position++;
+			}
+			if ($position >= $length) {
+				break;
+			}
+			if ($data[$position] === '"') {
+				//quoted string, backslash escapes the next character
+				$value = '';
+				$position++;
+				while ($position < $length) {
+					$character = $data[$position];
+					if ($character === '\\' && $position + 1 < $length) {
+						$value .= $data[$position + 1];
+						$position += 2;
+						continue;
+					}
+					if ($character === '"') {
+						$position++;
+						break;
+					}
+					$value .= $character;
+					$position++;
+				}
+				$tokens[] = $value;
+			}
+			else {
+				//atom, ends at the next space
+				$end = $position;
+				while ($end < $length && strpos(" \t", $data[$end]) === false) {
+					$end++;
+				}
+				$tokens[] = substr($data, $position, $end - $position);
+				$position = $end;
+			}
+		}
+		return $tokens;
+	}
+
+	/**
+	 * Returns the headers of a message as an object.
+	 * Replaces imap_headerinfo().
+	 *
+	 * @param int $message_number Message sequence number or UID
+	 * @param int $options        Fetch options, e.g. FT_UID when $message_number is a UID
+	 *
+	 * @return object|false Header object (subject, date, date_ts, udate, message_id,
+	 *                      in_reply_to, references, from, to, cc, bcc, reply_to,
+	 *                      size, unseen) or false on failure
+	 */
+	public function headerinfo($message_number, $options = 0) {
+		if (!$this->opened) {
+			return false;
+		}
+		$message_number = (int)$message_number;
+		if ($message_number < 1) {
+			$this->raise_error('Invalid message number');
+			return false;
+		}
+
+		//POP3 has no header fetch, read the message and use its header block
+		$data = array();
+		if ($this->type === 'pop3') {
+			$raw = $this->fetch_full_message($message_number);
+			if ($raw === false) {
+				return false;
+			}
+			$position = strpos(str_replace("\r\n", "\n", $raw), "\n\n");
+			$data['BODY[HEADER]'] = $position === false ? $raw : substr($raw, 0, $position);
+			$data['RFC822.SIZE'] = strlen($raw);
+		}
+		else {
+			$command = (($options & FT_UID) ? 'UID FETCH ' : 'FETCH ') . $message_number . ' (FLAGS INTERNALDATE RFC822.SIZE UID BODY.PEEK[HEADER])';
+			$response = $this->send($command);
+			if ($response['status'] !== 'OK') {
+				$this->raise_error('FETCH headers failed: ' . $response['response']);
+				return false;
+			}
+			foreach ($response['untagged'] as $line) {
+				if (!preg_match('/^\* (\d+) FETCH \((.*)\)\s*$/s', $line, $matches)) {
+					continue;
+				}
+				$header = $this->extract_inline_body($matches[2]);
+				if ($header !== false) {
+					//handle inline header content returned without a literal
+					$data['BODY[HEADER]'] = $header;
+					if (preg_match('/\sFLAGS \(([^)]*)\)/', $line, $flags_match)) {
+						$data['FLAGS'] = $flags_match[1] !== '' ? explode(' ', $flags_match[1]) : array();
+					}
+					if (preg_match('/\sINTERNALDATE "([^"]*)"/', $line, $date_match)) {
+						$data['INTERNALDATE'] = $date_match[1];
+					}
+					if (preg_match('/\sRFC822\.SIZE (\d+)/', $line, $size_match)) {
+						$data['RFC822.SIZE'] = $size_match[1];
+					}
+					break;
+				}
+				$parsed = $this->parse_fetch_data($matches[2]);
+				if (isset($parsed['BODY[HEADER]'])) {
+					$data = $parsed;
+					break;
+				}
+			}
+			if (!isset($data['BODY[HEADER]'])) {
+				$this->raise_error('FETCH headers returned no data');
+				return false;
+			}
+		}
+
+		//parse the header block into the object used by the PHP imap extension
+		$headers = $this->parse_headers($data['BODY[HEADER]']);
+		$info = new stdClass();
+		$info->subject = (string)$this->decode_header(isset($headers['subject']) ? $headers['subject'] : '');
+		$info->date = isset($headers['date']) ? $headers['date'] : '';
+		$info->message_id = $this->parse_message_id(isset($headers['message-id']) ? $headers['message-id'] : '');
+		$info->in_reply_to = $this->parse_message_id(isset($headers['in-reply-to']) ? $headers['in-reply-to'] : '');
+		$info->references = isset($headers['references']) ? trim($headers['references']) : '';
+		$info->from = $this->parse_address_list(isset($headers['from']) ? $headers['from'] : '');
+		$info->to = $this->parse_address_list(isset($headers['to']) ? $headers['to'] : '');
+		$info->cc = $this->parse_address_list(isset($headers['cc']) ? $headers['cc'] : '');
+		$info->bcc = $this->parse_address_list(isset($headers['bcc']) ? $headers['bcc'] : '');
+		$info->reply_to = $this->parse_address_list(isset($headers['reply-to']) ? $headers['reply-to'] : '');
+		$info->size = isset($data['RFC822.SIZE']) ? (int)$data['RFC822.SIZE'] : 0;
+
+		//the message flags, the PHP imap extension reports unseen as a flag count
+		$flags = isset($data['FLAGS']) && is_array($data['FLAGS']) ? $data['FLAGS'] : array();
+		$seen = false;
+		foreach ($flags as $flag) {
+			if (strtolower(ltrim((string)$flag, '\\')) === 'seen') {
+				$seen = true;
+			}
+		}
+		$info->unseen = $seen ? 0 : 1;
+		$info->flags = implode(' ', $flags);
+
+		//the message date as a timestamp, INTERNALDATE is preferred over the header
+		$timestamp = 0;
+		if (!empty($data['INTERNALDATE'])) {
+			$timestamp = strtotime(str_replace(',', ' ', (string)$data['INTERNALDATE']));
+		}
+		if ($timestamp === false || $timestamp === -1 || $timestamp === 0) {
+			$timestamp = !empty($info->date) ? strtotime((string)$info->date) : false;
+		}
+		$info->date_ts = is_int($timestamp) && $timestamp > 0 ? $timestamp : 0;
+		$info->udate = $info->date_ts;
+		return $info;
+	}
+
+	/**
+	 * Parses an address header into the address objects used by imap_headerinfo().
+	 *
+	 * @param string|null $value Header value such as "Name" <name@example.com>
+	 *
+	 * @return array Array of address objects (personal, mailbox, host, adl)
+	 */
+	private function parse_address_list($value) {
+		$list = array();
+		$value = trim((string)$this->decode_header($value));
+		if ($value === '') {
+			return $list;
+		}
+
+		//split on the commas that are not inside angle brackets
+		foreach (preg_split('/,(?![^<]*>)/', $value) as $entry) {
+			$entry = trim((string)$entry);
+			if ($entry === '' || substr($entry, -1) === ':') {
+				//skip empty entries and group syntax such as "Team: a@b, c@d;"
+				continue;
+			}
+			$personal = null;
+			$address = $entry;
+			if (preg_match('/^(.*?)<([^>]*)>$/', $entry, $matches)) {
+				$personal = trim(trim($matches[1]), '"');
+				$address = trim($matches[2]);
+			}
+			if ($personal === '') {
+				$personal = null;
+			}
+
+			//split the address into the mailbox and host used by the caller
+			$mailbox = $address;
+			$host = '';
+			$at = strrpos($address, '@');
+			if ($at !== false) {
+				$mailbox = substr($address, 0, $at);
+				$host = substr($address, $at + 1);
+			}
+			$object = new stdClass();
+			$object->personal = $personal;
+			$object->mailbox = $mailbox;
+			$object->host = $host;
+			$object->adl = null;
+			$list[] = $object;
+		}
+		return $list;
+	}
+
+	/**
+	 * Returns a message identifier without the angle brackets used on the wire.
+	 *
+	 * @param string|null $value Message identifier header value
+	 *
+	 * @return string Message identifier
+	 */
+	private function parse_message_id($value) {
+		return trim(trim((string)$value), '<>');
+	}
+
+	/**
 	 * Returns a string representation of the connection.
 	 *
 	 * @return string Connection description
@@ -1923,5 +2284,62 @@ if (!function_exists('imap_expunge')) {
 			return $connection->expunge();
 		}
 		return false;
+	}
+}
+
+if (!function_exists('imap_list')) {
+	/**
+	 * Lists the mailboxes on an IMAP server.
+	 * Replaces the PHP imap extension's imap_list().
+	 *
+	 * @param imap   $connection IMAP connection
+	 * @param string $reference  Mailbox reference, usually empty or the mailbox root
+	 * @param string $pattern    Mailbox pattern, e.g. '*'
+	 *
+	 * @return array|false Array of mailbox objects, or false on failure
+	 */
+	function imap_list($connection, $reference = '', $pattern = '*') {
+		if ($connection instanceof imap) {
+			return $connection->list_mailboxes($reference, $pattern);
+		}
+		return false;
+	}
+}
+
+if (!function_exists('imap_headerinfo')) {
+	/**
+	 * Returns the headers of a message.
+	 * Replaces the PHP imap extension's imap_headerinfo().
+	 *
+	 * @param imap $connection     IMAP or POP3 connection
+	 * @param int  $message_number Message sequence number or UID
+	 *
+	 * @return object|false Header object, or false on failure
+	 */
+	function imap_headerinfo($connection, $message_number) {
+		if ($connection instanceof imap) {
+			return $connection->headerinfo($message_number);
+		}
+		return false;
+	}
+}
+
+if (!function_exists('imap_utf8')) {
+	/**
+	 * Converts a MIME encoded header value into an UTF-8 string.
+	 * Replaces the PHP imap extension's imap_utf8().
+	 *
+	 * @param string $mime_encoded_text MIME encoded header value
+	 *
+	 * @return string Decoded text
+	 */
+	function imap_utf8($mime_encoded_text) {
+		if (function_exists('mb_decode_mimeheader')) {
+			$decoded = mb_decode_mimeheader((string)$mime_encoded_text);
+			if ($decoded !== false && $decoded !== null) {
+				return $decoded;
+			}
+		}
+		return (string)$mime_encoded_text;
 	}
 }
