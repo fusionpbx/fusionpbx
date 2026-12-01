@@ -497,7 +497,12 @@
 				$response = str_replace("\n", "", $fax_response);
 				$response = trim(str_replace("+OK", "", $response));
 				if (is_uuid($response)) {
-					//originate command accepted
+					//The returned UUID is the leg that answered. After failover that is
+					//not the first-leg origination_uuid. Persist it before this process
+					//exits so a later run can see the live channel with uuid_exists.
+					//api_hangup_hook runs at hangup, which is after that window, and a
+					//failed earlier leg would overwrite the row with a dead UUID.
+					$origination_uuid = $response;
 					$uuid = $response;
 					echo "uuid: ".$uuid."\n";
 				}
