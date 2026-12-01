@@ -18,6 +18,7 @@ sudo -u postgres psql -d fusionpbx -c "CREATE ROLE fpbxaudit LOGIN"
 
 ```
 install -d -o fpbxaudit -g fpbxaudit -m 0750 /var/log/fusionpbx-audit
+install -o fpbxaudit -g fpbxaudit -m 0640 /dev/null /var/log/fusionpbx-audit/access.jsonl
 install -d -o fpbxaudit -g fpbxaudit -m 0700 /var/lib/fusionpbx-audit
 install -d -o www-data -g www-data -m 0700 /var/lib/fusionpbx-access
 install -d -o root -g root -m 0755 /etc/fusionpbx-audit/sources.d
@@ -113,4 +114,4 @@ On the PHP-FPM pool that serves FusionPBX, set:
 php_admin_value[auto_prepend_file] = /usr/local/lib/fusionpbx_audit/fusionpbx-access-audit.php
 ```
 
-Then reload that PHP-FPM service. The prepend queues a fax, recording, or call-detail open. It does not write the audit log. The log file stays mode 0750 and owned by fpbxaudit.
+Then reload that PHP-FPM service. The prepend queues a fax, recording, or call-detail open. It does not write the audit log. The log directory stays mode 0750 and the log file stays mode 0640, both owned by fpbxaudit.
