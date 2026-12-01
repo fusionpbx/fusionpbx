@@ -605,6 +605,7 @@ class call_recordings {
 						$call_recording_date_formatted = $row['call_recording_date_formatted'];
 						$call_recording_time_formatted = $row['call_recording_time_formatted'];
 						$call_recording_base64 = $row['call_recording_base64'];
+						$call_recording_domain_uuid = $row['domain_uuid'];
 						if (!empty($storage_type) && $storage_type == 'base64' && !empty($row['call_recording_base64'])) {
 							file_put_contents($call_recording_path . '/' . $call_recording_name, base64_decode($row['call_recording_base64']));
 						}
@@ -634,6 +635,9 @@ class call_recordings {
 
 				//download the file
 				if ($full_recording_path != '/' && file_exists($full_recording_path)) {
+					//log the play or download as a transaction
+					recording_audit::log($this->database, 'call_recordings', '56165644-598d-4ed8-be01-d960bcb8ffed', $this->binary ? 'download' : 'play', $call_recording_domain_uuid ?? null, ['call_recording_uuid' => $call_recording_uuid, 'call_recording_name' => $call_recording_name, 'call_recording_path' => $call_recording_path]);
+
 					ob_clean();
 					$fd = fopen($full_recording_path, "rb");
 					if ($this->binary) {
@@ -760,6 +764,9 @@ class call_recordings {
 							}
 
 							if (file_exists($call_recording_path . '/' . $call_recording_name)) {
+								//log the download as a transaction
+								recording_audit::log($this->database, 'call_recordings', '56165644-598d-4ed8-be01-d960bcb8ffed', 'download', $row['domain_uuid'] ?? null, ['call_recording_uuid' => $call_recording_uuid, 'call_recording_name' => $call_recording_name, 'call_recording_path' => $call_recording_path]);
+
 								//add the original file to the array - use original file name
 								if (empty($record_name)) {
 									$full_recording_paths[] = $call_recording_path . '/' . $call_recording_name;
