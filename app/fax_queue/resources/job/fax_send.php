@@ -461,7 +461,6 @@
 		//build a list of fax variables
 			$dial_string = $common_variables;
 			$dial_string .= $fax_options.",";
-			$dial_string .= "origination_uuid="    . $origination_uuid . ",";
 			$dial_string .= "fax_uuid="            . $fax_uuid . ",";
 			$dial_string .= "fax_queue_uuid="      . $fax_queue_uuid . ",";
 			$dial_string .= "mailto_address='"     . escape_quote($fax_email_address) . "',";
@@ -477,8 +476,23 @@
 
 		//connect to event socket and send the command
 			if ($fax_status != 'failed' && file_exists($fax_file)) {
-				//send the fax and try another route if the fax fails
-				$fax_command  = "originate {" . $dial_string . ",fax_uri=".$fax_uri."}" . $fax_uri." &txfax('".escape_quote($fax_file)."')";
+				//originate uses [] for per-leg vars. {} in a leg is read as a channel type.
+				//origination_uuid is only on the first leg so a later leg can create a session.
+				$legs = explode('|', (string) $fax_uri);
+				foreach ($legs as $leg_index => $leg) {
+					$leg_vars = '';
+					$leg_target = $leg;
+					if (preg_match('/^\{([^{}]*)\}(.*)$/', $leg, $leg_match)) {
+						$leg_vars = $leg_match[1];
+						$leg_target = $leg_match[2];
+					}
+					if ($leg_index === 0) {
+						$leg_vars = ($leg_vars === '') ? 'origination_uuid='.$origination_uuid : 'origination_uuid='.$origination_uuid.','.$leg_vars;
+					}
+					$legs[$leg_index] = ($leg_vars !== '') ? '['.$leg_vars.']'.$leg_target : $leg_target;
+				}
+				$fax_uri = implode('|', $legs);
+				$fax_command  = "originate {" . $dial_string . "}" . $fax_uri." &txfax('".escape_quote($fax_file)."')";
 				$fax_response = event_socket::api($fax_command);
 				$response = str_replace("\n", "", $fax_response);
 				$response = trim(str_replace("+OK", "", $response));
