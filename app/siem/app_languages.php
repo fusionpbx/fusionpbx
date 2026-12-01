@@ -53,7 +53,7 @@
 	$text['description-rotate-period']['en-us'] = 'How often the local audit file is rotated.';
 	$text['description-rotate-count']['en-us'] = 'Copies older than this are deleted. Weekly with 8 keeps about eight weeks.';
 	$text['description-rotate-compress']['en-us'] = 'Gzip copies after they are one rotation old.';
-	$text['description-copytruncate']['en-us'] = 'The file is copied and then truncated, so Wazuh keeps reading the same file. The change is written into logrotate within a minute.';
+	$text['description-copytruncate']['en-us'] = 'The file is copied and then truncated, so a reader keeps the same file. The change is written into logrotate within a minute.';
 	$text['message-retention']['en-us'] = 'Rotation saved. Logrotate is updated within a minute.';
 	$text['description-failures']['en-us'] = 'Failures only sends failed logins, invalid remember-me, password-age alerts, and access alerts. The local file still receives the full selection.';
 	$text['label-event-access']['en-us'] = 'Access alerts';

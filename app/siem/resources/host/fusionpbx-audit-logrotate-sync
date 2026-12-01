@@ -3,7 +3,7 @@
 
 The web app cannot write this file. Values are read from the database and
 accepted only when they match the allowed schedule, count, and compress flag.
-copytruncate stays on so the Wazuh tail is not moved.
+copytruncate stays on so a reader keeps the same file.
 """
 
 import os
