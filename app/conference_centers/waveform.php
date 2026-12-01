@@ -93,7 +93,7 @@
 
 			//temporary waveform image filename
 			$waveform_id = preg_replace('#[^A-Za-z0-9]#', '', $_GET['id']);
-			$temp_filename = 'waveform_'.$waveform_id.'_'.rand(0000,9999).'.png';
+			$temp_filename = sys_get_temp_dir().'/waveform_'.$waveform_id.'_'.bin2hex(random_bytes(8)).'.png';
 
 			//create temporary waveform image, if doesn't exist
 			if (file_exists($temp_filename)) {
