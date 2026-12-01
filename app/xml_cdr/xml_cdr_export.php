@@ -262,11 +262,15 @@
 		$total['rtp_audio_in_mos'] = 0;
 		$total['tta'] = 0;
 
+		//initialize variables used to build the table rows and footer
+		$data_body = []; //rows for the current page
+		$data_footer = null; //totals and averages
+
 		//write the row cells
 		$z = 0; // total counter
 		$z_mos = 0; // total with mos counter
 		$p = 0; // per page counter
-		if (sizeof($result) > 0 && $columns != 0) {
+		if (is_array($result) && sizeof($result) > 0 && $columns != 0) {
 			foreach ($result as $cdr_num => $fields) {
 				$data_body[$p] = '<tr>';
 				if (permission_exists('xml_cdr_direction')) {
@@ -309,9 +313,12 @@
 					$data_body[$p] .= '<td align="right">'.number_format(round($fields['pdd_ms'] / 1000, 2), 2).'s</td>';
 				}
 				if (permission_exists('xml_cdr_mos')) {
-					$total['rtp_audio_in_mos'] += (int)$fields['rtp_audio_in_mos'];
 					$data_body[$p] .= '<td align="center">'.($fields['rtp_audio_in_mos'] ?? '').'</td>';
-					if (!empty($fields['rtp_audio_in_mos']) && is_numeric($fields['rtp_audio_in_mos'])) { $z_mos++; }
+					//sum the valid mos values, they are divided by $z_mos to get the average mos below
+					if (!empty($fields['rtp_audio_in_mos']) && is_numeric($fields['rtp_audio_in_mos'])) {
+						$total['rtp_audio_in_mos'] += (float) $fields['rtp_audio_in_mos'];
+						$z_mos++;
+					}
 				}
 				if (!empty($_SESSION['cdr']['field']) && is_array($_SESSION['cdr']['field'])) {
 					foreach ($_SESSION['cdr']['field'] as $field) {
@@ -344,7 +351,7 @@
 					$data_body_chunk .= $data_end;
 					$pdf->writeHTML($data_body_chunk, true, false, false, false, '');
 					unset($data_body_chunk);
-					unset($data_body);
+					$data_body = [];
 					$p = 0;
 
 					//add new page
@@ -384,22 +391,22 @@
 
 			$data_footer .= '<tr><td colspan="'.$columns.'"><hr></td></tr>';
 
-			//write averages
+			//write averages (guard against division by zero when there are no records or no mos values)
 			$data_footer .= '<tr>';
 			$data_footer .= '<td><b>'.$text['label-average'].'</b></td>';
 			$data_footer .= '<td colspan="'.$colspan_line_totals_averages.'"></td>';
 			if (permission_exists('xml_cdr_tta')) {
-				$data_footer .= '<td align="right"><b>'.round(($total['tta'] / $z), 1).'</b></td>';
+				$data_footer .= '<td align="right"><b>'.($z > 0 ? round(($total['tta'] / $z), 1) : null).'</b></td>';
 			}
 			if (permission_exists('xml_cdr_duration')) {
-				$data_footer .= '<td align="right"><b>'.gmdate("G:i:s", floor($total['duration'] / $z)).'</b></td>';
-				$data_footer .= '<td align="right"><b>'.gmdate("G:i:s", round($total['billmsec'] / $z / 1000, 0)).'</b></td>';
+				$data_footer .= '<td align="right"><b>'.($z > 0 ? gmdate("G:i:s", floor($total['duration'] / $z)) : null).'</b></td>';
+				$data_footer .= '<td align="right"><b>'.($z > 0 ? gmdate("G:i:s", round($total['billmsec'] / $z / 1000, 0)) : null).'</b></td>';
 			}
 			if (permission_exists("xml_cdr_pdd")) {
-				$data_footer .= '<td align="right"><b>'.number_format(round(($total['pdd_ms'] / $z / 1000), 2), 2).'s</b></td>';
+				$data_footer .= '<td align="right"><b>'.($z > 0 ? number_format(round(($total['pdd_ms'] / $z / 1000), 2), 2).'s' : null).'</b></td>';
 			}
 			if (permission_exists('xml_cdr_mos')) {
-				$data_footer .= '<td align="center"><b>'.round(($total['rtp_audio_in_mos'] / $z_mos), 2).'</b></td>';
+				$data_footer .= '<td align="center"><b>'.($z_mos > 0 ? round(($total['rtp_audio_in_mos'] / $z_mos), 2) : null).'</b></td>';
 			}
 			if (permission_exists('xml_cdr_hangup_cause')) {
 				$data_footer .= '<td></td>';

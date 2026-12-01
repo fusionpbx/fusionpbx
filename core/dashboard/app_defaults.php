@@ -331,6 +331,40 @@ if ($domains_processed == 1) {
 	}
 	unset($queries, $sql);
 
+	//simplify any legacy widget paths such as 'app/maintenance/resources/dashboard/maintenance.php' to 'maintenance/maintenance'
+	$sql = "select dashboard_widget_uuid, widget_path \n";
+	$sql .= "from v_dashboard_widgets \n";
+	$sql .= "where widget_path like '%/%/%' or widget_path like '%.php' ";
+	$widget_rows = $database->select($sql, null, 'all');
+	if (is_array($widget_rows) && @sizeof($widget_rows) != 0) {
+		$x = 0;
+		foreach ($widget_rows as $row) {
+			//remove the resources/dashboard directory and the file extension
+			$widget_path = str_replace('/resources/dashboard/', '/', trim((string) $row['widget_path']));
+			$widget_path = preg_replace('/\.php$/', '', $widget_path);
+			//remove the leading application directory, the path is stored as application/widget
+			$widget_path = preg_replace('/^(app|core)\//', '', $widget_path);
+			//update the record when the path has been simplified
+			if (!empty($widget_path) && substr_count($widget_path, '/') === 1 && $widget_path != trim((string) $row['widget_path'])) {
+				$widget_array['dashboard_widgets'][$x]['dashboard_widget_uuid'] = $row['dashboard_widget_uuid'];
+				$widget_array['dashboard_widgets'][$x]['widget_path'] = $widget_path;
+				$x++;
+			}
+		}
+		if (!empty($widget_array)) {
+			//add the temporary permissions
+			$p = permissions::new();
+			$p->add('dashboard_widget_edit', 'temp');
+
+			//save the data
+			$database->save($widget_array);
+
+			//delete the temporary permissions
+			$p->delete('dashboard_widget_edit', 'temp');
+		}
+	}
+	unset($sql, $parameters, $widget_rows, $row, $widget_array, $p, $x, $widget_path);
+
 }
 
 ?>

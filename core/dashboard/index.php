@@ -44,6 +44,11 @@
 
 //additional includes
 	require_once "resources/check_auth.php";
+	require_once __DIR__ . "/resources/classes/widget_image.php";
+
+//the widget images are stored in columns that a schema upgrade adds, detect them before use
+	$has_icon_image_column = $database->column_exists('v_dashboard_widgets', 'widget_icon_image');
+	$has_background_image_column = $database->column_exists('v_dashboard_widgets', 'widget_background_image');
 
 //disable login message
 	if (isset($_GET['msg']) && $_GET['msg'] == 'dismiss') {
@@ -94,6 +99,7 @@
 	$sql .= "widget_path, ";
 	$sql .= "widget_icon, ";
 	$sql .= "widget_icon_color, ";
+	if ($has_icon_image_column) { $sql .= "widget_icon_image, "; }
 	$sql .= "widget_url, ";
 	$sql .= "widget_target, ";
 	$sql .= "widget_width, ";
@@ -113,6 +119,7 @@
 	$sql .= "widget_background_color, ";
 	$sql .= "widget_background_color_hover, ";
 	$sql .= "widget_detail_background_color, ";
+	if ($has_background_image_column) { $sql .= "widget_background_image, "; }
 	$sql .= "widget_background_gradient_style, ";
 	$sql .= "widget_background_gradient_angle, ";
 	$sql .= "widget_column_span, ";
@@ -227,6 +234,10 @@
 	echo "	Chart.defaults.maintainAspectRatio = false;\n";
 	echo "	Chart.defaults.plugins.legend.display = false;\n";
 	echo "</script>\n";
+
+//widget image settings
+	$widget_icon_size = $settings->get('theme', 'dashboard_widget_icon_size', '48px');
+	$widget_background_size = $settings->get('theme', 'dashboard_widget_background_size', 'cover');
 
 //determine initial state all button to display
 	$expanded_all = true;
@@ -406,6 +417,13 @@ foreach ($widgets as $row) {
 		}
 		echo "}\n";
 	}
+	//images uploaded for the widget, used instead of the icon and the background color
+	$icon_image = $row['widget_icon_image'] ?? '';
+	$background_image = $row['widget_background_image'] ?? '';
+	if ($row['widget_path'] != 'dashboard/icon' && $row['widget_chart_type'] != 'icon') {
+		$icon_image = null; //an icon image is only used where an icon is drawn
+	}
+	echo widget_image::css($widget_id, $icon_image, $background_image, ['icon_size' => $widget_icon_size, 'background_size' => $widget_background_size]);
 	if ($row['widget_path'] == "dashboard/icon") {
 		echo "#".$widget_id." div.hud_content,\n";
 		echo "#".$widget_id." span.hud_title,\n";
@@ -724,6 +742,11 @@ window.addEventListener('resize', update_parent_height);
 		// Widget class
 		$widget_class = ($widget_path == 'dashboard/parent' ? 'parent_widget' : 'widget');
 
+		//save the container values, included widgets share this scope and change these variables
+		$container_class = $widget_class;
+		$container_details_state = $widget_details_state;
+		$container_id = $widget_id;
+
 		//render the widget to a buffer, widgets return without output when the user lacks permission
 		$widget_html = '';
 		if (!empty($path_array[0]) && file_exists($path_array[0])) {
@@ -737,7 +760,7 @@ window.addEventListener('resize', update_parent_height);
 			continue;
 		}
 
-		echo "<div class='".$widget_class." details_".$widget_details_state." draggable' id='".$widget_id."' draggable='false'>\n";
+		echo "<div class='".$container_class." details_".$container_details_state." draggable' id='".$container_id."' draggable='false'>\n";
 		echo $widget_html;
 		echo "</div>\n";
 

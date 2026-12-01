@@ -24,12 +24,17 @@
 //includes files
 	require_once dirname(__DIR__, 2) . "/resources/require.php";
 	require_once "resources/check_auth.php";
+	require_once __DIR__ . "/resources/classes/widget_image.php";
 
 //check permissions
 	if (!(permission_exists('dashboard_widget_add') || permission_exists('dashboard_widget_edit'))) {
 		echo "access denied";
 		exit;
 	}
+
+//the widget images are stored in columns that a schema upgrade adds, detect them before use
+	$has_icon_image_column = $database->column_exists('v_dashboard_widgets', 'widget_icon_image');
+	$has_background_image_column = $database->column_exists('v_dashboard_widgets', 'widget_background_image');
 
 //add multi-lingual support
 	$language = new text;
@@ -41,6 +46,7 @@
 	$widget_path = 'dashboard/icon';
 	$widget_icon = '';
 	$widget_icon_color = '';
+	$widget_icon_image = '';
 	$widget_url = '';
 	$widget_target = 'self';
 	$widget_width = '';
@@ -55,6 +61,7 @@
 	$widget_label_background_color_hover = '';
 	$widget_number_text_color = '';
 	$widget_number_background_color = '';
+	$widget_background_image = '';
 	$widget_background_gradient_style = '';
 	$widget_background_gradient_angle = 0;
 	$widget_column_span = '';
@@ -81,6 +88,7 @@
 		$widget_path = $_POST["widget_path"] ?? '';
 		$widget_icon = $_POST["widget_icon"] ?? '';
 		$widget_icon_color = $_POST["widget_icon_color"] ?? '';
+		$widget_icon_image = $_POST["widget_icon_image"] ?? '';
 		$widget_url = $_POST["widget_url"] ?? '';
 		$widget_target = $_POST["widget_target"] ?? 'self';
 		$widget_width = $_POST["widget_width"] ?? '';
@@ -101,6 +109,7 @@
 		$widget_background_color = $_POST["widget_background_color"] ?? '';
 		$widget_background_color_hover = $_POST["widget_background_color_hover"] ?? '';
 		$widget_detail_background_color = $_POST["widget_detail_background_color"] ?? '';
+		$widget_background_image = $_POST["widget_background_image"] ?? '';
 		$widget_background_gradient_style = $_POST["widget_background_gradient_style"] ?? 'mirror';
 		$widget_background_gradient_angle = $_POST["widget_background_gradient_angle"] ?? '0';
 		$widget_column_span = $_POST["widget_column_span"] ?? '';
@@ -151,6 +160,51 @@
 		$widget_description = preg_replace($text_pattern, '', $widget_description);
 	}
 
+//validate and prepare the submitted images
+	if (!empty($_POST)) {
+		//the values stored so far, an image that has not changed does not need to be re-encoded
+		$stored_icon_image = null;
+		$stored_background_image = null;
+		if ($action == 'update' && ($has_icon_image_column || $has_background_image_column)) {
+			$sql = "select ";
+			$sql .= ($has_icon_image_column ? "widget_icon_image, " : "");
+			$sql .= ($has_background_image_column ? "widget_background_image, " : "");
+			$sql .= "dashboard_widget_uuid ";
+			$sql .= "from v_dashboard_widgets ";
+			$sql .= "where dashboard_widget_uuid = :dashboard_widget_uuid ";
+			$parameters['dashboard_widget_uuid'] = $widget_uuid;
+			$stored = $database->select($sql, $parameters, 'row');
+			if (is_array($stored)) {
+				$stored_icon_image = $stored['widget_icon_image'] ?? null;
+				$stored_background_image = $stored['widget_background_image'] ?? null;
+			}
+			unset($sql, $parameters, $stored);
+		}
+
+		//validate and re-encode the images, an invalid image stops the save so that another can be chosen
+		$icon_image = widget_image::process($widget_icon_image, $stored_icon_image, 'icon');
+		$background_image = widget_image::process($widget_background_image, $stored_background_image, 'background');
+		$image_error = false;
+		if (!$icon_image['valid'] || !$background_image['valid']) {
+			$image_error = true;
+			if ($icon_image['too_large'] || $background_image['too_large']) {
+				message::add($text['message-image_too_large'], 'negative');
+			}
+			else {
+				message::add($text['message-invalid_image'], 'negative');
+			}
+
+			//show the images that are stored rather than the ones that were rejected
+			$widget_icon_image = $icon_image['valid'] ? $icon_image['data_uri'] : (string) ($stored_icon_image ?? '');
+			$widget_background_image = $background_image['valid'] ? $background_image['data_uri'] : (string) ($stored_background_image ?? '');
+		}
+		else {
+			//use the verified values, which are a data uri or an empty string
+			$widget_icon_image = $icon_image['data_uri'];
+			$widget_background_image = $background_image['data_uri'];
+		}
+	}
+
 //delete the group from the sub table
 	if (!empty($_POST["action"]) && $_POST["action"] === "delete" && permission_exists("dashboard_widget_group_delete") && is_uuid($_POST["dashboard_widget_group_uuid"]) && is_uuid($_POST["dashboard_widget_uuid"])) {
 		//get the uuid
@@ -176,7 +230,7 @@
 	}
 
 //process the user data and save it to the database
-	if (count($_POST) > 0 && empty($_POST["persistformvar"])) {
+	if (count($_POST) > 0 && empty($_POST["persistformvar"]) && empty($image_error)) {
 		//validate the token
 			$token = new token;
 			if (!$token->validate($_SERVER['PHP_SELF'])) {
@@ -302,6 +356,12 @@
 			$array['dashboard_widgets'][0]['widget_background_color'] = $widget_background_color;
 			$array['dashboard_widgets'][0]['widget_background_color_hover'] = $widget_background_color_hover;
 			$array['dashboard_widgets'][0]['widget_detail_background_color'] = $widget_detail_background_color;
+			if ($has_icon_image_column && array_key_exists('widget_icon_image', $_POST)) {
+				$array['dashboard_widgets'][0]['widget_icon_image'] = $widget_icon_image;
+			}
+			if ($has_background_image_column && array_key_exists('widget_background_image', $_POST)) {
+				$array['dashboard_widgets'][0]['widget_background_image'] = $widget_background_image;
+			}
 			$array['dashboard_widgets'][0]['widget_background_gradient_style'] = $widget_background_gradient_style;
 			$array['dashboard_widgets'][0]['widget_background_gradient_angle'] = $widget_background_gradient_angle;
 			$array['dashboard_widgets'][0]['widget_column_span'] = $widget_column_span;
@@ -348,6 +408,7 @@
 		$sql .= " widget_path, ";
 		$sql .= " widget_icon, ";
 		$sql .= " widget_icon_color, ";
+		if ($has_icon_image_column) { $sql .= " widget_icon_image, "; }
 		$sql .= " widget_url, ";
 		$sql .= " widget_width, ";
 		$sql .= " widget_height, ";
@@ -367,6 +428,7 @@
 		$sql .= " widget_background_color, ";
 		$sql .= " widget_background_color_hover, ";
 		$sql .= " widget_detail_background_color, ";
+		if ($has_background_image_column) { $sql .= " widget_background_image, "; }
 		$sql .= " widget_background_gradient_style, ";
 		$sql .= " widget_background_gradient_angle, ";
 		$sql .= " widget_column_span, ";
@@ -385,6 +447,7 @@
 			$widget_path = $row["widget_path"];
 			$widget_icon = $row["widget_icon"];
 			$widget_icon_color = $row["widget_icon_color"];
+			$widget_icon_image = $row["widget_icon_image"] ?? '';
 			$widget_url = $row["widget_url"];
 			$widget_width = $row["widget_width"];
 			$widget_height = $row["widget_height"];
@@ -404,6 +467,7 @@
 			$widget_background_color = $row["widget_background_color"];
 			$widget_background_color_hover = $row["widget_background_color_hover"];
 			$widget_detail_background_color = $row["widget_detail_background_color"];
+			$widget_background_image = $row["widget_background_image"] ?? '';
 			$widget_background_gradient_style = $row["widget_background_gradient_style"];
 			$widget_background_gradient_angle = $row["widget_background_gradient_angle"];
 			$widget_column_span = $row["widget_column_span"];
@@ -484,6 +548,46 @@
 	$document['title'] = $text['title-dashboard_widget'];
 	require_once "resources/header.php";
 
+//include the image upload script and its styles
+	$widget_image_script = __DIR__ . '/resources/javascript/widget_image.js';
+	if (file_exists($widget_image_script)) {
+		echo "<script src='/core/dashboard/resources/javascript/widget_image.js?v=" . md5_file($widget_image_script) . "'></script>\n";
+	}
+	echo "<style>\n";
+	echo ".widget_image {\n";
+	echo "	display: flex;\n";
+	echo "	align-items: center;\n";
+	echo "	flex-wrap: wrap;\n";
+	echo "	gap: 8px;\n";
+	echo "}\n";
+	echo ".widget_image .widget_image_preview {\n";
+	echo "	display: inline-flex;\n";
+	echo "	align-items: center;\n";
+	echo "	justify-content: center;\n";
+	echo "	width: 90px;\n";
+	echo "	height: 90px;\n";
+	echo "	padding: 4px;\n";
+	echo "	border: 1px dashed rgba(0, 0, 0, 0.3);\n";
+	echo "	border-radius: 5px;\n";
+	echo "	background-color: rgba(255, 255, 255, 0.5);\n";
+	echo "	background-size: contain;\n";
+	echo "	background-position: center;\n";
+	echo "	background-repeat: no-repeat;\n";
+	echo "	overflow: hidden;\n";
+	echo "}\n";
+	echo ".widget_image .widget_image_preview_background {\n";
+	echo "	background-size: cover;\n";
+	echo "}\n";
+
+	echo ".widget_image .widget_image_status {\n";
+	echo "	font-size: 12px;\n";
+	echo "	color: #666666;\n";
+	echo "}\n";
+	echo ".widget_image .widget_image_status.invalid, .widget_image .widget_image_status.error, .widget_image .widget_image_status.too_large {\n";
+	echo "	color: #d33;\n";
+	echo "}\n";
+	echo "</style>\n";
+
 //get the dashboard groups
 	$sql = "SELECT * FROM v_dashboard_widget_groups as x, v_groups as g ";
 	$sql .= "WHERE x.dashboard_widget_uuid = :dashboard_widget_uuid ";
@@ -560,6 +664,7 @@
 			'widget_label_text_color',
 			'widget_label_background_color',
 			'widget_background_color',
+			'widget_background_image',
 			'widget_detail_background_color',
 			'widget_background_gradient_style',
 			'widget_background_gradient_angle',
@@ -574,6 +679,7 @@
 			'widget_details_state',
 			'widget_icon',
 			'widget_icon_color',
+			'widget_icon_image',
 			'widget_url',
 			'widget_target',
 			'widget_width',
@@ -594,6 +700,7 @@
 			'widget_path',
 			'widget_groups',
 			'widget_background_color',
+			'widget_background_image',
 			'widget_background_gradient_style',
 			'widget_background_gradient_angle',
 			'widget_column_span',
@@ -609,6 +716,7 @@
 			'icon' => [
 				'widget_icon',
 				'widget_icon_color',
+				'widget_icon_image',
 				'widget_label_text_color_hover',
 				'widget_label_background_color_hover',
 				'widget_number_text_color_hover',
@@ -778,6 +886,17 @@ document.addEventListener('DOMContentLoaded', function() {
 	document.getElementById('widget_url').addEventListener('change', adjust_form_url);
 	document.getElementById('widget_target').addEventListener('change', adjust_form_url);
 	document.getElementById('widget_label_enabled').addEventListener('change', toggle_label_settings);
+
+	//set up the image upload controls
+	widget_image_labels = {
+		ready: '<?php echo str_replace("'", "\\'", $text['label-image_ready']); ?>',
+		invalid: '<?php echo str_replace("'", "\\'", $text['label-image_invalid']); ?>',
+		too_large: '<?php echo str_replace("'", "\\'", $text['label-image_too_large']); ?>',
+		error: '<?php echo str_replace("'", "\\'", $text['label-image_error']); ?>',
+		empty: '<?php echo str_replace("'", "\\'", $text['label-image_empty']); ?>'
+	};
+	widget_image_init('widget_icon_image', 'widget_icon_image_preview', 'widget_icon_image_status', 'widget_icon_image_file', {kind: 'icon'});
+	widget_image_init('widget_background_image', 'widget_background_image_preview', 'widget_background_image_status', 'widget_background_image_file', {kind: 'background'});
 });
 
 </script>
@@ -905,6 +1024,24 @@ document.addEventListener('DOMContentLoaded', function() {
 	echo "	<input type='text' class='formfld colorpicker' name='widget_icon_color' value='".escape($widget_icon_color)."'>\n";
 	echo "<br />\n";
 	echo $text['description-widget_icon_color']."\n";
+	echo "</td>\n";
+	echo "</tr>\n";
+
+	echo "<tr id='tr_widget_icon_image' ".(!in_array('widget_icon_image', $widget_settings) ? "style='display: none;'" : null).">\n";
+	echo "<td class='vncell' valign='top' align='left' nowrap='nowrap'>\n";
+	echo $text['label-widget_icon_image']."\n";
+	echo "</td>\n";
+	echo "<td class='vtable' style='position: relative;' align='left'>\n";
+	echo "	<div class='widget_image'>\n";
+	echo "		<input type='hidden' id='widget_icon_image' name='widget_icon_image' value='".escape($widget_icon_image)."'>\n";
+	echo "		<span class='widget_image_preview' id='widget_icon_image_preview'></span>\n";
+	echo "		<button type='button' class='btn btn-default' onclick=\"document.getElementById('widget_icon_image_file').click();\">".$text['button-upload']."</button>\n";
+	echo "		<button type='button' class='btn btn-default' onclick=\"widget_image_clear('widget_icon_image', 'widget_icon_image_preview', 'widget_icon_image_status');\">".$text['button-remove']."</button>\n";
+	echo "		<input type='file' id='widget_icon_image_file' accept='.png,.jpg,.jpeg,.gif,.webp,.svg' style='display: none;'>\n";
+	echo "		<span class='widget_image_status' id='widget_icon_image_status'></span>\n";
+	echo "	</div>\n";
+	echo "<br />\n";
+	echo $text['description-widget_icon_image']."\n";
 	echo "</td>\n";
 	echo "</tr>\n";
 
@@ -1207,6 +1344,24 @@ document.addEventListener('DOMContentLoaded', function() {
 		echo "	<input type='text' class='formfld colorpicker' name='widget_background_color[]' value=''><br />\n";
 	}
 	echo $text['description-widget_background_color']."\n";
+	echo "</td>\n";
+	echo "</tr>\n";
+
+	echo "<tr id='tr_widget_background_image' ".(!in_array('widget_background_image', $widget_settings) ? "style='display: none;'" : null).">\n";
+	echo "<td class='vncell' valign='top' align='left' nowrap='nowrap'>\n";
+	echo $text['label-widget_background_image']."\n";
+	echo "</td>\n";
+	echo "<td class='vtable' style='position: relative;' align='left'>\n";
+	echo "	<div class='widget_image'>\n";
+	echo "		<input type='hidden' id='widget_background_image' name='widget_background_image' value='".escape($widget_background_image)."'>\n";
+	echo "		<span class='widget_image_preview widget_image_preview_background' id='widget_background_image_preview'></span>\n";
+	echo "		<button type='button' class='btn btn-default' onclick=\"document.getElementById('widget_background_image_file').click();\">".$text['button-upload']."</button>\n";
+	echo "		<button type='button' class='btn btn-default' onclick=\"widget_image_clear('widget_background_image', 'widget_background_image_preview', 'widget_background_image_status');\">".$text['button-remove']."</button>\n";
+	echo "		<input type='file' id='widget_background_image_file' accept='.png,.jpg,.jpeg,.gif,.webp,.svg' style='display: none;'>\n";
+	echo "		<span class='widget_image_status' id='widget_background_image_status'></span>\n";
+	echo "	</div>\n";
+	echo "<br />\n";
+	echo $text['description-widget_background_image']."\n";
 	echo "</td>\n";
 	echo "</tr>\n";
 
