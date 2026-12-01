@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Write /etc/logrotate.d/fusionpbx-audit from the SIEM retention settings.
+
+The web app cannot write this file. Values are read from the database and
+accepted only when they match the allowed schedule, count, and compress flag.
+copytruncate stays on so the Wazuh tail is not moved.
+"""
+
+import os
+import subprocess
+from pathlib import Path
+
+TARGET = Path("/etc/logrotate.d/fusionpbx-audit")
+PERIODS = {"daily", "weekly", "monthly"}
+
+
+def read_settings():
+    proc = subprocess.run(
+        [
+            "/usr/sbin/runuser",
+            "-u",
+            "postgres",
+            "--",
+            "/usr/bin/psql",
+            "-d",
+            "fusionpbx",
+            "-At",
+            "-F",
+            "|",
+            "-c",
+            "SELECT rotate_period, rotate_count, CASE WHEN rotate_compress THEN 'yes' ELSE 'no' END FROM v_siem_status LIMIT 1",
+        ],
+        capture_output=True,
+        text=True,
+        timeout=15,
+        check=False,
+    )
+    if proc.returncode != 0:
+        raise SystemExit(1)
+    line = proc.stdout.strip()
+    parts = line.split("|")
+    if len(parts) != 3:
+        raise SystemExit(0)
+    period, count_s, compress = parts
+    if period not in PERIODS or not count_s.isdigit():
+        raise SystemExit(0)
+    count = int(count_s)
+    if count < 1 or count > 52 or compress not in ("yes", "no"):
+        raise SystemExit(0)
+    return period, count, compress == "yes"
+
+
+def render(period, count, compress):
+    lines = [
+        "/var/log/fusionpbx-audit/access.jsonl {",
+        f"    {period}",
+        f"    rotate {count}",
+        "    missingok",
+        "    notifempty",
+        "    copytruncate",
+    ]
+    if compress:
+        lines.extend(["    compress", "    delaycompress"])
+    lines.append("}")
+    return "\n".join(lines) + "\n"
+
+
+def main():
+    period, count, compress = read_settings()
+    body = render(period, count, compress)
+    if TARGET.is_file() and TARGET.read_text(encoding="utf-8") == body:
+        return
+    temporary = TARGET.with_suffix(".tmp")
+    fd = os.open(temporary, os.O_WRONLY | os.O_CREAT | os.O_TRUNC | os.O_NOFOLLOW, 0o644)
+    try:
+        os.write(fd, body.encode("ascii"))
+    finally:
+        os.close(fd)
+    os.chmod(temporary, 0o644)
+    os.replace(temporary, TARGET)
+
+
+if __name__ == "__main__":
+    main()
