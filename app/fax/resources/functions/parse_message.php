@@ -145,6 +145,8 @@ function parse_message_decode_attach($connection, &$part, $message_number, $id, 
  */
 function parse_message_fetch_body($connection, &$part, $message_number, $id, $option){
 	$body = imap_fetchbody($connection, $message_number, $id, $option);
+	//remove the MIME header fields that are returned with the stored form of a part
+	$body = parse_message_strip_part_headers($body);
 	if($part->encoding == ENCBASE64){
 		$body = base64_decode($body);
 	}
@@ -207,5 +209,73 @@ function parse_message_flatten(&$structure, &$result = array(), $prefix = '', $i
 		$index++;
 	}
 	return $result;
+}
+
+/**
+ * Remove the MIME header fields that are returned with the stored form of a message part.
+ *
+ * A part fetched from an IMAP server can be returned in its stored form which includes the
+ * MIME header fields of the part, for example:
+ *
+ *     Content-Type: text/plain; charset="UTF-8"
+ *
+ *     Good afternoon, please REFAX the referral with up to date imaging attached.
+ *
+ * Those header fields are not part of the message content and must not be printed on the fax
+ * cover page, so they are removed here. The content is returned unchanged when it does not
+ * start with a recognized MIME header block (a name followed by a colon on every line, at
+ * least one known MIME header field and a blank line ending the block).
+ *
+ * @param string|false $body Raw part content as fetched from the server
+ *
+ * @return string|false The content without any leading MIME header fields
+ */
+function parse_message_strip_part_headers($body) {
+	if (!is_string($body) || $body === '') {
+		return $body;
+	}
+
+	//split into lines and line endings so the content that follows can be returned unchanged
+	$segments = preg_split('/(\r\n|\r|\n)/', $body, -1, PREG_SPLIT_DELIM_CAPTURE);
+	if ($segments === false) {
+		return $body;
+	}
+	$total = sizeof($segments);
+
+	//read the leading header fields, a folded value continues on a line that starts with white space
+	$mime_header_found = false;
+	$header_count = 0;
+	$position = 0;
+	while ($position < $total) {
+		$line = $segments[$position];
+		if ($line === '') {
+			break; //the blank line that ends the header fields
+		}
+		if (preg_match('/^[ \t]/', $line)) {
+			$position += 2; //folded value of the previous header field
+			continue;
+		}
+		if (!preg_match('/^([A-Za-z][A-Za-z0-9!#$%&\'*+.^_`|~-]*)[ \t]*:/', $line, $matches)) {
+			return $body; //not a header field, keep the content as it is
+		}
+		if (in_array(strtolower($matches[1]), array('content-type', 'content-transfer-encoding', 'content-disposition', 'content-id', 'content-description', 'mime-version'), true)) {
+			$mime_header_found = true;
+		}
+		$header_count++;
+		$position += 2; //move past the line and its line ending
+	}
+
+	//keep the content when it holds no known MIME header field
+	if (!$mime_header_found || $header_count === 0) {
+		return $body;
+	}
+
+	//skip the blank line or lines that separate the header fields from the content
+	while ($position < $total && $segments[$position] === '') {
+		$position += 2;
+	}
+
+	//return the content, an empty string when the part holds only header fields
+	return implode('', array_slice($segments, $position));
 }
 
