@@ -581,7 +581,8 @@
 						foreach($value as $k => $row) {
 							$selected = ($row['destination'] == $destination_value) ? "selected='selected'" : '';
 							$uuid = isset($row[$this->singular($key).'_uuid']) ? $row[$this->singular($key).'_uuid'] : ($row['uuid'] ?? '');
-							$response .= "		<option id='".escape($uuid)."' value='".escape($row['destination'])."' $selected>".escape($row['label'])."</option>\n";
+							//the label is escaped in get() (including the restored &#9993 email icon), do not escape it again
+							$response .= "		<option id='" .escape($uuid)."' value='" .escape($row['destination'])."' $selected>".$row['label']."</option>\n";
 						}
 					}
 				}
@@ -726,7 +727,7 @@
 				$destination_label = str_replace("menu-exec-app", "", $destination_label);
 				$destination_label = str_replace("transfer", "", $destination_label);
 				$destination_label = str_replace("XML ".$this->domain_name, "", $destination_label);
-				$array[$label][$destination_label] = $destination_value;
+				$array[$label][escape($destination_label)] = $destination_value;
 			}
 
 			//return the formatted destinations
@@ -864,7 +865,7 @@
 				$destination_label = str_replace("XML ".$this->domain_name, "", $destination_label);
 
 				$array[$name][$i] = $row;
-				$array[$name][$i]['label'] = $destination_label;
+				$array[$name][$i]['label'] = escape($destination_label);
 				//$array[$name][$i]['destination'] = $destination_value;
 				//$array[$name][$i]['select_name'] = $select_name;
 				//$array[$name][$i]['select_value'] = $select_value;

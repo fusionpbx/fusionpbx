@@ -42,13 +42,11 @@
 					$select_label = str_replace("\${context}", $_SESSION['domain_name'], $select_label);
 
 					$select_label = str_replace('&low_bar;', '_', $select_label);
-					$select_label = str_replace("&#9993", 'email-icon', $select_label);
-					//$select_label = escape(trim($select_label));
-					$select_label = str_replace('email-icon', '&#9993', $select_label);
+					//the label is escaped in get() (including the restored &#9993 email icon), do not escape it again
 
 					//add the select option
 					$uuid = isset($row[$singular.'_uuid']) ? $row[$singular.'_uuid'] : ($row['uuid'] ?? '');
-					echo "		<option id='".$uuid."' value='".$select_value."'>".$select_label."</option>\n";
+					echo "		<option id='" .escape($uuid)."' value='" .escape($select_value)."'>".$select_label."</option>\n";
 				}
 			}
 		}
