@@ -916,10 +916,17 @@
 .wday-toggle-container {
 	display: inline-block;
 	padding: 4px 0;
+	flex-wrap: wrap;
+	gap: 2px;
+	max-width: 100%;
 }
 .wday-toggle-btn {
-	display: inline-block;
-	padding: 4px 8px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: <?= $settings->get('theme', 'input_height', '28px') ?>;
+	padding: 0;
 	margin: 2px;
 	border: 1px solid #ccc;
 	border-radius: 3px;
@@ -945,23 +952,104 @@
 	padding: 2px 0;
 }
 .tod-split-container select {
-	width: 60px !important;
-	min-width: 60px !important;
-	max-width: 60px !important;
+	width: 39px !important;
+	min-width: 39px !important;
+	max-width: 39px !important;
+	margin-right: 3px;
+	text-align: center;
+	font-size: 12px;
+	padding: 4px 1px 4px 2px;
 }
 .tod-separator {
 	display: inline-block;
 	padding: 0 2px;
 	font-weight: bold;
 }
+
+/* Mobile (matches the theme breakpoint in themes/default/css.php): stack form rows and let the condition/destination controls wrap */
+@media (max-width: 767.98px) {
+	/* main form: label above field */
+	.tc-form > tbody > tr {
+		display: block;
+		width: 100%;
+	}
+	.tc-form > tbody > tr > td {
+		display: block;
+		width: auto !important;
+	}
+	.tc-form > tbody > tr > td.vncell,
+	.tc-form > tbody > tr > td.vncellreq {
+		white-space: normal;
+		text-align: left;
+		border-right: none;
+		border-bottom: none;
+		padding-bottom: 2px;
+	}
+
+	/* condition group tables (custom + preset): header cells may shrink/wrap */
+	.tc-group-table > tbody > tr > td {
+		width: auto !important;
+		white-space: normal;
+	}
+	.tc-group-values {
+		min-width: 0 !important;
+	}
+
+	/* condition rows: keep the selects compact (content width) and let them wrap */
+	.tc-condition-row td {
+		white-space: normal !important;
+		min-width: 0 !important;
+	}
+	.tc-condition-row td > select.formfld {
+		display: inline-block;
+		width: auto !important;
+		min-width: 70px;
+		max-width: calc(100% - 4px);
+		margin: 2px 2px 2px 0;
+		vertical-align: middle;
+	}
+	/* narrow the condition (variable) select so the day-of-week toggles fit on the same line */
+	.tc-condition-row td > select.formfld:first-of-type {
+		min-width: 80px;
+		max-width: 95px;
+		font-size: 12px;
+	}
+
+	/* destination select cells: allow the type/value selects to wrap */
+	.tc-dest-cell {
+		white-space: normal !important;
+	}
+	.tc-form select.formfld {
+		max-width: 100%;
+	}
+	/* narrow the destination application/data selects (overrides the 200px inline widths) */
+	.tc-dest-cell select.formfld {
+		width: auto !important;
+		min-width: 0 !important;
+		max-width: 140px;
+	}
+
+	/* touch ergonomics */
+	.tc-form select.formfld,
+	.tc-form input.formfld {
+		min-height: 34px;
+	}
+	.wday-toggle-container {
+		gap: 1px;
+	}
+	/* match the toggle button height to the condition select height on mobile */
+	.wday-toggle-btn {
+		height: 34px;
+	}
+}
 </style>
 <script type="text/javascript">
 
 	function add_condition(group_id, type) {
 		var condition_id = Math.floor((Math.random() * 1000) + 1);
-		var html = "<table cellpadding='0' cellspacing='0' border='0' style='margin-top: 3px;' width='100%'>";
+		var html = "<table class='tc-condition-row' cellpadding='0' cellspacing='0' border='0' style='margin-top: 3px;' width='100%'>";
 		html += "	<tr>";
-		html += "		<td style='vertical-align: middle; min-width: 390px;' width='100%' nowrap='nowrap'>";
+		html += "		<td class='tc-condition-cell' style='vertical-align: middle; min-width: 390px;' width='100%' nowrap='nowrap'>";
 		html += "			<select class='formfld' style='width: 120px;' name='variable[" + type + "][" + group_id + "][" + condition_id + "]' id='variable_" + group_id + "_" + condition_id + "' onchange=\"load_value_fields(" + group_id + ", " + condition_id + ", this.options[this.selectedIndex].value);\">";
 		html += "				<option value=''></option>";
 		<?php
@@ -1150,6 +1238,9 @@
 							}
 						}
 						?>
+						// Set the default start/stop hours: start 9, stop value 16 (label 17 in 24h / 5 PM in 12h)
+						select_start.value = 9;
+						select_stop.value = 16;
 						break;
 
 					case 'time-of-day': // Time of Day - use split hour/minute selects
@@ -1298,10 +1389,16 @@
 			<?php
 			$wday_day_keys = array('sunday-short', 'monday-short', 'tuesday-short', 'wednesday-short', 'thursday-short', 'friday-short', 'saturday-short');
 			$wday_day_names = array();
+			$wday_day_abbr = array();
 			foreach ($wday_day_keys as $wday_key) {
-				$wday_day_names[] = isset($text[$wday_key]) ? $text[$wday_key] : substr(str_replace($wday_key, '', $wday_key), 0, 3);
+				//use the translated short day name; fall back to the capitalized day name
+				$day_name = isset($text[$wday_key]) ? $text[$wday_key] : ucfirst(str_replace('-short', '', $wday_key));
+				$wday_day_names[] = $day_name;
+				//2 letter abbreviation for the toggle buttons (mb-safe for multi-byte locales)
+				$wday_day_abbr[] = function_exists('mb_substr') ? mb_substr($day_name, 0, 2, 'UTF-8') : substr($day_name, 0, 2);
 			}
 			echo "var day_names = " . json_encode($wday_day_names) . ";";
+			echo "var day_abbr = " . json_encode($wday_day_abbr) . ";";
 			?>
 
 			// Create toggle buttons for each day (1-7, where 1=Sunday)
@@ -1309,7 +1406,8 @@
 				var btn = document.createElement('span');
 				btn.className = 'wday-toggle-btn';
 				btn.setAttribute('data-day', d);
-				btn.textContent = day_names[d - 1];
+				btn.textContent = day_abbr[d - 1];
+				btn.title = day_names[d - 1];
 				btn.onclick = function() {
 					toggle_wday_day(this, group_id, condition_id);
 				};
@@ -1321,7 +1419,7 @@
 		}
 
 		// Show the container
-		container.style.display = 'inline-block';
+		container.style.display = 'inline-flex';
 
 		// Update select values based on current toggle state
 		update_wday_select_values(group_id, condition_id);
@@ -1490,23 +1588,28 @@
 
 			// Start hour select
 			var start_hour = document.createElement('select');
-			start_hour.className = 'formfld';
+			start_hour.className = 'formfld tod-hour';
 			start_hour.id = 'tod_start_hour_' + group_id + '_' + condition_id;
 			start_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			container.appendChild(start_hour);
 
-			// Start minute separator
-			var sep1 = document.createElement('span');
-			sep1.className = 'tod-separator';
-			sep1.textContent = ':';
-			container.appendChild(sep1);
-
 			// Start minute select
 			var start_min = document.createElement('select');
-			start_min.className = 'formfld';
+			start_min.className = 'formfld tod-min';
 			start_min.id = 'tod_start_min_' + group_id + '_' + condition_id;
 			start_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			container.appendChild(start_min);
+
+			<?php if ($settings->get('domain', 'time_format') != '24h') { ?>
+			// Start AM/PM select (12-hour mode only)
+			var start_ampm = document.createElement('select');
+			start_ampm.className = 'formfld tod-ampm';
+			start_ampm.id = 'tod_start_ampm_' + group_id + '_' + condition_id;
+			start_ampm.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			start_ampm.options[start_ampm.options.length] = new Option('AM', 'AM');
+			start_ampm.options[start_ampm.options.length] = new Option('PM', 'PM');
+			container.appendChild(start_ampm);
+			<?php } ?>
 
 			// Range separator (~)
 			var range_sep = document.createElement('span');
@@ -1516,23 +1619,28 @@
 
 			// Stop hour select
 			var stop_hour = document.createElement('select');
-			stop_hour.className = 'formfld';
+			stop_hour.className = 'formfld tod-hour';
 			stop_hour.id = 'tod_stop_hour_' + group_id + '_' + condition_id;
 			stop_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			container.appendChild(stop_hour);
 
-			// Stop minute separator
-			var sep2 = document.createElement('span');
-			sep2.className = 'tod-separator';
-			sep2.textContent = ':';
-			container.appendChild(sep2);
-
 			// Stop minute select
 			var stop_min = document.createElement('select');
-			stop_min.className = 'formfld';
+			stop_min.className = 'formfld tod-min';
 			stop_min.id = 'tod_stop_min_' + group_id + '_' + condition_id;
 			stop_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			container.appendChild(stop_min);
+
+			<?php if ($settings->get('domain', 'time_format') != '24h') { ?>
+			// Stop AM/PM select (12-hour mode only)
+			var stop_ampm = document.createElement('select');
+			stop_ampm.className = 'formfld tod-ampm';
+			stop_ampm.id = 'tod_stop_ampm_' + group_id + '_' + condition_id;
+			stop_ampm.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			stop_ampm.options[stop_ampm.options.length] = new Option('AM', 'AM');
+			stop_ampm.options[stop_ampm.options.length] = new Option('PM', 'PM');
+			container.appendChild(stop_ampm);
+			<?php } ?>
 
 			// Hidden inputs to carry the combined value for form submission
 			var hidden_start = document.createElement('input');
@@ -1555,10 +1663,10 @@
 					echo "add_hour_options(stop_hour, ".$h.", '".$h."');\n";
 				}
 			} else {
-				for ($h = 0; $h <= 23; $h++) {
-					$label = (($h != 0) ? (($h >= 12) ? (($h == 12) ? "12 PM" : ($h - 12) . " PM") : $h . " AM") : "12 AM");
-					echo "add_hour_options(start_hour, ".$h.", '".$label."');\n";
-					echo "add_hour_options(stop_hour, ".$h.", '".$label."');\n";
+				// 12-hour mode: the hour select shows 1-12 and a separate AM/PM select carries the meridiem
+				for ($h_val = 1; $h_val <= 12; $h_val++) {
+					echo "add_hour_options(start_hour, ".$h_val.", '".$h_val."');\n";
+					echo "add_hour_options(stop_hour, ".$h_val.", '".$h_val."');\n";
 				}
 			}
 			?>
@@ -1568,6 +1676,19 @@
 				add_minute_options(start_min, m);
 				add_minute_options(stop_min, m);
 			}
+
+			// Set the default start/stop times: 9:00 AM - 5:00 PM (12-hour) or 9:00 - 17:00 (24-hour)
+			<?php if ($settings->get('domain', 'time_format') == '24h') { ?>
+			start_hour.value = 9;
+			stop_hour.value = 17;
+			<?php } else { ?>
+			start_hour.value = 9;
+			start_ampm.value = 'AM';
+			stop_hour.value = 5;
+			stop_ampm.value = 'PM';
+			<?php } ?>
+			start_min.value = 0;
+			stop_min.value = 0;
 
 			// Insert after the stop select
 			stop_select.parentNode.insertBefore(container, stop_select.nextSibling);
@@ -1594,40 +1715,70 @@
 	function update_tod_hidden(group_id, condition_id) {
 		var start_hour = document.getElementById('tod_start_hour_' + group_id + '_' + condition_id);
 		var start_min = document.getElementById('tod_start_min_' + group_id + '_' + condition_id);
+		var start_ampm = document.getElementById('tod_start_ampm_' + group_id + '_' + condition_id);
 		var stop_hour = document.getElementById('tod_stop_hour_' + group_id + '_' + condition_id);
 		var stop_min = document.getElementById('tod_stop_min_' + group_id + '_' + condition_id);
+		var stop_ampm = document.getElementById('tod_stop_ampm_' + group_id + '_' + condition_id);
 		var hidden_start = document.getElementById('tod_hidden_start_' + group_id + '_' + condition_id);
 		var hidden_stop = document.getElementById('tod_hidden_stop_' + group_id + '_' + condition_id);
 
 		if (start_hour && start_min && hidden_start) {
-			var h = parseInt(start_hour.value);
+			var h = tod_to_24h(start_hour.value, start_ampm);
 			var m = parseInt(start_min.value);
 			hidden_start.value = (!isNaN(h) && !isNaN(m)) ? pad(h, 2) + ':' + pad(m, 2) : '';
 		}
 		if (stop_hour && stop_min && hidden_stop) {
-			var h = parseInt(stop_hour.value);
+			var h = tod_to_24h(stop_hour.value, stop_ampm);
 			var m = parseInt(stop_min.value);
 			hidden_stop.value = (!isNaN(h) && !isNaN(m)) ? pad(h, 2) + ':' + pad(m, 2) : '';
+		}
+	}
+
+	// Convert the hour select value to 24-hour; ampm_select is null in 24-hour mode
+	function tod_to_24h(hour_value, ampm_select) {
+		var h = parseInt(hour_value);
+		if (isNaN(h)) { return h; }
+		if (ampm_select) {
+			if (h === 12) { h = (ampm_select.value === 'PM') ? 12 : 0; }
+			else if (ampm_select.value === 'PM') { h = h + 12; }
+		}
+		return h;
+	}
+
+	// Set the hour (and AM/PM, when present) selects from a 24-hour value
+	function tod_set_hour(hour_select, ampm_select, h24) {
+		var h = parseInt(h24);
+		if (isNaN(h)) { return; }
+		if (ampm_select) {
+			if (h === 0) { hour_select.value = 12; ampm_select.value = 'AM'; }
+			else if (h < 12) { hour_select.value = h; ampm_select.value = 'AM'; }
+			else if (h === 12) { hour_select.value = 12; ampm_select.value = 'PM'; }
+			else { hour_select.value = h - 12; ampm_select.value = 'PM'; }
+		}
+		else {
+			hour_select.value = h;
 		}
 	}
 
 	function set_tod_values(group_id, condition_id, start_value, stop_value) {
 		var start_hour = document.getElementById('tod_start_hour_' + group_id + '_' + condition_id);
 		var start_min = document.getElementById('tod_start_min_' + group_id + '_' + condition_id);
+		var start_ampm = document.getElementById('tod_start_ampm_' + group_id + '_' + condition_id);
 		var stop_hour = document.getElementById('tod_stop_hour_' + group_id + '_' + condition_id);
 		var stop_min = document.getElementById('tod_stop_min_' + group_id + '_' + condition_id);
+		var stop_ampm = document.getElementById('tod_stop_ampm_' + group_id + '_' + condition_id);
 
 		if (start_value && start_hour && start_min) {
 			var parts = String(start_value).split(':');
 			if (parts.length === 2) {
-				start_hour.value = parseInt(parts[0]);
+				tod_set_hour(start_hour, start_ampm, parts[0]);
 				start_min.value = parseInt(parts[1]);
 			}
 		}
 		if (stop_value && stop_hour && stop_min) {
 			var parts = String(stop_value).split(':');
 			if (parts.length === 2) {
-				stop_hour.value = parseInt(parts[0]);
+				tod_set_hour(stop_hour, stop_ampm, parts[0]);
 				stop_min.value = parseInt(parts[1]);
 			}
 		}
@@ -1706,7 +1857,7 @@ echo $text['description-time_conditions']."\n";
 echo "<br /><br />\n";
 
 echo "<div class='card'>\n";
-echo "<table width='100%' border='0' cellpadding='0' cellspacing='0'>\n";
+echo "<table class='tc-form' width='100%' border='0' cellpadding='0' cellspacing='0'>\n";
 
 echo "<tr>\n";
 echo "<td width='30%' class='vncellreq' valign='top' align='left' nowrap>\n";
@@ -1746,7 +1897,7 @@ function add_custom_condition($destination, $group_id, $dialplan_action = '') {
 	echo "	".$text['label-settings'];
 	echo "</td>\n";
 	echo "<td class='vtable' align='left'>\n";
-	echo "	<table border='0' cellpadding='0' cellspacing='0' style='margin: -2px;'>\n";
+	echo "	<table class='tc-group-table' border='0' cellpadding='0' cellspacing='0' style='margin: -2px;'>\n";
 	echo "		<tr>\n";
 	echo "			<td class='vtable' style='width: 120px;'>".$text['label-condition']."</td>\n";
 	echo "			<td class='vtable' style='width: 135px;'>".$text['label-condition_value']."</td>\n";
@@ -1754,10 +1905,10 @@ function add_custom_condition($destination, $group_id, $dialplan_action = '') {
 	echo "			<td style='width: 1px; text-align: right;'><a href='javascript:void(0);' onclick=\"add_condition(".$group_id.",'custom');\">".$v_link_label_add."</a></td>\n";
 	echo "		</tr>\n";
 	echo "		<tr>";
-	echo "			<td colspan='4' style='min-width: 390px;' id='group_".$group_id."'></td>";
+	echo "			<td class='tc-group-values' colspan='4' style='min-width: 390px;' id='group_".$group_id."'></td>";
 	echo "		</tr>";
 	echo "		<tr>";
-	echo "			<td colspan='4' style='padding-top: 10px; white-space: nowrap;'>";
+	echo "			<td class='tc-dest-cell' colspan='4' style='padding-top: 10px; white-space: nowrap;'>";
 	echo "				<table border='0' cellpadding='0' cellspacing='0' width='100%'>\n";
 	echo "					<tr>\n";
 	echo "						<td>\n";
@@ -1919,7 +2070,7 @@ if ($action == 'update') {
 						}
 						echo "<label><input type='checkbox' name='preset[".$preset_number."]' id='preset_".$preset_number."' value='".$preset_group_id."' onclick=\"alternate_destination_required();\" ".$checked."> <a href='javascript:void(0);' onclick=\"var pf=document.getElementById('preset_fields_".$preset_group_id."'); pf.style.display = pf.style.display==='none' ? 'block' : 'none';\">".$label_preset_name."</a></label><br>\n";
 						echo "<div id='preset_fields_".$preset_group_id."' style='display: none; margin: 4px 0px 0px 20px;'>";
-						echo "	<table border='0' cellpadding='2' cellspacing='0' style='margin: -2px; margin-bottom: 10px;'>\n";
+						echo "	<table class='tc-group-table' border='0' cellpadding='2' cellspacing='0' style='margin: -2px; margin-bottom: 10px;'>\n";
 						echo "		<tr>\n";
 						echo "			<td class='vtable' style='width: 120px;'>".$text['label-condition']."</td>\n";
 						echo "			<td class='vtable' style='width: 135px;'>".$text['label-condition_value']."</td>\n";
@@ -1927,10 +2078,10 @@ if ($action == 'update') {
 						echo "			<td style='width: 1px; text-align: right;'><a href='javascript:void(0);' onclick=\"add_condition(".$preset_group_id.",'preset');\">".$v_link_label_add."</a></td>\n";
 						echo "		</tr>\n";
 						echo "		<tr>";
-						echo "			<td colspan='4' style='min-width: 390px;' id='group_".$preset_group_id."'></td>";
+						echo "			<td class='tc-group-values' colspan='4' style='min-width: 390px;' id='group_".$preset_group_id."'></td>";
 						echo "		</tr>";
 						echo "		<tr>";
-						echo "			<td colspan='4' style='padding-top: 10px;'>";
+						echo "			<td class='tc-dest-cell' colspan='4' style='padding-top: 10px;'>";
 						echo 				$destination->select('dialplan', 'dialplan_action['.$preset_group_id.']', $dialplan_actions[$preset_name] ?? null);
 						echo "			</td>";
 						echo "		</tr>";
@@ -2071,7 +2222,7 @@ if ($action == 'update') {
 	echo "<td id='td_alt_dest' class='vncell' valign='top' align='left' nowrap>\n";
 	echo "	".$text['label-alternate-destination']."\n";
 	echo "</td>\n";
-	echo "<td class='vtable' align='left'>\n";
+	echo "<td class='vtable tc-dest-cell' align='left'>\n";
 	echo "	".$destination->select('dialplan', 'dialplan_anti_action', $dialplan_anti_action ?? null);
 	echo "</td>\n";
 	echo "</tr>\n";
