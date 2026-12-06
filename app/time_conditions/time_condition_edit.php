@@ -951,14 +951,47 @@
 	display: inline-block;
 	padding: 2px 0;
 }
-.tod-split-container select {
-	width: 39px !important;
-	min-width: 39px !important;
-	max-width: 39px !important;
+/* grouped time input: one input-styled box holding the hour/minute/AM-PM selects */
+.tod-input {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: <?= $settings->get('theme', 'input_height', '28px') ?>;
+	box-sizing: border-box;
+	border: 1px solid <?= $settings->get('theme', 'input_border_color', '#c0c0c0') ?>;
+	border-radius: 3px;
+	background: <?= $settings->get('theme', 'input_background_color', '#fff') ?>;
+	padding: 0 3px;
 	margin-right: 3px;
-	text-align: center;
+	vertical-align: middle;
+	cursor: pointer;
+}
+.tod-input:focus-within {
+	border-color: #66afe9;
+}
+.tod-input select {
+	border: none;
+	background: transparent;
+	box-shadow: none;
+	outline: none;
+	margin: 0;
+	padding: 1px 0;
+	height: auto;
+	width: 26px !important;
+	min-width: 26px !important;
+	max-width: 26px !important;
 	font-size: 12px;
-	padding: 4px 1px 4px 2px;
+	text-align: center;
+	color: <?= $settings->get('theme', 'input_text_color', '#000') ?>;
+	cursor: pointer;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+.tod-input .tod-colon-inner {
+	font-size: 12px;
+	padding: 0 1px;
+	color: #888;
 }
 .tod-separator {
 	display: inline-block;
@@ -1586,19 +1619,29 @@
 			container.id = container_id;
 			container.className = 'tod-split-container';
 
+			// Start group: one input-styled box holding the hour, minute and AM/PM selects
+			var start_group = document.createElement('span');
+			start_group.className = 'tod-input';
+
 			// Start hour select
 			var start_hour = document.createElement('select');
 			start_hour.className = 'formfld tod-hour';
 			start_hour.id = 'tod_start_hour_' + group_id + '_' + condition_id;
 			start_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
-			container.appendChild(start_hour);
+			start_group.appendChild(start_hour);
+
+			// hh:mm format colon
+			var colon1 = document.createElement('span');
+			colon1.className = 'tod-colon-inner';
+			colon1.textContent = ':';
+			start_group.appendChild(colon1);
 
 			// Start minute select
 			var start_min = document.createElement('select');
 			start_min.className = 'formfld tod-min';
 			start_min.id = 'tod_start_min_' + group_id + '_' + condition_id;
 			start_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
-			container.appendChild(start_min);
+			start_group.appendChild(start_min);
 
 			<?php if ($settings->get('domain', 'time_format') != '24h') { ?>
 			// Start AM/PM select (12-hour mode only)
@@ -1608,8 +1651,10 @@
 			start_ampm.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			start_ampm.options[start_ampm.options.length] = new Option('AM', 'AM');
 			start_ampm.options[start_ampm.options.length] = new Option('PM', 'PM');
-			container.appendChild(start_ampm);
+			start_group.appendChild(start_ampm);
 			<?php } ?>
+
+			container.appendChild(start_group);
 
 			// Range separator (~)
 			var range_sep = document.createElement('span');
@@ -1617,19 +1662,29 @@
 			range_sep.innerHTML = '&nbsp;~&nbsp;';
 			container.appendChild(range_sep);
 
+			// Stop group: one input-styled box holding the hour, minute and AM/PM selects
+			var stop_group = document.createElement('span');
+			stop_group.className = 'tod-input';
+
 			// Stop hour select
 			var stop_hour = document.createElement('select');
 			stop_hour.className = 'formfld tod-hour';
 			stop_hour.id = 'tod_stop_hour_' + group_id + '_' + condition_id;
 			stop_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
-			container.appendChild(stop_hour);
+			stop_group.appendChild(stop_hour);
+
+			// hh:mm format colon
+			var colon2 = document.createElement('span');
+			colon2.className = 'tod-colon-inner';
+			colon2.textContent = ':';
+			stop_group.appendChild(colon2);
 
 			// Stop minute select
 			var stop_min = document.createElement('select');
 			stop_min.className = 'formfld tod-min';
 			stop_min.id = 'tod_stop_min_' + group_id + '_' + condition_id;
 			stop_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
-			container.appendChild(stop_min);
+			stop_group.appendChild(stop_min);
 
 			<?php if ($settings->get('domain', 'time_format') != '24h') { ?>
 			// Stop AM/PM select (12-hour mode only)
@@ -1639,8 +1694,10 @@
 			stop_ampm.onchange = function() { update_tod_hidden(group_id, condition_id); };
 			stop_ampm.options[stop_ampm.options.length] = new Option('AM', 'AM');
 			stop_ampm.options[stop_ampm.options.length] = new Option('PM', 'PM');
-			container.appendChild(stop_ampm);
+			stop_group.appendChild(stop_ampm);
 			<?php } ?>
+
+			container.appendChild(stop_group);
 
 			// Hidden inputs to carry the combined value for form submission
 			var hidden_start = document.createElement('input');
