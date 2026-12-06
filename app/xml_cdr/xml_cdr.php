@@ -109,6 +109,7 @@
 	$order_by = '';
 	$read_codec = '';
 	$write_codec = '';
+	$hidden_recording_uuid = call_recordings::hidden_call_recording_uuid();
 	if (!isset($_REQUEST['show'])) {
 		//set to show only this domain
 		$_REQUEST['show'] = 'domain';
@@ -942,7 +943,7 @@
 					$duration = $row['duration'] ?? 0;
 
 				//determine recording properties
-					if (!empty($row['record_path']) && !empty($row['record_name']) && $permission['xml_cdr_recording'] && ($permission['xml_cdr_recording_play'] || $permission['xml_cdr_recording_download'])) {
+					if ($row['xml_cdr_uuid'] != $hidden_recording_uuid && !empty($row['record_path']) && !empty($row['record_name']) && $permission['xml_cdr_recording'] && ($permission['xml_cdr_recording_play'] || $permission['xml_cdr_recording_download'])) {
 						$record_path = $row['record_path'];
 						$record_name = $row['record_name'];
 						//$record_name = strtolower(pathinfo($tmp_name, PATHINFO_BASENAME));
@@ -958,7 +959,7 @@
 					$content = '';
 
 				//recording playback
-					if ($permission['xml_cdr_recording_play']) {
+					if ($row['xml_cdr_uuid'] != $hidden_recording_uuid && $permission['xml_cdr_recording_play']) {
 						$content .= "<tr class='list-row' id='recording_progress_bar_".$row['xml_cdr_uuid']."' style='display: none;' onclick=\"recording_seek(event,'".escape($row['xml_cdr_uuid'])."')\"><td id='playback_progress_bar_background_".escape($row['xml_cdr_uuid'])."' class='playback_progress_bar_background' colspan='".$col_count."'><span class='playback_progress_bar' id='recording_progress_".escape($row['xml_cdr_uuid'])."'></span></td></tr>\n";
 						$content .= "<tr class='list-row' style='display: none;'><td></td></tr>\n"; // dummy row to maintain alternating background color
 					}

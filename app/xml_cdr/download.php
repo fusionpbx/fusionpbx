@@ -39,6 +39,10 @@
 
 //download
 	if (is_uuid($_GET['id'])) {
+		if ($_GET['id'] == call_recordings::hidden_call_recording_uuid()) {
+			http_response_code(404);
+			exit;
+		}
 		$xml_cdr = new xml_cdr(["database" => $database, "settings" => $settings, "domain_uuid" => $domain_uuid]);
 		$xml_cdr->recording_uuid = $_GET['id'];
 		$xml_cdr->binary = isset($_GET['t']) && $_GET['t'] == 'bin' ? true : false;

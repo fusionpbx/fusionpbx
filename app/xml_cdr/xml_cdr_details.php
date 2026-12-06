@@ -48,11 +48,60 @@
 	$transcribe_engine = $settings->get('transcribe', 'engine', '');
 	$call_log_enabled = $settings->get('cdr', 'call_log_enabled', false);
 	$summary_style = $settings->get('cdr', 'summary_style', 'horizontal');
+	$show_recording_details = true;
+
+//hide recording/archive values from the details page
+	if (!function_exists('xml_cdr_is_recording_detail')) {
+		function xml_cdr_is_recording_detail($key, $value): bool {
+			$key = strtolower((string) $key);
+			$hidden_keys = [
+				'api_on_answer' => true,
+				'call_recording_name' => true,
+				'call_recording_path' => true,
+				'cc_record_filename' => true,
+				'conference_recording' => true,
+				'execute_on_answer' => true,
+				'last_recording_file' => true,
+				'record_ms' => true,
+				'record_name' => true,
+				'record_path' => true,
+				'record_samples' => true,
+				'record_seconds' => true,
+				'record_stereo' => true,
+				'recording_file' => true,
+				'recording_url' => true,
+			];
+			if (isset($hidden_keys[$key])) {
+				return true;
+			}
+
+			if (is_array($value)) {
+				$value = implode('', $value);
+			}
+			$value = urldecode((string) $value);
+			$value_lower = strtolower($value);
+
+			if (strpos($value_lower, '/var/lib/freeswitch/recordings/') !== false) {
+				return true;
+			}
+			if (strpos($value_lower, 'uuid_record ') !== false || strpos($value_lower, 'record_session') !== false) {
+				return true;
+			}
+			if (preg_match('#(^|/)archive/\d{4}/[a-z]{3}/\d{1,2}/[^/\s]+\.(wav|mp3|ogg)\b#i', $value)) {
+				return true;
+			}
+
+			return false;
+		}
+	}
 
 //get the http values and set them to a variable
 	$uuid = '';
 	if (is_uuid($_REQUEST["id"] ?? '')) {
 		$uuid = $_REQUEST["id"];
+	}
+	if (!empty($uuid) && $uuid == call_recordings::hidden_call_recording_uuid()) {
+		$show_recording_details = false;
 	}
 
 //get the cdr string from the database
@@ -109,7 +158,7 @@
 	}
 
 //transcribe the call recording
-	if (!empty($_GET['action']) && $_GET['action'] == 'transcribe' &&
+	if ($show_recording_details && !empty($_GET['action']) && $_GET['action'] == 'transcribe' &&
 		$transcribe_enabled && !empty($transcribe_engine) &&
 		!empty($record_path) && !empty($record_name) &&
 		file_exists($record_path.'/'.$record_name)) {
@@ -153,7 +202,7 @@
 	}
 
 //summarize the call recording
-	if (!empty($_GET['action']) && $_GET['action'] == 'summarize' &&
+	if ($show_recording_details && !empty($_GET['action']) && $_GET['action'] == 'summarize' &&
 		$transcribe_enabled && !empty($transcribe_engine) &&
 		!empty($record_path) && !empty($record_name) &&
 		file_exists($record_path.'/'.$record_name)) {
@@ -559,7 +608,7 @@
 	if (permission_exists('xml_cdr_call_log') && $call_log_enabled && isset($log_content) && !empty($log_content)) {
 		echo button::create(['type'=>'button','label'=>$text['button-call_log'],'icon'=>$settings->get('theme', 'button_icon_search'),'style'=>'margin-left: 15px;','link'=>'xml_cdr_log.php?id='.$uuid]);
 	}
-	if ($transcribe_enabled && !empty($transcribe_engine) && !empty($record_path) && !empty($record_name) && file_exists($record_path.'/'.$record_name) && $duration > 1) {
+	if ($show_recording_details && $transcribe_enabled && !empty($transcribe_engine) && !empty($record_path) && !empty($record_name) && file_exists($record_path.'/'.$record_name) && $duration > 1) {
 		echo button::create(['type'=>'button','label'=>$text['button-transcribe'],'icon'=>'quote-right','id'=>'btn_transcribe','name'=>'btn_transcribe','collapse'=>'hide-xs','style'=>'margin-left: 15px;','onclick'=>"window.location.href='?id=".$uuid."&action=transcribe';"]);
 	}
 	echo "</td>\n";
@@ -637,7 +686,7 @@
 		//echo "	<td valign='top' class='".$row_style[$c]."'>".$language."</td>\n";
 		//echo "	<td valign='top' class='".$row_style[$c]."'>".$context."</td>\n";
 		echo "	<td valign='top' class='".$row_style[$c]."'>";
-		if (file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')) {
+		if ($show_recording_details && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')) {
 			//echo "		<a href=\"../recordings/recordings.php?a=download&type=rec&t=bin&filename=".base64_encode('archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')."\">\n";
 			//echo "	  </a>";
 
@@ -651,7 +700,7 @@
 		}
 		echo "	</td>\n";
 		echo "	<td valign='top' class='".$row_style[$c]."'>";
-		if (file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')) {
+		if ($show_recording_details && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')) {
 			echo "		<a href=\"../recordings/recordings.php?a=download&type=rec&t=bin&filename=".urlencode('archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$uuid.'.wav')."\">\n";
 			echo 	escape($caller_id_number).' ';
 			echo "	  </a>";
@@ -722,7 +771,7 @@
 	echo "<br /><br />\n";
 
 //call recording
-	if (permission_exists('xml_cdr_recording') && !empty($record_path) && $duration > 1) {
+	if ($show_recording_details && permission_exists('xml_cdr_recording') && !empty($record_path) && $duration > 1) {
 		//recording properties
 		$record_type = '';
 		if (!empty($record_name) && permission_exists('xml_cdr_recording') && (permission_exists('xml_cdr_recording_play') || permission_exists('xml_cdr_recording_download'))) {
@@ -801,7 +850,7 @@
 	echo "</style>\n";
 
 //transcription, if enabled
-	if ($transcribe_enabled && !empty($transcribe_engine) && !empty($call_transcript) && $duration > 1) {
+	if ($show_recording_details && $transcribe_enabled && !empty($transcribe_engine) && !empty($call_transcript) && $duration > 1) {
 		echo "<div style='display: flex; justify-content: space-between; align-items: center;'>\n";
 		echo "	<div><b>".$text['label-transcription']."</b>&nbsp;</div>\n";
 		echo "	<div>\n";
@@ -913,6 +962,9 @@
 		if (is_array($array["channel_data"])) {
 			foreach($array["channel_data"] as $key => $value) {
 				if (!empty($value) && is_string($value)) {
+					if (!$show_recording_details && xml_cdr_is_recording_detail($key, $value)) {
+						continue;
+					}
 					$value = urldecode($value);
 					echo "<tr >\n";
 					echo "	<td valign='top' align='left' class='".$row_style[$c]."'>".escape($key)."&nbsp;</td>\n";
@@ -948,7 +1000,7 @@
 			foreach($array["variables"] as $key => $value) {
 				if (is_array($value)) { $value = implode($value); }
 				$value = urldecode($value);
-				if ($key != "digits_dialed" && $key != "dsn") {
+				if ($key != "digits_dialed" && $key != "dsn" && ($show_recording_details || !xml_cdr_is_recording_detail($key, $value))) {
 					echo "<tr >\n";
 					echo "	<td valign='top' align='left' class='".$row_style[$c]."'>".escape($key)."</td>\n";
 					if ($key == "bridge_uuid" || $key == "signal_bond") {
@@ -968,12 +1020,12 @@
 						else if (file_exists($tmp_dir.'/'.$value.'_1.mp3')) {
 							$tmp_name = $value."_1.mp3";
 						}
-						if (!empty($tmp_name) && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$tmp_name)) {
+						if ($show_recording_details && !empty($tmp_name) && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$tmp_name)) {
 							echo "	<a href=\"javascript:void(0);\" onclick=\"window.open('../recordings/recording_play.php?a=download&type=moh&filename=".base64_encode('archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$tmp_name)."', 'play',' width=420,height=150,menubar=no,status=no,toolbar=no')\">\n";
 							echo "		play";
 							echo "	</a>&nbsp;";
 						}
-						if (!empty($tmp_name) && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$tmp_name)) {
+						if ($show_recording_details && !empty($tmp_name) && file_exists($settings->get('switch', 'recordings').'/'.$_SESSION['domain_name'].'/archive/'.$tmp_year.'/'.$tmp_month.'/'.$tmp_day.'/'.$tmp_name)) {
 							echo "	<a href=\"../recordings/recordings.php?a=download&type=rec&t=bin&filename=".base64_encode("archive/".$tmp_year."/".$tmp_month."/".$tmp_day."/".$tmp_name)."\">\n";
 							echo "		download";
 							echo "	</a>";
@@ -1025,6 +1077,9 @@
 				else {
 					$app_name = $row["@attributes"]["app_name"];
 					$app_data = urldecode($row["@attributes"]["app_data"]);
+				}
+				if (!$show_recording_details && xml_cdr_is_recording_detail($app_name, $app_data)) {
+					continue;
 				}
 				echo "<tr >\n";
 				echo "	<td valign='top' align='left' class='".$row_style[$c]."'>".escape($app_name)."&nbsp;</td>\n";

@@ -39,6 +39,10 @@
 
 //download
 	if (is_uuid($_GET['id'])) {
+		if ($_GET['id'] == call_recordings::hidden_call_recording_uuid()) {
+			http_response_code(404);
+			exit;
+		}
 		$obj = new call_recordings;
 		$obj->recording_uuid = $_GET['id'];
 		$obj->binary = isset($_GET['binary']) ? true : false;

@@ -775,11 +775,10 @@ class active_calls_service extends service implements websocket_service_interfac
 		foreach ($json_array["rows"] as $call) {
 			$message = new event_message($call, $this->event_filter);
 			$this->debug("MESSAGE: $message");
-			// adjust basic info to match an event setting the callstate to ringing
-			// so that a row can be created for it
+			// Report existing calls using the state recognized by the active calls UI.
 			$message->event_name = 'CHANNEL_CALLSTATE';
-			$message->answer_state = 'ringing';
-			$message->channel_call_state = 'RINGING';
+			$message->answer_state = 'answered';
+			$message->channel_call_state = 'ACTIVE';
 			$message->unique_id = $call['uuid'];
 			$message->call_direction = $call['direction'];
 

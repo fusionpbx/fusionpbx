@@ -101,5 +101,37 @@
 	$apps[$x]['menu'][$y]['groups'][] = "admin";
 	$apps[$x]['menu'][$y]['groups'][] = "superadmin";
 	$y++;
+	$apps[$x]['menu'][$y]['title']['en-us'] = "Agent Performance";
+	$apps[$x]['menu'][$y]['title']['en-gb'] = "Agent Performance";
+	$apps[$x]['menu'][$y]['title']['ar-eg'] = "أداء الوكيل";
+	$apps[$x]['menu'][$y]['title']['de-at'] = "Agentenleistung";
+	$apps[$x]['menu'][$y]['title']['de-de'] = "Agentenleistung";
+	$apps[$x]['menu'][$y]['title']['es-cl'] = "Rendimiento del agente";
+	$apps[$x]['menu'][$y]['title']['es-mx'] = "Rendimiento del agente";
+	$apps[$x]['menu'][$y]['title']['fr-ca'] = "Performance de l'agent";
+	$apps[$x]['menu'][$y]['title']['fr-fr'] = "Performance de l'agent";
+	$apps[$x]['menu'][$y]['title']['he-il'] = "ביצועי נציג";
+	$apps[$x]['menu'][$y]['title']['it-it'] = "Prestazioni agente";
+	$apps[$x]['menu'][$y]['title']['ka-ge'] = "აგენტის ეფექტურობა";
+	$apps[$x]['menu'][$y]['title']['nl-nl'] = "Agentprestaties";
+	$apps[$x]['menu'][$y]['title']['pl-pl'] = "Wyniki agenta";
+	$apps[$x]['menu'][$y]['title']['pt-br'] = "Desempenho do agente";
+	$apps[$x]['menu'][$y]['title']['pt-pt'] = "Desempenho do agente";
+	$apps[$x]['menu'][$y]['title']['ro-ro'] = "Performanță agent";
+	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Эффективность операторов";
+	$apps[$x]['menu'][$y]['title']['sv-se'] = "Agentprestanda";
+	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Ефективність операторів";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "坐席绩效";
+	$apps[$x]['menu'][$y]['title']['ja-jp'] = "エージェント実績";
+	$apps[$x]['menu'][$y]['title']['ko-kr'] = "상담원 실적";
+	$apps[$x]['menu'][$y]['uuid'] = "c8f3a2b1-9e4d-4013-b2c7-6d5e4f3a2b1c";
+	$apps[$x]['menu'][$y]['parent_uuid'] = "0438b504-8613-7887-c420-c837ffb20cb1";
+	$apps[$x]['menu'][$y]['category'] = "internal";
+	$apps[$x]['menu'][$y]['icon'] = "";
+	$apps[$x]['menu'][$y]['path'] = "/app/xml_cdr/xml_cdr_agent_performance.php";
+	$apps[$x]['menu'][$y]['order'] = "";
+	$apps[$x]['menu'][$y]['groups'][] = "admin";
+	$apps[$x]['menu'][$y]['groups'][] = "superadmin";
+	$y++;
 
 ?>

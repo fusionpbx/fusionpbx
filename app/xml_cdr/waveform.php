@@ -41,6 +41,10 @@
 
 //create the waveform file
 	if (is_uuid($_GET['id'])) {
+		if ($_GET['id'] == call_recordings::hidden_call_recording_uuid()) {
+			http_response_code(404);
+			exit;
+		}
 
 		//get call recording details from database
 		$sql = "select call_recording_name, call_recording_path ";

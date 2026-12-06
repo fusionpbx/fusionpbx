@@ -2347,6 +2347,257 @@ class xml_cdr {
 	}
 
 	/**
+	 * Per-extension agent performance metrics for dashboard and CSV export (same filters as Extension Summary).
+	 *
+	 * @return array Rows with call totals, disposition counts, talk time, and unique inbound callers.
+	 */
+	public function agent_performance() {
+
+		//set the time zone
+		$time_zone = $this->settings->get('domain', 'time_zone', date_default_timezone_get());
+		date_default_timezone_set($time_zone);
+
+		$parameters = [];
+
+		//build the date range (identical logic to user_summary)
+		if ((!empty($this->start_stamp_begin) && strlen($this->start_stamp_begin) > 0) || !empty($this->start_stamp_end)) {
+			unset($this->quick_select);
+			if (strlen($this->start_stamp_begin) > 0 && !empty($this->start_stamp_end)) {
+				$sql_date_range                  = " and start_stamp between :start_stamp_begin::timestamptz and :start_stamp_end::timestamptz \n";
+				$parameters['start_stamp_begin'] = $this->start_stamp_begin . ':00.000 ' . $time_zone;
+				$parameters['start_stamp_end']   = $this->start_stamp_end . ':59.999 ' . $time_zone;
+			} else {
+				if (!empty($this->start_stamp_begin)) {
+					$sql_date_range                  = "and start_stamp >= :start_stamp_begin::timestamptz \n";
+					$parameters['start_stamp_begin'] = $this->start_stamp_begin . ':00.000 ' . $time_zone;
+				}
+				if (!empty($this->start_stamp_end)) {
+					$sql_date_range                .= "and start_stamp <= :start_stamp_end::timestamptz \n";
+					$parameters['start_stamp_end'] = $this->start_stamp_end . ':59.999 ' . $time_zone;
+				}
+			}
+		} else {
+			switch ($this->quick_select) {
+				case 1:
+					$sql_date_range = "and start_stamp >= '" . date('Y-m-d H:i:s.000', strtotime("-1 week")) . " " . $time_zone . "'::timestamptz \n";
+					break;
+				case 2:
+					$sql_date_range = "and start_stamp >= '" . date('Y-m-d H:i:s.000', strtotime("-1 hour")) . " " . $time_zone . "'::timestamptz \n";
+					break;
+				case 3:
+					$sql_date_range = "and start_stamp >= '" . date('Y-m-d') . " " . "00:00:00.000 " . $time_zone . "'::timestamptz \n";
+					break;
+				case 4:
+					$sql_date_range = "and start_stamp between '" . date('Y-m-d', strtotime("-1 day")) . " " . "00:00:00.000 " . $time_zone . "'::timestamptz and '" . date('Y-m-d', strtotime("-1 day")) . " " . "23:59:59.999 " . $time_zone . "'::timestamptz \n";
+					break;
+				case 5:
+					$sql_date_range = "and start_stamp >= '" . date('Y-m-d', strtotime("this week")) . " " . "00:00:00.000 " . $time_zone . "' \n";
+					break;
+				case 6:
+					$sql_date_range = "and start_stamp >= '" . date('Y-m-') . "01 " . "00:00:00.000 " . $time_zone . "'::timestamptz \n";
+					break;
+				case 7:
+					$sql_date_range = "and start_stamp >= '" . date('Y-') . "01-01 " . "00:00:00.000 " . $time_zone . "'::timestamptz \n";
+					break;
+			}
+		}
+
+		$sql = "select \n";
+		$sql .= "e.domain_uuid, \n";
+		$sql .= "d.domain_name, \n";
+		$sql .= "e.extension, \n";
+		$sql .= "trim(both ' ' from coalesce(nullif(trim(e.effective_caller_id_name), ''), \n";
+		$sql .= "  concat_ws(' ', nullif(trim(e.directory_first_name), ''), nullif(trim(e.directory_last_name), '')), \n";
+		$sql .= "  nullif(trim(e.description), ''), e.extension)) as agent_name, \n";
+		$sql .= "case \n";
+		$sql .= "  when e.call_group is not null and trim(e.call_group) <> '' then trim(split_part(e.call_group, ',', 1)) \n";
+		$sql .= "  else '' \n";
+		$sql .= "end as department, \n";
+
+		//total legs (same scope as answered / inbound+outbound when internal excluded)
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as total_calls, \n";
+
+		//answered (same as user_summary)
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.status = 'answered' \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as answered, \n";
+
+		//failed
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.status = 'failed' \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as failed, \n";
+
+		//missed (same filters as user_summary)
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.status = 'missed' \n";
+		$sql .= " and (c.cc_side is null or c.cc_side != 'agent') \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as missed, \n";
+
+		//no_answer (same filters as user_summary)
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.status = 'no_answer'\n";
+		$sql .= " and (c.cc_side IS NOT NULL or c.cc_side ='agent')";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and c.direction = 'inbound' \n";
+		} else {
+			$sql .= " and (c.direction = 'inbound' or c.direction = 'local') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as no_answer, \n";
+
+		//inbound_calls (same as user_summary)
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		if (!permission_exists('xml_cdr_enterprise_leg')) {
+			$sql .= " and c.originating_leg_uuid is null \n";
+		} elseif (!permission_exists('xml_cdr_lose_race')) {
+			$sql .= " and c.hangup_cause <> 'LOSE_RACE' \n";
+		}
+		$sql .= " and (c.cc_side is null or c.cc_side != 'agent') \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= " and c.direction = 'inbound' \n";
+		} else {
+			$sql .= " and (c.direction = 'inbound' or c.direction = 'local') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as inbound_calls, \n";
+
+		//outbound_calls
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.direction = 'outbound' \n";
+		$sql .= ") \n";
+		$sql .= "as outbound_calls, \n";
+
+		//recordings
+		$sql .= "count(*) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and coalesce(c.record_name, '') <> '' \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= ") \n";
+		$sql .= "as recordings, \n";
+
+		//talk time on answered legs (billable seconds)
+		$sql .= "coalesce(sum(c.billsec) \n";
+		$sql .= "filter ( \n";
+		$sql .= " where c.extension_uuid = e.extension_uuid \n";
+		$sql .= " and c.status = 'answered' \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= "and (c.direction = 'inbound' or c.direction = 'outbound') \n";
+		}
+		$sql .= "), 0) \n";
+		$sql .= "as total_talk_sec, \n";
+
+		//unique inbound callers (distinct external numbers on inbound legs counted like inbound_calls)
+		$sql .= "count(distinct case \n";
+		$sql .= " when c.extension_uuid = e.extension_uuid \n";
+		if (!permission_exists('xml_cdr_enterprise_leg')) {
+			$sql .= " and c.originating_leg_uuid is null \n";
+		} elseif (!permission_exists('xml_cdr_lose_race')) {
+			$sql .= " and c.hangup_cause <> 'LOSE_RACE' \n";
+		}
+		$sql .= " and (c.cc_side is null or c.cc_side != 'agent') \n";
+		if (empty($this->include_internal) || $this->include_internal == 'false') {
+			$sql .= " and c.direction = 'inbound' \n";
+		} else {
+			$sql .= " and (c.direction = 'inbound' or c.direction = 'local') \n";
+		}
+		$sql .= " then nullif(trim(c.caller_id_number), '') end) \n";
+		$sql .= "as unique_inbound_callers \n";
+
+		$sql .= "from v_extensions as e, v_domains as d, \n";
+		$sql .= "( select \n";
+		$sql .= " domain_uuid, \n";
+		$sql .= " extension_uuid, \n";
+		$sql .= " caller_id_number, \n";
+		$sql .= " destination_number, \n";
+		$sql .= " answer_stamp, \n";
+		$sql .= " bridge_uuid, \n";
+		$sql .= " direction, \n";
+		$sql .= " start_stamp, \n";
+		$sql .= " hangup_cause, \n";
+		$sql .= " originating_leg_uuid, \n";
+		$sql .= " billsec, \n";
+		$sql .= " cc_side, \n";
+		$sql .= " voicemail_message, \n";
+		$sql .= " status, \n";
+		$sql .= " record_name \n";
+		$sql .= " from v_xml_cdr \n";
+		if (!(!empty($_GET['show']) && $_GET['show'] === 'all' && permission_exists('xml_cdr_extension_summary_all'))) {
+			$sql .= " where domain_uuid = :domain_uuid \n";
+		} else {
+			$sql .= " where true \n";
+		}
+		$sql .= "and leg = 'a' ";
+		$sql .= "and extension_uuid is not null ";
+		$sql .= $sql_date_range ?? '';
+		$sql .= ") as c \n";
+
+		$sql .= "where \n";
+		$sql .= "d.domain_uuid = e.domain_uuid \n";
+		if (!(!empty($_GET['show']) && $_GET['show'] === 'all' && permission_exists('xml_cdr_extension_summary_all'))) {
+			$sql .= "and e.domain_uuid = :domain_uuid \n";
+		}
+		$sql .= "group by e.extension_uuid, e.domain_uuid, d.domain_uuid, d.domain_name, e.extension, e.effective_caller_id_name, e.directory_first_name, e.directory_last_name, e.description, e.call_group \n";
+		$sql .= "order by total_calls desc nulls last, e.extension asc \n";
+
+		if (!(!empty($_GET['show']) && $_GET['show'] === 'all' && permission_exists('xml_cdr_extension_summary_all'))) {
+			$parameters['domain_uuid'] = $this->domain_uuid;
+		}
+
+		$rows = $this->database->select($sql, $parameters, 'all');
+		unset($parameters);
+
+		if (!is_array($rows)) {
+			return [];
+		}
+
+		foreach ($rows as &$row) {
+			$total = (int) ($row['total_calls'] ?? 0);
+			$answered = (int) ($row['answered'] ?? 0);
+			$row['unanswered'] = $total - $answered;
+			$talk = (int) ($row['total_talk_sec'] ?? 0);
+			$row['avg_talk_sec'] = ($answered > 0) ? (int) round($talk / $answered) : 0;
+			$row['answer_rate_pct'] = ($total > 0) ? round(100.0 * $answered / $total, 1) : 0.0;
+		}
+		unset($row);
+
+		return $rows;
+	}
+
+	/**
 	 * Download a call recording associated with the current recording UUID in the object property recording_uuid.
 	 *
 	 * This method validates permissions, checks for a valid UUID, retrieves the

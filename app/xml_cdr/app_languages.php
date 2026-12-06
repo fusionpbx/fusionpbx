@@ -54,6 +54,42 @@ $text['title-extension_summary']['zh-cn'] = "扩展摘要";
 $text['title-extension_summary']['ja-jp'] = "拡張機能の概要";
 $text['title-extension_summary']['ko-kr'] = "확장 요약";
 
+$text['title-agent_performance']['en-us'] = "Agent Performance";
+$text['title-agent_performance']['en-gb'] = "Agent Performance";
+
+$text['description-agent_performance']['en-us'] = "Per-extension metrics use the same date range and filters as Extension Summary. Download CSV to export the same figures shown in this table.";
+$text['description-agent_performance']['en-gb'] = "Per-extension metrics use the same date range and filters as Extension Summary. Download CSV to export the same figures shown in this table.";
+
+$text['label-agent_name']['en-us'] = "Agent Name";
+$text['label-agent_name']['en-gb'] = "Agent Name";
+
+$text['label-department']['en-us'] = "Department";
+$text['label-department']['en-gb'] = "Department";
+
+$text['label-unanswered']['en-us'] = "Unanswered";
+$text['label-unanswered']['en-gb'] = "Unanswered";
+
+$text['label-answer_rate']['en-us'] = "Answer Rate";
+$text['label-answer_rate']['en-gb'] = "Answer Rate";
+
+$text['label-total_talk']['en-us'] = "Total Talk";
+$text['label-total_talk']['en-gb'] = "Total Talk";
+
+$text['label-avg_talk']['en-us'] = "Avg Talk";
+$text['label-avg_talk']['en-gb'] = "Avg Talk";
+
+$text['label-unique_inbound_callers']['en-us'] = "Unique Callers";
+$text['label-unique_inbound_callers']['en-gb'] = "Unique Callers";
+
+$text['label-recordings']['en-us'] = "Recordings";
+$text['label-recordings']['en-gb'] = "Recordings";
+
+$text['label-incoming']['en-us'] = "Incoming";
+$text['label-incoming']['en-gb'] = "Incoming";
+
+$text['label-outgoing']['en-us'] = "Outgoing";
+$text['label-outgoing']['en-gb'] = "Outgoing";
+
 $text['title']['en-us'] = "Call Detail Records";
 $text['title']['en-gb'] = "Call Detail Records";
 $text['title']['ar-eg'] = "سجلات تفاصيل المكالمات";

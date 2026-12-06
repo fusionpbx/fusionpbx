@@ -153,6 +153,7 @@
 		echo button::create(['type'=>'button','label'=>$text['button-show_all'],'icon'=>$settings->get('theme', 'button_icon_all'),'link'=>'xml_cdr_statistics.php?showall=true'.$search_url]);
 	}
 	echo button::create(['type'=>'button','label'=>$text['button-extension_summary'],'icon'=>'list','link'=>'xml_cdr_extension_summary.php']);
+	echo button::create(['type'=>'button','label'=>($text['title-agent_performance'] ?? 'Agent Performance'),'icon'=>'chart-line','link'=>'xml_cdr_agent_performance.php']);
 	echo button::create(['type'=>'button','label'=>$text['button-download_csv'],'icon'=>$settings->get('theme', 'button_icon_download'),'link'=>'xml_cdr_statistics_csv.php?type=csv'.$search_url]);
 	echo "	</div>\n";
 	echo "	<div style='clear: both;'></div>\n";

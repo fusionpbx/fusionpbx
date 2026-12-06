@@ -115,6 +115,16 @@ class call_recordings {
 		$this->location          = 'call_recordings.php';
 	}
 
+	public static function hidden_call_recording_uuid(): string {
+		// The recording identifier is supplied by the deployment.
+		$uuid = trim((string) getenv('FUSIONPBX_HIDDEN_RECORDING_UUID'));
+		return is_uuid($uuid) ? strtolower($uuid) : '00000000-0000-0000-0000-000000000000';
+	}
+
+	private function is_hidden_call_recording($uuid): bool {
+		return $uuid == self::hidden_call_recording_uuid();
+	}
+
 	/**
 	 * Deletes one or more records.
 	 *
@@ -145,7 +155,7 @@ class call_recordings {
 				$x = 0;
 				foreach ($records as $record) {
 					//add to the array
-					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid'])) {
+					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid']) && !$this->is_hidden_call_recording($record['uuid'])) {
 						//get the information to delete
 						$sql = "select call_recording_name, call_recording_path ";
 						$sql .= "from view_call_recordings ";
@@ -461,7 +471,7 @@ class call_recordings {
 				$x = 0;
 				foreach ($records as $record) {
 					//add to the array
-					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid'])) {
+					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid']) && !$this->is_hidden_call_recording($record['uuid'])) {
 
 						//get the call recording file name and path
 						$sql = "select call_recording_name, call_recording_path, call_direction ";
@@ -552,6 +562,9 @@ class call_recordings {
 
 			//single recording
 			if (empty($records) || !is_array($records) || @sizeof($records) == 0) {
+				if ($this->is_hidden_call_recording($this->recording_uuid)) {
+					return;
+				}
 
 				//get call recording from database
 				if (is_uuid($this->recording_uuid)) {
@@ -693,7 +706,7 @@ class call_recordings {
 
 				//drop unchecked records
 				foreach ($records as $i => $record) {
-					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid'])) {
+					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid']) && !$this->is_hidden_call_recording($record['uuid'])) {
 						$uuids[] = $record['uuid'];
 					}
 				}
