@@ -34,6 +34,9 @@
 		exit;
 	}
 
+// Define global variables
+	global $database;
+
 // Add multi-lingual support
 	$language = new text;
 	$text = $language->get();
@@ -909,6 +912,49 @@
 
 ?>
 
+<style>
+.wday-toggle-container {
+	display: inline-block;
+	padding: 4px 0;
+}
+.wday-toggle-btn {
+	display: inline-block;
+	padding: 4px 8px;
+	margin: 2px;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	background: #f5f5f5;
+	cursor: pointer;
+	font-size: 12px;
+	user-select: none;
+	transition: all 0.2s;
+}
+.wday-toggle-btn:hover {
+	background: #e0e0e0;
+}
+.wday-toggle-btn.active {
+	background: #4CAF50;
+	color: white;
+	border-color: #45a049;
+}
+.wday-toggle-btn.active:hover {
+	background: #45a049;
+}
+.tod-split-container {
+	display: inline-block;
+	padding: 2px 0;
+}
+.tod-split-container select {
+	width: 60px !important;
+	min-width: 60px !important;
+	max-width: 60px !important;
+}
+.tod-separator {
+	display: inline-block;
+	padding: 0 2px;
+	font-weight: bold;
+}
+</style>
 <script type="text/javascript">
 
 	function add_condition(group_id, type) {
@@ -965,6 +1011,48 @@
 
 	function load_value_fields(group_id, condition_id, condition_var) {
 
+		// Hide wday toggle container if it exists (when switching away from wday)
+		var wday_container = document.getElementById('wday_toggles_' + group_id + '_' + condition_id);
+		if (wday_container) {
+			wday_container.style.display = 'none';
+			var sel_start = document.getElementById('value_' + group_id + '_' + condition_id + '_start');
+			var sel_stop = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
+			if (sel_start) sel_start.style.display = '';
+			if (sel_stop) sel_stop.style.display = '';
+			// Restore the ~ separator text node
+			if (sel_start) {
+				var nn = sel_start.nextSibling;
+				while (nn) {
+					if (nn.nodeType === 3 && nn._wdayOriginal) {
+						nn.textContent = nn._wdayOriginal;
+						delete nn._wdayOriginal;
+						break;
+					}
+					nn = nn.nextSibling;
+				}
+			}
+		}
+		// Hide tod split container if it exists (when switching away from time-of-day)
+		var tod_container = document.getElementById('tod_split_' + group_id + '_' + condition_id);
+		if (tod_container) {
+			tod_container.style.display = 'none';
+			var sel_start = document.getElementById('value_' + group_id + '_' + condition_id + '_start');
+			var sel_stop = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
+			if (sel_start) sel_start.style.display = '';
+			if (sel_stop) sel_stop.style.display = '';
+			// Restore the ~ separator text node
+			if (sel_start) {
+				var nn = sel_start.nextSibling;
+				while (nn) {
+					if (nn.nodeType === 3 && nn._todOriginal) {
+						nn.textContent = nn._todOriginal;
+						delete nn._todOriginal;
+						break;
+					}
+					nn = nn.nextSibling;
+				}
+			}
+		}
 		if (condition_var != '') {
 			if (condition_var == 'date-time') {
 				// Change selects to text inputs
@@ -1025,14 +1113,9 @@
 						}
 						break;
 
-					case 'wday': // Week Days
-						<?php
-						for ($d = 1; $d <= 7; $d++) {
-							echo "select_start.options[select_start.options.length] = new Option('".$text[strtolower(date('l', strtotime('Sunday +'.($d-1).' days')))]."', ".$d.");\n";
-							echo "select_stop.options[select_stop.options.length] = new Option('".$text[strtolower(date('l', strtotime('Sunday +'.($d-1).' days')))]."', ".$d.");\n";
-						}
-						?>
-						break;
+					case 'wday': // Week Days - Use toggle buttons
+						show_wday_toggles(group_id, condition_id);
+						return;
 
 					case 'week': // Weeks of Year
 						for (var w = 1; w <= 53; w++) {
@@ -1053,40 +1136,25 @@
 						if ($settings->get('domain', 'time_format') == '24h') {
 							for ($h = 0; $h <= 23; $h++) {
 								echo "select_start.options[select_start.options.length] = new Option(".$h.", ".$h.");\n";
-								echo "select_stop.options[select_stop.options.length] = new Option(".$h.", ".$h.");\n";
+								// Stop label shows h+1 (what humans expect) but value stays h (what FreeSWITCH expects)
+								$stop_label = ($h + 1) % 24;
+								echo "select_stop.options[select_stop.options.length] = new Option(".$stop_label.", ".$h.");\n";
 							}
 						} else {
 							for ($h = 0; $h <= 23; $h++) {
 								echo "select_start.options[select_start.options.length] = new Option(((".$h." != 0) ? ((".$h." >= 12) ? ((".$h." == 12) ? ".$h." : (".$h." - 12)) + ' PM' : ".$h." + ' AM') : '12 AM'), ".$h.");\n";
-								echo "select_stop.options[select_stop.options.length] = new Option(((".$h." != 0) ? ((".$h." >= 12) ? ((".$h." == 12) ? ".$h." : (".$h." - 12)) + ' PM' : ".$h." + ' AM') : '12 AM'), ".$h.");\n";
+								// Stop label shows h+1 (what humans expect) but value stays h (what FreeSWITCH expects)
+								$sh = ($h + 1) % 24;
+								$stop_label = (($sh != 0) ? (($sh >= 12) ? (($sh == 12) ? "12 PM" : ($sh - 12) . " PM") : $sh . " AM") : "12 AM");
+								echo "select_stop.options[select_stop.options.length] = new Option('".$stop_label."', ".$h.");\n";
 							}
 						}
 						?>
 						break;
 
-					case 'time-of-day': // Time of Day
-						<?php
-						if ($settings->get('domain', 'time_format') == '24h') {
-							for ($h = 0; $h <= 23; $h++) {
-								for ($m = 0; $m <= 59; $m++) {
-									echo "select_start.options[select_start.options.length] = new Option(('0'+'".$h."').slice(-2)+':'+('0'+'".$m."').slice(-2),pad('".$h."', 2)  + ':' + pad(".$m.", 2));\n";
-									echo "select_stop.options[select_stop.options.length] = new Option(('0'+'".$h."').slice(-2)+':'+('0'+'".$m."').slice(-2),pad('".$h."', 2)  + ':' + pad(".$m.", 2));\n";
-								}
-							}
-
-						} else {
-							for ($h = 0; $h <= 23; $h++) {
-								for ($m = 0; $m <= 59; $m++) {
-									echo "select_start.options[select_start.options.length] = new Option(((".$h." != 0) ? ((".$h." >= 12) ? ((".$h." == 12) ? ".$h." : (".$h." - 12)) + ':' + pad(".$m.", 2) + ' PM' : ".$h." + ':' + pad(".$m.", 2) + ' AM') : '12:' + pad(".$m.", 2) + ' AM'), pad(".$h.", 2) + ':' + pad(".$m.", 2));\n";
-									echo "select_stop.options[select_stop.options.length] = new Option(((".$h." != 0) ? ((".$h." >= 12) ? ((".$h." == 12) ? ".$h." : (".$h." - 12)) + ':' + pad(".$m.", 2) + ' PM' : ".$h." + ':' + pad(".$m.", 2) + ' AM') : '12:' + pad(".$m.", 2) + ' AM'), pad(".$h.", 2) + ':' + pad(".$m.", 2));\n";
-								}
-							}
-						}
-						// h = 23;
-						// m = 59;
-						// select_stop.options[select_stop.options.length] = new Option(((h != 0) ? ((h >= 12) ? ((h == 12) ? h : (h - 12)) + ':' + pad(m, 2) + ' PM' : h + ':' + pad(m, 2) + ' AM') : '12:' + pad(m, 2) + ' AM'), pad(h, 2)  + ':' + pad(m, 2));
-						?>
-						break;
+					case 'time-of-day': // Time of Day - use split hour/minute selects
+						show_tod_split(group_id, condition_id);
+						return;
 				}
 
 			}
@@ -1102,6 +1170,44 @@
 		var stop_select = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
 		if (start_select) start_select.options.length = 0;
 		if (stop_select) stop_select.options.length = 0;
+		// Hide wday toggle container if it exists and restore selects
+		var wday_container = document.getElementById('wday_toggles_' + group_id + '_' + condition_id);
+		if (wday_container) {
+			wday_container.style.display = 'none';
+			if (start_select) start_select.style.display = '';
+			if (stop_select) stop_select.style.display = '';
+			// Restore the ~ separator text node
+			if (start_select) {
+				var nn = start_select.nextSibling;
+				while (nn) {
+					if (nn.nodeType === 3 && nn._wdayOriginal) {
+						nn.textContent = nn._wdayOriginal;
+						delete nn._wdayOriginal;
+						break;
+					}
+					nn = nn.nextSibling;
+				}
+			}
+		}
+		// Hide tod split container if it exists and restore selects
+		var tod_container = document.getElementById('tod_split_' + group_id + '_' + condition_id);
+		if (tod_container) {
+			tod_container.style.display = 'none';
+			if (start_select) start_select.style.display = '';
+			if (stop_select) stop_select.style.display = '';
+			// Restore the ~ separator text node
+			if (start_select) {
+				var nn = start_select.nextSibling;
+				while (nn) {
+					if (nn.nodeType === 3 && nn._todOriginal) {
+						nn.textContent = nn._todOriginal;
+						delete nn._todOriginal;
+						break;
+					}
+					nn = nn.nextSibling;
+				}
+			}
+		}
 	}
 
 	function pad(subject, max_width, pad_str) {
@@ -1156,6 +1262,378 @@
 		unwrap_element(obj); // Remove parent div
 		obj.parentNode.insertBefore(select_element, obj);
 		obj.parentNode.removeChild(obj);
+	}
+
+	function show_wday_toggles(group_id, condition_id) {
+		var start_select = document.getElementById('value_' + group_id + '_' + condition_id + '_start');
+		var stop_select = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
+		if (!start_select || !stop_select) return;
+
+		// Hide the selects
+		start_select.style.display = 'none';
+		stop_select.style.display = 'none';
+
+		// Hide the ~ separator text node between the selects
+		var nextNode = start_select.nextSibling;
+		while (nextNode) {
+			if (nextNode.nodeType === 3 && nextNode.textContent.indexOf('~') !== -1) {
+				nextNode._wdayOriginal = nextNode.textContent;
+				nextNode.textContent = '';
+				break;
+			}
+			nextNode = nextNode.nextSibling;
+		}
+
+		// Check if toggle container already exists
+		var container_id = 'wday_toggles_' + group_id + '_' + condition_id;
+		var container = document.getElementById(container_id);
+
+		if (!container) {
+			// Create toggle container
+			container = document.createElement('span');
+			container.id = container_id;
+			container.className = 'wday-toggle-container';
+
+			// Day names (1=Sunday in FreeSWITCH) - translated from app_languages.php
+			<?php
+			$wday_day_keys = array('sunday-short', 'monday-short', 'tuesday-short', 'wednesday-short', 'thursday-short', 'friday-short', 'saturday-short');
+			$wday_day_names = array();
+			foreach ($wday_day_keys as $wday_key) {
+				$wday_day_names[] = isset($text[$wday_key]) ? $text[$wday_key] : substr(str_replace($wday_key, '', $wday_key), 0, 3);
+			}
+			echo "var day_names = " . json_encode($wday_day_names) . ";";
+			?>
+
+			// Create toggle buttons for each day (1-7, where 1=Sunday)
+			for (var d = 1; d <= 7; d++) {
+				var btn = document.createElement('span');
+				btn.className = 'wday-toggle-btn';
+				btn.setAttribute('data-day', d);
+				btn.textContent = day_names[d - 1];
+				btn.onclick = function() {
+					toggle_wday_day(this, group_id, condition_id);
+				};
+				container.appendChild(btn);
+			}
+
+			// Insert after the stop select
+			stop_select.parentNode.insertBefore(container, stop_select.nextSibling);
+		}
+
+		// Show the container
+		container.style.display = 'inline-block';
+
+		// Update select values based on current toggle state
+		update_wday_select_values(group_id, condition_id);
+	}
+
+	function toggle_wday_day(btn, group_id, condition_id) {
+		// Toggle the active state
+		if (btn.classList.contains('active')) {
+			btn.classList.remove('active');
+		} else {
+			btn.classList.add('active');
+		}
+
+		// Update select values
+		update_wday_select_values(group_id, condition_id);
+	}
+
+	function update_wday_select_values(group_id, condition_id) {
+		var container_id = 'wday_toggles_' + group_id + '_' + condition_id;
+		var container = document.getElementById(container_id);
+		if (!container) return;
+
+		var start_select = document.getElementById('value_' + group_id + '_' + condition_id + '_start');
+		var stop_select = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
+		if (!start_select || !stop_select) return;
+
+		// Get all active day buttons
+		var active_buttons = container.querySelectorAll('.wday-toggle-btn.active');
+		var days = [];
+		for (var i = 0; i < active_buttons.length; i++) {
+			days.push(parseInt(active_buttons[i].getAttribute('data-day')));
+		}
+
+		// Build the wday expression using ranges for consecutive days
+		var wday_value = '';
+		if (days.length > 0) {
+			days.sort(function(a, b) { return a - b; });
+
+			// Group consecutive days into ranges
+			var parts = [];
+			var range_start = days[0];
+			var range_end = days[0];
+
+			for (var i = 1; i < days.length; i++) {
+				if (days[i] === range_end + 1) {
+					// Consecutive day, extend the range
+					range_end = days[i];
+				} else {
+					// Non-consecutive, close the current range
+					parts.push(range_start === range_end ? String(range_start) : range_start + '-' + range_end);
+					range_start = days[i];
+					range_end = days[i];
+				}
+			}
+			// Close the last range
+			parts.push(range_start === range_end ? String(range_start) : range_start + '-' + range_end);
+
+			wday_value = parts.join(',');
+		}
+
+		// Store the full expression in start, leave stop empty
+		set_select_value(start_select, wday_value);
+		set_select_value(stop_select, '');
+	}
+
+	function set_select_value(select, value) {
+		// Clear existing options
+		select.options.length = 0;
+		if (value !== '') {
+			// Add an option with the value and select it
+			var opt = new Option(value, value);
+			select.options[select.options.length] = opt;
+			select.selectedIndex = 0;
+		}
+	}
+
+	function set_wday_toggles(group_id, condition_id, wday_value) {
+		var container_id = 'wday_toggles_' + group_id + '_' + condition_id;
+		var container = document.getElementById(container_id);
+		if (!container) return;
+
+		// Clear all active states
+		var buttons = container.querySelectorAll('.wday-toggle-btn');
+		for (var i = 0; i < buttons.length; i++) {
+			buttons[i].classList.remove('active');
+		}
+
+		if (!wday_value) return;
+
+		// Parse the wday expression which can contain:
+		// - Single values: "1" or "1,3,5"
+		// - Ranges: "1-5" or "6-2" (wrap-around)
+		// - Combined: "1,3-5,7"
+		var parts = String(wday_value).split(',');
+		for (var p = 0; p < parts.length; p++) {
+			var part = parts[p].trim();
+			if (part === '') continue;
+
+			if (part.indexOf('-') !== -1) {
+				// Range (possibly wrap-around)
+				var range_parts = part.split('-');
+				var start_day = parseInt(range_parts[0]);
+				var stop_day = parseInt(range_parts[1]);
+				if (isNaN(start_day) || isNaN(stop_day)) continue;
+
+				if (start_day <= stop_day) {
+					// Normal range
+					for (var d = start_day; d <= stop_day; d++) {
+						var btn = container.querySelector('.wday-toggle-btn[data-day="' + d + '"]');
+						if (btn) btn.classList.add('active');
+					}
+				} else {
+					// Wrap-around range (e.g., 6-2 means Fri,Sat,Sun,Mon,Tue)
+					for (var d = start_day; d <= 7; d++) {
+						var btn = container.querySelector('.wday-toggle-btn[data-day="' + d + '"]');
+						if (btn) btn.classList.add('active');
+					}
+					for (var d = 1; d <= stop_day; d++) {
+						var btn = container.querySelector('.wday-toggle-btn[data-day="' + d + '"]');
+						if (btn) btn.classList.add('active');
+					}
+				}
+			} else {
+				// Single day
+				var day = parseInt(part);
+				if (!isNaN(day) && day >= 1 && day <= 7) {
+					var btn = container.querySelector('.wday-toggle-btn[data-day="' + day + '"]');
+					if (btn) btn.classList.add('active');
+				}
+			}
+		}
+
+		// Update select values
+		update_wday_select_values(group_id, condition_id);
+	}
+
+	function show_tod_split(group_id, condition_id) {
+		var start_select = document.getElementById('value_' + group_id + '_' + condition_id + '_start');
+		var stop_select = document.getElementById('value_' + group_id + '_' + condition_id + '_stop');
+		if (!start_select || !stop_select) return;
+
+		// Hide the original selects
+		start_select.style.display = 'none';
+		stop_select.style.display = 'none';
+
+		// Hide the ~ separator text node between the selects
+		var nextNode = start_select.nextSibling;
+		while (nextNode) {
+			if (nextNode.nodeType === 3 && nextNode.textContent.indexOf('~') !== -1) {
+				nextNode._todOriginal = nextNode.textContent;
+				nextNode.textContent = '';
+				break;
+			}
+			nextNode = nextNode.nextSibling;
+		}
+
+		// Check if split container already exists
+		var container_id = 'tod_split_' + group_id + '_' + condition_id;
+		var container = document.getElementById(container_id);
+
+		if (!container) {
+			// Create split container
+			container = document.createElement('span');
+			container.id = container_id;
+			container.className = 'tod-split-container';
+
+			// Start hour select
+			var start_hour = document.createElement('select');
+			start_hour.className = 'formfld';
+			start_hour.id = 'tod_start_hour_' + group_id + '_' + condition_id;
+			start_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			container.appendChild(start_hour);
+
+			// Start minute separator
+			var sep1 = document.createElement('span');
+			sep1.className = 'tod-separator';
+			sep1.textContent = ':';
+			container.appendChild(sep1);
+
+			// Start minute select
+			var start_min = document.createElement('select');
+			start_min.className = 'formfld';
+			start_min.id = 'tod_start_min_' + group_id + '_' + condition_id;
+			start_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			container.appendChild(start_min);
+
+			// Range separator (~)
+			var range_sep = document.createElement('span');
+			range_sep.className = 'tod-separator';
+			range_sep.innerHTML = '&nbsp;~&nbsp;';
+			container.appendChild(range_sep);
+
+			// Stop hour select
+			var stop_hour = document.createElement('select');
+			stop_hour.className = 'formfld';
+			stop_hour.id = 'tod_stop_hour_' + group_id + '_' + condition_id;
+			stop_hour.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			container.appendChild(stop_hour);
+
+			// Stop minute separator
+			var sep2 = document.createElement('span');
+			sep2.className = 'tod-separator';
+			sep2.textContent = ':';
+			container.appendChild(sep2);
+
+			// Stop minute select
+			var stop_min = document.createElement('select');
+			stop_min.className = 'formfld';
+			stop_min.id = 'tod_stop_min_' + group_id + '_' + condition_id;
+			stop_min.onchange = function() { update_tod_hidden(group_id, condition_id); };
+			container.appendChild(stop_min);
+
+			// Hidden inputs to carry the combined value for form submission
+			var hidden_start = document.createElement('input');
+			hidden_start.type = 'hidden';
+			hidden_start.name = start_select.name;
+			hidden_start.id = 'tod_hidden_start_' + group_id + '_' + condition_id;
+			container.appendChild(hidden_start);
+
+			var hidden_stop = document.createElement('input');
+			hidden_stop.type = 'hidden';
+			hidden_stop.name = stop_select.name;
+			hidden_stop.id = 'tod_hidden_stop_' + group_id + '_' + condition_id;
+			container.appendChild(hidden_stop);
+
+			// Populate hour options (0-23) with display based on time format
+			<?php
+			if ($settings->get('domain', 'time_format') == '24h') {
+				for ($h = 0; $h <= 23; $h++) {
+					echo "add_hour_options(start_hour, ".$h.", '".$h."');\n";
+					echo "add_hour_options(stop_hour, ".$h.", '".$h."');\n";
+				}
+			} else {
+				for ($h = 0; $h <= 23; $h++) {
+					$label = (($h != 0) ? (($h >= 12) ? (($h == 12) ? "12 PM" : ($h - 12) . " PM") : $h . " AM") : "12 AM");
+					echo "add_hour_options(start_hour, ".$h.", '".$label."');\n";
+					echo "add_hour_options(stop_hour, ".$h.", '".$label."');\n";
+				}
+			}
+			?>
+
+			// Populate minute options (0-59)
+			for (var m = 0; m < 60; m++) {
+				add_minute_options(start_min, m);
+				add_minute_options(stop_min, m);
+			}
+
+			// Insert after the stop select
+			stop_select.parentNode.insertBefore(container, stop_select.nextSibling);
+		}
+
+		// Show the container
+		container.style.display = 'inline-block';
+
+		// Update hidden values based on current select state
+		update_tod_hidden(group_id, condition_id);
+	}
+
+	function add_hour_options(select_el, value, label) {
+		var opt = new Option(label, value);
+		select_el.options[select_el.options.length] = opt;
+	}
+
+	function add_minute_options(select_el, value) {
+		var label = ('0' + value).slice(-2);
+		var opt = new Option(label, value);
+		select_el.options[select_el.options.length] = opt;
+	}
+
+	function update_tod_hidden(group_id, condition_id) {
+		var start_hour = document.getElementById('tod_start_hour_' + group_id + '_' + condition_id);
+		var start_min = document.getElementById('tod_start_min_' + group_id + '_' + condition_id);
+		var stop_hour = document.getElementById('tod_stop_hour_' + group_id + '_' + condition_id);
+		var stop_min = document.getElementById('tod_stop_min_' + group_id + '_' + condition_id);
+		var hidden_start = document.getElementById('tod_hidden_start_' + group_id + '_' + condition_id);
+		var hidden_stop = document.getElementById('tod_hidden_stop_' + group_id + '_' + condition_id);
+
+		if (start_hour && start_min && hidden_start) {
+			var h = parseInt(start_hour.value);
+			var m = parseInt(start_min.value);
+			hidden_start.value = (!isNaN(h) && !isNaN(m)) ? pad(h, 2) + ':' + pad(m, 2) : '';
+		}
+		if (stop_hour && stop_min && hidden_stop) {
+			var h = parseInt(stop_hour.value);
+			var m = parseInt(stop_min.value);
+			hidden_stop.value = (!isNaN(h) && !isNaN(m)) ? pad(h, 2) + ':' + pad(m, 2) : '';
+		}
+	}
+
+	function set_tod_values(group_id, condition_id, start_value, stop_value) {
+		var start_hour = document.getElementById('tod_start_hour_' + group_id + '_' + condition_id);
+		var start_min = document.getElementById('tod_start_min_' + group_id + '_' + condition_id);
+		var stop_hour = document.getElementById('tod_stop_hour_' + group_id + '_' + condition_id);
+		var stop_min = document.getElementById('tod_stop_min_' + group_id + '_' + condition_id);
+
+		if (start_value && start_hour && start_min) {
+			var parts = String(start_value).split(':');
+			if (parts.length === 2) {
+				start_hour.value = parseInt(parts[0]);
+				start_min.value = parseInt(parts[1]);
+			}
+		}
+		if (stop_value && stop_hour && stop_min) {
+			var parts = String(stop_value).split(':');
+			if (parts.length === 2) {
+				stop_hour.value = parseInt(parts[0]);
+				stop_min.value = parseInt(parts[1]);
+			}
+		}
+
+		// Update hidden inputs
+		update_tod_hidden(group_id, condition_id);
 	}
 
 	function alternate_destination_required() {
@@ -1307,11 +1785,18 @@ if ($action == 'update') {
 				add_custom_condition($destination, $group_id, $dialplan_actions[$group_id]);
 				if (is_array($conditions)) {
 					foreach ($conditions as $cond_var => $cond_val) {
-						$range_indicator = ($cond_var == 'date-time') ? '~' : '-';
-						$tmp = explode($range_indicator, $cond_val);
-						$cond_val_start = $tmp[0];
-						$cond_val_stop = $tmp[1] ?? null;
-						unset($tmp);
+						if ($cond_var == 'wday') {
+							// For wday, the full value is the expression (e.g., "1,3,5" or "1-5" or "6-2")
+							$cond_val_start = $cond_val;
+							$cond_val_stop = null;
+						}
+						else {
+							$range_indicator = ($cond_var == 'date-time') ? '~' : '-';
+							$tmp = explode($range_indicator, $cond_val);
+							$cond_val_start = $tmp[0];
+							$cond_val_stop = $tmp[1] ?? null;
+							unset($tmp);
+						}
 
 						// Convert minute-of-day to time-of-day values
 						if ($cond_var == 'minute-of-day') {
@@ -1371,6 +1856,14 @@ if ($action == 'update') {
 							echo "	if(start_input) start_input.value = ".json_encode((string) $cond_val_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).";\n";
 							echo "	var start_output = document.getElementById('value_".$group_id."_'+condition_id+'_stop');\n";
 							echo "	if(start_output) start_output.value = ".json_encode((string) $cond_val_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).";\n";
+						}
+						else if ($cond_var == 'wday') {
+							echo "	load_value_fields(".$group_id.", condition_id, 'wday');\n";
+							echo "	set_wday_toggles(".$group_id.", condition_id, ".json_encode((string) $cond_val_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
+						}
+						else if ($cond_var == 'time-of-day') {
+							echo "	load_value_fields(".$group_id.", condition_id, 'time-of-day');\n";
+							echo "	set_tod_values(".$group_id.", condition_id, ".json_encode((string) $cond_val_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $cond_val_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
 						}
 						else {
 							echo "	load_value_fields(".$group_id.", condition_id, '".$cond_var."');\n";
@@ -1449,11 +1942,18 @@ if ($action == 'update') {
 							// Add (potentially customized) preset conditions and populate
 							if (is_array($current_conditions[$preset_name])) {
 								foreach ($current_conditions[$preset_name] as $cond_var => $cond_val) {
-									$range_indicator = ($cond_var == 'date-time') ? '~' : '-';
-									$tmp = explode($range_indicator, $cond_val);
-									$cond_val_start = $tmp[0];
-									$cond_val_stop = $tmp[1] ?? null;
-									unset($tmp);
+									if ($cond_var == 'wday') {
+										// For wday, the full value is the expression
+										$cond_val_start = $cond_val;
+										$cond_val_stop = null;
+									}
+									else {
+										$range_indicator = ($cond_var == 'date-time') ? '~' : '-';
+										$tmp = explode($range_indicator, $cond_val);
+										$cond_val_start = $tmp[0];
+										$cond_val_stop = $tmp[1] ?? null;
+										unset($tmp);
+									}
 
 									// Convert minute-of-day to time-of-day values
 									if ($cond_var == 'minute-of-day') {
@@ -1477,6 +1977,14 @@ if ($action == 'update') {
 										echo "	var start_output = document.getElementById('value_".$preset_group_id."_'+condition_id+'_stop');\n";
 										echo "	if (start_output) start_output.value = ".json_encode((string) $cond_val_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).";\n";
 									}
+									else if ($cond_var == 'wday') {
+										echo "	load_value_fields(".$preset_group_id.", condition_id, 'wday');\n";
+										echo "	set_wday_toggles(".$preset_group_id.", condition_id, ".json_encode((string) $cond_val_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
+									}
+									else if ($cond_var == 'time-of-day') {
+										echo "	load_value_fields(".$preset_group_id.", condition_id, 'time-of-day');\n";
+										echo "	set_tod_values(".$preset_group_id.", condition_id, ".json_encode((string) $cond_val_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $cond_val_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
+									}
 									else {
 										echo "	load_value_fields(".$preset_group_id.", condition_id, '".$cond_var."');\n";
 										echo "	var start_sel = document.getElementById('value_".$preset_group_id."_'+condition_id+'_start');\n";
@@ -1492,16 +2000,23 @@ if ($action == 'update') {
 							// Add default preset conditions and populate
 							if (is_array($preset_variables)) {
 								foreach ($preset_variables as $preset_variable => $preset_value) {
-									$range_indicator = ($preset_variable == 'date-time') ? '~' : '-';
-									$tmp = explode($range_indicator, $preset_value);
-									$preset_value_start = $tmp[0];
-									$preset_value_stop = $tmp[1] ?? null;
-									unset($tmp);
+									if ($preset_variable == 'wday') {
+										// For wday, the full value is the expression
+										$preset_value_start = $preset_value;
+										$preset_value_stop = null;
+									}
+									else {
+										$range_indicator = ($preset_variable == 'date-time') ? '~' : '-';
+										$tmp = explode($range_indicator, $preset_value);
+										$preset_value_start = $tmp[0];
+										$preset_value_stop = $tmp[1] ?? null;
+										unset($tmp);
+									}
 									echo "<script>\n";
 									echo "	var condition_id = add_condition(".$preset_group_id.",'preset');\n";
 									echo "	var sel_def = document.getElementById('variable_".$preset_group_id."_'+condition_id);\n";
 									echo "	if (sel_def) { sel_def.value = \"".$preset_variable."\"; }\n";
-									
+
 									if ($preset_variable == 'date-time') {
 										echo "	change_to_input(document.getElementById('value_".$preset_group_id."_'+condition_id+'_start'));\n";
 										echo "	change_to_input(document.getElementById('value_".$preset_group_id."_'+condition_id+'_stop'));\n";
@@ -1509,6 +2024,14 @@ if ($action == 'update') {
 										echo "	if(start_input) start_input.value = ".json_encode((string) $preset_value_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).";\n";
 										echo "	var start_output = document.getElementById('value_".$preset_group_id."_'+condition_id+'_stop');\n";
 										echo "	if(start_output) start_output.value = ".json_encode((string) $preset_value_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).";\n";
+									}
+									else if ($preset_variable == 'wday') {
+										echo "	load_value_fields(".$preset_group_id.", condition_id, 'wday');\n";
+										echo "	set_wday_toggles(".$preset_group_id.", condition_id, ".json_encode((string) $preset_value_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
+									}
+									else if ($preset_variable == 'time-of-day') {
+										echo "	load_value_fields(".$preset_group_id.", condition_id, 'time-of-day');\n";
+										echo "	set_tod_values(".$preset_group_id.", condition_id, ".json_encode((string) $preset_value_start, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $preset_value_stop, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).");\n";
 									}
 									else {
 										echo "	load_value_fields(".$preset_group_id.", condition_id, '".$preset_variable."');\n";
