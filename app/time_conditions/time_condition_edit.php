@@ -1725,8 +1725,9 @@
 					echo "add_hour_options(stop_hour, ".$h.", '".$h."');\n";
 				}
 			} else {
-				// 12-hour mode: the hour select shows 1-12 and a separate AM/PM select carries the meridiem
-				for ($h_val = 1; $h_val <= 12; $h_val++) {
+				// 12-hour mode: the hour select starts at 0 (0-12) and a separate AM/PM select carries the meridiem
+				// 0 AM and 12 AM are both midnight (hour 0 in 24-hour time); 0 PM and 12 PM are both noon (hour 12 in 24-hour time)
+				for ($h_val = 0; $h_val <= 12; $h_val++) {
 					echo "add_hour_options(start_hour, ".$h_val.", '".$h_val."');\n";
 					echo "add_hour_options(stop_hour, ".$h_val.", '".$h_val."');\n";
 				}
@@ -1797,6 +1798,7 @@
 	}
 
 	// Convert the hour select value to 24-hour; ampm_select is null in 24-hour mode
+	// In 12-hour mode the hour select runs 0-12: 12 AM and 0 AM are midnight (0); 12 PM and 0 PM are noon (12)
 	function tod_to_24h(hour_value, ampm_select) {
 		var h = parseInt(hour_value);
 		if (isNaN(h)) { return h; }
@@ -1812,8 +1814,8 @@
 		var h = parseInt(h24);
 		if (isNaN(h)) { return; }
 		if (ampm_select) {
-			if (h === 0) { hour_select.value = 12; ampm_select.value = 'AM'; }
-			else if (h < 12) { hour_select.value = h; ampm_select.value = 'AM'; }
+			// The hour select runs 0-12: midnight displays as 0 AM, noon displays as 12 PM
+			if (h < 12) { hour_select.value = h; ampm_select.value = 'AM'; }
 			else if (h === 12) { hour_select.value = 12; ampm_select.value = 'PM'; }
 			else { hour_select.value = h - 12; ampm_select.value = 'PM'; }
 		}
@@ -2012,15 +2014,25 @@ if ($action == 'update') {
 						}
 
 						// Convert minute-of-day to time-of-day values
+						// the time of day is stored in FreeSWITCH as minutes since midnight
 						if ($cond_var == 'minute-of-day') {
 							$cond_var = 'time-of-day';
 
 							// Adjust time one minute earlier to account for FreeSWITCH one minute early on start condition behavior.
-							$cond_val_start = $cond_val_start - 1;
+							// a start value of 0 is valid (midnight), so never adjust below 0; the hours are set to 0 and the minutes are set to 0
+							$cond_val_start = max(((int) $cond_val_start) - 1, 0);
 
-							$cond_val_start = number_pad(floor($cond_val_start / 60),2).":".number_pad(fmod($cond_val_start, 60),2);
+							// the hours are the whole hours since midnight; when the value is less than 60 the hour is 0 and the minutes are the value
+							$cond_val_start_hours = floor($cond_val_start / 60);
+							$cond_val_start_minutes = fmod($cond_val_start, 60);
+							if ($cond_val_start_hours < 1) { $cond_val_start_hours = 0; $cond_val_start_minutes = $cond_val_start; }
+							$cond_val_start = number_pad($cond_val_start_hours,2).":".number_pad($cond_val_start_minutes,2);
+
 							if ($cond_val_stop != '') {
-								$cond_val_stop = number_pad(floor($cond_val_stop / 60),2).":".number_pad(fmod($cond_val_stop, 60),2);
+								$cond_val_stop_hours = floor($cond_val_stop / 60);
+								$cond_val_stop_minutes = fmod($cond_val_stop, 60);
+								if ($cond_val_stop_hours < 1) { $cond_val_stop_hours = 0; $cond_val_stop_minutes = $cond_val_stop; }
+								$cond_val_stop = number_pad($cond_val_stop_hours,2).":".number_pad($cond_val_stop_minutes,2);
 							}
 						}
 
@@ -2169,11 +2181,21 @@ if ($action == 'update') {
 									}
 
 									// Convert minute-of-day to time-of-day values
+									// the time of day is stored in FreeSWITCH as minutes since midnight
 									if ($cond_var == 'minute-of-day') {
 										$cond_var = 'time-of-day';
-										$cond_val_start = number_pad(floor($cond_val_start / 60),2).":".number_pad(fmod($cond_val_start, 60),2);
+
+										// the hours are the whole hours since midnight; when the value is less than 60 the hour is 0 and the minutes are the value
+										$cond_val_start_hours = floor($cond_val_start / 60);
+										$cond_val_start_minutes = fmod($cond_val_start, 60);
+										if ($cond_val_start_hours < 1) { $cond_val_start_hours = 0; $cond_val_start_minutes = $cond_val_start; }
+										$cond_val_start = number_pad($cond_val_start_hours,2).":".number_pad($cond_val_start_minutes,2);
+
 										if ($cond_val_stop != '') {
-											$cond_val_stop = number_pad(floor($cond_val_stop / 60),2).":".number_pad(fmod($cond_val_stop, 60),2);
+											$cond_val_stop_hours = floor($cond_val_stop / 60);
+											$cond_val_stop_minutes = fmod($cond_val_stop, 60);
+											if ($cond_val_stop_hours < 1) { $cond_val_stop_hours = 0; $cond_val_stop_minutes = $cond_val_stop; }
+											$cond_val_stop = number_pad($cond_val_stop_hours,2).":".number_pad($cond_val_stop_minutes,2);
 										}
 									}
 
