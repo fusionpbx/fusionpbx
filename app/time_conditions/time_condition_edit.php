@@ -918,7 +918,10 @@
 	padding: 4px 0;
 	flex-wrap: wrap;
 	gap: 2px;
-	max-width: 100%;
+	/* reserve the width of the condition select (120px) and the inline gap that
+	   shares the same line, so the day buttons wrap to a second row when the cell
+	   is tight instead of overflowing into the remove (-) button cell */
+	max-width: calc(100%);
 }
 .wday-toggle-btn {
 	display: inline-flex;
@@ -1069,6 +1072,8 @@
 	}
 	.wday-toggle-container {
 		gap: 1px;
+		/* on mobile the condition cell wraps its content, so the toggles can use the full width */
+		max-width: 100%;
 	}
 	/* match the toggle button height to the condition select height on mobile */
 	.wday-toggle-btn {
@@ -1082,7 +1087,7 @@
 		var condition_id = Math.floor((Math.random() * 1000) + 1);
 		var html = "<table class='tc-condition-row' cellpadding='0' cellspacing='0' border='0' style='margin-top: 3px;' width='100%'>";
 		html += "	<tr>";
-		html += "		<td class='tc-condition-cell' style='vertical-align: middle; min-width: 390px;' width='100%' nowrap='nowrap'>";
+		html += "		<td class='tc-condition-cell' style='vertical-align: middle; min-width: 420px;' width='100%' nowrap='nowrap'>";
 		html += "			<select class='formfld' style='width: 120px;' name='variable[" + type + "][" + group_id + "][" + condition_id + "]' id='variable_" + group_id + "_" + condition_id + "' onchange=\"load_value_fields(" + group_id + ", " + condition_id + ", this.options[this.selectedIndex].value);\">";
 		html += "				<option value=''></option>";
 		<?php
