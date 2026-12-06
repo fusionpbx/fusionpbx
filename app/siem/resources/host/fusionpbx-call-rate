@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Count FreeSWITCH CHANNEL_CREATE events per second.
+
+Stores counts only. Caller numbers and the event-socket password are not written.
+"""
+
+import json
+import os
+import re
+import socket
+import sys
+import time
+from pathlib import Path
+
+CONF = Path("/etc/freeswitch/autoload_configs/event_socket.conf.xml")
+OUT = Path("/var/lib/fusionpbx-audit/call-rate.json")
+HOST = "127.0.0.1"
+PORT = 8021
+
+
+def password():
+    try:
+        text = CONF.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return None
+    match = re.search(r'name="password"\s+value="([^"]{1,128})"', text)
+    if match is None:
+        return None
+    value = match.group(1)
+    value = (
+        value.replace("&quot;", '"')
+        .replace("&lt;", "<")
+        .replace("&gt;", ">")
+        .replace("&amp;", "&")
+    )
+    if value == "" or any(char in value for char in "\r\n"):
+        return None
+    return value
+
+
+def write_counts(buckets, now):
+    cutoff = now - 3600
+    for key in list(buckets):
+        if key < cutoff:
+            del buckets[key]
+    payload = {
+        "updated": now,
+        "seconds": {str(key): buckets[key] for key in sorted(buckets)},
+    }
+    tmp = OUT.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(payload, separators=(",", ":")) + "\n", encoding="utf-8")
+    os.chmod(tmp, 0o640)
+    os.replace(tmp, OUT)
+
+
+def read_headers(sock):
+    data = b""
+    while b"\n\n" not in data:
+        chunk = sock.recv(4096)
+        if not chunk:
+            raise ConnectionError("closed")
+        data += chunk
+        if len(data) > 1000000:
+            raise ConnectionError("header too large")
+    head, rest = data.split(b"\n\n", 1)
+    headers = {}
+    for line in head.decode("utf-8", "replace").split("\n"):
+        if ":" in line:
+            key, value = line.split(":", 1)
+            headers[key.strip()] = value.strip()
+    return headers, rest
+
+
+def read_event(sock, buffered):
+    data = buffered
+    while b"\n\n" not in data:
+        chunk = sock.recv(4096)
+        if not chunk:
+            raise ConnectionError("closed")
+        data += chunk
+        if len(data) > 1000000:
+            raise ConnectionError("event too large")
+    head, rest = data.split(b"\n\n", 1)
+    headers = {}
+    for line in head.decode("utf-8", "replace").split("\n"):
+        if ":" in line:
+            key, value = line.split(":", 1)
+            headers[key.strip()] = value.strip()
+    length = int(headers.get("Content-Length", "0"))
+    if length < 0 or length > 1000000:
+        raise ConnectionError("bad length")
+    while len(rest) < length:
+        chunk = sock.recv(4096)
+        if not chunk:
+            raise ConnectionError("closed")
+        rest += chunk
+    body = rest[:length]
+    return headers, body, rest[length:]
+
+
+def next_headers(sock, buffered):
+    data = buffered
+    while b"\n\n" not in data:
+        chunk = sock.recv(4096)
+        if not chunk:
+            raise ConnectionError("closed")
+        data += chunk
+        if len(data) > 1000000:
+            raise ConnectionError("header too large")
+    head, rest = data.split(b"\n\n", 1)
+    headers = {}
+    for line in head.decode("utf-8", "replace").split("\n"):
+        if ":" in line:
+            key, value = line.split(":", 1)
+            headers[key.strip()] = value.strip()
+    return headers, rest
+
+
+def run(secret):
+    buckets = {}
+    sock = socket.create_connection((HOST, PORT), timeout=5)
+    sock.settimeout(5)
+    try:
+        _banner, buffered = next_headers(sock, b"")
+        sock.sendall(f"auth {secret}\n\n".encode("utf-8"))
+        headers, buffered = next_headers(sock, buffered)
+        if not headers.get("Reply-Text", "").startswith("+OK"):
+            raise ConnectionError("auth failed")
+        sock.sendall(b"event plain CHANNEL_CREATE\n\n")
+        headers, buffered = next_headers(sock, buffered)
+        if not headers.get("Reply-Text", "").startswith("+OK"):
+            raise ConnectionError("subscribe failed")
+        sys.stderr.write("call rate listening\n")
+        sock.settimeout(1)
+        last_write = 0
+        while True:
+            now = int(time.time())
+            if now - last_write >= 10:
+                write_counts(buckets, now)
+                last_write = now
+            try:
+                headers, body, buffered = read_event(sock, buffered)
+            except socket.timeout:
+                continue
+            text = body.decode("utf-8", "replace")
+            if "Event-Name: CHANNEL_CREATE" not in text:
+                continue
+            buckets[now] = buckets.get(now, 0) + 1
+            write_counts(buckets, now)
+            last_write = now
+    finally:
+        sock.close()
+
+
+def main():
+    while True:
+        secret = password()
+        if secret is None:
+            time.sleep(5)
+            continue
+        try:
+            run(secret)
+        except (OSError, ConnectionError, ValueError):
+            sys.stderr.write("call rate reconnect\n")
+            time.sleep(5)
+
+
+if __name__ == "__main__":
+    main()
