@@ -203,7 +203,10 @@
 	if (!empty($show) && $show == 'all' && permission_exists('dialplan_all')) {
 		$url_params['show'] = $show;
 	}
-	$query_string = http_build_query($url_params);
+	//build the query string using RFC3986 encoding (spaces as %20) so the parameters
+	//survive the urldecode/urlencode round-trip in paging() and the parse_str
+	//round-trip in th_order_by() unambiguously
+	$query_string = http_build_query($url_params, '', '&', PHP_QUERY_RFC3986);
 
 // Process the http post data by action
 	if (!empty($action) && is_array($dialplans) && @sizeof($dialplans) != 0) {
@@ -214,7 +217,7 @@
 					if (permission_exists('dialplan_add')) {
 						$obj = new dialplan;
 						$obj->app_uuid = $app_uuid;
-						$obj->list_page = $list_page;
+						$obj->list_page = 'dialplans.php'.($query_string ? '?'.$query_string : '');
 						$obj->copy($dialplans);
 					}
 					break;
@@ -222,7 +225,7 @@
 					if (permission_exists('dialplan_edit')) {
 						$obj = new dialplan;
 						$obj->app_uuid = $app_uuid;
-						$obj->list_page = $list_page;
+						$obj->list_page = 'dialplans.php'.($query_string ? '?'.$query_string : '');
 						$obj->toggle($dialplans);
 					}
 					break;
@@ -230,7 +233,7 @@
 					if (permission_exists('dialplan_delete')) {
 						$obj = new dialplan;
 						$obj->app_uuid = $app_uuid;
-						$obj->list_page = $list_page;
+						$obj->list_page = 'dialplans.php'.($query_string ? '?'.$query_string : '');
 						$obj->delete($dialplans);
 					}
 					break;
@@ -576,12 +579,20 @@
 	}
 	echo "		<form id='form_search' class='inline' method='get'>\n";
 	foreach ($url_params as $key => $value) {
-		if (in_array($key, ['order_by', 'order', 'show'])) {
+		if (in_array($key, ['app_uuid', 'order_by', 'order', 'show'])) {
 			echo "		<input type='hidden' name='".escape($key)."' value='".escape($value)."'>\n";
 		}
 	}
+	//preserve the context filter when the context select is not displayed
+	if (!permission_exists('dialplan_context') && !empty($context)) {
+		echo "<input type='hidden' name='context' value='".escape($context)."'>\n";
+	}
 	if ($show !== 'all' && permission_exists('dialplan_all')) {
-		echo button::create(['type'=>'button','label'=>$text['button-show_all'],'icon'=>$button_icon_all,'link'=>'?show=all'.(!empty($app_uuid) ? '&app_uuid='.urlencode($app_uuid) : '')]);
+		//preserve the search, context, app_uuid and order parameters when showing all records
+		$show_all_params = $url_params;
+		$show_all_params['show'] = 'all';
+		unset($show_all_params['page']);
+		echo button::create(['type'=>'button','label'=>$text['button-show_all'],'icon'=>$button_icon_all,'link'=>'?'.http_build_query($show_all_params, '', '&', PHP_QUERY_RFC3986)]);
 	}
 	if (permission_exists('dialplan_context')) {
 		echo "	<select name='context' id='context' class='formfld' style='max-width: ".(empty($context) || $context == 'global' ? '80px' : '140px')."; margin-left: 18px;' onchange=\"$('#form_search').submit();\">\n";
