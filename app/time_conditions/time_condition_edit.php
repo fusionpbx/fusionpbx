@@ -1088,7 +1088,7 @@
 		var html = "<table class='tc-condition-row' cellpadding='0' cellspacing='0' border='0' style='margin-top: 3px;' width='100%'>";
 		html += "	<tr>";
 		html += "		<td class='tc-condition-cell' style='vertical-align: middle; min-width: 420px;' width='100%' nowrap='nowrap'>";
-		html += "			<select class='formfld' style='width: 120px;' name='variable[" + type + "][" + group_id + "][" + condition_id + "]' id='variable_" + group_id + "_" + condition_id + "' onchange=\"load_value_fields(" + group_id + ", " + condition_id + ", this.options[this.selectedIndex].value);\">";
+		html += "			<select class='formfld' style='width: 120px;' name='variable[" + type + "][" + group_id + "][" + condition_id + "]' id='variable_" + group_id + "_" + condition_id + "' onchange=\"load_value_fields(" + group_id + ", " + condition_id + ", this.options[this.selectedIndex].value); destination_required('" + group_id + "');\">";
 		html += "				<option value=''></option>";
 		<?php
 		$time_condition_vars["year"] = $text['label-year'];
@@ -1849,6 +1849,27 @@
 
 		// Update hidden inputs
 		update_tod_hidden(group_id, condition_id);
+	}
+
+	function destination_required(group_id) {
+		let conditions = document.querySelectorAll("select[id^='variable_" + group_id + "']") || '';
+		let destination_field = document.querySelector("#dialplan_action_" + group_id + "_search > input") || document.querySelector("input#dialplan_action_" + group_id);
+		let required = false;
+
+		if (conditions && destination_field) {
+			conditions.forEach(condition => {
+				if (condition.value !== '') {
+					required = true;
+				}
+			});
+
+			if (required === true) {
+				destination_field.setAttribute('required', '');
+			} else {
+				destination_field.removeAttribute('required');
+			}
+
+		}
 	}
 
 	function alternate_destination_required() {
