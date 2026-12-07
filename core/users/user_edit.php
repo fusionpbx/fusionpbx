@@ -783,8 +783,8 @@ if (permission_exists('user_edit') && $action == 'edit'
 					remember_me::clear_cookie();
 				}
 
-				//send the password changed email
-				if (valid_email($user_email)) {
+				//send the password changed email, not for a new user
+				if ($action == 'edit' && valid_email($user_email)) {
 					//generate email and body variables
 					$domain_name = $_SESSION['domain_name'];
 					$domain_uuid = $_SESSION['domain_uuid'];
