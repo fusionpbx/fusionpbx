@@ -2644,7 +2644,7 @@ class xml_cdr {
 		}
 
 		//get call recording from database
-		$sql = "select record_name, record_path from v_xml_cdr ";
+		$sql = "select domain_uuid, record_name, record_path from v_xml_cdr ";
 		$sql .= "where xml_cdr_uuid = :xml_cdr_uuid ";
 		if (!permission_exists('xml_cdr_all')) {
 			$sql .= "and domain_uuid = :domain_uuid ";
@@ -2660,6 +2660,7 @@ class xml_cdr {
 		}
 		$record_name = $row['record_name'] ?? '';
 		$record_path = $row['record_path'] ?? '';
+		$record_domain_uuid = $row['domain_uuid'] ?? null;
 		unset($row);
 
 		//build the full path and verify the file is inside the recordings directory
@@ -2670,6 +2671,9 @@ class xml_cdr {
 
 		//download the file
 		if (file_exists($record_file)) {
+			//log the play or download as a transaction
+			recording_audit::log($this->database, 'xml_cdr', '4a085c51-7635-ff03-f67b-86e834422848', $this->binary ? 'download' : 'play', $record_domain_uuid, ['xml_cdr_uuid' => $this->recording_uuid, 'record_name' => $record_name, 'record_path' => $record_path]);
+
 			ob_clean();
 			$fd = fopen($record_file, "rb");
 			if ($this->binary) {

@@ -353,8 +353,8 @@
 	unset($_SESSION['previous_name']);
 	unset($_SESSION['previous_row']);
 
-//show the add
-	if ($transaction_type == "add") {
+//show the add, and the call recording play and download details
+	if (in_array($transaction_type, ['add', 'play', 'download'])) {
 
 		//multiple dimensional array into a 2 dimensional array
 		if (!empty($after)) {
