@@ -931,16 +931,19 @@
 	height: <?= $settings->get('theme', 'input_height', '28px') ?>;
 	padding: 0;
 	margin: 2px;
-	border: 1px solid #ccc;
+	border: 1px solid <?= $settings->get('theme', 'input_border_color', '#c0c0c0') ?>;
 	border-radius: 3px;
-	background: #f5f5f5;
+	/* 85% transparent neutral background so the unselected buttons adapt to light or dark themes */
+	background: rgba(128, 128, 128, 0.15);
+	color: <?= $settings->get('theme', 'input_text_color', '#000') ?>;
 	cursor: pointer;
 	font-size: 12px;
 	user-select: none;
 	transition: all 0.2s;
 }
 .wday-toggle-btn:hover {
-	background: #e0e0e0;
+	/* neutral semi-transparent overlay works on both light and dark backgrounds */
+	background: rgba(128, 128, 128, 0.3);
 }
 .wday-toggle-btn.active {
 	background: #4CAF50;
