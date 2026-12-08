@@ -746,9 +746,37 @@
 				this.children[0].value = (this.children[0].value == 'false' ? 'true' : 'false');
 				this.children[0].dispatchEvent(new Event('change'));
 				};
+			var toggle_key = function(e){
+				if (e.which == 32) {
+					e.preventDefault();
+					e.stopPropagation();
+					if (!e.repeat) { this.click(); }
+				}
+				};
+			var toggle_state = function(){
+				for (var i = 0; i < switches.length; i++) {
+					var checked = String(switches[i].children[0].value == 'true');
+					if (switches[i].getAttribute('aria-checked') != checked) { switches[i].setAttribute('aria-checked', checked); }
+				}
+				};
 			for (var i = 0; i < switches.length; i++) {
 				switches[i].addEventListener('click', toggle, false);
+				switches[i].addEventListener('keydown', toggle_key, false);
+				switches[i].setAttribute('role', 'switch');
+				switches[i].setAttribute('tabindex', '0');
+				//label the switch using the label before its field, otherwise the column heading
+				var cell = switches[i].closest('td, .field');
+				var label = cell ? cell.previousElementSibling : null;
+				if (cell && !(label && label.matches('.vncell, .vncellreq, .label'))) {
+					label = cell.cellIndex === undefined ? null : cell.closest('table').rows[0].cells[cell.cellIndex];
+				}
+				if (label && label != cell) { switches[i].setAttribute('aria-label', label.textContent.replace(/\s+/g, ' ').trim()); }
 			}
+			toggle_state();
+			//other scripts can change the select, so update the state after any interaction
+			['change', 'input', 'keyup', 'click'].forEach(function(type){
+				document.addEventListener(type, function(){ setTimeout(toggle_state, 0); }, true);
+			});
 			{/literal}
 
 		// Searchable select box
