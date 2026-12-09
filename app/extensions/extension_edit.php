@@ -544,6 +544,11 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 	// 	}
 	// }
 
+	//check for a duplicate when adding a single extension
+	if ($action == 'add' && (!isset($range) || $range == 1) && !empty($extension) && extension_exists($extension)) {
+		message::add($text['message-duplicate'] . ': ' . $extension, 'negative', 7500);
+	}
+
 	//return if error
 	if (message::count() != 0 || !empty($invalid)) {
 		if ($invalid) {
@@ -608,11 +613,14 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 			$range = 1;
 		}
 		$j = 0;
+		$extensions_skipped = [];
 		for ($i = 0; $i < $range; $i++) {
 
 			//check if the extension exists
-			if ($action == "add" && extension_exists($extension)) {
-				//extension exists
+			$extension_exists = $action == "add" && extension_exists($extension);
+			if ($extension_exists) {
+				//extension exists, skip it
+				$extensions_skipped[] = $extension;
 			} else {
 				//password permission not assigned get the password from the database
 				if ($action == "update" && !permission_exists('extension_password')) {
@@ -886,8 +894,8 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 				}
 			}
 
-			//add or update voicemail
-			if (is_dir(dirname(__DIR__, 2) . '/app/voicemails')) {
+			//add or update voicemail, unless the extension was skipped as a duplicate
+			if (!$extension_exists && is_dir(dirname(__DIR__, 2) . '/app/voicemails')) {
 				//set the voicemail password
 				if (empty($voicemail_password)) {
 					$voicemail_password = generate_password($voicemail_password_length, 1);
@@ -990,7 +998,9 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 		}
 
 		//save to the data';
-		$message = $database->save($array);
+		if (!empty($array)) {
+			$message = $database->save($array);
+		}
 		unset($array);
 
 		//reload the access control list
@@ -1038,7 +1048,13 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 
 		//set the message and redirect
 		if ($action == "add") {
-			message::add($text['message-add']);
+			if (!empty($extensions_skipped)) {
+				$skipped = implode(', ', array_slice($extensions_skipped, 0, 10)) . (sizeof($extensions_skipped) > 10 ? ', ...' : '');
+				message::add($text['message-duplicate'] . ': ' . $skipped, 'negative', 7500);
+			}
+			if (sizeof($extensions_skipped) < $range) {
+				message::add($text['message-add']);
+			}
 		}
 		if ($action == "update") {
 			message::add($text['message-update']);
