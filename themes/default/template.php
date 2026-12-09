@@ -129,7 +129,7 @@
 							{/literal}
 						{else}
 							{literal}
-							$('.menu_side_sub').slideUp(180);
+							$('.menu_side_sub').slideUp(180).prev('[aria-expanded]').attr('aria-expanded', 'false');
 							$('.menu_side_item_title').hide();
 							{/literal}
 							{if $settings.theme.menu_brand_type == 'image' || $settings.theme.menu_brand_type == 'image_text' || $settings.theme.menu_brand_type == ''}
@@ -240,11 +240,12 @@
 					$('#sub_arrow_'+item_id).toggleClass(['{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}','{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}']);
 					$('.sub_arrows').not('#sub_arrow_'+item_id).removeClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}').addClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
 					$('#sub_'+item_id).slideToggle(180, function() {
+						$(this).prev('[aria-expanded]').attr('aria-expanded', String($(this).is(':visible')));
 						{/literal}
 						{if $settings.theme.menu_side_item_main_sub_close != 'manual'}
 							{literal}
 							if (!$(this).is(':hidden')) {
-								$('.menu_side_sub').not($(this)).slideUp(180);
+								$('.menu_side_sub').not($(this)).slideUp(180).prev('[aria-expanded]').attr('aria-expanded', 'false');
 							}
 							{/literal}
 						{/if}

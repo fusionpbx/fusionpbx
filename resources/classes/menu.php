@@ -1283,7 +1283,7 @@ class menu {
 				$submenu = false;
 				if (!empty($menu_parent['menu_items']) && sizeof($menu_parent['menu_items']) > 0) {
 					$mod_li = "nav-item dropdown ";
-					$mod_a_1 = "data-toggle='dropdown' ";
+					$mod_a_1 = "data-toggle='dropdown' aria-expanded='false' ";
 					$submenu = true;
 				}
 				$mod_a_2 = (!empty($menu_parent['menu_item_link']) && !$submenu) ? $menu_parent['menu_item_link'] : '#';
@@ -1299,7 +1299,7 @@ class menu {
 					$menu_main_item = escape($menu_parent['menu_language_title']);
 				}
 				$html .= "				<li class='" . $mod_li . "'>\n";
-				$html .= "					<a class='nav-link' " . $mod_a_1 . " href='" . $mod_a_2 . "' " . $mod_a_3 . ">\n";
+				$html .= "					<a class='nav-link' " . $mod_a_1 . " href='" . $mod_a_2 . "' " . $mod_a_3 . " aria-label=\"" . escape($menu_parent['menu_language_title']) . "\">\n";
 				$html .= "						" . $menu_main_icon . $menu_main_item;
 				$html .= "					</a>\n";
 				if ($submenu) {
@@ -1498,12 +1498,12 @@ class menu {
 		if (!empty($menu_array)) {
 			foreach ($menu_array as $menu_item_main) {
 				$menu_target = ($menu_item_main['menu_item_category'] == 'external') ? '_blank' : '';
-				$html .= "	<a class='menu_side_item_main' " . (!empty($menu_item_main['menu_item_link']) ? "href='" . $menu_item_main['menu_item_link'] . "' target='" . $menu_target . "'" : "onclick=\"menu_side_expand(); menu_side_item_toggle('" . $menu_item_main['menu_item_uuid'] . "');\"") . " title=\"" . escape($menu_item_main['menu_language_title']) . "\">";
+				$html .= "	<a class='menu_side_item_main' " . (!empty($menu_item_main['menu_item_link']) ? "href='" . $menu_item_main['menu_item_link'] . "' target='" . $menu_target . "'" : "href='#' aria-expanded='false' aria-controls='sub_" . $menu_item_main['menu_item_uuid'] . "' onclick=\"event.preventDefault(); menu_side_expand(); menu_side_item_toggle('" . $menu_item_main['menu_item_uuid'] . "');\"") . " title=\"" . escape($menu_item_main['menu_language_title']) . "\">";
 				if (is_array($menu_item_main['menu_items']) && sizeof($menu_item_main['menu_items']) != 0 && $this->settings->get('theme', 'menu_side_item_main_sub_icons', true) === true) {
-					$html .= "	<div class='menu_side_item_main_sub_icons' style='float: right; margin-right: -1px; " . ($menu_side_state != 'expanded' ? "display: none;" : null) . "'><i id='sub_arrow_" . $menu_item_main['menu_item_uuid'] . "' class='sub_arrows " . $this->settings->get('theme', 'menu_side_item_main_sub_icon_expand', 'fa-solid fa-chevron-down') . " fa-xs'></i></div>\n";
+					$html .= "	<div class='menu_side_item_main_sub_icons' style='float: right; margin-right: -1px; " . ($menu_side_state != 'expanded' ? "display: none;" : null) . "'><i aria-hidden='true' id='sub_arrow_" . $menu_item_main['menu_item_uuid'] . "' class='sub_arrows " . $this->settings->get('theme', 'menu_side_item_main_sub_icon_expand', 'fa-solid fa-chevron-down') . " fa-xs'></i></div>\n";
 				}
 				if (!empty($menu_item_main['menu_item_icon']) && substr($menu_item_main['menu_item_icon'], 0, 3) == 'fa-') { // font awesome icon
-					$html .= "<i class='menu_side_item_icon " . $menu_item_main['menu_item_icon'] . " fa-fw' style='z-index: 99800; margin-right: 8px; " . (!empty($menu_item_main['menu_item_icon_color']) ? "color: " . $menu_item_main['menu_item_icon_color'] . " !important;" : null) . "'></i>";
+					$html .= "<i aria-hidden='true' class='menu_side_item_icon " . $menu_item_main['menu_item_icon'] . " fa-fw' style='z-index: 99800; margin-right: 8px; " . (!empty($menu_item_main['menu_item_icon_color']) ? "color: " . $menu_item_main['menu_item_icon_color'] . " !important;" : null) . "'></i>";
 				}
 				$html .= "<span class='menu_side_item_title' style='" . ($menu_side_state != 'expanded' ? "display: none;" : null) . "'>" . escape($menu_item_main['menu_language_title']) . "</span>";
 				$html .= "</a>\n";
