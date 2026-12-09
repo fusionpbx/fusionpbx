@@ -839,7 +839,7 @@
 	}
 
 //determine whether to build the qrcode
-	if ($device_template == "grandstream/wave") {
+	if ($device_template == "grandstream/gswave") {
 		$qr_code_enabled = true;
 	}
 	else if ($device_template == "linphone/default") {
@@ -883,7 +883,7 @@
 			$outbound_proxy_secondary = $row['outbound_proxy_secondary'];
 
 			//build content for grandstream wave
-			if ($device_template == "grandstream/wave") {
+			if ($device_template == "grandstream/gswave") {
 				$content = "<?xml version='1.0' encoding='utf-8'?>";
 				$content .= "<AccountConfig version='1'>";
 				$content .= "<Account>";
@@ -1024,7 +1024,7 @@
 		}
 
 		//html image
-		if (!empty($content) && !empty($image)) {
+		if (!empty($content) && !empty($image) && $qr_code_enabled) {
 			echo "<script>\n";
 			echo "	function fade_in(id) {\n";
 			echo "		var image_container = document.getElementById(id);\n";
