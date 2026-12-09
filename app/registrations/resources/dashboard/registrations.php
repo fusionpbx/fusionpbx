@@ -26,6 +26,12 @@
 		$window_parameters .= "width=".$widget_width.",height=".$widget_height;
 	}
 
+//escape the window.open() parameters for safe use inside the double quoted onclick attribute
+	$json_flags = JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP;
+	$widget_url_js = htmlspecialchars(json_encode((string) $widget_url, $json_flags), ENT_QUOTES);
+	$widget_target_js = htmlspecialchars(json_encode((string) $widget_target, $json_flags), ENT_QUOTES);
+	$window_parameters_js = htmlspecialchars(json_encode((string) $window_parameters, $json_flags), ENT_QUOTES);
+
 //channel count
 	$esl = event_socket::create();
 
@@ -58,9 +64,9 @@
 //dashboard icon
 	echo "<div class='hud_box'>\n";
 	echo "	<div class='hud_content' ".(empty($widget_details_state) || $widget_details_state != "disabled" ? "onclick=\"$('#hud_icon_details').slideToggle('fast');\"" : null).">\n";
-	echo "		<span class='hud_title'><a onclick=\"window.open(".json_encode((string) $widget_url, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $widget_target, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $window_parameters, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).")\">".escape($widget_label)."</a></span>";
+	echo "		<span class='hud_title'><a onclick=\"window.open(".$widget_url_js.", ".$widget_target_js.", ".$window_parameters_js.")\">".escape($widget_label)."</a></span>";
 	echo "		<div style='position: relative; display: inline-block;'>\n";
-	echo "			<span class='hud_stat' onclick=\"window.open(".json_encode((string) $widget_url, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $widget_target, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).", ".json_encode((string) $window_parameters, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP).")\"><i class=\"fas ".escape($widget_icon)."\"></i></span>\n";
+	echo "			<span class='hud_stat' onclick=\"window.open(".$widget_url_js.", ".$widget_target_js.", ".$window_parameters_js.")\"><i class=\"fas ".escape($widget_icon)."\"></i></span>\n";
 	echo "			<span style=\"background-color: ".escape(!empty($widget_number_background_color) ? $widget_number_background_color : '#5d5ce3')."; color: ".escape(!empty($widget_number_text_color) ? $widget_number_text_color : '#ffffff')."; font-size: 12px; font-weight: bold; text-align: center; position: absolute; top: 22px; left: 25px; padding: 2px 7px 1px 7px; border-radius: 10px; white-space: nowrap;\">".$active_registrations." / ".($active_registrations + $inactive_registrations)."</span>\n";
 	echo "		</div>\n";
 	echo "	</div>\n";
