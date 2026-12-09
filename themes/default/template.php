@@ -1834,13 +1834,17 @@
 
 	//modal functions
 		{literal}
+		var modal_opener;
+
 		function modal_open(modal_id, focus_id) {
 			var modal = document.getElementById(modal_id);
+			if (!modal.contains(document.activeElement)) { modal_opener = document.activeElement; }
+			modal.removeAttribute('inert');
 			modal.style.opacity = '1';
 			modal.style.pointerEvents = 'auto';
-			if (focus_id !== undefined) {
-				document.getElementById(focus_id).focus();
-			}
+			//the button that opens a modal often has the same id as a button inside it, so look inside first
+			var focus = focus_id !== undefined ? (modal.querySelector('[id="' + focus_id + '"]') || document.getElementById(focus_id)) : modal.querySelector('button');
+			if (focus) { focus.focus(); }
 		}
 
 		function modal_close() {
@@ -1849,10 +1853,17 @@
 				for (var m = 0; m < modals.length; ++m) {
 					modals[m].style.opacity = '0';
 					modals[m].style.pointerEvents = 'none';
+					modals[m].setAttribute('inert', '');
 				}
 			}
 			document.activeElement.blur();
+			if (modal_opener) { modal_opener.focus(); modal_opener = null; }
 		}
+
+		//holding down enter on the button that opens a modal must not also press the button focused inside it
+		window.addEventListener('keydown', function(e) {
+			if (e.repeat && e.which == 13 && e.target.closest('.modal-window')) { e.preventDefault(); }
+		}, true);
 
 		function modal_display_selected(modal_id) {
 			const selected_items = [];
