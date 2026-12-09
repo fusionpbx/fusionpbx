@@ -54,8 +54,9 @@ class modal {
 		$language = new text;
 		$text = $language->get();
 
-		$modal = "<div id='" . (!empty($array['id']) ? $array['id'] : 'modal') . "' class='modal-window'>\n";
-		$modal .= "	<div>\n";
+		$id = !empty($array['id']) ? $array['id'] : 'modal';
+		$modal = "<div id='" . $id . "' class='modal-window' inert>\n";
+		$modal .= "	<div role='dialog' aria-modal='true' aria-labelledby='" . $id . "_title' aria-describedby='" . $id . "_message'>\n";
 		$modal .= "		<span title=\"" . $text['button-close'] . "\" class='modal-close' onclick=\"modal_close(); " . ($array['onclose'] ?? '') . "\">&times</span>\n";
 		if (!empty($array['type'])) {
 			//determine type
@@ -86,8 +87,8 @@ class modal {
 			//prefix cancel button to action
 			$array['actions'] = button::create(['type' => 'button', 'label' => $text['button-cancel'], 'icon' => $settings->get('theme', 'button_icon_cancel'), 'collapse' => 'never', 'onclick' => 'modal_close(); ' . ($array['onclose'] ?? '')]) . $array['actions'];
 		}
-		$modal .= !empty($array['title']) ? "		<span class='modal-title'>" . $array['title'] . "</span>\n" : null;
-		$modal .= !empty($array['message']) ? "		<span class='modal-message'>" . $array['message'] . "</span>\n" : null;
+		$modal .= !empty($array['title']) ? "		<span id='" . $id . "_title' class='modal-title'>" . $array['title'] . "</span>\n" : null;
+		$modal .= !empty($array['message']) ? "		<span id='" . $id . "_message' class='modal-message'>" . $array['message'] . "</span>\n" : null;
 		$modal .= !empty($array['actions']) ? "		<span class='modal-actions'>" . $array['actions'] . "</span>\n" : null;
 		$modal .= "	</div>\n";
 		$modal .= "</div>";
