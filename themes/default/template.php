@@ -6,7 +6,7 @@
 		<!DOCTYPE html>
 	{/if}
 
-<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='en' lang='en'>
+<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='{$language_code}' lang='{$language_code}'>
 <head>
 <meta charset='utf-8'>
 <meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
@@ -1455,6 +1455,13 @@
 			})();
 			{/literal}
 
+			{literal}
+			document.querySelectorAll('.heading b').forEach(function(heading) {
+				heading.setAttribute('role', 'heading');
+				heading.setAttribute('aria-level', heading.closest('#action_bar') ? 1 : 2);
+			});
+			{/literal}
+
 	{literal}
 	}); //document ready end
 	{/literal}
@@ -2091,7 +2098,7 @@
 			{$menu}
 			{$container_open}
 		{/if}
-		<div id='main_content'>
+		<div id='main_content' role='main'>
 			{$document_body}
 		</div>
 		<div id='footer'>
