@@ -6,7 +6,7 @@
 		<!DOCTYPE html>
 	{/if}
 
-<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='en' lang='en'>
+<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='{$language_code}' lang='{$language_code}'>
 <head>
 <meta charset='utf-8'>
 <meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>
@@ -254,6 +254,17 @@
 				}
 				{/literal}
 		{/if}
+
+	//list headings are column headers, and the cell holding the box that selects all is not one. Browsers decide this by
+	//guesswork, and screen readers note each cell's column heading when they first read a table, so it is settled here
+	//before the page finishes loading.
+	{literal}
+	document.addEventListener('DOMContentLoaded', function() {
+		document.querySelectorAll('table.list tr.list-header th').forEach(function(heading) {
+			heading.setAttribute('role', heading.querySelector('input[type=checkbox]') ? 'cell' : 'columnheader');
+		});
+	});
+	{/literal}
 
 	{literal}
 	$(document).ready(function() {
@@ -765,13 +776,6 @@
 				switches[i].addEventListener('keydown', toggle_key, false);
 				switches[i].setAttribute('role', 'switch');
 				switches[i].setAttribute('tabindex', '0');
-				//label the switch using the label before its field, otherwise the column heading
-				var cell = switches[i].closest('td, .field');
-				var label = cell ? cell.previousElementSibling : null;
-				if (cell && !(label && label.matches('.vncell, .vncellreq, .label'))) {
-					label = cell.cellIndex === undefined ? null : cell.closest('table').rows[0].cells[cell.cellIndex];
-				}
-				if (label && label != cell) { switches[i].setAttribute('aria-label', label.textContent.replace(/\s+/g, ' ').trim()); }
 			}
 			toggle_state();
 			//other scripts can change the select, so update the state after any interaction
@@ -1455,6 +1459,53 @@
 			})();
 			{/literal}
 
+			{literal}
+			document.querySelectorAll('.heading b').forEach(function(heading) {
+				heading.setAttribute('role', 'heading');
+				heading.setAttribute('aria-level', heading.closest('#action_bar') ? 1 : 2);
+			});
+			{/literal}
+
+		//label fields for screen readers using the label before them, otherwise their column heading
+			{literal}
+			var label_for = new Set(Array.from(document.querySelectorAll('label[for]'), function(label) { return label.htmlFor; }));
+			document.querySelectorAll('.switch, select, textarea, input:not([type=hidden]):not([type=button]):not([type=submit]):not([type=reset]):not([type=image])').forEach(function(field) {
+				var cell = field.closest('td, .field');
+				if (!cell || field.closest('label') || (field.id && label_for.has(field.id)) || field.hasAttribute('aria-label') || field.hasAttribute('aria-labelledby')) { return; }
+				//the column heading is the cell above in the first row of the group, unless that row has fields of its own
+				var first_row = cell.cellIndex === undefined ? null : cell.parentElement.parentElement.rows[0];
+				var label = first_row && !first_row.querySelector('select, textarea, input:not([type=checkbox]):not([type=hidden])') ? first_row.cells[cell.cellIndex] : null;
+				if (label == cell) { label = null; }
+				//the label before the field comes first, and without a column heading the label of the field it is part of
+				//(checkboxes and radio buttons are named by the text beside them, so they only take a column heading)
+				if (field.type != 'checkbox' && field.type != 'radio') {
+					var after_label = '.vncell + *, .vncellreq + *, .label + *';
+					if (!cell.matches(after_label)) { cell = label ? null : cell.parentElement.closest(after_label); }
+					if (cell) { label = cell.previousElementSibling; }
+				}
+				var name = label ? label.textContent.replace(/\s+/g, ' ').trim() : '';
+				if (name) { field.setAttribute('aria-label', name); }
+			});
+			{/literal}
+
+		//name the list checkboxes for screen readers using the first link in their row, otherwise the first cell with text
+			{literal}
+			document.querySelectorAll('table.list .checkbox input[type=checkbox]').forEach(function(checkbox, index) {
+				var cell = checkbox.closest('td, th');
+				if (cell.matches('th')) {
+					checkbox.setAttribute('aria-label', '{/literal}{$text.label_select_all}{literal}');
+					return;
+				}
+				//point at the text instead of copying it, so that things like NVDA find work as expected
+				var row = checkbox.closest('tr');
+				var label = [...row.querySelectorAll('a'), ...row.querySelectorAll('td:not(.checkbox)')].find(function(source) { return source.textContent.trim() != ''; });
+				if (label) {
+					if (!label.id) { label.id = 'list_label_' + index; }
+					checkbox.setAttribute('aria-labelledby', label.id);
+				}
+			});
+			{/literal}
+
 	{literal}
 	}); //document ready end
 	{/literal}
@@ -2091,7 +2142,7 @@
 			{$menu}
 			{$container_open}
 		{/if}
-		<div id='main_content'>
+		<div id='main_content' role='main'>
 			{$document_body}
 		</div>
 		<div id='footer'>

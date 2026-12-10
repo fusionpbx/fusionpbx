@@ -4237,6 +4237,8 @@ $text['label-select']['zh-cn'] = "选择";
 $text['label-select']['ja-jp'] = "選択する";
 $text['label-select']['ko-kr'] = "선택하다";
 
+$text['label-select_all']['en-us'] = "Select All";
+
 $text['label-search']['en-us'] = "Search...";
 $text['label-search']['ka-ge'] = "ძიება...";
 $text['label-search']['en-gb'] = "Search...";

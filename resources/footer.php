@@ -105,6 +105,8 @@
 		$view->assign('domain_menu', escape($settings->get('domain', 'menu')));
 	//time format
 		$view->assign('time_format', escape($settings->get('domain', 'time_format')));
+	//language
+		$view->assign('language_code', escape(explode('-', $settings->get('domain', 'language', 'en-us'))[0]));
 	//domain json token
 		$view->assign('domain_json_token_name', $domain_json_token['name']);
 		$view->assign('domain_json_token_hash', $domain_json_token['hash']);
