@@ -257,8 +257,8 @@
 //prepare the variables to send the fax
 	$retry_limit = $settings->get('fax_queue','retry_limit');
 
-//prepare the fax retry count
-	if (!isset($fax_retry_count)) {
+//prepare the fax retry count, a fax that has not been attempted yet (no retry date) starts at 0
+	if (!isset($fax_retry_count) || empty($fax_retry_date)) {
 		$fax_retry_count = 0;
 	}
 	else {
