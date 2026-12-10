@@ -255,13 +255,13 @@
 				{/literal}
 		{/if}
 
-	//the cell holding the box that selects all is not a heading, or the name of the box would be read as the heading of its
-	//column. Screen readers note each cell's column heading when they first read a table, so this is settled before the
-	//page finishes loading.
+	//list headings are column headers, and the cell holding the box that selects all is not one. Browsers decide this by
+	//guesswork, and screen readers note each cell's column heading when they first read a table, so it is settled here
+	//before the page finishes loading.
 	{literal}
 	document.addEventListener('DOMContentLoaded', function() {
 		document.querySelectorAll('table.list tr.list-header th').forEach(function(heading) {
-			if (heading.querySelector('input[type=checkbox]')) { heading.setAttribute('role', 'cell'); }
+			heading.setAttribute('role', heading.querySelector('input[type=checkbox]') ? 'cell' : 'columnheader');
 		});
 	});
 	{/literal}
