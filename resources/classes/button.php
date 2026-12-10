@@ -94,7 +94,7 @@ class button {
 				!$array['label']
 			)) {
 			$icon_class = is_array($array['icon']) ? $array['icon']['text'] : $array['icon'];
-			$button .= "<span class='" . (substr($icon_class, 0, 3) != 'fa-' ? 'fa-solid fa-' : null) . $icon_class . " fa-fw'></span>";
+			$button .= "<span class='" . (substr($icon_class, 0, 3) != 'fa-' ? 'fa-solid fa-' : null) . $icon_class . " fa-fw' aria-hidden='true'></span>";
 		}
 		//label
 		if (!empty($array['label']) && (
