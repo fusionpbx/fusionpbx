@@ -731,16 +731,17 @@ if (!function_exists('th_order_by')) {
 		}
 
 		// Build the HTML
-		$html = "<th $css nowrap='nowrap'>\n";
+		$sort = $order_by === $field_name ? " aria-sort='" . ($order == "desc" ? 'descending' : 'ascending') . "'" : '';
+		$html = "<th $css nowrap='nowrap' scope='col'$sort>\n";
 		if (!empty($description)) {
 			$html .= "	<a href='$url_params' title=\"" . escape(trim($description, ', ')) . "\">" . escape($column_title) . "\n";
 		} else {
 			$html .= "	<a href='$url_params'>" . escape($column_title) . "\n";
 		}
 		if ($has_order_by && $order_by === $field_name && $order == "desc") {
-			$html .= "		<i class='fa-solid fa-sort-down' style='position: absolute; padding: 0 0 6px 6px;'></i>\n";
+			$html .= "		<i class='fa-solid fa-sort-down' style='position: absolute; padding: 0 0 6px 6px;' aria-hidden='true'></i>\n";
 		} else if ($has_order_by && $order_by === $field_name) {
-			$html .= "		<i class='fa-solid fa-sort-up' style='position: absolute; padding: 6px 0 0 6px;'></i>\n";
+			$html .= "		<i class='fa-solid fa-sort-up' style='position: absolute; padding: 6px 0 0 6px;' aria-hidden='true'></i>\n";
 		}
 		$html .= "	</a>\n";
 		$html .= "</th>\n";
