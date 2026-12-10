@@ -765,13 +765,6 @@
 				switches[i].addEventListener('keydown', toggle_key, false);
 				switches[i].setAttribute('role', 'switch');
 				switches[i].setAttribute('tabindex', '0');
-				//label the switch using the label before its field, otherwise the column heading
-				var cell = switches[i].closest('td, .field');
-				var label = cell ? cell.previousElementSibling : null;
-				if (cell && !(label && label.matches('.vncell, .vncellreq, .label'))) {
-					label = cell.cellIndex === undefined ? null : cell.closest('table').rows[0].cells[cell.cellIndex];
-				}
-				if (label && label != cell) { switches[i].setAttribute('aria-label', label.textContent.replace(/\s+/g, ' ').trim()); }
 			}
 			toggle_state();
 			//other scripts can change the select, so update the state after any interaction
@@ -1459,6 +1452,28 @@
 			document.querySelectorAll('.heading b').forEach(function(heading) {
 				heading.setAttribute('role', 'heading');
 				heading.setAttribute('aria-level', heading.closest('#action_bar') ? 1 : 2);
+			});
+			{/literal}
+
+		//label fields for screen readers using the label before them, otherwise their column heading
+			{literal}
+			var label_for = new Set(Array.from(document.querySelectorAll('label[for]'), function(label) { return label.htmlFor; }));
+			document.querySelectorAll('.switch, select, textarea, input:not([type=hidden]):not([type=button]):not([type=submit]):not([type=reset]):not([type=image])').forEach(function(field) {
+				var cell = field.closest('td, .field');
+				if (!cell || field.closest('label') || (field.id && label_for.has(field.id)) || field.hasAttribute('aria-label') || field.hasAttribute('aria-labelledby')) { return; }
+				//the column heading is the cell above in the first row of the group, unless that row has fields of its own
+				var first_row = cell.cellIndex === undefined ? null : cell.parentElement.parentElement.rows[0];
+				var label = first_row && !first_row.querySelector('select, textarea, input:not([type=checkbox]):not([type=hidden])') ? first_row.cells[cell.cellIndex] : null;
+				if (label == cell) { label = null; }
+				//the label before the field comes first, and without a column heading the label of the field it is part of
+				//(checkboxes and radio buttons are named by the text beside them, so they only take a column heading)
+				if (field.type != 'checkbox' && field.type != 'radio') {
+					var after_label = '.vncell + *, .vncellreq + *, .label + *';
+					if (!cell.matches(after_label)) { cell = label ? null : cell.parentElement.closest(after_label); }
+					if (cell) { label = cell.previousElementSibling; }
+				}
+				var name = label ? label.textContent.replace(/\s+/g, ' ').trim() : '';
+				if (name) { field.setAttribute('aria-label', name); }
 			});
 			{/literal}
 
