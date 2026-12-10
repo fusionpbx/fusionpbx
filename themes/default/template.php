@@ -255,6 +255,17 @@
 				{/literal}
 		{/if}
 
+	//the cell holding the box that selects all is not a heading, or the name of the box would be read as the heading of its
+	//column. Screen readers note each cell's column heading when they first read a table, so this is settled before the
+	//page finishes loading.
+	{literal}
+	document.addEventListener('DOMContentLoaded', function() {
+		document.querySelectorAll('table.list tr.list-header th').forEach(function(heading) {
+			if (heading.querySelector('input[type=checkbox]')) { heading.setAttribute('role', 'cell'); }
+		});
+	});
+	{/literal}
+
 	{literal}
 	$(document).ready(function() {
 		{/literal}
@@ -1474,6 +1485,24 @@
 				}
 				var name = label ? label.textContent.replace(/\s+/g, ' ').trim() : '';
 				if (name) { field.setAttribute('aria-label', name); }
+			});
+			{/literal}
+
+		//name the list checkboxes for screen readers using the first link in their row, otherwise the first cell with text
+			{literal}
+			document.querySelectorAll('table.list .checkbox input[type=checkbox]').forEach(function(checkbox, index) {
+				var cell = checkbox.closest('td, th');
+				if (cell.matches('th')) {
+					checkbox.setAttribute('aria-label', '{/literal}{$text.label_select_all}{literal}');
+					return;
+				}
+				//point at the text instead of copying it, so that things like NVDA find work as expected
+				var row = checkbox.closest('tr');
+				var label = [...row.querySelectorAll('a'), ...row.querySelectorAll('td:not(.checkbox)')].find(function(source) { return source.textContent.trim() != ''; });
+				if (label) {
+					if (!label.id) { label.id = 'list_label_' + index; }
+					checkbox.setAttribute('aria-labelledby', label.id);
+				}
 			});
 			{/literal}
 
