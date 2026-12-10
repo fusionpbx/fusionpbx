@@ -702,37 +702,42 @@ class call_recordings {
 				//get data for recordings
 				if (!empty($uuids) && is_array($uuids) && @sizeof($uuids) != 0) {
 					$sql = "select ";
-					$sql .= "domain_uuid, ";
-					$sql .= "call_recording_uuid, ";
-					$sql .= "caller_id_name, ";
-					$sql .= "caller_id_number, ";
-					$sql .= "caller_destination, ";
-					$sql .= "destination_number, ";
-					$sql .= "call_recording_name, ";
-					$sql .= "call_recording_path, ";
-					$sql .= "call_recording_transcription, ";
-					$sql .= "call_recording_length, ";
-					$sql .= "call_recording_date, ";
-					$sql .= "call_direction, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'YYYY') AS call_recording_year, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'Month') AS call_recording_month_name, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'MM') AS call_recording_month_number, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'DD') AS call_recording_day, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'HH24MISS') AS call_recording_time, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'DD Mon YYYY') as call_recording_date_formatted, ";
-					$sql .= "TO_CHAR(timezone(:time_zone, call_recording_date), 'HH12:MI:SS am') as call_recording_time_formatted ";
+					$sql .= "r.domain_uuid, ";
+					$sql .= "r.call_recording_uuid, ";
+					$sql .= "r.caller_id_name, ";
+					$sql .= "r.caller_id_number, ";
+					$sql .= "r.caller_destination, ";
+					$sql .= "r.destination_number, ";
+					$sql .= "r.call_recording_name, ";
+					$sql .= "r.call_recording_path, ";
+					$sql .= "r.call_recording_transcription, ";
+					$sql .= "r.call_recording_length, ";
+					$sql .= "r.call_recording_date, ";
+					$sql .= "r.call_direction, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'YYYY') AS call_recording_year, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'Month') AS call_recording_month_name, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'MM') AS call_recording_month_number, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'DD') AS call_recording_day, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'HH24MISS') AS call_recording_time, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'DD Mon YYYY') as call_recording_date_formatted, ";
+					$sql .= "TO_CHAR(timezone(:time_zone, r.call_recording_date), 'HH12:MI:SS am') as call_recording_time_formatted, ";
+					$sql .= "e.extension, e.effective_caller_id_name as extension_name, ";
+					$sql .= "c.read_codec, c.write_codec, c.waitsec as wait, c.pdd_ms, c.rtp_audio_in_mos, ";
+					$sql .= "c.status, c.hangup_cause, c.billsec, c.missed_call ";
 					if (!empty($storage_type) && $storage_type == 'base64') {
-						$sql .= ", call_recording_base64 ";
+						$sql .= ", r.call_recording_base64 ";
 					}
-					$sql .= "from view_call_recordings ";
+					$sql .= "from view_call_recordings as r ";
+					$sql .= "left join v_xml_cdr as c on c.xml_cdr_uuid = r.call_recording_uuid ";
+					$sql .= "left join v_extensions as e on e.extension_uuid = c.extension_uuid ";
 					$uuid_placeholders = [];
 					foreach ($uuids as $call_recording_uuid_index => $call_recording_uuid_value) {
 						$uuid_placeholders[] = ':call_recording_uuid_' . $call_recording_uuid_index;
 						$parameters['call_recording_uuid_' . $call_recording_uuid_index] = $call_recording_uuid_value;
 					}
-					$sql .= "where call_recording_uuid in (" . implode(',', $uuid_placeholders) . ") ";
+					$sql .= "where r.call_recording_uuid in (" . implode(',', $uuid_placeholders) . ") ";
 					if (!permission_exists('call_recording_all')) {
-						$sql .= "and domain_uuid = :domain_uuid ";
+						$sql .= "and r.domain_uuid = :domain_uuid ";
 						$parameters['domain_uuid'] = $this->domain_uuid;
 					}
 					$parameters['time_zone'] = $time_zone;
@@ -760,6 +765,9 @@ class call_recordings {
 							}
 
 							if (file_exists($call_recording_path . '/' . $call_recording_name)) {
+								//set the recording file name as it will be stored in the zip file
+								$recording_file_name = $call_recording_name;
+
 								//add the original file to the array - use original file name
 								if (empty($record_name)) {
 									$full_recording_paths[] = $call_recording_path . '/' . $call_recording_name;
@@ -795,7 +803,64 @@ class call_recordings {
 
 									//build the array for all the call recording with the new file name
 									$full_recording_paths[] = $call_recording_path . '/' . $call_recording_name_download;
+
+									//set the recording file name as it will be stored in the zip file
+									$recording_file_name = $call_recording_name_download;
 								}
+
+								//determine the call status
+								$status = $row['status'];
+								if (empty($status)) {
+									//define an array of failed hangup causes
+									$failed_array = array(
+										"CALL_REJECTED",
+										"CHAN_NOT_IMPLEMENTED",
+										"DESTINATION_OUT_OF_ORDER",
+										"EXCHANGE_ROUTING_ERROR",
+										"INCOMPATIBLE_DESTINATION",
+										"INVALID_NUMBER_FORMAT",
+										"MANDATORY_IE_MISSING",
+										"NETWORK_OUT_OF_ORDER",
+										"NORMAL_TEMPORARY_FAILURE",
+										"NORMAL_UNSPECIFIED",
+										"NO_ROUTE_DESTINATION",
+										"RECOVERY_ON_TIMER_EXPIRE",
+										"REQUESTED_CHAN_UNAVAIL",
+										"SUBSCRIBER_ABSENT",
+										"SYSTEM_SHUTDOWN",
+										"UNALLOCATED_NUMBER"
+									);
+
+									//determine the call status
+									if ($row['billsec'] > 0) { $status = 'answered'; }
+									if ($row['hangup_cause'] == 'NO_ANSWER') { $status = 'no_answer'; }
+									if ($row['missed_call']) { $status = 'missed'; }
+									if (substr($row['destination_number'], 0, 3) == '*99') { $status = 'voicemail'; }
+									if ($row['hangup_cause'] == 'ORIGINATOR_CANCEL') { $status = 'cancelled'; }
+									if ($row['hangup_cause'] == 'USER_BUSY') { $status = 'busy'; }
+									if (in_array($row['hangup_cause'], $failed_array)) { $status = 'failed'; }
+								}
+
+								//set the status label
+								$status_label = !empty($text['label-'.$status]) ? $text['label-'.$status] : ucwords(str_replace('_', ' ', $status));
+
+								//collect the row data for the html list
+								$html_rows[] = array(
+									'extension' => trim((string)($row['extension'] ?? '') . ' ' . (string)($row['extension_name'] ?? '')),
+									'caller_id_name' => (string)($row['caller_id_name'] ?? ''),
+									'caller_id_number' => (string)($row['caller_id_number'] ?? ''),
+									'caller_destination' => (string)($row['caller_destination'] ?? ''),
+									'destination_number' => (string)($row['destination_number'] ?? ''),
+									'recording_file_name' => $recording_file_name,
+									'date' => (string)($row['call_recording_date_formatted'] ?? ''),
+									'time' => (string)($row['call_recording_time_formatted'] ?? ''),
+									'codecs' => trim((string)($row['read_codec'] ?? '') . ' / ' . (string)($row['write_codec'] ?? ''), ' /'),
+									'wait' => !empty($row['wait']) && $row['wait'] >= 0 ? gmdate("i:s", $row['wait']) : '',
+									'pdd' => !empty($row['pdd_ms']) && is_numeric($row['pdd_ms']) ? number_format($row['pdd_ms']/1000, 2) : '',
+									'mos' => !empty($row['rtp_audio_in_mos']) && is_numeric($row['rtp_audio_in_mos']) ? (string)$row['rtp_audio_in_mos'] : '',
+									'duration' => gmdate("G:i:s", (int)($row['call_recording_length'] ?? 0)),
+									'status' => $status_label,
+								);
 							}
 
 						}
@@ -812,7 +877,25 @@ class call_recordings {
 					header("Expires: Sat, 26 Jul 1997 05:00:00 GMT"); // Date in the past
 					//escape each path to prevent command injection
 					$zip_paths = array_map('escapeshellarg', $full_recording_paths);
+
+					//generate the searchable html list of the recordings
+					$html_content = $this->recording_list_html($html_rows ?? [], $text);
+
+					//write the html list to a temporary file and add it to the zip
+					$html_temp = null;
+					$html_dir = sys_get_temp_dir() . '/call_recordings_' . uniqid();
+					if (!empty($html_content) && @mkdir($html_dir, 0700, true) && file_put_contents($html_dir . '/call_recordings.html', $html_content) !== false) {
+						$html_temp = $html_dir . '/call_recordings.html';
+						$zip_paths[] = escapeshellarg($html_temp);
+					}
+
 					passthru('zip -qj - ' . implode(' ', $zip_paths));
+
+					//remove the temporary html file
+					if (!empty($html_temp)) {
+						@unlink($html_temp);
+						@rmdir($html_dir);
+					}
 				}
 
 				//if base64, remove temp recording file
@@ -837,6 +920,148 @@ class call_recordings {
 		}
 
 	} //method
+
+	/**
+	 * Generate a searchable html page listing the call recordings to be included in the zip download.
+	 *
+	 * @param array $rows An array of prepared recording rows.
+	 * @param array $text An array of multi-lingual text.
+	 *
+	 * @return string
+	 */
+	private function recording_list_html(array $rows, array $text = []) {
+		//set the column headers, use the language text when available
+		$labels = array(
+			'extension' => !empty($text['label-extension']) ? $text['label-extension'] : 'Extension',
+			'caller_id_name' => !empty($text['label-caller_id_name']) ? $text['label-caller_id_name'] : 'Caller Name',
+			'caller_id_number' => !empty($text['label-caller_id_number']) ? $text['label-caller_id_number'] : 'Caller Number',
+			'caller_destination' => !empty($text['label-caller_destination']) ? $text['label-caller_destination'] : 'Caller Destination',
+			'destination_number' => !empty($text['label-destination']) ? $text['label-destination'] : 'Destination',
+			'recording' => !empty($text['label-recording']) ? $text['label-recording'] : 'Recording',
+			'date' => !empty($text['label-date']) ? $text['label-date'] : 'Date',
+			'time' => !empty($text['label-time']) ? $text['label-time'] : 'Time',
+			'codecs' => !empty($text['label-codecs']) ? $text['label-codecs'] : 'Codecs',
+			'wait' => !empty($text['label-wait']) ? $text['label-wait'] : 'Wait',
+			'pdd' => !empty($text['label-pdd']) ? $text['label-pdd'] : 'PDD',
+			'mos' => !empty($text['label-mos']) ? $text['label-mos'] : 'MOS',
+			'duration' => !empty($text['label-duration']) ? $text['label-duration'] : 'Duration',
+			'status' => !empty($text['label-status']) ? $text['label-status'] : 'Status',
+		);
+
+		//set the page title
+		$title = !empty($text['title-call_recordings']) ? $text['title-call_recordings'] : 'Call Recordings';
+
+		//build the table header
+		$header_html = '';
+		foreach ($labels as $label) {
+			$header_html .= "				<th onclick='sortTable(this.cellIndex);'>".htmlspecialchars($label, ENT_QUOTES, 'UTF-8')."</th>\n";
+		}
+
+		//build the table rows
+		$rows_html = '';
+		foreach ($rows as $row) {
+			$rows_html .= "			<tr>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['extension'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['caller_id_name'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['caller_id_number'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['caller_destination'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['destination_number'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td class='center'><audio controls preload='none' src=\"".htmlspecialchars(rawurlencode((string)($row['recording_file_name'] ?? '')), ENT_QUOTES, 'UTF-8')."\"></audio></td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['date'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['time'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['codecs'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td class='right'>".htmlspecialchars((string)($row['wait'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td class='right'>".htmlspecialchars((string)($row['pdd'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td class='center'>".htmlspecialchars((string)($row['mos'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td class='center'>".htmlspecialchars((string)($row['duration'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "				<td>".htmlspecialchars((string)($row['status'] ?? ''), ENT_QUOTES, 'UTF-8')."</td>\n";
+			$rows_html .= "			</tr>\n";
+		}
+
+		//build the css
+		$style = <<<'CSS'
+		body { font-family: Arial, Helvetica, sans-serif; margin: 20px; color: #333; }
+		h1 { font-size: 20px; margin: 0 0 5px 0; }
+		.note { color: #666; font-size: 12px; margin: 0 0 15px 0; }
+		#search { width: 300px; max-width: 100%; padding: 6px 8px; margin: 0 0 5px 0; border: 1px solid #ccc; border-radius: 3px; box-sizing: border-box; }
+		#count { font-size: 12px; color: #666; margin-bottom: 10px; }
+		table { border-collapse: collapse; width: 100%; font-size: 13px; }
+		th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; }
+		th { background: #f0f0f0; cursor: pointer; white-space: nowrap; user-select: none; }
+		tbody tr:nth-child(even) { background: #fafafa; }
+		td.center { text-align: center; }
+		td.right { text-align: right; }
+		audio { height: 30px; max-width: 240px; }
+CSS;
+
+		//build the javascript
+		$script = <<<'JS'
+	<script>
+		function filterList() {
+			var filter = document.getElementById('search').value.toLowerCase();
+			var rows = document.getElementById('cdr').tBodies[0].rows;
+			var shown = 0;
+			for (var i = 0; i < rows.length; i++) {
+				if (rows[i].textContent.toLowerCase().indexOf(filter) !== -1) {
+					rows[i].style.display = '';
+					shown++;
+				}
+				else {
+					rows[i].style.display = 'none';
+				}
+			}
+			document.getElementById('count').textContent = shown + ' of ' + rows.length + ' recordings';
+		}
+		var sort_column = -1;
+		var sort_direction = 1;
+		function sortTable(column) {
+			var tbody = document.getElementById('cdr').tBodies[0];
+			var rows = Array.prototype.slice.call(tbody.rows);
+			sort_direction = (sort_column === column) ? -sort_direction : 1;
+			sort_column = column;
+			rows.sort(function(a, b) {
+				var x = a.cells[column].textContent.trim();
+				var y = b.cells[column].textContent.trim();
+				var nx = parseFloat(x);
+				var ny = parseFloat(y);
+				if (x !== '' && y !== '' && !isNaN(nx) && !isNaN(ny)) { return (nx - ny) * sort_direction; }
+				return x.localeCompare(y) * sort_direction;
+			});
+			for (var i = 0; i < rows.length; i++) { tbody.appendChild(rows[i]); }
+		}
+	</script>
+JS;
+
+		//escape the title
+		$title = htmlspecialchars($title, ENT_QUOTES, 'UTF-8');
+
+		//build the page
+		$html = "";
+		$html .= "<!DOCTYPE html>\n";
+		$html .= "<html lang='en'>\n";
+		$html .= "<head>\n";
+		$html .= "	<meta charset='utf-8'>\n";
+		$html .= "	<meta name='viewport' content='width=device-width, initial-scale=1'>\n";
+		$html .= "	<title>".$title."</title>\n";
+		$html .= "	<style>\n".$style."\n	</style>\n";
+		$html .= "</head>\n";
+		$html .= "<body onload='filterList();'>\n";
+		$html .= "	<h1>".$title."</h1>\n";
+		$html .= "	<p class='note'>Note: extract all files from the zip archive to the same folder before opening this page so the recordings can be played.</p>\n";
+		$html .= "	<input type='text' id='search' placeholder='Search...' onkeyup='filterList();'>\n";
+		$html .= "	<div id='count'></div>\n";
+		$html .= "	<table id='cdr'>\n";
+		$html .= "		<thead>\n";
+		$html .= "		<tr>\n".$header_html."</tr>\n";
+		$html .= "		</thead>\n";
+		$html .= "		<tbody>\n".$rows_html."</tbody>\n";
+		$html .= "	</table>\n";
+		$html .= $script."\n";
+		$html .= "</body>\n";
+		$html .= "</html>\n";
+
+		return $html;
+	}
 
 	/*
 	 * range download method (helps safari play audio sources)
