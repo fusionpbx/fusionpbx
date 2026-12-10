@@ -44,7 +44,7 @@
 
 //add the settings object
 	$settings = new settings(["database" => $database, "domain_uuid" => $domain_uuid, "user_uuid" => $user_uuid]);
-	$transcribe_enabled = $settings->get('transcribe', 'enabled', false);
+	$transcribe_enabled = class_exists('transcribe') && $settings->get('transcribe', 'enabled', false);
 	$transcribe_engine = $settings->get('transcribe', 'engine', '');
 	$call_log_enabled = $settings->get('cdr', 'call_log_enabled', false);
 	$summary_style = $settings->get('cdr', 'summary_style', 'horizontal');
@@ -192,7 +192,7 @@
 			unset($sql, $parameters, $row);
 
 			//summarize the transcript
-			if ($settings->get('language_model', 'enabled') && $settings->get('call_recordings', 'summary_enabled')) {
+			if ($transcribe_enabled && $settings->get('language_model', 'enabled') && $settings->get('call_recordings', 'summary_enabled')) {
 				//get the transcribed text
 				$transcribe_text = transcribe::conversation_format($transcript_message ?? '', 'text');
 
@@ -328,8 +328,11 @@
 	}
 
 //format the call recording transcript text
-	$transcription_array = json_decode($transcript_json ?? '', true) ?? [];
-	$call_transcript = transcribe::render_conversation($transcription_array['segments'] ?? []);
+	$call_transcript = '';
+	if ($transcribe_enabled) {
+		$transcription_array = json_decode($transcript_json ?? '', true) ?? [];
+		$call_transcript = transcribe::render_conversation($transcription_array['segments'] ?? []);
+	}
 
 //format the call recording transcript summary
 	require_once "resources/classes/parsedown.php";
