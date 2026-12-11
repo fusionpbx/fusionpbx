@@ -62,7 +62,7 @@ function parse_message_decode_text($connection, &$part, $message_number, $id, $o
 		$charset = '';
 		if(isset($part->parameters) && count($part->parameters)) {
 			foreach ($part->parameters as $parameter){
-				if($parameter->attribute == 'CHARSET') {
+				if(strtoupper($parameter->attribute) == 'CHARSET') {
 					$charset = $parameter->value;
 					break;
 				}
