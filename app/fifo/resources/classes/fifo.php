@@ -125,7 +125,7 @@ class fifo {
 						if (is_array($rows) && @sizeof($rows) != 0) {
 							foreach ($rows as $row) {
 								$fifo_extension_row = preg_replace('#[^a-zA-Z0-9.\-\*]#', '', $row['fifo_extension'] ?? '');
-								$member_contact_row = preg_replace('#[^0-9]#', '', $row['member_contact'] ?? '');
+								$member_contact_row = preg_replace('#[^a-zA-Z0-9.\-\*]#', '', $row['member_contact'] ?? '');
 								$event_socket->command('api fifo_member del ' . $fifo_extension_row . '@' . $row['domain_name'] . ' {fifo_member_wait=nowait}' . $member_contact_row);
 							}
 						}
