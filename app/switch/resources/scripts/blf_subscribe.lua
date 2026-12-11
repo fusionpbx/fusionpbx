@@ -26,7 +26,7 @@ local find_voicemail do
 	from v_voicemail_messages t1
 	inner join v_domains t2 on t1.domain_uuid = t2.domain_uuid
 	inner join v_voicemails t3 on t1.voicemail_uuid = t3.voicemail_uuid
-	where t2.domain_name = :domain_name
+	where lower(t2.domain_name) = lower(:domain_name)
 	and t3.voicemail_id = :extension
 	and t3.voicemail_enabled = true
 	and (t1.message_status is null or message_status = '')]]
@@ -49,7 +49,7 @@ local find_call_flow do
 
 	local find_call_flow_sql = [[select t1.call_flow_uuid, t1.call_flow_status
 	from v_call_flows t1 inner join v_domains t2 on t1.domain_uuid = t2.domain_uuid
-	where t2.domain_name = :domain_name and (t1.call_flow_feature_code = :feature_code
+	where lower(t2.domain_name) = lower(:domain_name) and (t1.call_flow_feature_code = :feature_code
 	or t1.call_flow_feature_code = :short_feature_code)
 	]]
 
@@ -73,7 +73,7 @@ local find_dnd do
 
 	local find_dnd_sql = [[select t1.do_not_disturb
 	from v_extensions t1 inner join v_domains t2 on t1.domain_uuid = t2.domain_uuid
-	where t2.domain_name = :domain_name and (t1.extension = :extension or t1.number_alias=:extension)
+	where lower(t2.domain_name) = lower(:domain_name) and (t1.extension = :extension or t1.number_alias=:extension)
 	and do_not_disturb = true]]
 
 	find_dnd = function(user)
@@ -92,7 +92,7 @@ local find_call_forward do
 
 	local find_call_forward_sql = [[select t1.forward_all_destination, t1.forward_all_enabled
 	from v_extensions t1 inner join v_domains t2 on t1.domain_uuid = t2.domain_uuid
-	where t2.domain_name = :domain_name and (t1.extension = :extension or t1.number_alias=:extension)]]
+	where lower(t2.domain_name) = lower(:domain_name) and (t1.extension = :extension or t1.number_alias=:extension)]]
 
 	find_call_forward = function(user)
 		local ext, domain_name = split_first(user, '@', true)
@@ -118,7 +118,7 @@ local find_agent_status do
 
 	local find_agent_uuid_sql = [[select t1.call_center_agent_uuid
 	from v_call_center_agents t1 inner join v_domains t2 on t1.domain_uuid = t2.domain_uuid
-	where t2.domain_name = :domain_name and t1.agent_name = :agent_name]]
+	where lower(t2.domain_name) = lower(:domain_name) and t1.agent_name = :agent_name]]
 
 	function find_agent_status(user)
 		local agent_name, domain_name = split_first(user, '@', true)

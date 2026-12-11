@@ -83,7 +83,7 @@
 --get the domain_uuid using the domain name required for multi-tenant
 	if (domain_name ~= nil) then
 		sql = "SELECT domain_uuid FROM v_domains ";
-		sql = sql .. "WHERE domain_name = :domain_name ";
+		sql = sql .. "WHERE lower(domain_name) = lower(:domain_name) ";
 		dbh:query(sql, {domain_name = domain_name}, function(rows)
 			domain_uuid = rows["domain_uuid"];
 		end);

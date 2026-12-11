@@ -19,7 +19,7 @@ function device_by_ext($ext, $domain) {
 	$sql .= "inner join v_device_lines t2 on t1.device_uuid = t2.device_uuid ";
 	$sql .= "inner join v_domains t3 on t2.domain_uuid = t3.domain_uuid ";
 	$sql .= "where t2.user_id = :ext ";
-	$sql .= "and t3.domain_name = :domain ";
+	$sql .= "and lower(t3.domain_name) = lower(:domain) ";
 	$sql .= "and t3.domain_enabled = true ";
 	$sql .= "and t1.device_enabled = true ";
 	$parameters['ext'] = $ext;

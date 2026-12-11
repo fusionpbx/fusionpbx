@@ -211,9 +211,12 @@
 				exit;
 			}
 
+			//lowercase the domain name so it is stored and matched consistently
+			$domain_name = strtolower($domain_name);
+
 			//check to see if the domain name exists if it does update the domain_uuid
 			$sql = "select domain_uuid from v_domains ";
-			$sql .= "where domain_name = :domain_name ";
+			$sql .= "where lower(domain_name) = lower(:domain_name) ";
 			$parameters = [];
 			$parameters['domain_name'] = $domain_name;
 			$domain_uuid = $database->select($sql, $parameters, 'column');

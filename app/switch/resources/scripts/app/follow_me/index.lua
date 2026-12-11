@@ -196,7 +196,7 @@
 	if (domain_uuid == nil) then
 		if (domain_name ~= nil) then
 			local sql = "SELECT domain_uuid FROM v_domains "
-				.. "WHERE domain_name = :domain_name ";
+				.. "WHERE lower(domain_name) = lower(:domain_name) ";
 			local params = {domain_name = domain_name};
 			if (debug["sql"]) then
 				freeswitch.consoleLog("notice", "[xml_handler] SQL: " .. sql .. "; params:" .. json.encode(params) .. "\n");

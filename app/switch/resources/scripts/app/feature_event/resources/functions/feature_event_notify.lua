@@ -4,9 +4,9 @@ function feature_event_notify.get_db_values(user, domain_name)
 		--get the domain uuid from the host
 			local Database = require "resources.functions.database";
 			local dbh = Database.new('system');
-			
+
 			local sql = "select * from v_domains ";
-			sql = sql .. "where domain_name = :domain_name ";
+			sql = sql .. "where lower(domain_name) = lower(:domain_name) ";
 			local params = {domain_name = domain_name};
 		--	if (debug["sql"]) then
 		--		freeswitch.consoleLog("notice", "[feature_event] " .. sql .. "; params:" .. json.encode(params) .. "\n");
@@ -176,7 +176,7 @@ function feature_event_notify.init(user, host, sip_profiles, forward_immediate_e
 		event:addHeader("forward_busy_enabled", forward_busy_enabled)
 		event:addHeader("forward_no_answer", forward_no_answer_destination)
 		event:addHeader("forward_no_answer_enabled", forward_no_answer_enabled)
-		event:addHeader("ringCount", ring_count)		
+		event:addHeader("ringCount", ring_count)
 		event:addHeader("doNotDisturbOn", do_not_disturb)
 		freeswitch.msleep(300);
 		event:fire()

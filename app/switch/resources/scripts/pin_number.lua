@@ -69,7 +69,7 @@
 				--get the domain_name
 				domain_name = session:getVariable("domain_name");
 				--get the domain_uuid using the domain_name
-				local sql = "SELECT domain_name FROM v_domains WHERE domain_name = :domain_name";
+				local sql = "SELECT domain_name FROM v_domains WHERE lower(domain_name) = lower(:domain_name)";
 				local params = {domain_name = domain_name};
 				if (debug["sql"]) then
 					freeswitch.consoleLog("NOTICE", "[pin_number] SQL: "..sql.."; params: " .. json.encode(params) .. "\n");

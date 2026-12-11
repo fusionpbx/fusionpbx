@@ -23,7 +23,7 @@
 	local sql = "SELECT * FROM v_domains as d, v_extensions as e "
 	sql = sql .. "where d.domain_uuid = e.domain_uuid and e.cidr is not null and e.cidr <> '' "
 	if domain_name then
-		sql = sql .. "and d.domain_name = :domain_name "
+		sql = sql .. "and lower(d.domain_name) = lower(:domain_name) "
 	else
 		sql = sql .. "order by d.domain_name"
 	end

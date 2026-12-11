@@ -933,7 +933,7 @@ class domains {
 
 		//prove the domain exists and return the stored value
 		$sql = "select domain_name from v_domains \n";
-		$sql .= "where domain_name = :domain_name \n";
+		$sql .= "where lower(domain_name) = lower(:domain_name) \n";
 		$row = $db->select($sql, ['domain_name' => $candidate], 'row');
 		if (is_array($row) && isset($row['domain_name']) && is_string($row['domain_name'])) {
 			return $row['domain_name'];

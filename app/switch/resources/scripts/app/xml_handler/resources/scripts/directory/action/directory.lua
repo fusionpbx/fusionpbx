@@ -21,7 +21,7 @@
 	sql = sql .. "where d.domain_uuid = e.domain_uuid "
 	sql = sql .. "and (e.directory_visible = true or e.directory_exten_visible = true) "
 	if domain_name then
-		sql = sql .. "and d.domain_name = :domain_name "
+		sql = sql .. "and lower(d.domain_name) = lower(:domain_name) "
 	else
 		sql = sql .. "order by d.domain_name "
 	end

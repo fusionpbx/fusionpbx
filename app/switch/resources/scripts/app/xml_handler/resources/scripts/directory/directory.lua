@@ -201,7 +201,7 @@
 								--get the domain_uuid
 									if (domain_name ~= nil) then
 										local sql = "SELECT domain_uuid FROM v_domains "
-											.. "WHERE domain_name = :domain_name ";
+											.. "WHERE lower(domain_name) = lower(:domain_name) ";
 										local params = {domain_name = domain_name};
 										if (debug["sql"]) then
 											freeswitch.consoleLog("notice", "[xml_handler] SQL: " .. sql .. "; params:" .. json.encode(params) .. "\n");
@@ -211,6 +211,19 @@
 										end);
 									end
 							end
+					end
+
+					--normalize the domain name to the canonical value stored in the database
+					if (continue) and (domain_uuid ~= nil) and (domain_name ~= nil) then
+						local sql = "SELECT domain_name FROM v_domains "
+							.. "WHERE domain_uuid = :domain_uuid ";
+						local params = {domain_uuid = domain_uuid};
+						if (debug["sql"]) then
+							freeswitch.consoleLog("notice", "[xml_handler] SQL: " .. sql .. "; params:" .. json.encode(params) .. "\n");
+						end
+						dbh:query(sql, params, function(row)
+							domain_name = row["domain_name"];
+						end);
 					end
 
 				--get the dial_string from default settings
@@ -257,7 +270,7 @@
 								local params = {reg_user=reg_user, domain_name=domain_name}
 								local sql = "SELECT hostname FROM registrations "
 									.. "WHERE reg_user = :reg_user "
-									.. "AND realm = :domain_name ";
+									.. "AND lower(realm) = lower(:domain_name) ";
 								if (database["type"] == "mysql") then
 									params.now = os.time();
 									sql = sql .. "AND expires > :now ";

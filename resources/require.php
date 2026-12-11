@@ -116,7 +116,7 @@
 
 		//get the domain_uuid from the database
 		$sql = "select domain_uuid, domain_name from v_domains \n";
-		$sql .= "where domain_name = :domain_name \n";
+		$sql .= "where lower(domain_name) = lower(:domain_name) \n";
 		$parameters['domain_name'] = $domain_name;
 		$row = $database->select($sql, $parameters, 'row');
 		$domain_uuid = '';

@@ -223,7 +223,7 @@
 		//check for a duplicate domain name
 			if ($action == 'add') {
 				$sql = "select count(*) from v_domains ";
-				$sql .= "where domain_name = :domain_name ";
+				$sql .= "where lower(domain_name) = lower(:domain_name) ";
 				$parameters['domain_name'] = $domain_name;
 				$num_rows = $database->select($sql, $parameters, 'column');
 				if ($num_rows > 0) {

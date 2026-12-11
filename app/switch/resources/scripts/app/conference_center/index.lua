@@ -405,7 +405,7 @@
 		--get the domain_uuid
 			if (domain_name ~= nil and domain_uuid == nil) then
 				local sql = "SELECT domain_uuid FROM v_domains ";
-				sql = sql .. "WHERE domain_name = :domain_name ";
+				sql = sql .. "WHERE lower(domain_name) = lower(:domain_name) ";
 				local params = {domain_name = domain_name};
 				if (debug["sql"]) then
 					freeswitch.consoleLog("notice", "[conference center] SQL: " .. sql .. "; params:" .. json.encode(params) .. "\n");
