@@ -1556,6 +1556,13 @@ echo "			}\n";
 echo "		div.form_set > .label {\n";
 echo "			white-space: normal;\n";
 echo "			}\n";
+//xs: tabs stretch across the row with tighter padding, the same sizes the
+//email template edit tabs use on phones.
+echo "		.extension-tab-bar .extension-tab {\n";
+echo "			flex: 1 1 auto;\n";
+echo "			padding: 10px 8px;\n";
+echo "			text-align: center;\n";
+echo "			}\n";
 echo "		}\n";
 echo "	@media screen and (min-width: 601px) {\n";
 echo "		div.form_grid {\n";
@@ -1808,22 +1815,25 @@ echo "		}\n";
 //tab strip. the active tab is joined to the panel below it: it shares the panel's
 //background and border colour, sits one pixel lower so its bottom edge overlaps the
 //panel's top border instead of drawing a second line, and has no bottom border or
-//bottom radius. inactive tabs keep a full border so they read as separate buttons.
+//bottom radius. inactive tabs carry no visible border (the 1px transparent border
+//only keeps the box geometry stable between states); hover marks them instead.
+//nudge: relative offset lifts the strip 2px above its layout position;
+//the panel below is untouched, so the active tab sits flush with the card top.
 echo "	.extension-tab-bar {\n";
 echo "		display: flex;\n";
 echo "		flex-wrap: wrap;\n";
 echo "		gap: 4px;\n";
 echo "		padding: 4px 0 0 0;\n";
-echo "		font-size: 9pt;\n";
 echo "		position: relative;\n";
+echo "		top: -2px;\n";
 echo "		z-index: 2;\n";
 echo "		margin-bottom: -1px;\n";
 echo "		}\n";
 echo "	.extension-tab-bar .extension-tab {\n";
 echo "		display: inline-flex;\n";
 echo "		align-items: center;\n";
-echo "		padding: 5px 12px;\n";
-echo "		border: 1px solid " . $settings->get('theme', 'form_table_field_border_color', '#e5e9f0') . ";\n";
+echo "		padding: 8px 16px;\n";
+echo "		border: 1px solid transparent;\n";
 echo "		border-radius: 4px 4px 0 0;\n";
 echo "		background: transparent;\n";
 echo "		cursor: pointer;\n";
@@ -1831,7 +1841,6 @@ echo "		white-space: nowrap;\n";
 echo "		font-family: inherit;\n";
 echo "		font-size: inherit;\n";
 echo "		color: inherit;\n";
-echo "		line-height: 1.4em;\n";
 echo "		position: relative;\n";
 echo "		top: 1px;\n";
 echo "		}\n";
