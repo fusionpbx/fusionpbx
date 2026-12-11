@@ -217,7 +217,9 @@
 									$rows = $database->select($sql, $parameters, 'all');
 									if (is_array($rows)) {
 										foreach ($rows as $row) {
-											$event_socket->command('api fifo_member del '.$row['fifo_extension'].'@'.$_SESSION['domain_name'].' {fifo_member_wait=nowait}'.$row['member_contact']);
+											$fifo_extension_row = preg_replace('#[^a-zA-Z0-9.\-\*]#', '', $row['fifo_extension'] ?? '');
+											$member_contact_row = preg_replace('#[^0-9]#', '', $row['member_contact'] ?? '');
+											$event_socket->command('api fifo_member del '.$fifo_extension_row.'@'.$_SESSION['domain_name'].' {fifo_member_wait=nowait}'.$member_contact_row);
 										}
 									}
 									unset($sql, $parameters, $rows, $row);
@@ -363,7 +365,9 @@
 				if (is_array($old_members)) {
 					foreach ($old_members as $row) {
 						if ($row['fifo_extension'] !== $fifo_extension || !in_array($row['member_contact'], $new_contacts, true)) {
-							$event_socket->command('api fifo_member del '.$row['fifo_extension'].'@'.$_SESSION['domain_name'].' {fifo_member_wait=nowait}'.$row['member_contact']);
+							$fifo_extension_row = preg_replace('#[^a-zA-Z0-9.\-\*]#', '', $row['fifo_extension'] ?? '');
+							$member_contact_row = preg_replace('#[^0-9]#', '', $row['member_contact'] ?? '');
+							$event_socket->command('api fifo_member del '.$fifo_extension_row.'@'.$_SESSION['domain_name'].' {fifo_member_wait=nowait}'.$member_contact_row);
 						}
 					}
 				}
