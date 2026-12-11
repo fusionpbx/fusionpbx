@@ -124,7 +124,9 @@ class fifo {
 						$rows = $this->database->select($sql, $parameters, 'all');
 						if (is_array($rows) && @sizeof($rows) != 0) {
 							foreach ($rows as $row) {
-								$event_socket->command('api fifo_member del ' . $row['fifo_extension'] . '@' . $row['domain_name'] . ' {fifo_member_wait=nowait}' . $row['member_contact']);
+								$fifo_extension_row = preg_replace('#[^a-zA-Z0-9.\-\*]#', '', $row['fifo_extension'] ?? '');
+								$member_contact_row = preg_replace('#[^0-9]#', '', $row['member_contact'] ?? '');
+								$event_socket->command('api fifo_member del ' . $fifo_extension_row . '@' . $row['domain_name'] . ' {fifo_member_wait=nowait}' . $member_contact_row);
 							}
 						}
 						unset($sql, $parameters, $rows, $row);
