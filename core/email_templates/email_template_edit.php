@@ -372,26 +372,46 @@ $card_gap = $settings->get('theme', 'email_template_form_card_margin', '20px');
 	echo "	.form_set > .field textarea {\n";
 	echo "		width: 100%;\n";
 	echo "		}\n";
-	//tab bar. the active tab is highlighted with the table heading color used
-	//throughout the theme; the inactive tabs use the form label background.
-	$tab_active_background_color = $settings->get('theme', 'table_heading_text_color', '#3164ad');
-	$tab_inactive_background_color = $settings->get('theme', 'form_table_label_background_color', '#e5e9f0');
+	//tab bar. follows the extension edit form_layout tabs color scheme: inactive
+	//tabs carry no visible border (1px transparent keeps the box geometry stable)
+	//and hover uses the form label background; the active tab takes the card
+	//background and the field border color, minus the bottom border, so it reads
+	//as joined to the panel below it.
+	$tab_border_color = $settings->get('theme', 'form_table_field_border_color', '#e5e9f0');
+	$tab_hover_background_color = $settings->get('theme', 'form_table_label_background_color', '#e5e9f0');
+	$tab_active_background_color = $settings->get('theme', 'card_background_color', '#ffffff');
+	//relative offset lifts the strip 1px above its layout position; the
+	//panel below is untouched, so the active tab sits flush with the card top.
 	echo "	.email_template-tabs {\n";
 	echo "		display: flex;\n";
 	echo "		flex-wrap: wrap;\n";
 	echo "		gap: 4px;\n";
+	echo "		padding: 4px 0 0 0;\n";
+	echo "		position: relative;\n";
+	echo "		top: -1px;\n";
+	echo "		z-index: 2;\n";
+	echo "		margin-bottom: -1px;\n";
 	echo "		}\n";
 	echo "	.email_template-tabs a.email_template-tab {\n";
 	echo "		padding: 8px 16px;\n";
+	echo "		border: 1px solid transparent;\n";
 	echo "		border-radius: 4px 4px 0 0;\n";
 	echo "		text-decoration: none;\n";
 	echo "		white-space: nowrap;\n";
-	echo "		background-color: " . $tab_inactive_background_color . ";\n";
+	echo "		background: transparent;\n";
 	echo "		color: inherit;\n";
+	echo "		position: relative;\n";
+	echo "		top: 1px;\n";
+	echo "		}\n";
+	echo "	.email_template-tabs a.email_template-tab:hover {\n";
+	echo "		background: " . $tab_hover_background_color . ";\n";
 	echo "		}\n";
 	echo "	.email_template-tabs a.email_template-tab.active {\n";
-	echo "		background-color: " . $tab_active_background_color . ";\n";
-	echo "		color: #fff;\n";
+	echo "		border-bottom: none;\n";
+	echo "		background: " . $tab_active_background_color . ";\n";
+	echo "		border-color: " . $tab_border_color . ";\n";
+	echo "		font-weight: bold;\n";
+	echo "		cursor: default;\n";
 	echo "		}\n";
 	//editor and preview iframe
 	echo "	div#editor {\n";
