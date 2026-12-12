@@ -132,12 +132,33 @@ class modules {
 		$mod['module_default_enabled'] = false;
 		$mod['module_description']     = '';
 		switch ($name) {
+			case "mod_alsa":
+				$mod['module_label']           = 'ALSA';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'ALSA channel driver.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_amqp":
+				$mod['module_label']           = 'AMQP';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'AMQP interface for message queue events.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_amr":
 				$mod['module_label']           = 'AMR';
 				$mod['module_category']        = 'Codecs';
 				$mod['module_description']     = 'AMR codec.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_amrwb":
+				$mod['module_label']           = 'AMR WB';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'AMR-WB codec.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_av":
 				$mod['module_label']           = 'AV';
@@ -167,12 +188,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_basic":
+				$mod['module_label']           = 'Basic';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = 'Basic language bindings.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_bcg729":
 				$mod['module_label']           = 'BCG729';
 				$mod['module_category']        = 'Codecs';
 				$mod['module_description']     = 'G729 Open Source Codec.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_bert":
+				$mod['module_label']           = 'BERT';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'BERT (bit error rate testing) applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_bv":
 				$mod['module_label']           = 'BV';
@@ -185,6 +220,13 @@ class modules {
 				$mod['module_label']           = 'CDR CSV';
 				$mod['module_category']        = 'Event Handlers';
 				$mod['module_description']     = 'CSV call detail record handler.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_cdr_pg_csv":
+				$mod['module_label']           = 'CDR PG CSV';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'PostgreSQL CSV call detail record handler.';
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
@@ -223,6 +265,13 @@ class modules {
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
+			case "mod_codec2":
+				$mod['module_label']           = 'Codec2';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'Codec 2 open source low bitrate codec.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_commands":
 				$mod['module_label']           = 'Commands';
 				$mod['module_category']        = 'Applications';
@@ -253,6 +302,13 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_cv":
+				$mod['module_label']           = 'CV';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Computer vision applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_db":
 				$mod['module_label']           = 'DB';
 				$mod['module_category']        = 'Applications';
@@ -264,6 +320,13 @@ class modules {
 				$mod['module_label']           = 'Dialplan Asterisk';
 				$mod['module_category']        = 'Dialplan Interfaces';
 				$mod['module_description']     = 'Allows Asterisk dialplans.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_dialplan_directory":
+				$mod['module_label']           = 'Dialplan Directory';
+				$mod['module_category']        = 'Dialplan Interfaces';
+				$mod['module_description']     = 'Directory based dialplan.';
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
@@ -295,12 +358,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_easyroute":
+				$mod['module_label']           = 'Easyroute';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Route calls using easy route configurations.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_enum":
 				$mod['module_label']           = 'ENUM';
 				$mod['module_category']        = 'Applications';
 				$mod['module_description']     = 'Route PSTN numbers over internet according to ENUM servers, such as e164.org.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_erlang_event":
+				$mod['module_label']           = 'Erlang Event';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'Send events via Erlang.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_esf":
 				$mod['module_label']           = 'ESF';
@@ -309,6 +386,20 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_esl":
+				$mod['module_label']           = 'ESL';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'ESL client interface for outbound socket connections.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_event_multicast":
+				$mod['module_label']           = 'Event Multicast';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'Send events via multicast.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_event_socket":
 				$mod['module_label']           = 'Event Socket';
 				$mod['module_category']        = 'Event Handlers';
@@ -316,12 +407,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_event_test":
+				$mod['module_label']           = 'Event Test';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'Event test applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_expr":
 				$mod['module_label']           = 'Expr';
 				$mod['module_category']        = 'Applications';
 				$mod['module_description']     = 'Expression evaluation library.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_fail2ban":
+				$mod['module_label']           = 'Fail2ban';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'Block malicious IPs based on events (fail2ban).';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_fifo":
 				$mod['module_label']           = 'FIFO';
@@ -336,6 +441,20 @@ class modules {
 				$mod['module_description']     = 'Text to Speech engine.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_format_cdr":
+				$mod['module_label']           = 'Format CDR';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'CDR format applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_fsk":
+				$mod['module_label']           = 'FSK';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'FSK detection and generation (caller ID over FSK).';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_fsv":
 				$mod['module_label']           = 'FSV';
@@ -358,6 +477,14 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_graylog2":
+				$mod['module_label']           = 'Graylog2';
+				$mod['module_category']        = 'Loggers';
+				$mod['module_description']     = 'Send logs to a Graylog2 server.';
+				$mod['module_order']           = 400;
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_h26x":
 				$mod['module_label']           = 'H26x';
 				$mod['module_category']        = 'Codecs';
@@ -365,12 +492,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_h323":
+				$mod['module_label']           = 'H323';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'H.323 channel driver.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_hash":
 				$mod['module_label']           = 'Hash';
 				$mod['module_category']        = 'Applications';
 				$mod['module_description']     = 'Resource limitation.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_hiredis":
+				$mod['module_label']           = 'Hiredis';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Hiredis client library for Redis.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_httapi":
 				$mod['module_label']           = 'HT-TAPI';
@@ -393,6 +534,27 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_imagick":
+				$mod['module_label']           = 'Imagick';
+				$mod['module_category']        = 'Formats';
+				$mod['module_description']     = 'ImageMagick image rendering.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_java":
+				$mod['module_label']           = 'Java';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = 'Java scripting.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_json_cdr":
+				$mod['module_label']           = 'JSON CDR';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'JSON call detail record handler.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_ladspa":
 				$mod['module_label']           = 'Ladspa';
 				$mod['module_category']        = 'Applications';
@@ -404,6 +566,20 @@ class modules {
 				$mod['module_label']           = 'LCR';
 				$mod['module_category']        = 'Applications';
 				$mod['module_description']     = 'Least cost routing.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_ldap":
+				$mod['module_label']           = 'LDAP';
+				$mod['module_category']        = 'Directories';
+				$mod['module_description']     = 'LDAP directory interface.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_limit":
+				$mod['module_label']           = 'Limit';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Limit concurrent calls and resources.';
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
@@ -437,12 +613,33 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_managed":
+				$mod['module_label']           = 'Managed';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = '.NET managed code support.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_mariadb":
+				$mod['module_label']           = 'MariaDB';
+				$mod['module_category']        = 'Databases';
+				$mod['module_description']     = 'Client support for MariaDB / MySQL database.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_memcache":
 				$mod['module_label']           = 'Memcached';
 				$mod['module_category']        = 'Applications';
 				$mod['module_description']     = 'API for memcached.';
 				$mod['module_enabled']         = false;
 				$mod['module_order']           = 150;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_mongo":
+				$mod['module_label']           = 'Mongo';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'MongoDB API.';
+				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_native_file":
@@ -459,10 +656,45 @@ class modules {
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
+			case "mod_odbc_cdr":
+				$mod['module_label']           = 'ODBC CDR';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'ODBC call detail record handler.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_opal":
+				$mod['module_label']           = 'OPAL';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'OPAL H.323 protocol implementation.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_openh264":
+				$mod['module_label']           = 'OpenH264';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'OpenH264 video codec.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_opus":
 				$mod['module_label']           = 'Opus';
 				$mod['module_category']        = 'Codecs';
 				$mod['module_description']     = 'OPUS ultra-low delay audio codec';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_opusfile":
+				$mod['module_label']           = 'Opusfile';
+				$mod['module_category']        = 'Formats';
+				$mod['module_description']     = 'Opus file format support.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_osp":
+				$mod['module_label']           = 'OSP';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Open Settlement Protocol for VoIP.';
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
@@ -472,6 +704,13 @@ class modules {
 				$mod['module_description']     = 'Park Calls.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_perl":
+				$mod['module_label']           = 'Perl';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = 'Perl scripting.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_pgsql":
 				$mod['module_label']           = 'PGSQL';
@@ -493,6 +732,48 @@ class modules {
 				$mod['module_description']     = 'Speech Recognition.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_posix_timer":
+				$mod['module_label']           = 'Posix Timer';
+				$mod['module_category']        = 'Timers';
+				$mod['module_description']     = 'POSIX timers.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_prefix":
+				$mod['module_label']           = 'Prefix';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Prefix handling applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_python3":
+				$mod['module_label']           = 'Python 3';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = 'Python 3 scripting.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_random":
+				$mod['module_label']           = 'Random';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Random string and number generation.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_redis":
+				$mod['module_label']           = 'Redis';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Redis API for key/value storage.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_reference":
+				$mod['module_label']           = 'Reference';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'Reference channel driver example.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_rtc":
 				$mod['module_label']           = 'RTC';
@@ -536,6 +817,13 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_say_fa":
+				$mod['module_label']           = 'Farsi';
+				$mod['module_category']        = 'Say';
+				$mod['module_description']     = 'Play Farsi phrases using sound files for time, date, digits, and more.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_say_fr":
 				$mod['module_label']           = 'French';
 				$mod['module_category']        = 'Say';
@@ -549,6 +837,13 @@ class modules {
 				$mod['module_description']     = 'Play Hebrew phrases using sound files for time, date, digits, and more.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_say_hr":
+				$mod['module_label']           = 'Croatian';
+				$mod['module_category']        = 'Say';
+				$mod['module_description']     = 'Play Croatian phrases using sound files for time, date, digits, and more.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_say_hu":
 				$mod['module_label']           = 'Hungarian';
@@ -564,12 +859,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_say_ja":
+				$mod['module_label']           = 'Japanese';
+				$mod['module_category']        = 'Say';
+				$mod['module_description']     = 'Play Japanese phrases using sound files for time, date, digits, and more.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_say_nl":
 				$mod['module_label']           = 'Dutch';
 				$mod['module_category']        = 'Say';
 				$mod['module_description']     = 'Play Dutch phrases using sound files for time, date, digits, and more.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_say_pl":
+				$mod['module_label']           = 'Polish';
+				$mod['module_category']        = 'Say';
+				$mod['module_description']     = 'Play Polish phrases using sound files for time, date, digits, and more.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_say_pt":
 				$mod['module_label']           = 'Portuguese';
@@ -585,6 +894,13 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_say_sv":
+				$mod['module_label']           = 'Swedish';
+				$mod['module_category']        = 'Say';
+				$mod['module_description']     = 'Play Swedish phrases using sound files for time, date, digits, and more.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_say_th":
 				$mod['module_label']           = 'Thai';
 				$mod['module_category']        = 'Say';
@@ -599,12 +915,33 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_shell_stream":
+				$mod['module_label']           = 'Shell Stream';
+				$mod['module_category']        = 'Streams / Files';
+				$mod['module_description']     = 'FFmpeg based file and stream interface.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_shout":
 				$mod['module_label']           = 'Shout';
 				$mod['module_category']        = 'Streams / Files';
 				$mod['module_description']     = 'MP3 files and shoutcast streams.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_silk":
+				$mod['module_label']           = 'SILK';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'SILK codec.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_signalwire":
+				$mod['module_label']           = 'SignalWire';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'SignalWire applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_siren":
 				$mod['module_label']           = 'Siren';
@@ -613,6 +950,34 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_skel":
+				$mod['module_label']           = 'Skel';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Module framework demo.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_skel_codec":
+				$mod['module_label']           = 'Skel Codec';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'Codec framework demo.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_skinny":
+				$mod['module_label']           = 'Skinny';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'Cisco Skinny (SCCP) channel driver.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_smpp":
+				$mod['module_label']           = 'SMPP';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'SMPP SMS gateway interface.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_sms":
 				$mod['module_label']           = 'SMS';
 				$mod['module_category']        = 'Applications';
@@ -620,12 +985,26 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_snapshot":
+				$mod['module_label']           = 'Snapshot';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Capture channel call state snapshots.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_sndfile":
 				$mod['module_label']           = 'Sound File';
 				$mod['module_category']        = 'File Format Interfaces';
 				$mod['module_description']     = 'Multi-format file format transcoder (WAV, etc).';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_snmp":
+				$mod['module_label']           = 'SNMP';
+				$mod['module_category']        = 'Event Handlers';
+				$mod['module_description']     = 'SNMP agent support.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_sofia":
 				$mod['module_label']           = 'Sofia';
@@ -648,6 +1027,13 @@ class modules {
 				$mod['module_description']     = 'Speex codec.';
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
+				break;
+			case "mod_spy":
+				$mod['module_label']           = 'Spy';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Spy and barge applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
 				break;
 			case "mod_spidermonkey":
 				$mod['module_label']           = 'SpiderMonkey';
@@ -699,6 +1085,13 @@ class modules {
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
+			case "mod_timerfd":
+				$mod['module_label']           = 'Timerfd';
+				$mod['module_category']        = 'Timers';
+				$mod['module_description']     = 'Linux timerfd timers.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_tone_stream":
 				$mod['module_label']           = 'Tone Stream';
 				$mod['module_category']        = 'Streams / Files';
@@ -727,6 +1120,41 @@ class modules {
 				$mod['module_enabled']         = true;
 				$mod['module_default_enabled'] = true;
 				break;
+			case "mod_v8":
+				$mod['module_label']           = 'V8';
+				$mod['module_category']        = 'Languages';
+				$mod['module_description']     = 'V8 JavaScript engine.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_verto":
+				$mod['module_label']           = 'Verto';
+				$mod['module_category']        = 'Endpoints';
+				$mod['module_description']     = 'Verto channel driver for WebRTC.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_video_filter":
+				$mod['module_label']           = 'Video Filter';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Video filter applications.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_vlc":
+				$mod['module_label']           = 'VLC';
+				$mod['module_category']        = 'Formats';
+				$mod['module_description']     = 'VLC media player file interface.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_vmd":
+				$mod['module_label']           = 'VMD';
+				$mod['module_category']        = 'Applications';
+				$mod['module_description']     = 'Visual voice mail detection.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_voicemail":
 				$mod['module_label']           = 'Voicemail';
 				$mod['module_category']        = 'Applications';
@@ -748,6 +1176,13 @@ class modules {
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
+			case "mod_webm":
+				$mod['module_label']           = 'WebM';
+				$mod['module_category']        = 'Formats';
+				$mod['module_description']     = 'WebM file format support.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_xml_cdr":
 				$mod['module_label']           = 'XML CDR';
 				$mod['module_category']        = 'XML Interfaces';
@@ -762,6 +1197,13 @@ class modules {
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
+			case "mod_xml_ldap":
+				$mod['module_label']           = 'XML LDAP';
+				$mod['module_category']        = 'XML Interfaces';
+				$mod['module_description']     = 'LDAP based XML gateway.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
 			case "mod_xml_rpc":
 				$mod['module_label']           = 'XML RPC';
 				$mod['module_category']        = 'XML Interfaces';
@@ -773,6 +1215,13 @@ class modules {
 				$mod['module_label']           = 'XML SCGI';
 				$mod['module_category']        = 'XML Interfaces';
 				$mod['module_description']     = 'SCGI XML Gateway.';
+				$mod['module_enabled']         = false;
+				$mod['module_default_enabled'] = false;
+				break;
+			case "mod_yuv":
+				$mod['module_label']           = 'YUV';
+				$mod['module_category']        = 'Codecs';
+				$mod['module_description']     = 'YUV color space conversion.';
 				$mod['module_enabled']         = false;
 				$mod['module_default_enabled'] = false;
 				break;
