@@ -12,12 +12,25 @@ class xml {
 	 * value is allowed to keep its variable syntax, such as SIP profile settings holding
 	 * $${external_rtp_ip}, use escape() instead so the variable is not destroyed.
 	 *
+	 * Removal repeats until the value stops changing: a single pass can leave behind characters
+	 * that join into a new expression, e.g. "$${a}{lua ...}" becomes "${lua ...}" after the inner
+	 * "${a}" is removed, which the switch would then expand.
+	 *
 	 * @param string $string The input string to be sanitized.
 	 *
 	 * @return string The sanitized string with special characters encoded.
 	 */
 	static function sanitize($string) {
-		$string = (string) preg_replace('/\$\{[^}]+\}/', '', (string) $string);
+		$string = (string) $string;
+		//remove the expressions repeatedly until the value stops changing, otherwise the
+		//characters left behind by one pass can join into a new ${...} expression
+		while (true) {
+			$sanitized = preg_replace('/\$\{[^}]+\}/', '', $string);
+			if ($sanitized === null || $sanitized === $string) {
+				break;
+			}
+			$string = $sanitized;
+		}
 		return self::escape($string);
 	}
 

@@ -148,6 +148,9 @@
 			$ivr_menu_options_delete = $_POST["ivr_menu_options_delete"] ?? null;
 			$dialplan_uuid = $_POST["dialplan_uuid"] ?? null;
 
+			//sanitize the caller id prefix
+			$ivr_menu_cid_prefix = str_replace(array('$', '{', '}'), '', (string) $ivr_menu_cid_prefix);
+
 		//set the context for users that do not have the permission
 			if (permission_exists('ivr_menu_context')) {
 				$ivr_menu_context = $_POST["ivr_menu_context"];
