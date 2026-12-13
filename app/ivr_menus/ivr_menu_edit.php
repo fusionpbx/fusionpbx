@@ -367,8 +367,14 @@
 					$array['ivr_menus'][0]["ivr_menu_enabled"] = $ivr_menu_enabled;
 					$array['ivr_menus'][0]["ivr_menu_description"] = $ivr_menu_description;
 					$y = 0;
+					$ivr_menu_option_digits_invalid = false;
 					foreach ($ivr_menu_options as $row) {
 						if (isset($row['ivr_menu_option_digits']) && $row['ivr_menu_option_digits'] != '') {
+							//reject option digits containing characters that can break out of the xml attribute and inject a menu entry
+							if (preg_match('/[&<>"\']/', $row['ivr_menu_option_digits'])) {
+								$ivr_menu_option_digits_invalid = true;
+								continue;
+							}
 							if (!empty($row['ivr_menu_option_uuid']) && is_uuid($row['ivr_menu_option_uuid'])) {
 								$ivr_menu_option_uuid = $row['ivr_menu_option_uuid'];
 							}
@@ -399,6 +405,9 @@
 							$array['ivr_menus'][0]["ivr_menu_options"][$y]["ivr_menu_option_enabled"] = $row['ivr_menu_option_enabled'];
 							$y++;
 						}
+					}
+					if ($ivr_menu_option_digits_invalid) {
+						message::add($text['message-invalid_option_digits'], 'negative');
 					}
 
 				//build the xml dialplan
