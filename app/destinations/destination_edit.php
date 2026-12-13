@@ -174,6 +174,8 @@
 			$destination_context = $_POST["destination_context"];
 			$destination_conditions = is_array($_POST["destination_conditions"] ?? null) ? $_POST["destination_conditions"] : [];
 			$destination_actions = is_array($_POST["destination_actions"] ?? null) ? $_POST["destination_actions"] : [];
+			//sanitize the caller id prefix
+			$destination_cid_name_prefix = str_replace(array('$', '{', '}'), '', (string) $destination_cid_name_prefix);
 			//the destination type selects the dialplan and context behavior, limit it to known values
 			switch ($destination_type) {
 				case 'inbound': break;

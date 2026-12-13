@@ -193,6 +193,8 @@
 			$queue_cid_prefix = str_replace("@", "", $queue_cid_prefix);
 			$queue_cid_prefix = str_replace("\\", "", $queue_cid_prefix);
 			$queue_cid_prefix = str_replace("/", "", $queue_cid_prefix);
+			//sanitize the caller id prefix
+			$queue_cid_prefix = str_replace(array('$', '{', '}'), '', (string) $queue_cid_prefix);
 	}
 
 //delete the tier (agent from the queue)
