@@ -273,6 +273,8 @@
 										$destination_accountcode = $row['destination_accountcode'];
 										$destination_cid_name_prefix = $row['destination_cid_name_prefix'];
 										$destination_description = $row['destination_description'];
+										//sanitize the caller id prefix
+										$destination_cid_name_prefix = str_replace(array('$', '{', '}'), '', (string) $destination_cid_name_prefix);
 
 									//convert the number to a regular expression
 										if (isset($destination_prefix) && !empty($destination_prefix)) {
