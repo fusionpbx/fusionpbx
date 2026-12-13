@@ -210,11 +210,17 @@ class ivr_menu {
 				$p->delete('dialplan_delete', 'temp');
 
 				//clear the cache
+				$cache = new cache;
 				if (is_array($ivr_menu_contexts) && @sizeof($ivr_menu_contexts) != 0) {
 					$ivr_menu_contexts = array_unique($ivr_menu_contexts);
-					$cache             = new cache;
 					foreach ($ivr_menu_contexts as $ivr_menu_context) {
 						$cache->delete("dialplan:" . $ivr_menu_context);
+					}
+				}
+				//remove the cached ivr.conf for each deleted menu so the cache file is not left behind
+				if (is_array($ivr_menus) && @sizeof($ivr_menus) != 0) {
+					foreach ($ivr_menus as $ivr_menu_uuid => $ivr_menu) {
+						$cache->delete("configuration:ivr.conf:" . $ivr_menu_uuid);
 					}
 				}
 

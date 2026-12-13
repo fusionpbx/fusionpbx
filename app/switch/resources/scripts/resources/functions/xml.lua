@@ -16,13 +16,27 @@ function xml:build()
     return table.concat(self.xml, "\n");
 end
 
+--escape the xml special characters and remove the $ used by freeswitch variables
 function xml.sanitize(s)
-    return (string.gsub(s, "[\"><'$]", {
+    return (string.gsub(s, "[\"><&'$]", {
+        ["&"] = "&amp;",
         ["<"] = "&lt;",
         [">"] = "&gt;",
         ['"'] = "&quot;",
         ["'"] = "&apos;",
         ["$"] = ""
+    }))
+end
+
+--escape the xml special characters but keep the $ so freeswitch variables and
+--regex menu keys are preserved; this mirrors the php xml::escape() helper
+function xml.escape(s)
+    return (string.gsub(s, "[\"><&']", {
+        ["&"] = "&amp;",
+        ["<"] = "&lt;",
+        [">"] = "&gt;",
+        ['"'] = "&quot;",
+        ["'"] = "&apos;",
     }))
 end
 
