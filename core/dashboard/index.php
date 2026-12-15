@@ -750,9 +750,21 @@ window.addEventListener('resize', update_parent_height);
 		//render the widget to a buffer, widgets return without output when the user lacks permission
 		$widget_html = '';
 		if (!empty($path_array[0]) && file_exists($path_array[0])) {
-			ob_start();
-			include $path_array[0];
-			$widget_html = ob_get_clean();
+			$ob_level = ob_get_level();
+			try {
+				ob_start();
+				include $path_array[0];
+				$widget_html = ob_get_clean();
+			}
+			catch (\Throwable $e) {
+				//discard any partial output from the failed widget, including buffers it opened
+				while (ob_get_level() > $ob_level) {
+					ob_end_clean();
+				}
+				//fail silently so a single broken widget can't break the entire dashboard
+				error_log("dashboard widget failed: ".$path_array[0]." - ".$e->getMessage());
+				$widget_html = '';
+			}
 		}
 
 		//skip the container when nothing was rendered, prevents empty spots in the grid
