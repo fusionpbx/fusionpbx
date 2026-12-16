@@ -517,8 +517,13 @@ class operator_panel_service extends base_websocket_system_service implements we
 		$this->debug('extensions_active trace [step1] begin');
 
 		// Validate input and permissions
-		$payload     = $message->payload();
-		$domain_name = $payload['domain_name'] ?? '';
+		// The domain comes from the authenticated subscriber, never from the
+		// payload, so a client cannot enumerate another tenant's extensions.
+		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain_name === '') {
+			$this->warning('extensions_active request rejected: no domain on the subscriber');
+			return;
+		}
 
 		$extensions = [];
 
@@ -684,8 +689,14 @@ class operator_panel_service extends base_websocket_system_service implements we
 	protected function request_calls_active(websocket_message $message): void {
 		$this->debug('calls_active snapshot requested');
 
-		$payload  = $message->payload();
-		$domain   = $payload['domain_name'] ?? '';
+		// Restrict the snapshot to the authenticated subscriber's domain. The
+		// domain is read from the message (attached by the websocket server from
+		// the token) instead of the payload so it cannot be forged.
+		$domain   = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain === '') {
+			$this->warning('calls_active request rejected: no domain on the subscriber');
+			return;
+		}
 
 		$json_str = trim(event_socket::api('show channels as json'));
 		$channels_raw = json_decode($json_str, true);
@@ -739,18 +750,18 @@ class operator_panel_service extends base_websocket_system_service implements we
 			$channels[] = $mapped;
 		}
 
-		// Filter to requesting subscriber's domain when provided.
+		// Filter to the requesting subscriber's domain. Always applied now that
+		// $domain is guaranteed to be set above.
 		// Accept both the FQDN context (sofia/SIP calls) and 'default'
 		// (feature codes, outbound routes) so all calls are visible.
-		if (!empty($domain) && !empty($channels)) {
+		//
+		// Channels with no context are dropped rather than kept: an unknown
+		// domain is not proof of membership, and keeping them leaks channels
+		// that may belong to another tenant.
+		if (!empty($channels)) {
 			$channels = array_filter($channels, function ($ch) use ($domain) {
 				$context  = $ch['caller_context'] ?? '';
 				$presence = $ch['channel_presence_id'] ?? '';
-
-				// Some channel snapshots omit context; do not drop those rows.
-				if ($context === '') {
-					return true;
-				}
 
 				if ($context === $domain || $context === 'default') {
 					return true;
@@ -788,8 +799,13 @@ class operator_panel_service extends base_websocket_system_service implements we
 	protected function request_parked_active(websocket_message $message): void {
 		$this->debug('parked_active snapshot requested');
 
-		$payload = $message->payload();
-		$domain_name = $payload['domain_name'] ?? '';
+		// Scoped to the authenticated subscriber's domain rather than a
+		// client supplied one, so parked slots of another tenant cannot be read.
+		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain_name === '') {
+			$this->warning('parked_active request rejected: no domain on the subscriber');
+			return;
+		}
 		$parked = [];
 
 		if ($domain_name !== '') {
@@ -862,8 +878,13 @@ class operator_panel_service extends base_websocket_system_service implements we
 	protected function request_conferences_active(websocket_message $message): void {
 		$this->debug('conferences_active snapshot requested');
 
-		$payload     = $message->payload();
-		$domain_name = $payload['domain_name'] ?? '';
+		// Filter by the authenticated subscriber's domain, never a client
+		// supplied one, so another tenant's conferences are not listed.
+		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain_name === '') {
+			$this->warning('conferences_active request rejected: no domain on the subscriber');
+			return;
+		}
 
 		$json_str   = trim(event_socket::api('conference json_list'));
 		$conferences = json_decode($json_str, true);
@@ -877,12 +898,12 @@ class operator_panel_service extends base_websocket_system_service implements we
 			}
 			unset($conf);
 
-			if (!empty($domain_name)) {
-				$conferences = array_filter($conferences, function ($c) use ($domain_name) {
-					return strpos($c['conference_name'] ?? '', '@' . $domain_name) !== false;
-				});
-				$conferences = array_values($conferences);
-			}
+			// Filtered to the subscriber's own domain; the domain is guaranteed
+			// non-empty above so an unknown domain can never list all conferences.
+			$conferences = array_filter($conferences, function ($c) use ($domain_name) {
+				return strpos($c['conference_name'] ?? '', '@' . $domain_name) !== false;
+			});
+			$conferences = array_values($conferences);
 		}
 
 		$response = new websocket_message();
@@ -912,14 +933,14 @@ class operator_panel_service extends base_websocket_system_service implements we
 	protected function request_agents_active(websocket_message $message): void {
 		$this->debug('agents_active snapshot requested');
 
-		$payload     = $message->payload();
-		$domain_name = $payload['domain_name'] ?? '';
-
-		// Sanitize domain name to help prevent injection in permission checks and ensure consistent filtering
-		$domain_name = self::sanitize_domain_name("$domain_name");
-		if ($domain_name !== '') {
-			$this->agent_stats_domain_name = $domain_name;
+		// Scoped to the authenticated subscriber's domain rather than a client
+		// supplied one, so another tenant's call-center agents are not listed.
+		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain_name === '') {
+			$this->warning('agents_active request rejected: no domain on the subscriber');
+			return;
 		}
+		$this->agent_stats_domain_name = $domain_name;
 
 		// Get the permissions from websocket_message
 		$permissions = $message->get_permissions();
@@ -999,7 +1020,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 		// database can be scoped to it instead of trusting a client supplied id.
 		$this->request_domain_uuid = (string) $message->domain_uuid();
 
-		$result = $this->execute_action($action, $payload);
+		$result = $this->execute_action($action, $payload, $message);
 		$status_message = isset($result['message']) ? (string)$result['message'] : '';
 		$success = (bool)($result['success'] ?? false);
 		$extra_payload = $result;
@@ -1104,18 +1125,59 @@ class operator_panel_service extends base_websocket_system_service implements we
 	}
 
 	/**
+	 * Transfer a channel into the dialplan of the subscriber's own domain.
+	 *
+	 * The context is always the authenticated domain so an operator cannot
+	 * route a call through another tenant's dialplan. Calls that arrived on
+	 * the shared 'default' context (feature codes, inbound routes) are retried
+	 * there, which resolves this tenant's own dialplans because FreeSWITCH
+	 * substitutes ${domain_name} into the default context per channel. The
+	 * 'default' fallback is only used after the domain-specific transfer fails,
+	 * so a cross-tenant attempt still lands in the caller's own dialplan.
+	 *
+	 * @param string $uuid        Channel to transfer.
+	 * @param string $destination Destination number.
+	 * @param string $context     The subscriber's own domain context.
+	 * @param string $bleg        Prefix '-bleg ' to transfer the other leg.
+	 *
+	 * @return string The FreeSWITCH reply from the accepted attempt.
+	 */
+	private function transfer_in_own_domain(string $uuid, string $destination, string $context, string $bleg = ''): string {
+		$reply = trim((string)event_socket::api("uuid_transfer $uuid {$bleg}$destination XML $context"));
+		if ($context !== 'default' && stripos($reply, '-ERR') !== false) {
+			$fallback = trim((string)event_socket::api("uuid_transfer $uuid {$bleg}$destination XML default"));
+			if (stripos($fallback, '-ERR') === false) {
+				return $fallback;
+			}
+		}
+		return $reply;
+	}
+
+	/**
 	 * Execute a validated action.
 	 *
-	 * @param string $action  Action name (e.g. 'hangup', 'transfer', 'eavesdrop', etc.)
-	 * @param array  $payload Full request payload from the client.
+	 * @param string            $action  Action name (e.g. 'hangup', 'transfer', 'eavesdrop', etc.)
+	 * @param array             $payload Full request payload from the client.
+	 * @param websocket_message $message Request message carrying the authenticated subscriber's domain.
 	 *
 	 * @return array  ['success' => bool, 'message' => string]
 	 */
-	private function execute_action(string $action, array $payload): array {
+	private function execute_action(string $action, array $payload, websocket_message $message): array {
 		$uuid = $payload['uuid'] ?? '';
 		$destination = $payload['destination'] ?? '';
-		$domain_name = $payload['domain_name'] ?? '';
-		$context = $payload['context'] ?? ($domain_name !== '' ? $domain_name : 'default');
+		//
+		// The realm is taken from the authenticated subscriber rather than the
+		// payload. websocket_service::handle_client_message() attaches domain_name
+		// from the token created out of the session, so it cannot be forged, while
+		// a client supplied domain_name or context would let an operator of one
+		// domain act on calls and extensions belonging to another domain.
+		//
+		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		if ($domain_name === '') {
+			$this->warning("Action $action rejected: unable to determine the requesting domain");
+			return ['success' => false, 'message' => 'Unable to determine the requesting domain'];
+		}
+		$context = $domain_name;
 		$conference_name = html_entity_decode(urldecode($payload['conference_name'] ?? ''));
 		$member_id = $payload['member_id'] ?? '';
 		$direction = $payload['direction'] ?? '';
@@ -1141,9 +1203,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 			($uuid === '' || is_uuid($uuid))
 			&& ($parked_uuid === '' || is_uuid($parked_uuid))
 			&& ($operator_uuid === '' || is_uuid($operator_uuid))
-			// realm / context: a domain name or dialplan context
-			&& ($domain_name === '' || preg_match('/^[0-9A-Za-z._-]+$/', $domain_name))
-			&& preg_match('/^[0-9A-Za-z._@-]+$/', $context)
 			// extension / number alias - digits, letters and * # + . _ -
 			&& ($destination === '' || preg_match('/^[0-9A-Za-z*#+._-]+$/', $destination))
 			&& ($destination_extension === '' || preg_match('/^[0-9A-Za-z*#+._-]+$/', $destination_extension))
@@ -1163,6 +1222,22 @@ class operator_panel_service extends base_websocket_system_service implements we
 		if (!$valid) {
 			$this->warning("Action rejected because of an invalid payload");
 			return ['success' => false, 'message' => 'Invalid action payload'];
+		}
+
+		//
+		// The conference name is supplied by the client so it must be limited to
+		// the subscriber's own domain. Without this a user of one domain could
+		// mute, kick or change the energy of a conference belonging to another
+		// domain. The domain attached to the message by the websocket server is
+		// used because it comes from the authenticated session rather than the
+		// client payload.
+		//
+		if ($conference_name !== '' && strpos($conference_name, '@') !== false) {
+			$conference_domain = substr($conference_name, strrpos($conference_name, '@') + 1);
+			if (strcasecmp($conference_domain, $domain_name) !== 0) {
+				$this->warning("Action $action rejected because the conference is not in the subscriber domain: $conference_name");
+				return ['success' => false, 'message' => 'Permission denied'];
+			}
 		}
 
 		// Debug action execution attempt with all relevant parameters
@@ -1203,7 +1278,10 @@ class operator_panel_service extends base_websocket_system_service implements we
 						return ['success' => false, 'message' => 'Invalid destination'];
 					}
 					$bleg = !empty($payload['bleg']) ? '-bleg ' : '';
-					event_socket::api("uuid_transfer $uuid {$bleg}$destination XML $context");
+					$reply = $this->transfer_in_own_domain($uuid, $destination, $context, $bleg);
+					if (stripos($reply, '-ERR') !== false) {
+						return ['success' => false, 'message' => $reply];
+					}
 					return ['success' => true, 'message' => 'Call transferred'];
 
 				case 'transfer_attended':
@@ -1213,7 +1291,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 					if (!preg_match('/^[0-9*#+]+$/', $destination)) {
 						return ['success' => false, 'message' => 'Invalid destination'];
 					}
-					$xfer_domain = $domain_name !== '' ? $domain_name : $context;
+					$xfer_domain = $domain_name;
 					$reply = trim((string)event_socket::api("uuid_broadcast $uuid att_xfer::user/$destination@$xfer_domain both"));
 					$this->debug("transfer_attended reply: $reply");
 					if (stripos($reply, '-ERR') !== false) {
@@ -1248,8 +1326,8 @@ class operator_panel_service extends base_websocket_system_service implements we
 					$dest_ext = $payload['destination'] ?? '';
 					if (!empty($dest_ext) && preg_match('/^[0-9*#+]+$/', $dest_ext)) {
 						event_socket::api("uuid_kill $operator_uuid_val");
-						$xfer_context = $payload['context'] ?? ($domain_name !== '' ? $domain_name : 'default');
-						event_socket::api("uuid_transfer $parked_uuid $dest_ext XML $xfer_context");
+						$xfer_context = $context;
+						$this->transfer_in_own_domain($parked_uuid, $dest_ext, $xfer_context);
 						$this->info("Attended transfer complete (dest not answered): blind-transferred $parked_uuid to $dest_ext");
 						return ['success' => true, 'message' => 'Transfer completed (destination still ringing)'];
 					}
@@ -1293,9 +1371,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 					if (!preg_match('/^[0-9*#+]+$/', $dest_ext)) {
 						return ['success' => false, 'message' => 'Invalid destination extension'];
 					}
-					if (empty($domain_name)) {
-						return ['success' => false, 'message' => 'domain_name required'];
-					}
 
 					$api_cmd = "bgapi originate {origination_caller_id_name=eavesdrop,origination_caller_id_number=$dest_ext}user/$dest_ext@$domain_name &eavesdrop($uuid)";
 					$reply = trim((string)event_socket::api($api_cmd));
@@ -1316,9 +1391,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 					$dest_ext = $payload['destination_extension'] ?? $destination;
 					if (!preg_match('/^[0-9*#+]+$/', $dest_ext)) {
 						return ['success' => false, 'message' => 'Invalid destination extension'];
-					}
-					if (empty($domain_name)) {
-						return ['success' => false, 'message' => 'domain_name required'];
 					}
 					if ($this->extension_in_call((string)$uuid, (string)$dest_ext)) {
 						return ['success' => false, 'message' => 'Cannot monitor a call from an extension already on that call'];
@@ -1389,9 +1461,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 					return ['success' => true, 'message' => 'Recording state updated', 'states' => $states];
 
 				case 'registrations_state':
-					if (empty($domain_name)) {
-						return ['success' => false, 'message' => 'domain_name required'];
-					}
 					$normalized_domain_name = preg_replace('/:\d+$/', '', (string) $domain_name);
 					$states = [];
 					$reg_json = trim((string) event_socket::api('show registrations as json'));
@@ -1484,9 +1553,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 					if (!preg_match('/^[0-9*#+]+$/', $dest_ext)) {
 						return ['success' => false, 'message' => 'Invalid destination extension'];
 					}
-					if (empty($domain_name)) {
-						return ['success' => false, 'message' => 'domain_name required'];
-					}
 					// Find the A-leg (caller) by querying the B-leg's other_leg_unique_id
 					$a_leg = trim((string)event_socket::api("uuid_getvar $uuid other_leg_unique_id"));
 					if (empty($a_leg) || stripos($a_leg, '-ERR') !== false || $a_leg === '_undef_') {
@@ -1497,11 +1563,11 @@ class operator_panel_service extends base_websocket_system_service implements we
 					}
 					if (!empty($a_leg) && stripos($a_leg, '-ERR') === false && $a_leg !== '_undef_') {
 						// Transfer the A-leg to the interceptor's extension
-						$reply = trim((string)event_socket::api("uuid_transfer $a_leg $dest_ext XML $context"));
+						$reply = $this->transfer_in_own_domain($a_leg, $dest_ext, $context);
 						$this->info("Intercept via A-leg transfer: a_leg=$a_leg dest=$dest_ext@$domain_name");
 					} else {
 						// Last resort: transfer the B-leg itself to the interceptor
-						$reply = trim((string)event_socket::api("uuid_transfer $uuid $dest_ext XML $context"));
+						$reply = $this->transfer_in_own_domain($uuid, $dest_ext, $context);
 						$this->info("Intercept via B-leg transfer: uuid=$uuid dest=$dest_ext@$domain_name");
 					}
 					$this->debug("Intercept command reply: $reply");
@@ -1861,16 +1927,38 @@ class operator_panel_service extends base_websocket_system_service implements we
 	/**
 	 * Sanitize a domain name for consistent domain-scoped lookups.
 	 *
+	 * Also used to validate the realm attached to a message by the websocket
+	 * server before it is interpolated into an event socket command or a
+	 * recording path, so only plain host/domain names are accepted.
+	 *
 	 * @param string $domain_name
 	 *
-	 * @return string
+	 * @return string Empty string when the value is not a plain domain name.
 	 */
 	public static function sanitize_domain_name(string $domain_name): string {
 		$domain_name = trim($domain_name);
 		if ($domain_name === '') {
 			return '';
 		}
-		return (string)preg_replace('/:\\d+$/', '', $domain_name);
+		// Drop a trailing port (example.com:5060) then reject anything left that
+		// is not a plain host/domain name. Characters such as { } ; & space and
+		// newline are the structural characters of event socket commands.
+		$domain_name = self::strip_domain_port($domain_name);
+		if (!preg_match('/^[0-9A-Za-z._-]+$/', $domain_name)) {
+			return '';
+		}
+		return $domain_name;
+	}
+
+	/**
+	 * Remove a trailing port from a domain name (example.com:5060 to example.com).
+	 *
+	 * @param string $domain_name
+	 *
+	 * @return string
+	 */
+	private static function strip_domain_port(string $domain_name): string {
+		return (string)preg_replace('/:\d+$/', '', $domain_name);
 	}
 
 	/**

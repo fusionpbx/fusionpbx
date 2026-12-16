@@ -876,7 +876,9 @@ function rebuild_parked_calls_map() {
  */
 function load_calls_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'calls_active', {domain_name: domain_name})
+	// The domain is attached by the websocket server from the authenticated
+	// session, so it is deliberately not sent here.
+	ws.request('active.operator.panel', 'calls_active')
 		.then(response => {
 			apply_calls_snapshot(response.payload || []);
 		})
@@ -911,7 +913,7 @@ function on_calls_snapshot_event(event) {
 
 function load_parked_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'parked_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'parked_active')
 		.then(response => {
 			apply_parked_snapshot(response.payload || []);
 		})
@@ -1500,7 +1502,7 @@ function render_calls_tab() {
  */
 function load_conferences_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'conferences_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'conferences_active')
 		.then(response => {
 			const conferences = response.payload || [];
 			conferences_map.clear();
@@ -1732,7 +1734,7 @@ function render_conferences_tab() {
  */
 function load_agents_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'agents_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'agents_active')
 		.then(response => {
 			agents_list = response.payload || [];
 			render_agents_tab();
@@ -1838,6 +1840,8 @@ function render_agents_tab() {
 
 /**
  * Send a generic action to the service.
+ * The realm is attached by the websocket server from the authenticated
+ * session, so domain_name / context are deliberately not sent here.
  * @param {string} action
  * @param {object} extra   Additional payload fields.
  * @returns {Promise}
@@ -1847,7 +1851,7 @@ function send_action(action, extra) {
 		console.error('[OP] Cannot send action: WebSocket not connected');
 		return Promise.reject(new Error('Not connected'));
 	}
-	return ws.request('active.operator.panel', 'action', Object.assign({ action, domain_name }, extra));
+	return ws.request('active.operator.panel', 'action', Object.assign({ action }, extra));
 }
 
 /** Handle action responses from the server. */
@@ -2524,7 +2528,6 @@ function confirm_transfer() {
 	const payload = {
 		uuid,
 		destination,
-		context: domain_name,
 		source_extension: source_ext,
 	};
 	if (source_ext) payload.bleg = true;
@@ -2568,7 +2571,6 @@ function complete_attended_transfer() {
 		parked_uuid,
 		operator_uuid,
 		destination,
-		context: domain_name,
 	}).then(function() {
 		show_toast(text['message-transfer_completed'] || 'Transfer completed', 'success');
 	}).catch(console.error);
@@ -2630,7 +2632,7 @@ function show_ringing_action_modal(target_uuid, from_ext, target_ext) {
 			}
 		}
 		if (a_leg) {
-			send_action('transfer', { uuid: a_leg, destination: from_ext, context: domain_name })
+			send_action('transfer', { uuid: a_leg, destination: from_ext })
 				.then(() => show_toast(text['label-call_intercepted'] || 'Call intercepted', 'success'))
 				.catch((err) => {
 					console.error(err);
@@ -2956,7 +2958,7 @@ function show_toast(message, variant) {
  */
 function load_extensions_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'extensions_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'extensions_active')
 		.then(response => {
 			extensions_map.clear();
 			(response.payload || []).forEach(ext => {
@@ -4003,7 +4005,7 @@ function on_parked_drop(event) {
 	dragged_extension = null;
 	dragged_parked_uuid = null;
 
-	const payload = { uuid, destination: park_destination, context: domain_name };
+	const payload = { uuid, destination: park_destination };
 	// Parking leg rules:
 	// - Inbound call: park A-leg
 	// - Outbound call: park B-leg
@@ -4164,7 +4166,7 @@ function on_ext_drop(ext_number, event) {
 		if (source_ext && source_ext === ext_number) return;
 		// When dragged from an extension block the UUID is the extension's own
 		// leg; use -bleg so FreeSWITCH transfers the *other* leg (the caller).
-		const payload = { uuid, destination: ext_number, context: domain_name };
+		const payload = { uuid, destination: ext_number };
 		if (source_ext) payload.bleg = true;
 		const action = get_transfer_action_from_button();
 		send_action(action, payload)
@@ -4181,7 +4183,7 @@ function on_ext_drop(ext_number, event) {
 		remove_parked_call_by_uuid(uuid);
 		render_parked_side_card();
 		render_parked_tab();
-		send_action('transfer', { uuid, destination: ext_number, context: domain_name })
+		send_action('transfer', { uuid, destination: ext_number })
 			.then(() => {
 				setTimeout(load_parked_snapshot, 600);
 				setTimeout(load_parked_snapshot, 1500);
