@@ -122,8 +122,8 @@
 		<div class="ci-hint">Local only, agents (extensions) only. When on, each finished call's agent channel is compared with the agent's profile (see Voice profiles).</div></div>
 	<label class="ci-label" for="f-vt">Voice match threshold (0-1)</label><div><input class="ci-input" id="f-vt" type="text" name="voice_match_threshold" value="<?php echo pci_h($s['voice_match_threshold'] ?? '0.80'); ?>"></div>
 	<label class="ci-label" for="f-vm">Voice profile minimum samples</label><div><input class="ci-input" id="f-vm" type="number" min="1" max="10" name="voice_min_samples" value="<?php echo pci_h($s['voice_min_samples'] ?? 3); ?>"></div>
-	<label class="ci-label" for="f-inum">Internal numbers</label><div><input class="ci-input" id="f-inum" type="text" name="internal_numbers" value="<?php echo pci_h($s['internal_numbers'] ?? ''); ?>" placeholder="17173147552">
-		<div class="ci-hint">Staff phone numbers treated as internal: calls to or from them are marked Internal and not scored. Comma separated; digits only. Numbers are matched on their last 10 digits, so one entry per phone is enough (17173147552 also matches 7173147552). Calls between two extensions are always internal.</div></div>
+	<label class="ci-label" for="f-inum">Internal numbers</label><div><input class="ci-input" id="f-inum" type="text" name="internal_numbers" value="<?php echo pci_h($s['internal_numbers'] ?? ''); ?>" placeholder="15551234567">
+		<div class="ci-hint">Staff phone numbers treated as internal: calls to or from them are marked Internal and not scored. Comma separated; digits only. Numbers are matched on their last 10 digits, so one entry per phone is enough (15551234567 also matches 5551234567). Calls between two extensions are always internal.</div></div>
 </div>
 <input type="hidden" name="<?php echo pci_h($token['name']); ?>" value="<?php echo pci_h($token['hash']); ?>">
 <p style="margin:20px 0 0"><input type="submit" class="ci-btn ci-btn-primary" value="Save"></p>
