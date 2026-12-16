@@ -1368,6 +1368,7 @@
 					trigger_btn.addEventListener('click', (event) => {
 						event.stopPropagation();
 						is_open = !is_open;
+						trigger_btn.setAttribute('aria-expanded', is_open);
 						if (is_open) {
 							dropdown_list.classList.add('open');
 							search_input.focus();
@@ -1382,6 +1383,36 @@
 						if (!container.contains(event.target)) {
 							is_open = false;
 							dropdown_list.classList.remove('open');
+							trigger_btn.setAttribute('aria-expanded', 'false');
+						}
+					});
+
+					// Toggle dropdown with the keyboard, when the key is released so that holding it does not reach the search box
+					trigger_btn.addEventListener('keydown', (event) => {
+						if (event.key === 'Enter' || event.key === ' ') {
+							event.preventDefault();
+							event.stopPropagation();
+						}
+					});
+					trigger_btn.addEventListener('keyup', (event) => {
+						if (event.key === 'Enter' || event.key === ' ') {
+							trigger_btn.click();
+						}
+					});
+
+					// Close dropdown with escape when the key is released, which is when the domain selector would otherwise open
+					container.addEventListener('keyup', (event) => {
+						if (event.key === 'Escape' && is_open) {
+							event.stopPropagation();
+							trigger_btn.click();
+							trigger_btn.focus();
+						}
+					});
+
+					// Close dropdown if focus moves outside
+					container.addEventListener('focusout', (event) => {
+						if (is_open && event.relatedTarget && !container.contains(event.relatedTarget)) {
+							trigger_btn.click();
 						}
 					});
 
@@ -1453,7 +1484,7 @@
 						if (selected_count === 0) {
 							placeholder.style.display = 'block';
 							trigger_btn.innerHTML = `<span class="placeholder_text">{/literal}{$text.label_select}{literal}...</span>`;
-							trigger_btn.innerHTML += `<i class='fa-solid fa-angle-down' style='position: absolute; right: 6px; transform: scale(0.70, 0.75);'></i>`;
+							trigger_btn.innerHTML += `<i class='fa-solid fa-angle-down' style='position: absolute; right: 6px; transform: scale(0.70, 0.75);' aria-hidden='true'></i>`;
 						}
 						else {
 							placeholder.style.display = 'none';
@@ -1467,7 +1498,7 @@
 
 								html += `<span class="tag" data-value="${box.value}">`;
 								html += `	${label}`;
-								html += `	<span onclick="remove_option('${box.value}')">&times;</span>`;
+								html += `	<span onclick="remove_option('${box.value}')" aria-hidden="true">&times;</span>`;
 								html += `</span>`;
 							});
 

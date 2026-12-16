@@ -2049,7 +2049,8 @@ else { //default: white
 	input[type=url].formfld:focus,
 	input[type=password].formfld:focus,
 	input[type=email].formfld:focus,
-	label.formfld:focus {
+	label.formfld:focus,
+	.selected_values:focus {
 		border: none !important;
 		border-width: <?=$input_border_size?> !important;
 		border-style: <?=$input_border_style?> !important;
@@ -2087,7 +2088,8 @@ else { //default: white
 	input[type=url].formfld:focus-visible,
 	input[type=password].formfld:focus-visible,
 	input[type=email].formfld:focus-visible,
-	label.formfld:focus-visible {
+	label.formfld:focus-visible,
+	.selected_values:focus-visible {
 		<?php if (!empty($input_outline_size_focus)) { ?>
 			outline-width: <?=$input_outline_size_focus?> !important;
 		<?php } ?>
