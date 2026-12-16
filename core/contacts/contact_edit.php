@@ -155,8 +155,23 @@
 				exit;
 			}
 
-		//process the http post data by submitted action
-			if (!empty($_POST['action'])) {
+		//determine if any rows are checked for deletion
+			$checked_rows = false;
+			foreach (array('contact_users', 'contact_groups', 'contact_phones', 'contact_addresses', 'contact_emails', 'contact_urls', 'contact_relations', 'contact_settings', 'contact_attachments', 'contact_times', 'contact_notes') as $section) {
+				if (!empty($_POST[$section]) && is_array($_POST[$section])) {
+					foreach ($_POST[$section] as $row) {
+						if (!empty($row['checked']) && $row['checked'] === 'true') {
+							$checked_rows = true;
+							break 2;
+						}
+					}
+				}
+			}
+			unset($section);
+
+			//process the http post data by submitted action
+			//or delete the checked rows when the save button is pressed
+			if (!empty($_POST['action']) || $checked_rows) {
 
 				//prepare the array(s)
 				$x = 0;
@@ -282,27 +297,37 @@
 
 				//send the array to the database class
 				if (!empty($array)) {
-					switch ($_POST['action']) {
-						case 'copy':
-							if (permission_exists('contact_add')) {
-								$database->copy($array);
-							}
-							break;
-						case 'delete':
-							if (permission_exists('contact_delete')) {
-								$database->delete($array);
-							}
-							break;
-						case 'toggle':
-							if (permission_exists('contact_update')) {
-								$database->toggle($array);
-							}
-							break;
+					if (!empty($_POST['action'])) {
+						switch ($_POST['action']) {
+							case 'copy':
+								if (permission_exists('contact_add')) {
+									$database->copy($array);
+								}
+								break;
+							case 'delete':
+								if (permission_exists('contact_delete')) {
+									$database->delete($array);
+								}
+								break;
+							case 'toggle':
+								if (permission_exists('contact_update')) {
+									$database->toggle($array);
+								}
+								break;
+						}
+					}
+					else {
+						//delete the checked rows when the save button is pressed
+						if (permission_exists('contact_delete')) {
+							$database->delete($array);
+						}
+						//remove the array so it is not saved with the contact
+						unset($array);
 					}
 				}
 
 				//redirect the user
-				if (in_array($_POST['action'], array('copy', 'delete', 'toggle'))) {
+				if (!empty($_POST['action']) && in_array($_POST['action'], array('copy', 'delete', 'toggle'))) {
 					header('Location: contact_edit.php?id='.$id.($query_string ? '&'.$query_string : ''));
 					exit;
 				}
