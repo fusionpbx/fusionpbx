@@ -41,3 +41,19 @@ AI call transcription, scoring, tone, sentiment, topics, review queue and alerts
   Keep recording enabled on the PBX before expecting inbound calls in the app.
 - Internal numbers (staff-to-staff calls) can be listed in Settings so they are not scored.
 - Calls shorter than 60 seconds are skipped.
+
+## Screenshots (example data)
+
+All names, numbers, ticket references and domains in these screenshots are fictional placeholders.
+
+| Calls list | Call detail and scorecard |
+|---|---|
+| ![Calls list](docs/screenshots/calls.png) | ![Call detail](docs/screenshots/call.png) |
+
+| Speaker-labelled transcript | Reports and trends |
+|---|---|
+| ![Transcript](docs/screenshots/transcript.png) | ![Reports](docs/screenshots/reports.png) |
+
+| Review queue | Scoring questionnaire |
+|---|---|
+| ![Review queue](docs/screenshots/review.png) | ![Questionnaire](docs/screenshots/questionnaire.png) |
