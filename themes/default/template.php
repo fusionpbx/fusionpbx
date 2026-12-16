@@ -295,7 +295,10 @@
 				$('.header_domain_selector_domain').on('click', function() { event.preventDefault(); show_domains(); });
 				$('#domains_hide').on('click', function() { hide_domains(); });
 
+				var domains_opener;
+
 				function show_domains() {
+					if (!document.getElementById('domains_container').contains(document.activeElement)) { domains_opener = document.activeElement; }
 					$('#body_header_user_menu').fadeOut(200);
 					search_domains('domains_list');
 
@@ -322,7 +325,9 @@
 						$('#domains_container').css('right','0'); //domain container right position
 						$('#domains_container').hide();
 						$('body').css({'margin-right':'0','overflow':'auto'}); //enable body scroll bars
+						var restore_focus = document.getElementById('domains_container').contains(document.activeElement);
 						try { document.activeElement.blur(); } catch (e) {}
+						if (restore_focus && domains_opener) { domains_opener.focus(); }
 					});
 					//safety net: the overlay must never remain as an invisible
 					//full-height dead zone above the fixed menu (z-index 99990)
@@ -2271,7 +2276,7 @@
 	{*//domain selector *}
 	{if $authenticated && $domain_selector_enabled}
 
-		<div id='domains_container'>
+		<div id='domains_container' role='dialog' aria-label="{$text.theme_title_domains}">
 			<input type='hidden' id='domains_visible' value='0'>
 			<div id='domains_block'>
 				<div id='domains_header'>
