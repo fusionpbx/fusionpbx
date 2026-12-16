@@ -19,7 +19,7 @@
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-tempusdominus.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-colorpicker.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/fontawesome/css/all.min.css.php'>
-	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202608261400'>
+	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202612161400'>
 {*//link to custom css file *}
 	{if !empty($settings.theme.custom_css)}
 		<link rel='stylesheet' type='text/css' href='{$settings.theme.custom_css}'>
@@ -1045,6 +1045,9 @@
 					input.type = 'text';
 					input.className = 'formfld domain-search-input';
 					input.placeholder = '{/literal}{$text.label_search_domains}{literal}..';
+					input.setAttribute('role', 'combobox');
+					input.setAttribute('aria-autocomplete', 'list');
+					input.setAttribute('aria-expanded', 'false');
 
 					var clear_button = document.createElement('button');
 					clear_button.type = 'button';
@@ -1054,8 +1057,11 @@
 
 					var results = document.createElement('div');
 					results.className = 'domain-search-results'; 
+					results.id = 'domain_search_results_' + document.querySelectorAll('.domain-search-results').length;
 					results.setAttribute('role', 'listbox');
+					results.tabIndex = -1;
 					results.style.display = 'none';
+					input.setAttribute('aria-controls', results.id);
 
 					picker.appendChild(input);
 					picker.appendChild(clear_button);
@@ -1098,10 +1104,13 @@
 						active_index = -1;
 						results.style.display = 'none';
 						results.innerHTML = '';
+						input.setAttribute('aria-expanded', 'false');
+						input.removeAttribute('aria-activedescendant');
 					}
 
 					function open_results() {
 						results.style.display = 'block';
+						input.setAttribute('aria-expanded', 'true');
 					}
 
 					function score_item(item, query) {
@@ -1146,11 +1155,15 @@
 
 						current_items = matches.slice(0, 50);
 						results.innerHTML = '';
-						active_index = current_items.length > 0 ? 0 : -1;
+						active_index = -1;
+						input.removeAttribute('aria-activedescendant');
 
 						if (current_items.length === 0) {
 							var empty = document.createElement('div');
 							empty.className = 'domain-search-empty';
+							empty.id = results.id + '_empty';
+							empty.setAttribute('role', 'option');
+							empty.setAttribute('aria-disabled', 'true');
 							empty.innerText = '{/literal}{$text.label_no_matching_domains}{literal}...';
 							results.appendChild(empty);
 							open_results();
@@ -1159,7 +1172,9 @@
 
 						for (var r = 0; r < current_items.length; r++) {
 							var row = document.createElement('div');
-							row.className = 'domain-search-result-item' + (r === active_index ? ' active' : '');
+							row.className = 'domain-search-result-item';
+							row.id = results.id + '_' + r;
+							row.setAttribute('role', 'option');
 							row.setAttribute('data-index', r);
 							var name = document.createElement('span');
 							name.className = 'domain-search-result-name';
@@ -1180,9 +1195,14 @@
 					}
 
 					function update_active_row() {
-						var rows = results.querySelectorAll('.domain-search-result-item');
+						var rows = results.children;
 						for (var i = 0; i < rows.length; i++) {
 							rows[i].classList.toggle('active', i === active_index);
+							rows[i].setAttribute('aria-selected', i === active_index);
+						}
+						if (rows[active_index]) {
+							input.setAttribute('aria-activedescendant', rows[active_index].id);
+							rows[active_index].scrollIntoView({ block: 'nearest' });
 						}
 					}
 
@@ -1194,9 +1214,9 @@
 					}
 
 					results.addEventListener('mousedown', function(event) {
+						event.preventDefault();
 						var row = event.target.closest('.domain-search-result-item');
 						if (!row) { return; }
-						event.preventDefault();
 						var index = parseInt(row.getAttribute('data-index'), 10);
 						if (!isNaN(index) && current_items[index]) {
 							select_value(current_items[index].domain_uuid);
@@ -1211,7 +1231,18 @@
 						render_results();
 					});
 
+					//close the list when focus moves on
+					picker.addEventListener('focusout', function(event) {
+						if (event.relatedTarget && !picker.contains(event.relatedTarget)) { close_results(); }
+					});
+
 					input.addEventListener('keydown', function(event) {
+						//a held enter must not submit the form after choosing a row
+						if (event.key === 'Enter' && event.repeat) {
+							event.stopPropagation();
+							event.preventDefault();
+							return;
+						}
 						if (results.style.display !== 'block') {
 							if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
 								render_results();
@@ -1220,7 +1251,7 @@
 							return;
 						}
 						if (event.key === 'ArrowDown') {
-							if (active_index < current_items.length - 1) { active_index++; }
+							if (active_index < results.children.length - 1) { active_index++; }
 							update_active_row();
 							event.preventDefault();
 						}
@@ -1230,13 +1261,24 @@
 							event.preventDefault();
 						}
 						else if (event.key === 'Enter') {
-							if (active_index > -1 && current_items[active_index]) {
-								select_value(current_items[active_index].domain_uuid);
+							//the first match unless the arrow keys picked a row, which then must not also submit the form
+							var item = current_items[Math.max(active_index, 0)];
+							if (active_index > -1) {
+								event.stopPropagation();
+								event.preventDefault();
+							}
+							if (item) {
+								select_value(item.domain_uuid);
 								event.preventDefault();
 							}
 						}
-						else if (event.key === 'Escape') {
+					});
+
+					//escape closes the list when the key is released, which is when the domain selector would otherwise open
+					picker.addEventListener('keyup', function(event) {
+						if (event.key === 'Escape' && results.style.display === 'block') {
 							close_results();
+							event.stopPropagation();
 						}
 					});
 
