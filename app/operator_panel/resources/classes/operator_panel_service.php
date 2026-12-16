@@ -519,7 +519,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 		// Validate input and permissions
 		// The domain comes from the authenticated subscriber, never from the
 		// payload, so a client cannot enumerate another tenant's extensions.
-		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		$domain_name = (string) $message->domain_name();
 		if ($domain_name === '') {
 			$this->warning('extensions_active request rejected: no domain on the subscriber');
 			return;
@@ -692,7 +692,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 		// Restrict the snapshot to the authenticated subscriber's domain. The
 		// domain is read from the message (attached by the websocket server from
 		// the token) instead of the payload so it cannot be forged.
-		$domain   = self::sanitize_domain_name((string) $message->domain_name());
+		$domain   = (string) $message->domain_name();
 		if ($domain === '') {
 			$this->warning('calls_active request rejected: no domain on the subscriber');
 			return;
@@ -801,7 +801,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 
 		// Scoped to the authenticated subscriber's domain rather than a
 		// client supplied one, so parked slots of another tenant cannot be read.
-		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		$domain_name = (string) $message->domain_name();
 		if ($domain_name === '') {
 			$this->warning('parked_active request rejected: no domain on the subscriber');
 			return;
@@ -880,7 +880,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 
 		// Filter by the authenticated subscriber's domain, never a client
 		// supplied one, so another tenant's conferences are not listed.
-		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		$domain_name = (string) $message->domain_name();
 		if ($domain_name === '') {
 			$this->warning('conferences_active request rejected: no domain on the subscriber');
 			return;
@@ -935,7 +935,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 
 		// Scoped to the authenticated subscriber's domain rather than a client
 		// supplied one, so another tenant's call-center agents are not listed.
-		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		$domain_name = (string) $message->domain_name();
 		if ($domain_name === '') {
 			$this->warning('agents_active request rejected: no domain on the subscriber');
 			return;
@@ -1172,7 +1172,7 @@ class operator_panel_service extends base_websocket_system_service implements we
 		// a client supplied domain_name or context would let an operator of one
 		// domain act on calls and extensions belonging to another domain.
 		//
-		$domain_name = self::sanitize_domain_name((string) $message->domain_name());
+		$domain_name = (string) $message->domain_name();
 		if ($domain_name === '') {
 			$this->warning("Action $action rejected: unable to determine the requesting domain");
 			return ['success' => false, 'message' => 'Unable to determine the requesting domain'];
@@ -1922,43 +1922,6 @@ class operator_panel_service extends base_websocket_system_service implements we
 		}
 
 		return $all_agents;
-	}
-
-	/**
-	 * Sanitize a domain name for consistent domain-scoped lookups.
-	 *
-	 * Also used to validate the realm attached to a message by the websocket
-	 * server before it is interpolated into an event socket command or a
-	 * recording path, so only plain host/domain names are accepted.
-	 *
-	 * @param string $domain_name
-	 *
-	 * @return string Empty string when the value is not a plain domain name.
-	 */
-	public static function sanitize_domain_name(string $domain_name): string {
-		$domain_name = trim($domain_name);
-		if ($domain_name === '') {
-			return '';
-		}
-		// Drop a trailing port (example.com:5060) then reject anything left that
-		// is not a plain host/domain name. Characters such as { } ; & space and
-		// newline are the structural characters of event socket commands.
-		$domain_name = self::strip_domain_port($domain_name);
-		if (!preg_match('/^[0-9A-Za-z._-]+$/', $domain_name)) {
-			return '';
-		}
-		return $domain_name;
-	}
-
-	/**
-	 * Remove a trailing port from a domain name (example.com:5060 to example.com).
-	 *
-	 * @param string $domain_name
-	 *
-	 * @return string
-	 */
-	private static function strip_domain_port(string $domain_name): string {
-		return (string)preg_replace('/:\d+$/', '', $domain_name);
 	}
 
 	/**
