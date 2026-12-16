@@ -3399,6 +3399,130 @@
 	$array['theme_settings'][$y]['theme_setting_description'] = '';
 	$y++;
 
+
+	//add the Graphite Slate theme (Dark) derived from the Cobalt Blue theme
+	$graphite_slate_theme_uuid = '9c4f7d2e-3a81-4b6c-9d27-0e5b8a1f6c43';
+	$graphite_slate_source_uuid = 'eda762b3-e356-4225-a394-38b5f092fd44';
+
+	//graphite slate overrides keyed by theme_setting_name (take precedence over the color map)
+	$graphite_slate_overrides = [
+		'subcontent_background_color' => '#1a2029',
+		'table_heading_text_color' => '#8f9bf5',
+		'dashboard_heading_text_color' => '#8f9bf5',
+		'table_row_text_link_color' => '#60a5fa',
+		'login_link_text_color' => '#60a5fa',
+		'text_link_color' => '#60a5fa',
+		'text_link_color_hover' => '#93c5fd',
+		'heading_text_color' => '#e6eaf2',
+		'modal_title_color' => '#a5b4fc',
+		'menu_main_text_color_hover' => '#60a5fa',
+	];
+
+	//graphite slate color map applied to all theme_setting_values (cobalt blue value => graphite slate value)
+	$graphite_slate_color_map = [
+		'#253e7c' => '#2a3446',
+		'#000000' => '#141821',
+		'#0E0E11' => '#161b25',
+		'rgba(20,22,23,0.8)' => 'rgba(22,26,34,0.85)',
+		'#161718' => '#1a2029',
+		'#101010' => '#11151d',
+		'#004083' => '#3d4657',
+		'#5082ca' => '#60a5fa',
+		'#b7b0a3' => '#d7dce5',
+		'#565656' => '#39414f',
+		'#2e82d0' => '#3b82f6',
+		'#242424' => '#262d3b',
+		'#ffffff' => '#eef1f6',
+		'#252a32' => '#232937',
+		'#454545' => '#333b4a',
+		'#6783ac' => '#5a93d6',
+		'#23282f' => '#212734',
+		'#262b33' => '#242a38',
+		'#1e2122' => '#1c222d',
+		'#3c80c7' => '#60a5fa',
+		'#1f2840' => '#222c42',
+		'#908f8e' => '#9aa4b5',
+		'#141617' => '#161b24',
+		'#69e5ff' => '#93c5fd',
+		'#212526' => '#1f2530',
+		'#282c33' => '#262c39',
+		'#45a0ff' => '#8b9cf7',
+		'#8ebcff' => '#a5b4fc',
+		'#1C1C1C' => '#191e28',
+		'#2b2b2b' => '#242a36',
+		'#474d51' => '#39414f',
+		'#253a5b' => '#31405c',
+		'#c2c2c2' => '#cbd2dd',
+		'#1c1c1c' => '#1a1f29',
+		'#828282' => '#8b95a6',
+		'#2f3335' => '#2a3140',
+		'#4d68c7' => '#6366f1',
+		'#ec7373' => '#a5b4fc',
+		'#fd9c03' => '#fbbf24',
+		'#303030' => '#2c3444',
+		'#c0c0c0' => '#aeb6c4',
+		'#3daee9' => '#60a5fa',
+		'#515151' => '#5b6472',
+		'#292929' => '#232936',
+		'#cddaf0' => '#39414f',
+		'#282828' => '#2a3140',
+		'#5a89b3' => '#8f9bf5',
+		'#5A89B3' => '#8f9bf5',
+		'#a05252' => '#3b82f6',
+		'#131415' => '#151a24',
+		'#1d2028' => '#1e2431',
+		'#0d0d0d' => '#12161f',
+		'#3ba2ff' => '#60a5fa',
+		'#666666' => '#8b95a6',
+		'#1c1e20' => '#1a202b',
+		'#b9c5d8' => '#3d4657',
+		'#e8e8e8' => '#e6eaf2',
+		'#808080' => '#3d4657',
+		'rgba(66,66,66,0.1)' => 'rgba(96,165,250,0.08)',
+		'rgba(255,255,255,0.25)' => 'rgba(226,232,240,0.28)',
+		'rgba(255,255,255,0.5)' => 'rgba(226,232,240,0.55)',
+	];
+
+	//add the graphite slate theme
+	$array['themes'][] = [
+		'theme_uuid' => $graphite_slate_theme_uuid,
+		'theme_category' => 'Dark',
+		'theme_name' => 'Graphite Slate',
+		'theme_enabled' => 'true',
+		'theme_description' => 'Deep blue-gray charcoal theme with soft white text and blue/indigo accents.',
+	];
+
+	//add the graphite slate theme settings derived from the cobalt blue theme settings
+	$i = 0;
+	foreach ($array['theme_settings'] as $theme_setting) {
+		//only derive from the cobalt blue theme settings
+		if ($theme_setting['theme_uuid'] !== $graphite_slate_source_uuid) {
+			continue;
+		}
+		//skip settings with no name
+		if (empty($theme_setting['theme_setting_name'])) {
+			continue;
+		}
+		//determine the value using the overrides and the color map
+		$name = $theme_setting['theme_setting_name'];
+		$value = $theme_setting['theme_setting_value'];
+		if (isset($graphite_slate_overrides[$name])) {
+			$value = $graphite_slate_overrides[$name];
+		}
+		elseif (isset($graphite_slate_color_map[$value])) {
+			$value = $graphite_slate_color_map[$value];
+		}
+		//build a deterministic setting uuid so repeat runs do not create duplicates
+		$hash = md5($graphite_slate_theme_uuid . $i . $name);
+		$setting_uuid = substr($hash, 0, 8).'-'.substr($hash, 8, 4).'-4'.substr($hash, 13, 3).'-'.dechex(8 + (hexdec(substr($hash, 16, 1)) & 0x3)).substr($hash, 17, 3).'-'.substr($hash, 20, 12);
+		//add the setting (copy the source row and override the derived fields)
+		$theme_setting['theme_uuid'] = $graphite_slate_theme_uuid;
+		$theme_setting['theme_setting_uuid'] = $setting_uuid;
+		$theme_setting['theme_setting_value'] = $value;
+		$array['theme_settings'][] = $theme_setting;
+		$i++;
+	}
+
 	//build array of theme uuids
 	$uuids = [];
 	foreach ($array['themes'] as $x => $row) {
