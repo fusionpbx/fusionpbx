@@ -1,0 +1,1 @@
+www-data ALL=(root) NOPASSWD: /usr/local/sbin/pbx-ci-setkey ""

@@ -1,0 +1,8 @@
+# Install with: systemctl enable --now pbx-ci-purge.timer
+[Unit]
+Description=Daily PBX Call Intelligence purge
+[Timer]
+OnCalendar=daily
+Persistent=true
+[Install]
+WantedBy=timers.target

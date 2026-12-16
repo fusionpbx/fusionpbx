@@ -1,0 +1,5 @@
+[Unit]
+Description=PBX Call Intelligence retention purge (own copies only)
+[Service]
+Type=oneshot
+ExecStart=/opt/pbx_call_intel/venv/bin/python3 /opt/pbx_call_intel/purge.py --execute

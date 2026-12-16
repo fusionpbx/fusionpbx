@@ -1,0 +1,17 @@
+[Unit]
+Description=PBX Call Intelligence worker
+After=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/pbx_call_intel
+# Key lives in /etc/pbx_call_intel/openrouter.env (root 600), written by /usr/local/sbin/pbx-ci-setkey.
+EnvironmentFile=/etc/pbx_call_intel/openrouter.env
+ExecStart=/opt/pbx_call_intel/venv/bin/python3 /opt/pbx_call_intel/main.py
+Restart=on-failure
+RestartSec=30
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

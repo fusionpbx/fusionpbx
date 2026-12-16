@@ -1,0 +1,36 @@
+#!/usr/bin/python3
+# Root-only helper, run by www-data via sudo with NO arguments (see deploy/pbx-ci-setkey.sudoers).
+#   stdin empty  -> print masked status of /etc/pbx_call_intel/openrouter.env ("not set" or first7...last4)
+#   stdin = key  -> write OPENROUTER_API_KEY=<key> to the file (root:root 600), restart pbx-ci-worker, print status
+# The key is never printed or logged.
+import os, re, subprocess, sys
+D = "/etc/pbx_call_intel"; F = D + "/openrouter.env"
+
+def status():
+    try:
+        for line in open(F):
+            if line.startswith("OPENROUTER_API_KEY="):
+                v = line.split("=", 1)[1].strip()
+                if len(v) >= 16:
+                    return v[:7] + "..." + v[-4:]
+                return "set" if v else "not set"
+    except OSError:
+        pass
+    return "not set"
+
+if len(sys.argv) > 1:
+    sys.exit("no arguments accepted")
+key = sys.stdin.read().strip()
+if key:
+    if not re.fullmatch(r"[A-Za-z0-9._~+/=-]{16,300}", key):
+        sys.exit("invalid key format")
+    os.makedirs(D, mode=0o755, exist_ok=True)
+    os.umask(0o077)
+    tmp = F + ".tmp"
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        f.write("OPENROUTER_API_KEY=" + key + "\n")
+    os.chown(tmp, 0, 0); os.chmod(tmp, 0o600)
+    os.replace(tmp, F)
+    subprocess.run(["/usr/bin/systemctl", "restart", "pbx-ci-worker.service"], check=False)
+print(status())
