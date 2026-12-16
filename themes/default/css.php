@@ -4285,6 +4285,7 @@ else { //default: white
 	}
 
 	.searchable_select_wrapper .search_result_item:hover,
+	.searchable_select_wrapper .search_result_item[aria-selected='true'],
 	.domain-search-result-item:hover,
 	.domain-search-result-item.active {
 		background-color: <?=$table_row_background_color_hover?>;

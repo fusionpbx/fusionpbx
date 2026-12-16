@@ -797,7 +797,7 @@
 			(function() {
 				const searchable_selects = document.querySelectorAll('.searchable_select');
 
-				searchable_selects.forEach(original_select => {
+				searchable_selects.forEach((original_select, index) => {
 					const wrapper = document.createElement('div');
 					wrapper.className = 'searchable_select_wrapper';
 					wrapper.id = original_select.id + '_search';
@@ -813,6 +813,10 @@
 					input.type = 'text';
 					input.className = 'formfld';
 					input.placeholder = original_select.querySelector('option').innerText ? original_select.querySelector('option').innerText : '{/literal}{$text.label_search}{literal}';
+					input.setAttribute('role', 'combobox');
+					input.setAttribute('aria-autocomplete', 'list');
+					input.setAttribute('aria-expanded', 'false');
+					input.setAttribute('aria-controls', 'search_results_' + index);
 					wrapper.appendChild(input);
 
 					const actions = document.createElement('div');
@@ -835,6 +839,7 @@
 					const arrow_icon = document.createElement('i');
 					arrow_icon.style = 'transform: scale(0.75, 0.80);';
 					arrow_icon.className = 'fa-solid fa-angle-down';
+					arrow_icon.setAttribute('aria-hidden', 'true');
 					actions.appendChild(arrow_icon);
 
 					const clear_button = document.createElement('button');
@@ -875,7 +880,32 @@
 
 					const dropdown = document.createElement('div');
 					dropdown.className = 'search_results';
+					dropdown.id = 'search_results_' + index;
+					dropdown.setAttribute('role', 'listbox');
+					dropdown.tabIndex = -1;
 					wrapper.appendChild(dropdown);
+
+					// Highlight an option for the keyboard and screen readers
+					let active_item = null;
+					function set_active(item) {
+						if (active_item) active_item.removeAttribute('aria-selected');
+						active_item = item;
+						if (item) {
+							item.setAttribute('aria-selected', 'true');
+							input.setAttribute('aria-activedescendant', item.id);
+							item.scrollIntoView({ block: 'nearest' });
+						}
+						else {
+							input.removeAttribute('aria-activedescendant');
+						}
+					}
+
+					// The dropdown is shown and hidden from several places, so watch it to tell screen readers when it is open
+					new MutationObserver(() => {
+						const is_open = dropdown.style.display === 'block';
+						input.setAttribute('aria-expanded', is_open);
+						if (!is_open) set_active(null);
+					}).observe(dropdown, { attributes: true, attributeFilter: ['style'] });
 
 					// Handle initial selection
 					if (original_select.value) {
@@ -886,8 +916,12 @@
 
 					function render_items(filter = '') {
 						dropdown.innerHTML = '';
+						set_active(null);
 						const lower_filter = filter.toLowerCase();
 						let current_group = null;
+						let group_heading = null;
+						let group_items = null;
+						let option_count = 0;
 						let has_results = false;
 
 						original_select.querySelectorAll('option').forEach(option => {
@@ -904,7 +938,17 @@
 									const group_title = document.createElement('div');
 									group_title.className = 'optgroup_header_row';
 									group_title.textContent = current_group;
+									group_title.id = dropdown.id + '_group_' + dropdown.children.length;
 									dropdown.appendChild(group_title);
+									group_heading = group_title.id;
+								}
+
+								// Options of a group go in a container named by the group's heading
+								if (option_group && dropdown.lastChild !== group_items) {
+									group_items = document.createElement('div');
+									group_items.setAttribute('role', 'group');
+									group_items.setAttribute('aria-labelledby', group_heading);
+									dropdown.appendChild(group_items);
 								}
 
 								const item = document.createElement('div');
@@ -914,8 +958,12 @@
 								item.dataset.value = option_value;
 								item.textContent = option_label;
 								item.style.paddingLeft = option_group ? '26px' : '';
+								if (option_label) {
+									item.id = dropdown.id + '_' + option_count++;
+									item.setAttribute('role', 'option');
+								}
 
-								dropdown.appendChild(item);
+								(option_group ? group_items : dropdown).appendChild(item);
 							}
 						});
 
@@ -923,6 +971,9 @@
 							const no_results = document.createElement('div');
 							no_results.className = 'no_results_message';
 							no_results.textContent = '{/literal}{$text.label_no_results}{literal}';
+							no_results.id = dropdown.id + '_none';
+							no_results.setAttribute('role', 'option');
+							no_results.setAttribute('aria-disabled', 'true');
 							dropdown.appendChild(no_results);
 						}
 					}
@@ -962,6 +1013,47 @@
 						if (item && !item.classList.contains('no_results_message')) {
 							const option_found = original_select.querySelector(`option[value="${item.dataset.value}"]`);
 							if (option_found) select_item(option_found);
+						}
+					});
+
+					// The arrow keys move through the options and enter chooses the highlighted one
+					input.addEventListener('keydown', (event) => {
+						if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+							event.preventDefault();
+							if (dropdown.style.display !== 'block') {
+								dropdown.style.display = 'block';
+								render_items(input.value);
+								return;
+							}
+							const options = Array.from(dropdown.querySelectorAll('[role=option]'));
+							const next = options[options.indexOf(active_item) + (event.key === 'ArrowDown' ? 1 : -1)];
+							if (next) set_active(next);
+						}
+						else if (event.key === 'Enter' && (active_item || event.repeat)) {
+							// Choose the option instead of submitting the form, also while the key is held
+							event.preventDefault();
+							event.stopPropagation();
+							if (active_item) active_item.click();
+						}
+					});
+
+					// Escape closes the dropdown when the key is released, which is when the domain selector would otherwise open
+					wrapper.addEventListener('keyup', (event) => {
+						if (event.key === 'Escape' && dropdown.style.display === 'block') {
+							event.stopPropagation();
+							dropdown.style.display = 'none';
+						}
+					});
+
+					// Using the scroll bar leaves focus in the field
+					dropdown.addEventListener('mousedown', (event) => {
+						if (event.target === dropdown) event.preventDefault();
+					});
+
+					// Close the dropdown when focus moves on, as a click elsewhere does
+					wrapper.addEventListener('focusout', (event) => {
+						if (event.relatedTarget && !wrapper.contains(event.relatedTarget)) {
+							dropdown.style.display = 'none';
 						}
 					});
 
