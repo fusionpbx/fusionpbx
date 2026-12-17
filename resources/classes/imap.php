@@ -1469,13 +1469,8 @@ class imap {
 			$item = 'BODY.PEEK[]';
 		}
 		else {
+			//fetch the part body by its section number (matches imap_fetchbody())
 			$item = 'BODY.PEEK[' . $part_number . ']';
-			//text parts are fetched including their MIME headers (matches the PHP imap extension)
-			$structure = $this->get_structure($message_number, $options);
-			$part = $this->find_part($structure, $part_number);
-			if ($part !== null && isset($part->type) && $part->type === TYPETEXT) {
-				$item = 'BODY.PEEK[text/' . $part->subtype . ']';
-			}
 		}
 
 		$command = (($options & FT_UID) ? 'UID FETCH ' : 'FETCH ') . $message_number . ' (' . $item . ')';
