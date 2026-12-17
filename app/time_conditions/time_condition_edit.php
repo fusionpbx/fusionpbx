@@ -60,6 +60,104 @@
 	}
 	unset($preset_region);
 
+// Load the calendar holiday presets requires the calendar_event_view permission
+	// Each holiday event in the calendar becomes a preset style entry
+	// Prefilled with its date conditions (year, month, day of month)
+	$available_calendar_presets = [];
+	$calendar_preset_labels = [];
+	if (permission_exists('calendar_event_view')) {
+		$sql = "select ";
+		$sql .= "calendar_event_title, ";
+		$sql .= "calendar_event_start, ";
+		$sql .= "calendar_event_end ";
+		$sql .= "from v_calendar_events ";
+		$sql .= "where (domain_uuid = :domain_uuid or domain_uuid is null) ";
+		$sql .= "and calendar_event_type = 'holiday' ";
+		$sql .= "order by calendar_event_start asc";
+		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+		$calendar_holiday_events = $database->select($sql, $parameters, 'all');
+		unset($sql, $parameters);
+
+		if (is_array($calendar_holiday_events)) {
+			//format the event dates using the domain time zone and the domain time format (12h or 24h)
+			$calendar_time_zone = $settings->get('domain', 'time_zone', date_default_timezone_get());
+			$calendar_display_format = $settings->get('domain', 'time_format') == '24h' ? 'Y-m-d H:i' : 'Y-m-d h:i a';
+			$calendar_slug_counts = [];
+			foreach ($calendar_holiday_events as $row) {
+				//build a unique preset name from the event title, prefixed to avoid a collision with the region presets
+				$preset_name = 'calendar_'.trim(preg_replace('/[^a-z0-9]+/', '_', strtolower((string) $row['calendar_event_title'])), '_');
+				if ($preset_name == 'calendar_') { $preset_name = 'calendar_holiday'; }
+				if (isset($calendar_slug_counts[$preset_name])) {
+					$calendar_slug_counts[$preset_name]++;
+					$preset_name .= '_'.$calendar_slug_counts[$preset_name];
+				}
+				else {
+					$calendar_slug_counts[$preset_name] = 1;
+				}
+
+				//build the year, month and day of month conditions from the event start and end
+				//a holiday covers the whole day, the time of day is not used
+				$preset_variables = [];
+				try {
+					if (!empty($row['calendar_event_start'])) {
+						$start_dt = new DateTime($row['calendar_event_start']);
+						$start_dt->setTimezone(new DateTimeZone($calendar_time_zone));
+						if (!empty($row['calendar_event_end'])) {
+							$stop_dt = new DateTime($row['calendar_event_end']);
+							$stop_dt->setTimezone(new DateTimeZone($calendar_time_zone));
+						}
+						else {
+							$stop_dt = $start_dt;
+						}
+						if ($start_dt->format('Y-m-d') == $stop_dt->format('Y-m-d')) {
+							//single day: the year, the month and the day of month
+							$preset_variables['year'] = $start_dt->format('Y');
+							$preset_variables['mon'] = $start_dt->format('n');
+							$preset_variables['mday'] = $start_dt->format('j');
+						}
+						elseif ($start_dt->format('Y-m') == $stop_dt->format('Y-m')) {
+							//multiple days within the same month: a day of month range
+							$preset_variables['year'] = $start_dt->format('Y');
+							$preset_variables['mon'] = $start_dt->format('n');
+							$preset_variables['mday'] = $start_dt->format('j').'-'.$stop_dt->format('j');
+						}
+						else {
+							//an event spanning months or years keeps the date-time condition
+							$preset_variables['date-time'] = $start_dt->format($calendar_display_format).'~'.$stop_dt->format($calendar_display_format);
+						}
+					}
+				}
+				catch (Exception $e) {
+					//skip events with an invalid start or end date
+					$preset_variables = [];
+				}
+
+				if (!empty($preset_variables)) {
+					$available_calendar_presets[] = [$preset_name => $preset_variables];
+					$calendar_preset_labels[$preset_name] = (string) $row['calendar_event_title'];
+				}
+			}
+		}
+	}
+
+	//append the calendar presets so they share the preset handling (rendering, validation, save and detection)
+	$preset_count = is_array($available_presets ?? null) ? sizeof($available_presets) : 0;
+	foreach ($available_calendar_presets as $calendar_preset) {
+		$available_presets[] = $calendar_preset;
+		$valid_presets[] = array_key_first($calendar_preset);
+	}
+
+//normalize a date-time condition value to the 24-hour format, used to compare the preset values with the stored values
+function normalize_date_time_value($value) {
+	$parts = explode('~', (string) $value);
+	foreach ($parts as $i => $part) {
+		$dt = DateTime::createFromFormat('Y-m-d H:i', $part);
+		if ($dt === false) { $dt = DateTime::createFromFormat('Y-m-d h:i a', $part); }
+		if ($dt !== false) { $parts[$i] = $dt->format('Y-m-d H:i'); }
+	}
+	return implode('~', $parts);
+}
+
 // Set variables from http GET parameters
 	$page = is_numeric($_GET['page'] ?? '') ? $_GET['page'] : 0;
 	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', $_GET['order_by'] ?? '');
@@ -450,10 +548,13 @@
 								if ($server_time_zone !== 'UTC') {
 									$format = $settings->get('domain', 'time_format') == '24h' ? 'Y-m-d H:i' : 'Y-m-d h:i a';
 									if (!empty($cond_start) && $cond_var == 'date-time' && $settings->get('domain', 'time_format') != '24h') {
-										$cond_start = DateTime::createFromFormat($format, $cond_start)->format('Y-m-d H:i');
+										//only convert a value in the expected format, leave an invalid value as entered
+										$dt_start = DateTime::createFromFormat($format, $cond_start);
+										if ($dt_start !== false) { $cond_start = $dt_start->format('Y-m-d H:i'); }
 									}
 									if (!empty($cond_stop) && $cond_var == 'date-time' && $settings->get('domain', 'time_format') != '24h') {
-										$cond_stop = DateTime::createFromFormat($format, $cond_stop)->format('Y-m-d H:i');
+										$dt_stop = DateTime::createFromFormat($format, $cond_stop);
+										if ($dt_stop !== false) { $cond_stop = $dt_stop->format('Y-m-d H:i'); }
 									}
 								}
 
@@ -850,7 +951,16 @@
 									if (is_array($condition_variables)) {
 										foreach ($condition_variables as $condition_variable_name => $condition_variable_value) {
 											//count matching variable values
-											if (isset($preset_variables[$condition_variable_name]) && $preset_variables[$condition_variable_name] == $condition_variable_value) { $matches++; }
+											if (isset($preset_variables[$condition_variable_name])) {
+												$preset_variable_value = $preset_variables[$condition_variable_name];
+												$condition_variable_compare = $condition_variable_value;
+												if ($condition_variable_name == 'date-time') {
+													//the stored value is converted on save, normalize both values to the 24-hour format for the comparison
+													$preset_variable_value = normalize_date_time_value($preset_variable_value);
+													$condition_variable_compare = normalize_date_time_value($condition_variable_compare);
+												}
+												if ($preset_variable_value == $condition_variable_compare) { $matches++; }
+											}
 										}
 									}
 									// If all preset variables found, then condition is a preset
@@ -2147,20 +2257,33 @@ if ($action == 'update') {
 	}
 	echo "</script>\n";
 
-// If presets exist, show the preset section
+// If presets or calendar presets exist, show the sections
 	if (isset($available_presets) && sizeof($available_presets) > 0) {
-		echo "<tr>\n";
-		echo "<td class='vncell' valign='top' align='left' nowrap>\n";
-		echo "	".$text['label-presets']."\n";
-		echo "</td>\n";
-		echo "<td class='vtable' align='left'>\n";
-		if (is_array($available_presets)) {
-			foreach ($available_presets as $preset_number => $preset) {
+		//build the sections: the region presets first, then the calendar holiday presets
+		$preset_sections = [];
+		if ($preset_count > 0) {
+			$preset_sections[] = array('label' => $text['label-presets'], 'description' => $text['description-presets'], 'start' => 0, 'end' => $preset_count - 1, 'advanced' => true);
+		}
+		if (sizeof($available_presets) > $preset_count) {
+			$preset_sections[] = array('label' => $text['label-calendar'], 'description' => $text['description-calendar'], 'start' => $preset_count, 'end' => sizeof($available_presets) - 1, 'advanced' => ($preset_count == 0));
+		}
+		foreach ($preset_sections as $preset_section) {
+			echo "<tr>\n";
+			echo "<td class='vncell' valign='top' align='left' nowrap>\n";
+			echo "\t".$preset_section['label']."\n";
+			echo "</td>\n";
+			echo "<td class='vtable' align='left'>\n";
+			for ($preset_number = $preset_section['start']; $preset_number <= $preset_section['end']; $preset_number++) {
+				$preset = $available_presets[$preset_number];
 				if (is_array($preset)) {
 					foreach ($preset as $preset_name => $preset_variables) {
 						$checked = !empty($current_presets) && is_array($current_presets) && in_array($preset_name, $current_presets) ? "checked='checked'" : null;
 						$preset_group_id = $preset_number * 5 + 100;
-						if (!empty($text['label-preset_'.$preset_name])) {
+						if (!empty($calendar_preset_labels[$preset_name])) {
+							//use the calendar event title as the label
+							$label_preset_name = escape($calendar_preset_labels[$preset_name]);
+						}
+						elseif (!empty($text['label-preset_'.$preset_name])) {
 							$label_preset_name = $text['label-preset_'.$preset_name];
 						}
 						else {
@@ -2220,6 +2343,35 @@ if ($action == 'update') {
 											$cond_val_stop_minutes = fmod($cond_val_stop, 60);
 											if ($cond_val_stop_hours < 1) { $cond_val_stop_hours = 0; $cond_val_stop_minutes = $cond_val_stop; }
 											$cond_val_stop = number_pad($cond_val_stop_hours,2).":".number_pad($cond_val_stop_minutes,2);
+										}
+									}
+
+									// Convert the stored date-time value to the display format used by the form
+									if ($cond_var == 'date-time') {
+										$user_timezone = $settings->get('domain', 'time_zone', date_default_timezone_get());
+										if ($server_time_zone === 'UTC') {
+											//the stored value is UTC, convert it to the user's time zone
+											$dt_start = DateTime::createFromFormat('Y-m-d H:i', $cond_val_start, new DateTimeZone('UTC'));
+											if ($dt_start !== false) {
+												$dt_start->setTimezone(new DateTimeZone($user_timezone));
+												$cond_val_start = $dt_start->format($settings->get('domain', 'time_format') != '24h' ? 'Y-m-d h:i a' : 'Y-m-d H:i');
+											}
+											if (!empty($cond_val_stop)) {
+											$dt_stop = DateTime::createFromFormat('Y-m-d H:i', $cond_val_stop, new DateTimeZone('UTC'));
+											if ($dt_stop !== false) {
+												$dt_stop->setTimezone(new DateTimeZone($user_timezone));
+												$cond_val_stop = $dt_stop->format($settings->get('domain', 'time_format') != '24h' ? 'Y-m-d h:i a' : 'Y-m-d H:i');
+											}
+											}
+										}
+										elseif ($settings->get('domain', 'time_format') != '24h') {
+											//the stored value is the server's local time, convert it to 12-hour format
+											$dt_start = DateTime::createFromFormat('Y-m-d H:i', $cond_val_start);
+											if ($dt_start !== false) { $cond_val_start = $dt_start->format('Y-m-d h:i a'); }
+											if (!empty($cond_val_stop)) {
+											$dt_stop = DateTime::createFromFormat('Y-m-d H:i', $cond_val_stop);
+											if ($dt_stop !== false) { $cond_val_stop = $dt_stop->format('Y-m-d h:i a'); }
+											}
 										}
 									}
 
@@ -2307,23 +2459,29 @@ if ($action == 'update') {
 					}
 				}
 			}
-		}
 
-		echo "	<br />\n";
-		echo "	<table border='0' cellpadding='2' cellspacing='0' style='margin: -2px;'>\n";
-		echo "		<tr>";
-		echo "			<td>";
-		echo button::create(['type'=>'button','label'=>$text['button-advanced'],'icon'=>'tools','onclick'=>"$(this).fadeOut(400, function() { $('#default_preset_destination').fadeIn(400); document.getElementById('default_preset_destination_description').innerHTML += '<br>".$text['description-presets_advanced']."'; });"]);
-		echo "				<span id='default_preset_destination' style='display: none;'>";
-		echo 				$destination->select('dialplan', 'default_preset_action', $dialplan_action ?? null);
-		echo "				</span>";
-		echo "			</td>";
-		echo "		</tr>";
-		echo "	</table>";
-		echo "	<br />";
-		echo "	<span id='default_preset_destination_description'>".$text['description-presets']."</span><br />\n";
-		echo "</td>\n";
-		echo "</tr>\n";
+			if (!empty($preset_section['advanced'])) {
+			echo "	<br />\n";
+			echo "	<table border='0' cellpadding='2' cellspacing='0' style='margin: -2px;'>\n";
+			echo "		<tr>";
+			echo "			<td>";
+			echo button::create(['type'=>'button','label'=>$text['button-advanced'],'icon'=>'tools','onclick'=>"$(this).fadeOut(400, function() { $('#default_preset_destination').fadeIn(400); document.getElementById('default_preset_destination_description').innerHTML += '<br>".$text['description-presets_advanced']."'; });"]);
+			echo "				<span id='default_preset_destination' style='display: none;'>";
+			echo 				$destination->select('dialplan', 'default_preset_action', $dialplan_action ?? null);
+			echo "				</span>";
+			echo "			</td>";
+			echo "		</tr>";
+			echo "	</table>";
+			echo "	<br />";
+				echo "	<span id='default_preset_destination_description'>".$preset_section['description']."</span><br />\n";
+			}
+			else {
+				echo "	<br />\n";
+				echo "	".$preset_section['description']."<br />\n";
+			}
+			echo "</td>\n";
+			echo "</tr>\n";
+		}
 	}
 
 	echo "<tr>\n";
