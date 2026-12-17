@@ -39,9 +39,11 @@ if ($domains_processed == 1) {
 	//  )
 	//the {{key}} tokens and the template subjects (template-subject_<name> keys)
 	//are resolved from the app's app_languages.php with an en-us fallback
-	//one template row is installed for every language found in the loaded translation
-	//arrays; the category, subcategory, language and type identify a template row so
-	//the rows missing from the database are installed with a generated uuid v4
+	//one template row is installed for every canonical ui language (the
+	//language-name keys of the global resources/app_languages.php) that is
+	//found in the loaded translation arrays; the category, subcategory,
+	//language and type identify a template row so the rows missing from the
+	//database are installed with a generated uuid v4
 	$project_root = dirname(__DIR__, 2);
 	$template_list = glob($project_root . "/*/*/resources/templates/email/templates.php");
 	$template_text_cache = array();
@@ -80,6 +82,16 @@ if ($domains_processed == 1) {
 				}
 				foreach (array_keys($template_translation) as $template_language_code) {
 					$template_languages[$template_language_code] = true;
+				}
+			}
+			//remove the languages that are not defined in the global language-name array
+			//this prevents invalid language codes, for example a typo in a translation
+			//file, from being installed as template rows
+			if (!empty($template_text['language-name']) && is_array($template_text['language-name'])) {
+				foreach (array_keys($template_languages) as $template_language_code) {
+					if (!isset($template_text['language-name'][$template_language_code])) {
+						unset($template_languages[$template_language_code]);
+					}
 				}
 			}
 			//sort the languages so the installation order is stable, en-us first
