@@ -78,7 +78,7 @@ HTML,
 {{template-default_txt_to}} ${voicemail_name_formatted}
 {{template-default_txt_received}} ${message_date}
 {{template-default_txt_length}} ${message_duration}
-Message ${message}
+{{template-default_txt_message}} ${message}
 TEXT,
 	],
 	'transcription' => [
@@ -96,43 +96,43 @@ TEXT,
 <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width: 600px; margin: 20px auto; background-color: #ffffff; border: 1px solid #e0e7ee; border-radius: 8px; overflow: hidden;">
 	<tr>
 		<td style="background-color: #dbeafe; padding: 24px 30px; text-align: center; border-bottom: 3px solid #7aa2d3;">
-			<h1 style="margin: 0; font-size: 20px; color: #4a6fa5; font-weight: 600;">New Voicemail</h1>
+			<h1 style="margin: 0; font-size: 20px; color: #4a6fa5; font-weight: 600;">{{template-default_heading}}</h1>
 		</td>
 	</tr>
 	<tr>
 		<td style="padding: 30px;">
-			<p style="margin-top: 0; font-size: 16px; color: #666666; line-height: 1.5;">You have received a new voicemail message.</p>
+			<p style="margin-top: 0; font-size: 16px; color: #666666; line-height: 1.5;">{{template-default_intro}}</p>
 			<table width="100%" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse;">
 				<tr>
-					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">From</td>
+					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">{{template-default_from}}</td>
 					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 15px; color: #333333; vertical-align: top;">${caller_id_name}<br><a href="tel:${caller_id_number}" style="color: #2e82d0; text-decoration: none;">${caller_id_number}</a></td>
 				</tr>
 				<tr>
-					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">To</td>
+					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">{{template-default_to}}</td>
 					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 15px; color: #333333; vertical-align: top;">${voicemail_name_formatted}</td>
 				</tr>
 				<tr>
-					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">Received</td>
+					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 14px; color: #888888; width: 140px; vertical-align: top;">{{template-default_received}}</td>
 					<td style="padding: 10px 0; border-bottom: 1px solid #f0f4f8; font-size: 15px; color: #333333; vertical-align: top;">${message_date}</td>
 				</tr>
 				<tr>
-					<td style="padding: 10px 0;  font-size: 14px; color: #888888; width: 140px; vertical-align: top;">Length</td>
+					<td style="padding: 10px 0;  font-size: 14px; color: #888888; width: 140px; vertical-align: top;">{{template-default_length}}</td>
 					<td style="padding: 10px 0;  font-size: 15px; color: #333333; vertical-align: top;">${message_duration}</td>
 				</tr>
 			</table>
 			<div style="margin-top: 25px; padding: 15px; background-color: #f9fafb; border-left: 4px solid #dbeafe; border-radius: 4px;">
-				<p style="margin: 0 0 10px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: uppercase;">Message</p>
+				<p style="margin: 0 0 10px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: uppercase;">{{template-default_message}}</p>
 				<div style="margin: 0; font-size: 15px; color: #444444; line-height: 1.6;">${message}</div>
 			</div>
 			<div style="margin-top: 25px; padding: 15px; background-color: #f9fafb; border-left: 4px solid #dbeafe; border-radius: 4px;">
-				<p style="margin: 0 0 10px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: uppercase;">Transcription</p>
+				<p style="margin: 0 0 10px 0; font-size: 13px; font-weight: bold; color: #888888; text-transform: uppercase;">{{template-transcription}}</p>
 				<div style="margin: 0; font-size: 15px; color: #444444; line-height: 1.6;">${message_text}</div>
 			</div>
 		</td>
 	</tr>
 	<tr>
 		<td style="padding: 18px 30px; background-color: #fcfdfe; text-align: center; border-top: 1px solid #f0f4f8;">
-			<p style="margin: 0; font-size: 12px; color: #aaaaaa; line-height: 1.5;">This is an automated notification from your phone system.</p>
+			<p style="margin: 0; font-size: 12px; color: #aaaaaa; line-height: 1.5;">{{template-footer}}</p>
 		</td>
 	</tr>
 </table>
@@ -140,14 +140,14 @@ TEXT,
 </html>
 HTML,
 		'template_body_text' => <<<'TEXT'
-Voicemail from ${caller_id_name} <${caller_id_number}>
+{{template-default_txt_from}} ${caller_id_name} <${caller_id_number}>
 
-To ${voicemail_name_formatted}
-Received ${message_date}
-Length ${message_duration}
-Message ${message}
+{{template-default_txt_to}} ${voicemail_name_formatted}
+{{template-default_txt_received}} ${message_date}
+{{template-default_txt_length}} ${message_duration}
+{{template-default_txt_message}} ${message}
 
-Transcription
+{{template-transcription}}
 ${message_text}
 TEXT,
 	],
