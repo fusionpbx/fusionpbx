@@ -2,6 +2,8 @@
 
 //if the number of rows is 0 then read the acl xml into the database
 	if ($domains_processed == 1) {
+		//set the global variables
+		global $database;
 
 		//move the emergency email address to a new default setting in the emergency category
 		$sql = "select * from v_default_settings ";
@@ -32,6 +34,20 @@
 				$sql .= "where default_setting_uuid = '9317ddfd-6cb1-4294-9c57-4061dde66fe4' ";
 				$database->execute($sql, null);
 			}
+		}
+
+		//update the emergency email template category and subcategory
+		//the template is defined in resources/templates/email/templates.php
+		$sql = "select count(*) from v_email_templates ";
+		$sql .= "where template_category = 'plugin' ";
+		$sql .= "and template_subcategory = 'emergency'; ";
+		$num_rows = $database->select($sql, null, 'column');
+		if ($num_rows > 0) {
+			$sql = "update v_email_templates ";
+			$sql .= "set template_category = 'emergency', template_subcategory = 'default' ";
+			$sql .= "where template_category = 'plugin' ";
+			$sql .= "and template_subcategory = 'emergency'; ";
+			$database->execute($sql, null);
 		}
 
 	}
