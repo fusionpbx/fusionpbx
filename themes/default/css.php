@@ -1912,6 +1912,23 @@ else { //default: white
 		vertical-align: middle;
 		}
 
+	/* native date and time inputs styled to match the other form fields */
+	input[type=date].formfld,
+	input[type=time].formfld {
+		font-family: <?=$input_text_font?>;
+		font-size: <?=$input_text_size?>;
+		color: <?=$input_text_color?>;
+		height: <?=$input_height?>;
+		padding: 4px 6px;
+		margin: 1px;
+		border-width: <?=$input_border_size?>;
+		border-style: <?=$input_border_style?>;
+		border-color: <?=$input_border_color?>;
+		background: <?=$input_background_color?>;
+		border-radius: 3px;
+		vertical-align: middle;
+		}
+
 	select.txt,
 	textarea.txt,
 	input[type=text].txt,
