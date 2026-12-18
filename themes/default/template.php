@@ -255,13 +255,19 @@
 				{/literal}
 		{/if}
 
-	//list headings are column headers, and the cell holding the box that selects all is not one. Browsers decide this by
-	//guesswork, and screen readers note each cell's column heading when they first read a table, so it is settled here
-	//before the page finishes loading.
+	//list headings are column headers, and the cell holding the box that selects all is not one. Nor is a heading that
+	//repeats the one at the top of its column, since each cell is given every heading in its column and screen readers
+	//would read them all. Browsers decide this by guesswork, and screen readers note each cell's column heading when they
+	//first read a table, so it is settled here before the page finishes loading.
 	{literal}
 	document.addEventListener('DOMContentLoaded', function() {
+		var first_rows = new Map();
 		document.querySelectorAll('table.list tr.list-header th').forEach(function(heading) {
-			heading.setAttribute('role', heading.querySelector('input[type=checkbox]') ? 'cell' : 'columnheader');
+			var list = heading.closest('table');
+			if (!first_rows.has(list)) { first_rows.set(list, heading.parentElement); }
+			var first = first_rows.get(list).cells[heading.cellIndex];
+			var repeated = first && first != heading && first.textContent.trim() == heading.textContent.trim();
+			heading.setAttribute('role', repeated || heading.querySelector('input[type=checkbox]') ? 'cell' : 'columnheader');
 		});
 	});
 	{/literal}
