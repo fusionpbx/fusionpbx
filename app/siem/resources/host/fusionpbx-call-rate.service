@@ -1,0 +1,19 @@
+[Unit]
+Description=Count new FreeSWITCH calls per second
+After=freeswitch.service
+
+[Service]
+Type=simple
+User=fpbxaudit
+Group=fpbxaudit
+ExecStart=/usr/bin/python3 /usr/local/sbin/fusionpbx-call-rate
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/fusionpbx-audit
+
+[Install]
+WantedBy=multi-user.target
