@@ -19,7 +19,7 @@
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-tempusdominus.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-colorpicker.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/fontawesome/css/all.min.css.php'>
-	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202608261400'>
+	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202612161400'>
 {*//link to custom css file *}
 	{if !empty($settings.theme.custom_css)}
 		<link rel='stylesheet' type='text/css' href='{$settings.theme.custom_css}'>
@@ -295,7 +295,10 @@
 				$('.header_domain_selector_domain').on('click', function() { event.preventDefault(); show_domains(); });
 				$('#domains_hide').on('click', function() { hide_domains(); });
 
+				var domains_opener;
+
 				function show_domains() {
+					if (!document.getElementById('domains_container').contains(document.activeElement)) { domains_opener = document.activeElement; }
 					$('#body_header_user_menu').fadeOut(200);
 					search_domains('domains_list');
 
@@ -322,7 +325,9 @@
 						$('#domains_container').css('right','0'); //domain container right position
 						$('#domains_container').hide();
 						$('body').css({'margin-right':'0','overflow':'auto'}); //enable body scroll bars
+						var restore_focus = document.getElementById('domains_container').contains(document.activeElement);
 						try { document.activeElement.blur(); } catch (e) {}
+						if (restore_focus && domains_opener) { domains_opener.focus(); }
 					});
 					//safety net: the overlay must never remain as an invisible
 					//full-height dead zone above the fixed menu (z-index 99990)
@@ -797,7 +802,7 @@
 			(function() {
 				const searchable_selects = document.querySelectorAll('.searchable_select');
 
-				searchable_selects.forEach(original_select => {
+				searchable_selects.forEach((original_select, index) => {
 					const wrapper = document.createElement('div');
 					wrapper.className = 'searchable_select_wrapper';
 					wrapper.id = original_select.id + '_search';
@@ -813,6 +818,10 @@
 					input.type = 'text';
 					input.className = 'formfld';
 					input.placeholder = original_select.querySelector('option').innerText ? original_select.querySelector('option').innerText : '{/literal}{$text.label_search}{literal}';
+					input.setAttribute('role', 'combobox');
+					input.setAttribute('aria-autocomplete', 'list');
+					input.setAttribute('aria-expanded', 'false');
+					input.setAttribute('aria-controls', 'search_results_' + index);
 					wrapper.appendChild(input);
 
 					const actions = document.createElement('div');
@@ -835,6 +844,7 @@
 					const arrow_icon = document.createElement('i');
 					arrow_icon.style = 'transform: scale(0.75, 0.80);';
 					arrow_icon.className = 'fa-solid fa-angle-down';
+					arrow_icon.setAttribute('aria-hidden', 'true');
 					actions.appendChild(arrow_icon);
 
 					const clear_button = document.createElement('button');
@@ -875,7 +885,32 @@
 
 					const dropdown = document.createElement('div');
 					dropdown.className = 'search_results';
+					dropdown.id = 'search_results_' + index;
+					dropdown.setAttribute('role', 'listbox');
+					dropdown.tabIndex = -1;
 					wrapper.appendChild(dropdown);
+
+					// Highlight an option for the keyboard and screen readers
+					let active_item = null;
+					function set_active(item) {
+						if (active_item) active_item.removeAttribute('aria-selected');
+						active_item = item;
+						if (item) {
+							item.setAttribute('aria-selected', 'true');
+							input.setAttribute('aria-activedescendant', item.id);
+							item.scrollIntoView({ block: 'nearest' });
+						}
+						else {
+							input.removeAttribute('aria-activedescendant');
+						}
+					}
+
+					// The dropdown is shown and hidden from several places, so watch it to tell screen readers when it is open
+					new MutationObserver(() => {
+						const is_open = dropdown.style.display === 'block';
+						input.setAttribute('aria-expanded', is_open);
+						if (!is_open) set_active(null);
+					}).observe(dropdown, { attributes: true, attributeFilter: ['style'] });
 
 					// Handle initial selection
 					if (original_select.value) {
@@ -886,8 +921,12 @@
 
 					function render_items(filter = '') {
 						dropdown.innerHTML = '';
+						set_active(null);
 						const lower_filter = filter.toLowerCase();
 						let current_group = null;
+						let group_heading = null;
+						let group_items = null;
+						let option_count = 0;
 						let has_results = false;
 
 						original_select.querySelectorAll('option').forEach(option => {
@@ -904,7 +943,17 @@
 									const group_title = document.createElement('div');
 									group_title.className = 'optgroup_header_row';
 									group_title.textContent = current_group;
+									group_title.id = dropdown.id + '_group_' + dropdown.children.length;
 									dropdown.appendChild(group_title);
+									group_heading = group_title.id;
+								}
+
+								// Options of a group go in a container named by the group's heading
+								if (option_group && dropdown.lastChild !== group_items) {
+									group_items = document.createElement('div');
+									group_items.setAttribute('role', 'group');
+									group_items.setAttribute('aria-labelledby', group_heading);
+									dropdown.appendChild(group_items);
 								}
 
 								const item = document.createElement('div');
@@ -914,8 +963,12 @@
 								item.dataset.value = option_value;
 								item.textContent = option_label;
 								item.style.paddingLeft = option_group ? '26px' : '';
+								if (option_label) {
+									item.id = dropdown.id + '_' + option_count++;
+									item.setAttribute('role', 'option');
+								}
 
-								dropdown.appendChild(item);
+								(option_group ? group_items : dropdown).appendChild(item);
 							}
 						});
 
@@ -923,6 +976,9 @@
 							const no_results = document.createElement('div');
 							no_results.className = 'no_results_message';
 							no_results.textContent = '{/literal}{$text.label_no_results}{literal}';
+							no_results.id = dropdown.id + '_none';
+							no_results.setAttribute('role', 'option');
+							no_results.setAttribute('aria-disabled', 'true');
 							dropdown.appendChild(no_results);
 						}
 					}
@@ -962,6 +1018,47 @@
 						if (item && !item.classList.contains('no_results_message')) {
 							const option_found = original_select.querySelector(`option[value="${item.dataset.value}"]`);
 							if (option_found) select_item(option_found);
+						}
+					});
+
+					// The arrow keys move through the options and enter chooses the highlighted one
+					input.addEventListener('keydown', (event) => {
+						if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+							event.preventDefault();
+							if (dropdown.style.display !== 'block') {
+								dropdown.style.display = 'block';
+								render_items(input.value);
+								return;
+							}
+							const options = Array.from(dropdown.querySelectorAll('[role=option]'));
+							const next = options[options.indexOf(active_item) + (event.key === 'ArrowDown' ? 1 : -1)];
+							if (next) set_active(next);
+						}
+						else if (event.key === 'Enter' && (active_item || event.repeat)) {
+							// Choose the option instead of submitting the form, also while the key is held
+							event.preventDefault();
+							event.stopPropagation();
+							if (active_item) active_item.click();
+						}
+					});
+
+					// Escape closes the dropdown when the key is released, which is when the domain selector would otherwise open
+					wrapper.addEventListener('keyup', (event) => {
+						if (event.key === 'Escape' && dropdown.style.display === 'block') {
+							event.stopPropagation();
+							dropdown.style.display = 'none';
+						}
+					});
+
+					// Using the scroll bar leaves focus in the field
+					dropdown.addEventListener('mousedown', (event) => {
+						if (event.target === dropdown) event.preventDefault();
+					});
+
+					// Close the dropdown when focus moves on, as a click elsewhere does
+					wrapper.addEventListener('focusout', (event) => {
+						if (event.relatedTarget && !wrapper.contains(event.relatedTarget)) {
+							dropdown.style.display = 'none';
 						}
 					});
 
@@ -1045,6 +1142,9 @@
 					input.type = 'text';
 					input.className = 'formfld domain-search-input';
 					input.placeholder = '{/literal}{$text.label_search_domains}{literal}..';
+					input.setAttribute('role', 'combobox');
+					input.setAttribute('aria-autocomplete', 'list');
+					input.setAttribute('aria-expanded', 'false');
 
 					var clear_button = document.createElement('button');
 					clear_button.type = 'button';
@@ -1054,8 +1154,11 @@
 
 					var results = document.createElement('div');
 					results.className = 'domain-search-results'; 
+					results.id = 'domain_search_results_' + document.querySelectorAll('.domain-search-results').length;
 					results.setAttribute('role', 'listbox');
+					results.tabIndex = -1;
 					results.style.display = 'none';
+					input.setAttribute('aria-controls', results.id);
 
 					picker.appendChild(input);
 					picker.appendChild(clear_button);
@@ -1098,10 +1201,13 @@
 						active_index = -1;
 						results.style.display = 'none';
 						results.innerHTML = '';
+						input.setAttribute('aria-expanded', 'false');
+						input.removeAttribute('aria-activedescendant');
 					}
 
 					function open_results() {
 						results.style.display = 'block';
+						input.setAttribute('aria-expanded', 'true');
 					}
 
 					function score_item(item, query) {
@@ -1146,11 +1252,15 @@
 
 						current_items = matches.slice(0, 50);
 						results.innerHTML = '';
-						active_index = current_items.length > 0 ? 0 : -1;
+						active_index = -1;
+						input.removeAttribute('aria-activedescendant');
 
 						if (current_items.length === 0) {
 							var empty = document.createElement('div');
 							empty.className = 'domain-search-empty';
+							empty.id = results.id + '_empty';
+							empty.setAttribute('role', 'option');
+							empty.setAttribute('aria-disabled', 'true');
 							empty.innerText = '{/literal}{$text.label_no_matching_domains}{literal}...';
 							results.appendChild(empty);
 							open_results();
@@ -1159,7 +1269,9 @@
 
 						for (var r = 0; r < current_items.length; r++) {
 							var row = document.createElement('div');
-							row.className = 'domain-search-result-item' + (r === active_index ? ' active' : '');
+							row.className = 'domain-search-result-item';
+							row.id = results.id + '_' + r;
+							row.setAttribute('role', 'option');
 							row.setAttribute('data-index', r);
 							var name = document.createElement('span');
 							name.className = 'domain-search-result-name';
@@ -1180,9 +1292,14 @@
 					}
 
 					function update_active_row() {
-						var rows = results.querySelectorAll('.domain-search-result-item');
+						var rows = results.children;
 						for (var i = 0; i < rows.length; i++) {
 							rows[i].classList.toggle('active', i === active_index);
+							rows[i].setAttribute('aria-selected', i === active_index);
+						}
+						if (rows[active_index]) {
+							input.setAttribute('aria-activedescendant', rows[active_index].id);
+							rows[active_index].scrollIntoView({ block: 'nearest' });
 						}
 					}
 
@@ -1194,9 +1311,9 @@
 					}
 
 					results.addEventListener('mousedown', function(event) {
+						event.preventDefault();
 						var row = event.target.closest('.domain-search-result-item');
 						if (!row) { return; }
-						event.preventDefault();
 						var index = parseInt(row.getAttribute('data-index'), 10);
 						if (!isNaN(index) && current_items[index]) {
 							select_value(current_items[index].domain_uuid);
@@ -1211,7 +1328,18 @@
 						render_results();
 					});
 
+					//close the list when focus moves on
+					picker.addEventListener('focusout', function(event) {
+						if (event.relatedTarget && !picker.contains(event.relatedTarget)) { close_results(); }
+					});
+
 					input.addEventListener('keydown', function(event) {
+						//a held enter must not submit the form after choosing a row
+						if (event.key === 'Enter' && event.repeat) {
+							event.stopPropagation();
+							event.preventDefault();
+							return;
+						}
 						if (results.style.display !== 'block') {
 							if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
 								render_results();
@@ -1220,7 +1348,7 @@
 							return;
 						}
 						if (event.key === 'ArrowDown') {
-							if (active_index < current_items.length - 1) { active_index++; }
+							if (active_index < results.children.length - 1) { active_index++; }
 							update_active_row();
 							event.preventDefault();
 						}
@@ -1230,13 +1358,24 @@
 							event.preventDefault();
 						}
 						else if (event.key === 'Enter') {
-							if (active_index > -1 && current_items[active_index]) {
-								select_value(current_items[active_index].domain_uuid);
+							//the first match unless the arrow keys picked a row, which then must not also submit the form
+							var item = current_items[Math.max(active_index, 0)];
+							if (active_index > -1) {
+								event.stopPropagation();
+								event.preventDefault();
+							}
+							if (item) {
+								select_value(item.domain_uuid);
 								event.preventDefault();
 							}
 						}
-						else if (event.key === 'Escape') {
+					});
+
+					//escape closes the list when the key is released, which is when the domain selector would otherwise open
+					picker.addEventListener('keyup', function(event) {
+						if (event.key === 'Escape' && results.style.display === 'block') {
 							close_results();
+							event.stopPropagation();
 						}
 					});
 
@@ -1326,6 +1465,7 @@
 					trigger_btn.addEventListener('click', (event) => {
 						event.stopPropagation();
 						is_open = !is_open;
+						trigger_btn.setAttribute('aria-expanded', is_open);
 						if (is_open) {
 							dropdown_list.classList.add('open');
 							search_input.focus();
@@ -1340,6 +1480,36 @@
 						if (!container.contains(event.target)) {
 							is_open = false;
 							dropdown_list.classList.remove('open');
+							trigger_btn.setAttribute('aria-expanded', 'false');
+						}
+					});
+
+					// Toggle dropdown with the keyboard, when the key is released so that holding it does not reach the search box
+					trigger_btn.addEventListener('keydown', (event) => {
+						if (event.key === 'Enter' || event.key === ' ') {
+							event.preventDefault();
+							event.stopPropagation();
+						}
+					});
+					trigger_btn.addEventListener('keyup', (event) => {
+						if (event.key === 'Enter' || event.key === ' ') {
+							trigger_btn.click();
+						}
+					});
+
+					// Close dropdown with escape when the key is released, which is when the domain selector would otherwise open
+					container.addEventListener('keyup', (event) => {
+						if (event.key === 'Escape' && is_open) {
+							event.stopPropagation();
+							trigger_btn.click();
+							trigger_btn.focus();
+						}
+					});
+
+					// Close dropdown if focus moves outside
+					container.addEventListener('focusout', (event) => {
+						if (is_open && event.relatedTarget && !container.contains(event.relatedTarget)) {
+							trigger_btn.click();
 						}
 					});
 
@@ -1411,7 +1581,7 @@
 						if (selected_count === 0) {
 							placeholder.style.display = 'block';
 							trigger_btn.innerHTML = `<span class="placeholder_text">{/literal}{$text.label_select}{literal}...</span>`;
-							trigger_btn.innerHTML += `<i class='fa-solid fa-angle-down' style='position: absolute; right: 6px; transform: scale(0.70, 0.75);'></i>`;
+							trigger_btn.innerHTML += `<i class='fa-solid fa-angle-down' style='position: absolute; right: 6px; transform: scale(0.70, 0.75);' aria-hidden='true'></i>`;
 						}
 						else {
 							placeholder.style.display = 'none';
@@ -1425,7 +1595,7 @@
 
 								html += `<span class="tag" data-value="${box.value}">`;
 								html += `	${label}`;
-								html += `	<span onclick="remove_option('${box.value}')">&times;</span>`;
+								html += `	<span onclick="remove_option('${box.value}')" aria-hidden="true">&times;</span>`;
 								html += `</span>`;
 							});
 
@@ -2106,7 +2276,7 @@
 	{*//domain selector *}
 	{if $authenticated && $domain_selector_enabled}
 
-		<div id='domains_container'>
+		<div id='domains_container' role='dialog' aria-label="{$text.theme_title_domains}">
 			<input type='hidden' id='domains_visible' value='0'>
 			<div id='domains_block'>
 				<div id='domains_header'>

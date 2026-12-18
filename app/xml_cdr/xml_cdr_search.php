@@ -175,10 +175,10 @@
 		echo "		</td>\n";
 		echo "	</tr>\n";
 		echo "	<tr>\n";
-		echo "		<td class='vncell'>".$text['label-extensions']."</td>\n";
+		echo "		<td class='vncell' id='label_extensions'>".$text['label-extensions']."</td>\n";
 		echo "		<td class='vtable'>\n";
 		echo "			<div class='multiselect_container'>\n";
-		echo "				<div class='selected_values' id='selected_values'>\n";
+		echo "				<div class='selected_values' id='selected_values' role='button' tabindex='0' aria-expanded='false' aria-controls='dropdown_list' aria-labelledby='label_extensions selected_values'>\n";
 		echo "					<span class='placeholder_text'>".$text['label-select']."...</span>\n";
 		echo "				</div>\n";
 
