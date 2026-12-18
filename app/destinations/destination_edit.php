@@ -1609,8 +1609,8 @@
 	}
 
 //decode the json to an array
-	$destination_conditions = json_decode($destination_conditions ?? '', true);
-	$destination_actions = json_decode($destination_actions ?? '', true);
+	$destination_conditions = is_string($destination_conditions) ? json_decode($destination_conditions, true) : [];
+	$destination_actions = is_string($destination_actions) ? json_decode($destination_actions, true) : [];
 
 //prepare the conditions array, add an empty row
 	if (!empty($destination_conditions)) {
