@@ -155,6 +155,27 @@
 	if (!is_numeric($rows_per_page) || $rows_per_page < 1) {
 		$rows_per_page = 50;
 	}
+
+//get the total number of rows for paging
+	if (empty($num_rows)) {
+		$sql = "select count(r.call_recording_uuid) ";
+		$sql .= "from view_call_recordings as r, v_domains as d ";
+		$sql .= "where true ";
+		if ($show != "all" || !permission_exists('call_recording_all')) {
+			$sql .= "and r.domain_uuid = :domain_uuid ";
+			$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+		}
+		$sql .= "and r.domain_uuid = d.domain_uuid ";
+		if (!empty($sql_search)) {
+			$sql .= "and ".$sql_search;
+		}
+		$num_rows = $database->select($sql, $parameters ?? null, 'column');
+		unset($sql);
+	}
+
+//prepare to page the results
+	list($paging_controls, $rows_per_page) = paging($num_rows, $query_string, $rows_per_page);
+	list($paging_controls_mini, $rows_per_page) = paging($num_rows, $query_string, $rows_per_page, true);
 	$offset = intval($rows_per_page) * intval($page);
 
 //get the list
@@ -183,12 +204,9 @@
 //set the result count, used to disable the next page button when this is the last page
 	$result_count = is_array($call_recordings) ? sizeof($call_recordings) : 0;
 
-//prepare to page the results
-	$rows_per_page = $settings->get('domain', 'paging', 50);
-	if (!is_numeric($rows_per_page) || $rows_per_page < 1) { $rows_per_page = 50; }
-	list($paging_controls, $rows_per_page) = paging($result_count, $query_string, $rows_per_page);
-	list($paging_controls_mini, $rows_per_page) = paging($result_count, $query_string, $rows_per_page, true);
-	$offset = intval($rows_per_page) * intval($page);
+//regenerate paging controls with result_count for proper last-page detection
+	list($paging_controls, $rows_per_page) = paging($num_rows, $query_string, $rows_per_page, false, $result_count);
+	list($paging_controls_mini, $rows_per_page) = paging($num_rows, $query_string, $rows_per_page, true, $result_count);
 
 //create token
 	$object = new token;
