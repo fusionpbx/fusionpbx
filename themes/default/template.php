@@ -255,7 +255,7 @@
 				{/literal}
 		{/if}
 
-	//list headings are column headers, and the cell holding the box that selects all is not one. Nor is a heading that
+	//list headings are column headers, and a cell holding only the box that selects all is not one. Nor is a heading that
 	//repeats the one at the top of its column, since each cell is given every heading in its column and screen readers
 	//would read them all. Browsers decide this by guesswork, and screen readers note each cell's column heading when they
 	//first read a table, so it is settled here before the page finishes loading.
@@ -266,8 +266,10 @@
 			var list = heading.closest('table');
 			if (!first_rows.has(list)) { first_rows.set(list, heading.parentElement); }
 			var first = first_rows.get(list).cells[heading.cellIndex];
-			var repeated = first && first != heading && first.textContent.trim() == heading.textContent.trim();
-			heading.setAttribute('role', repeated || heading.querySelector('input[type=checkbox]') ? 'cell' : 'columnheader');
+			var name = heading.textContent.trim();
+			var repeated = first && first != heading && first.textContent.trim() == name;
+			var select_all = name == '' && heading.querySelector('input[type=checkbox]');
+			heading.setAttribute('role', repeated || select_all ? 'cell' : 'columnheader');
 		});
 	});
 	{/literal}
