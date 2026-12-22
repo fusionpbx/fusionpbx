@@ -1196,8 +1196,11 @@ function normalize_date_time_value($value) {
 </style>
 <script type="text/javascript">
 
+	// Each condition row needs an id that is unique on the page: the element ids and the
+	// form field names are built from it, and a repeated id makes one row overwrite another
+	var condition_id_counter = 0;
 	function add_condition(group_id, type) {
-		var condition_id = Math.floor((Math.random() * 1000) + 1);
+		var condition_id = ++condition_id_counter;
 		var html = "<table class='tc-condition-row' cellpadding='0' cellspacing='0' border='0' style='margin-top: 3px;' width='100%'>";
 		html += "	<tr>";
 		html += "		<td class='tc-condition-cell' style='vertical-align: middle; min-width: 420px;' width='100%' nowrap='nowrap'>";
@@ -2331,6 +2334,9 @@ if ($action == 'update') {
 									// the time of day is stored in FreeSWITCH as minutes since midnight
 									if ($cond_var == 'minute-of-day') {
 										$cond_var = 'time-of-day';
+
+										// Adjust time one minute earlier to match the custom condition handling, the save adds one minute back
+										$cond_val_start = max(((int) $cond_val_start) - 1, 0);
 
 										// the hours are the whole hours since midnight; when the value is less than 60 the hour is 0 and the minutes are the value
 										$cond_val_start_hours = floor($cond_val_start / 60);
