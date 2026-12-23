@@ -1,0 +1,11 @@
+[Unit]
+Description=Export FusionPBX audit rows every minute
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+AccuracySec=15s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,14 @@
+[Unit]
+Description=Export new FusionPBX auth and setting changes
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=fpbxaudit
+Group=fpbxaudit
+ExecStart=/usr/bin/python3 /usr/local/sbin/fusionpbx-audit-export.py
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/log/fusionpbx-audit /var/lib/fusionpbx-audit /run/postgresql
