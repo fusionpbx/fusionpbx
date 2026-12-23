@@ -1610,7 +1610,9 @@ class operator_panel_service extends base_websocket_system_service implements we
 					}
 
 					// The destination gets routed through the extension's dialplan context
-					$originate_cmd = "originate {sip_auto_answer=true,origination_caller_id_number=$source}user/$source@$domain_name $dest XML $originate_context";
+					// Auto-answer applies to the source phone only: sip_h_Call-Info must be overridden,
+					// otherwise FreeSWITCH copies "answer-after=0" to the destination leg as well
+					$originate_cmd = "originate {sip_auto_answer=true,origination_caller_id_number=$source,sip_h_Call-Info=_undef_}user/$source@$domain_name $dest XML $originate_context";
 
 					// Log the originate command attempt
 					$this->debug("Originate: from=$source to=$dest domain=$domain_name context=$originate_context cmd=$originate_cmd");
