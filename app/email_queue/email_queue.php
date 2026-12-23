@@ -35,6 +35,9 @@
 		exit;
 	}
 
+//define the global database
+	global $database;
+
 //add multi-lingual support
 	$language = new text;
 	$text = $language->get();
@@ -45,6 +48,7 @@
 	$order = ($_GET['order'] ?? '') === 'asc' ? 'asc' : 'desc';
 	$search = $_GET['search'] ?? '';
 	$email_status = $_GET['email_status'] ?? '';
+	$show = $_GET['show'] ?? '';
 
 // Build the query string
 	$param = [];
@@ -62,6 +66,9 @@
 	}
 	if (!empty($email_status)) {
 		$param['email_status'] = $email_status;
+	}
+	if (!empty($show) && $show == 'all' && permission_exists('email_queue_all')) {
+		$param['show'] = $show;
 	}
 	$query_string = http_build_query($param);
 
@@ -120,6 +127,10 @@
 	$sql = "select count(email_queue_uuid) ";
 	$sql .= "from v_email_queue ";
 	$sql .= "where true ";
+	if (empty($show) || $show != 'all' || !permission_exists('email_queue_all')) {
+		$sql .= "and (domain_uuid = :domain_uuid or domain_uuid is null) ";
+		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+	}
 	if (!empty($search)) {
 		$sql .= "and (";
 		$sql .= "	lower(email_from) like :search ";
@@ -134,10 +145,6 @@
 		$sql .= "and email_status = :email_status ";
 		$parameters['email_status'] = $email_status;
 	}
-	//else {
-	//	$sql .= "where (domain_uuid = :domain_uuid or domain_uuid is null) ";
-	//	$parameters['domain_uuid'] = $domain_uuid;
-	//}
 	$num_rows = $database->select($sql, $parameters ?? null, 'column');
 	unset($sql, $parameters);
 
@@ -164,6 +171,7 @@
 	$sql .= "to_char(timezone(:time_zone, email_date), 'DD Mon YYYY') as email_date_formatted, \n";
 	$sql .= "to_char(timezone(:time_zone, email_date), '".$time_format."') as email_time_formatted, \n";
 	$sql .= "email_queue_uuid, ";
+	$sql .= "domain_uuid, ";
 	$sql .= "hostname, ";
 	$sql .= "email_from, ";
 	$sql .= "email_to, ";
@@ -174,6 +182,10 @@
 	$sql .= "email_retry_count ";
 	$sql .= "from v_email_queue ";
 	$sql .= "where true ";
+	if (empty($show) || $show != 'all' || !permission_exists('email_queue_all')) {
+		$sql .= "and (domain_uuid = :domain_uuid or domain_uuid is null) ";
+		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+	}
 	if (!empty($search)) {
 		$sql .= "and (";
 		$sql .= "	lower(email_from) like :search ";
@@ -253,6 +265,9 @@
 	echo button::create(['label'=>$text['button-send'],'icon'=>'envelope','type'=>'submit','id'=>'send_button']);
 	echo "		</span>\n";
 	echo "		</form>";
+	if ($show !== 'all' && permission_exists('email_queue_all')) {
+		echo button::create(['type'=>'button','label'=>$text['button-show_all'],'icon'=>$settings->get('theme', 'button_icon_all'),'link'=>'?show=all']);
+	}
 	if (permission_exists('email_queue_edit') && $email_queue) {
 		echo button::create(['type'=>'button','label'=>$text['button-resend'],'icon'=>$settings->get('theme', 'button_icon_email'),'id'=>'btn_resend','name'=>'btn_resend','collapse'=>'hide-xs','style'=>'display: none; margin-left: 15px;','class'=>'+revealed','onclick'=>"modal_open('modal-resend','btn_resend');"]);
 	}
@@ -273,9 +288,6 @@
 			echo "		<input type='hidden' name='".escape($key)."' value='".escape($value)."'>\n";
 		}
 	}
-	//if ($show !== 'all' && permission_exists('email_queue_all')) {
-	//	echo button::create(['type'=>'button','label'=>$text['button-show_all'],'icon'=>$settings->get('theme', 'button_icon_all'),'link'=>'?show=all']);
-	//}
 	echo 		"<input type='text' class='txt list-search' style='margin-left: 0;' name='search' id='search' value=\"".escape($search ?? '')."\" placeholder=\"".$text['label-search']."\" />";
 	echo button::create(['label'=>$text['button-search'],'icon'=>$settings->get('theme', 'button_icon_search'),'type'=>'submit','id'=>'btn_search']);
 	if ($paging_controls_mini != '') {
@@ -311,9 +323,9 @@
 		echo "		<input type='checkbox' id='checkbox_all' name='checkbox_all' onclick='list_all_toggle(); checkbox_on_change(this);' ".(empty($email_queue) ? "style='visibility: hidden;'" : null).">\n";
 		echo "	</th>\n";
 	}
-	//if ($show == 'all' && permission_exists('email_queue_all')) {
-	//	echo th_order_by('domain_name', $text['label-domain'], $order_by, $order);
-	//}
+	if ($show == 'all' && permission_exists('email_queue_all')) {
+		echo "<th class='shrink hide-md-dn'>".$text['label-domain']."</th>\n";
+	}
 	//echo th_order_by('email_date', $text['label-email_date'], $order_by, $order);
 	echo "<th class='center shrink'>".$text['label-date']."</th>\n";
 	echo "<th class='center shrink hide-md-dn'>".$text['label-time']."</th>\n";
@@ -347,9 +359,9 @@
 				echo "		<input type='hidden' name='email_queue[$x][email_queue_uuid]' value='".escape($row['email_queue_uuid'])."' />\n";
 				echo "	</td>\n";
 			}
-			//if ($show == 'all' && permission_exists('email_queue_all')) {
-			//	echo "	<td>".escape($_SESSION['domains'][$row['domain_uuid']]['domain_name'])."</td>\n";
-			//}
+			if ($show == 'all' && permission_exists('email_queue_all')) {
+				echo "	<td class='shrink hide-md-dn'>".(!empty($row['domain_uuid']) && isset($_SESSION['domains'][$row['domain_uuid']]['domain_name']) ? escape($_SESSION['domains'][$row['domain_uuid']]['domain_name']) : $text['label-global'])."</td>\n";
+			}
 			if (permission_exists('email_queue_edit')) {
 				//echo "	<td><a href='".$list_row_url."' title=\"".$text['button-edit']."\">".escape($row['email_date'])."</a></td>\n";
 				echo "	<td nowrap='nowrap'><a href='".$list_row_url."' title=\"".$text['button-edit']."\">".escape($row['email_date_formatted'])."</a></td>\n";
