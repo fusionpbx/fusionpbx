@@ -74,6 +74,9 @@ let agents_list = [];
 /** Debounce timer for extensions re-render triggered by channel events. */
 let extensions_render_debounce = null;
 
+/** True when render_extensions_tab was skipped because a dial input was open. */
+let extensions_render_deferred = false;
+
 /** UUID of the call being dragged from the Calls tab onto an extension block. */
 let dragged_call_uuid = null;
 
@@ -876,7 +879,9 @@ function rebuild_parked_calls_map() {
  */
 function load_calls_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'calls_active', {domain_name: domain_name})
+	// The domain is attached by the websocket server from the authenticated
+	// session, so it is deliberately not sent here.
+	ws.request('active.operator.panel', 'calls_active')
 		.then(response => {
 			apply_calls_snapshot(response.payload || []);
 		})
@@ -911,7 +916,7 @@ function on_calls_snapshot_event(event) {
 
 function load_parked_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'parked_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'parked_active')
 		.then(response => {
 			apply_parked_snapshot(response.payload || []);
 		})
@@ -1500,7 +1505,7 @@ function render_calls_tab() {
  */
 function load_conferences_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'conferences_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'conferences_active')
 		.then(response => {
 			const conferences = response.payload || [];
 			conferences_map.clear();
@@ -1732,7 +1737,7 @@ function render_conferences_tab() {
  */
 function load_agents_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'agents_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'agents_active')
 		.then(response => {
 			agents_list = response.payload || [];
 			render_agents_tab();
@@ -1838,6 +1843,8 @@ function render_agents_tab() {
 
 /**
  * Send a generic action to the service.
+ * The realm is attached by the websocket server from the authenticated
+ * session, so domain_name / context are deliberately not sent here.
  * @param {string} action
  * @param {object} extra   Additional payload fields.
  * @returns {Promise}
@@ -1847,7 +1854,7 @@ function send_action(action, extra) {
 		console.error('[OP] Cannot send action: WebSocket not connected');
 		return Promise.reject(new Error('Not connected'));
 	}
-	return ws.request('active.operator.panel', 'action', Object.assign({ action, domain_name }, extra));
+	return ws.request('active.operator.panel', 'action', Object.assign({ action }, extra));
 }
 
 /** Handle action responses from the server. */
@@ -2307,16 +2314,17 @@ function open_transfer_modal(uuid, source_ext) {
 /**
  * Initialize contact autocomplete for an input field.
  * @param {HTMLInputElement} input_field The input element to attach autocomplete to
+ * @param {Function} [on_select] Called after a suggestion has been filled into the input
  */
-function init_contact_autocomplete(input_field) {
+function init_contact_autocomplete(input_field, on_select) {
 	if (!input_field) return;
 
-	// Assign a stable ID so we can scope cleanup to this specific input
-	if (!input_field.dataset.acId) input_field.dataset.acId = 'ac_' + Math.random().toString(36).slice(2);
-	const ac_id = input_field.dataset.acId;
+	// Attach listeners only once per input
+	if (input_field.dataset.acId) return;
 
-	// Remove any existing autocomplete list tied to this input
-	document.querySelectorAll('.op-autocomplete-list[data-for="' + ac_id + '"]').forEach(el => el.remove());
+	// Assign a stable ID so we can scope cleanup to this specific input
+	input_field.dataset.acId = 'ac_' + Math.random().toString(36).slice(2);
+	const ac_id = input_field.dataset.acId;
 
 	let autocomplete_list = null;
 	let autocomplete_items = [];
@@ -2334,6 +2342,8 @@ function init_contact_autocomplete(input_field) {
 		fetch('autocomplete.php?term=' + encodeURIComponent(term))
 			.then(response => response.json())
 			.then(data => {
+				// Ignore late responses: input closed, removed, or text changed since
+				if (input_field.getClientRects().length === 0 || (input_field.value || '').trim() !== term) return;
 				autocomplete_items = data || [];
 				display_autocomplete_suggestions(autocomplete_items);
 			})
@@ -2351,6 +2361,8 @@ function init_contact_autocomplete(input_field) {
 			autocomplete_list = document.createElement('ul');
 			autocomplete_list.className = 'op-autocomplete-list';
 			autocomplete_list.dataset.for = ac_id;
+			// Keep focus in the input so clicking a suggestion doesn't blur (and close) it
+			autocomplete_list.addEventListener('mousedown', e => e.preventDefault());
 			document.body.appendChild(autocomplete_list);
 		}
 
@@ -2406,6 +2418,7 @@ function init_contact_autocomplete(input_field) {
 		hide_autocomplete();
 		// Trigger change event in case there are listeners
 		input_field.dispatchEvent(new Event('change'));
+		if (typeof on_select === 'function') on_select();
 	}
 
 	/**
@@ -2463,6 +2476,8 @@ function init_contact_autocomplete(input_field) {
 			case 'Enter':
 				event.preventDefault();
 				if (selected_index >= 0 && autocomplete_items[selected_index]) {
+					// Use the highlighted item; don't let the inline Enter handler dial the typed text
+					event.stopImmediatePropagation();
 					select_autocomplete_item(autocomplete_items[selected_index]);
 				}
 				break;
@@ -2492,8 +2507,8 @@ function init_contact_autocomplete(input_field) {
 		}
 	});
 
-	// Keyboard event listener
-	input_field.addEventListener('keydown', handle_keyboard);
+	// Keyboard event listener (capture: must run before the inline onkeydown)
+	input_field.addEventListener('keydown', handle_keyboard, true);
 
 	// Hide autocomplete when input loses focus
 	input_field.addEventListener('blur', function() {
@@ -2524,7 +2539,6 @@ function confirm_transfer() {
 	const payload = {
 		uuid,
 		destination,
-		context: domain_name,
 		source_extension: source_ext,
 	};
 	if (source_ext) payload.bleg = true;
@@ -2568,7 +2582,6 @@ function complete_attended_transfer() {
 		parked_uuid,
 		operator_uuid,
 		destination,
-		context: domain_name,
 	}).then(function() {
 		show_toast(text['message-transfer_completed'] || 'Transfer completed', 'success');
 	}).catch(console.error);
@@ -2630,7 +2643,7 @@ function show_ringing_action_modal(target_uuid, from_ext, target_ext) {
 			}
 		}
 		if (a_leg) {
-			send_action('transfer', { uuid: a_leg, destination: from_ext, context: domain_name })
+			send_action('transfer', { uuid: a_leg, destination: from_ext })
 				.then(() => show_toast(text['label-call_intercepted'] || 'Call intercepted', 'success'))
 				.catch((err) => {
 					console.error(err);
@@ -2956,7 +2969,7 @@ function show_toast(message, variant) {
  */
 function load_extensions_snapshot() {
 	if (!ws || ws.ws.readyState !== WebSocket.OPEN) return;
-	ws.request('active.operator.panel', 'extensions_active', {domain_name: domain_name})
+	ws.request('active.operator.panel', 'extensions_active')
 		.then(response => {
 			extensions_map.clear();
 			(response.payload || []).forEach(ext => {
@@ -3243,7 +3256,7 @@ function render_ext_block(ext, is_mine) {
 			`<img src="../operator_panel/resources/images/keypad_call.png" width="12" height="12" alt="${esc(text['label-dial'] || 'Dial')}">` +
 			`</button>` +
 			`<input type="text" class="op-ext-dial-input d-none" placeholder="${esc(text['label-destination'] || 'Destination')}" ` +
-			`onkeydown="if (event.key === 'Enter') submit_ext_dial('${esc(num)}', event)" onblur="toggle_ext_dialpad('${esc(num)}', event)" onclick="event.stopPropagation()">` +
+			`onkeydown="if (event.key === 'Enter') submit_ext_dial('${esc(num)}', event)" onblur="close_ext_dialpad(this)" onclick="event.stopPropagation()">` +
 			`</div>`
 		: '';
 	const live_call_meta_html = has_live_call
@@ -3691,6 +3704,15 @@ function render_extensions_tab() {
 	const my_container = document.getElementById('my_extensions_container');
 	if (!container) return;
 
+	/* While an inline dial input is open, defer rendering so the input (and its
+	   autocomplete list) isn't destroyed while the operator is typing. The
+	   deferred render fires when the input closes. */
+	if (document.querySelector('.op-ext-dial-input:not(.d-none)')) {
+		extensions_render_deferred = true;
+		return;
+	}
+	extensions_render_deferred = false;
+
 	// When "Show Unregistered" is disabled, hide unregistered extensions
 	// entirely (a live call on one can still appear in the Calls tab).
 	const all    = Array.from(extensions_map.values()).filter(e => show_unregistered || e.registered === true);
@@ -4003,7 +4025,7 @@ function on_parked_drop(event) {
 	dragged_extension = null;
 	dragged_parked_uuid = null;
 
-	const payload = { uuid, destination: park_destination, context: domain_name };
+	const payload = { uuid, destination: park_destination };
 	// Parking leg rules:
 	// - Inbound call: park A-leg
 	// - Outbound call: park B-leg
@@ -4053,6 +4075,14 @@ function set_drag_visual_state(is_dragging) {
 	document.body.classList.toggle('op-dragging', !!is_dragging);
 }
 
+/** Close an inline dialpad input and run any render deferred while it was open. */
+function close_ext_dialpad(input) {
+	if (!input) return;
+	input.classList.add('d-none');
+	input.value = '';
+	if (extensions_render_deferred) schedule_extensions_render();
+}
+
 /** Toggle inline dialpad input for an extension block. */
 function toggle_ext_dialpad(ext_number, event) {
 	if (event) {
@@ -4068,13 +4098,13 @@ function toggle_ext_dialpad(ext_number, event) {
 
 	const visible = !input.classList.contains('d-none');
 	if (visible) {
-		input.classList.add('d-none');
-		input.value = '';
+		close_ext_dialpad(input);
 		return;
 	}
 
 	input.classList.remove('d-none');
-		init_contact_autocomplete(input);
+	// Selecting a suggestion places the call right away
+	init_contact_autocomplete(input, () => submit_ext_dial(ext_number));
 	setTimeout(() => input.focus(), 10);
 }
 
@@ -4098,12 +4128,9 @@ function submit_ext_dial(ext_number, event) {
 		return;
 	}
 
-	send_action('originate', { source: ext_number, destination })
-		.then(() => {
-			input.value = '';
-			input.classList.add('d-none');
-		})
-		.catch(console.error);
+	// Close right away so a second Enter can't place the call twice
+	close_ext_dialpad(input);
+	send_action('originate', { source: ext_number, destination }).catch(console.error);
 }
 
 /**
@@ -4164,7 +4191,7 @@ function on_ext_drop(ext_number, event) {
 		if (source_ext && source_ext === ext_number) return;
 		// When dragged from an extension block the UUID is the extension's own
 		// leg; use -bleg so FreeSWITCH transfers the *other* leg (the caller).
-		const payload = { uuid, destination: ext_number, context: domain_name };
+		const payload = { uuid, destination: ext_number };
 		if (source_ext) payload.bleg = true;
 		const action = get_transfer_action_from_button();
 		send_action(action, payload)
@@ -4181,7 +4208,7 @@ function on_ext_drop(ext_number, event) {
 		remove_parked_call_by_uuid(uuid);
 		render_parked_side_card();
 		render_parked_tab();
-		send_action('transfer', { uuid, destination: ext_number, context: domain_name })
+		send_action('transfer', { uuid, destination: ext_number })
 			.then(() => {
 				setTimeout(load_parked_snapshot, 600);
 				setTimeout(load_parked_snapshot, 1500);

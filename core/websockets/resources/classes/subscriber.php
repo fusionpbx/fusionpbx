@@ -458,12 +458,42 @@ class subscriber {
 	/**
 	 * Returns the domain name used.
 	 * <p>Note:<br>
-	 * This value is not validated in the object and must be validated.</p>
+	 * This value is normalized by self::normalize_domain_name() so it is safe
+	 * to compare against a channel context or interpolate into an event socket
+	 * command. An empty string means the stored value is not a plain domain.</p>
 	 *
 	 * @return string
 	 */
 	public function get_domain_name(): string {
-		return $this->domain_name;
+		return self::normalize_domain_name($this->domain_name);
+	}
+
+	/**
+	 * Normalizes a domain name to a plain host/domain form.
+	 * <p>The subscriber's domain comes from the authenticated token and is
+	 * treated as trusted, but it still reaches FreeSWITCH event socket commands
+	 * and recording paths. Normalizing here keeps every consumer (domain scoped
+	 * lookups, filter construction, command interpolation) on one trusted value
+	 * instead of each guarding its own copy.</p>
+	 *
+	 * @param string $domain_name Raw domain name as stored on the subscriber.
+	 *
+	 * @return string The normalized domain name, or an empty string when the
+	 *                value is not a plain host/domain name.
+	 */
+	public static function normalize_domain_name(string $domain_name): string {
+		$domain_name = trim($domain_name);
+		if ($domain_name === '') {
+			return '';
+		}
+		// Drop a trailing port (example.com:5060) then reject anything left that
+		// is not a plain host/domain name. Characters such as { } ; & space and
+		// newline are the structural characters of event socket commands.
+		$domain_name = (string) preg_replace('/:\d+$/', '', $domain_name);
+		if (!preg_match('/^[0-9A-Za-z._-]+$/', $domain_name)) {
+			return '';
+		}
+		return $domain_name;
 	}
 
 	/**
