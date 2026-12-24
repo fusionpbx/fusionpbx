@@ -761,7 +761,7 @@
 		<!-- On Hold Reminder Tone -->
 		<!-- Yes, No -->
 		<!-- Pvalue P26006 -->
-		<item name="account.{$row.line_number}.call.onHoldReminderTone">Yes</item>
+		<item name="account.{$row.line_number}.call.onHoldReminderTone">{if isset($grandstream_on_hold_reminder_tone)}{$grandstream_on_hold_reminder_tone}{else}No{/if}</item>
 
 		<!-- RFC2543 Hold -->
 		<!-- Yes, No -->

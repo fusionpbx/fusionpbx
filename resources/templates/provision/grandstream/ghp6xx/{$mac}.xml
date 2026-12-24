@@ -701,7 +701,7 @@
 		<!-- Account 1 MOH -->
   		<!-- On Hold Reminder Tone -->
 		<!-- Yes, No -->
-		<item name="account.{$line}.call.onholdremindertone">No</item>
+		<item name="account.{$line}.call.onholdremindertone">{if isset($grandstream_on_hold_reminder_tone)}{$grandstream_on_hold_reminder_tone}{else}No{/if}</item>
 
 		<!-- Music On Hold URI -->
 		<item name="account.{$line}.sip.musiconholduri"></item>

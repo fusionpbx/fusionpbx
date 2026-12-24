@@ -532,7 +532,7 @@
 
 		<!-- On Hold Reminder Tone -->
 		<!-- Yes, No -->
-		<item name="account.{$line}.call.onHoldReminderTone">Yes</item>
+		<item name="account.{$line}.call.onHoldReminderTone">{if isset($grandstream_on_hold_reminder_tone)}{$grandstream_on_hold_reminder_tone}{else}No{/if}</item>
 
 		<!-- RFC2543 Hold -->
 		<!-- Yes, No -->
