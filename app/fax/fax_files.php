@@ -119,6 +119,7 @@
 			//set database fields as variables
 				$fax_name = $row["fax_name"];
 				$fax_extension = $row["fax_extension"];
+				$fax_extension_assigned = $row["fax_extension"];
 		}
 		else {
 			if (!permission_exists('fax_extension_view_domain')) {
@@ -140,6 +141,12 @@
 		//sanitize the values that are used in the file name and path
 		$fax_extension = preg_replace('/[^0-9]/', '', $_GET['ext']);
 		$fax_filename = preg_replace('/[\/\\\&\%\#\r\n]/', '', $_GET['filename']);
+
+		//users without domain wide access may only download files of their assigned fax extension
+		if (!permission_exists('fax_extension_view_domain') && (empty($fax_extension_assigned) || $fax_extension !== (string) $fax_extension_assigned)) {
+			echo "access denied";
+			exit;
+		}
 
 		//check if the file is in the inbox or sent directory
 		if ($_GET['type'] == "fax_inbox") {
