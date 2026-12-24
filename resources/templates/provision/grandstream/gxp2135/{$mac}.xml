@@ -29,7 +29,7 @@
 		{/if}
 
 		<!-- Account Name -->
-		<item name="account.{$row.line_number}.name">{$row.label}</item>
+		<item name="account.{$row.line_number}.name">{if !empty($row.display_name) && (empty($row.label) || $row.label == $row.user_id || $row.label == $row.auth_id)}{$row.display_name}{else}{$row.label}{/if}</item>
 
 		<!-- SIP Server -->
 		{if isset($row.server_address_primary)}
