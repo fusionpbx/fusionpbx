@@ -7701,7 +7701,9 @@
     <!-- # Notification Tone Volume -->
     <!-- # Number: 0-7. Default is 5. -->
     <!-- # Mandatory -->
-    <P8399>5</P8399>
+    {if isset($grandstream_notification_tone_volume)}
+    <P8399>{$grandstream_notification_tone_volume}</P8399>
+    {/if}
 
     <!-- # Lock Speaker Volume. 0 - No, 1 - Ring, 2 - Talk, 3 - Both. Default is 0 -->
     <!-- # Number: 0, 1, 2, 3 -->

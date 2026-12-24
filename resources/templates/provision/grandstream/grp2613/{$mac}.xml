@@ -4210,7 +4210,9 @@
 		<!-- # Number: 0-7. Default is 5. -->
 		<!-- # Mandatory -->
 		<!-- Pvalue P8399 -->
-		<item name="audio.volume.notification">5</item>
+		{if isset($grandstream_notification_tone_volume)}
+		<item name="audio.volume.notification">{$grandstream_notification_tone_volume}</item>
+		{/if}
 
 		<!-- # Call Tone Volume -->
 		<!-- # Number: (-15)-15. Default is 0. -->

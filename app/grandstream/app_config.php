@@ -1157,7 +1157,7 @@
 		$apps[$x]['default_settings'][$y]['default_setting_subcategory'] = "grandstream_notification_tone_volume";
 		$apps[$x]['default_settings'][$y]['default_setting_name'] = "numeric";
 		$apps[$x]['default_settings'][$y]['default_setting_value'] = "5";
-		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "true";
+		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "false";
 		$apps[$x]['default_settings'][$y]['default_setting_description'] = "notification tone volume 0-7";
 		$y++;
 		$apps[$x]['default_settings'][$y]['default_setting_uuid'] = "d84e7561-d76d-4232-9bec-fff56bacb09c";
