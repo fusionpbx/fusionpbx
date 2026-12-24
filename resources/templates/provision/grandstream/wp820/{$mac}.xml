@@ -574,7 +574,9 @@
 <!-- # Ring Tones -->
 <!-- # Account Ring Tone. Default is 0 -->
 <!-- # Mandatory -->
-<P104>0</P104>
+{if isset($grandstream_account_ring_tone_1)}
+<P104>{$grandstream_account_ring_tone_1}</P104>
+{/if}
 
 <!-- # Ignore Alert-Info header -->
 <!-- # 0 - No, 1 - Yes. Default is 0 -->

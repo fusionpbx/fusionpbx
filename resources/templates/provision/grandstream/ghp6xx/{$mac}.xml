@@ -543,7 +543,9 @@
 			{if $grandstream_account_ring_tone_1 == 6}{$rt='Ring6'}{/if}
 			{if $grandstream_account_ring_tone_1 == 7}{$rt='Doorbell'}{/if}
 		{/if}
+		{if isset($grandstream_account_ring_tone_1)}
 		<item name="account.{$line}.ring.ringtone">{$rt}</item>
+		{/if}
 
 		<!-- Ignore Alert-Info header -->
 		<!-- Yes, No -->

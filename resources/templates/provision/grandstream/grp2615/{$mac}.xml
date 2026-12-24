@@ -784,7 +784,9 @@
 
 		<!-- Account Ringtone -->
 		<!-- Pvalue P104 -->
-		<item name="account.{$row.line_number}.ring.ringtone">5</item>
+		{if isset($grandstream_account_ring_tone_1)}
+		<item name="account.{$row.line_number}.ring.ringtone">{$grandstream_account_ring_tone_1}</item>
+		{/if}
 
 		<!-- Matching Incoming Caller ID. Matching Rule 1 -->
 		<!-- Pvalue P1488 -->
@@ -4200,7 +4202,9 @@
 		<!-- # Number: 0-7. Default is 5. -->
 		<!-- # Mandatory -->
 		<!-- Pvalue P8352 -->
-		<item name="audio.volume.ring">5</item>
+		{if isset($grandstream_speaker_ring_volume)}
+		<item name="audio.volume.ring">{$grandstream_speaker_ring_volume}</item>
+		{/if}
 
 		<!-- # Notification Tone Volume -->
 		<!-- # Number: 0-7. Default is 5. -->
@@ -4220,7 +4224,9 @@
 
 		<!-- # Default Ringtone. -->
 		<!-- Pvalue P8398 -->
-		<item name="audio.ring.defaultRingtone">0</item>
+		{if isset($grandstream_default_ringtone)}
+		<item name="audio.ring.defaultRingtone">{$grandstream_default_ringtone}</item>
+		{/if}
 
 		<!-- # Total Number of Custom Ringtone Update -->
 		<!-- # Number: 0-10. Default is 3. -->

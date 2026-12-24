@@ -551,7 +551,9 @@
 
 		<!-- Account Ringtone -->
 		{if isset($grandstream_account_ring_tone_1)}
+		{if isset($grandstream_account_ring_tone_1)}
 		<item name="account.{$line}.ring.ringtone">{$grandstream_account_ring_tone_1}</item>
+		{/if}
 		{/if}
 
 		<!-- Matching Incoming Caller ID. Matching Rule 1 -->
@@ -2720,7 +2722,9 @@
 		<!-- # Speaker Ring Volume -->
 		<!-- # Number: 0-7. Default is 5. -->
 		<!-- # Mandatory -->
-		<item name="audio.volume.ring">5</item>
+		{if isset($grandstream_speaker_ring_volume)}
+		<item name="audio.volume.ring">{$grandstream_speaker_ring_volume}</item>
+		{/if}
 
 		<!-- # Notification Tone Volume -->
 		<!-- # Number: 0-7. Default is 5. -->
@@ -2736,7 +2740,9 @@
 		<item name="audio.volume.lock">No</item>
 
 		<!-- # Default Ringtone. -->
-		<item name="audio.ring.defaultRingtone">0</item>
+		{if isset($grandstream_default_ringtone)}
+		<item name="audio.ring.defaultRingtone">{$grandstream_default_ringtone}</item>
+		{/if}
 
 		<!-- # Total Number of Custom Ringtone Update -->
 		<!-- # Number: 0-10. Default is 3. -->

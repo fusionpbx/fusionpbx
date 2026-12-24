@@ -804,7 +804,9 @@
     <!-- # Number: 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
 
+    {if isset($grandstream_account_ring_tone_1)}
     <P104>{$grandstream_account_ring_tone_1}</P104>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 1 -->
     <!-- # String -->
@@ -7714,7 +7716,9 @@
     <!-- # Number: 0, 1, 2, 3, 4 -->
     <!-- # Mandatory -->
 {if isset($grandstream_default_ringtone)}
+    {if isset($grandstream_default_ringtone)}
     <P8398>{$grandstream_default_ringtone}</P8398>
+    {/if}
 {/if}
 
 
