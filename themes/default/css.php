@@ -3362,23 +3362,6 @@ else { //default: white
 
 /* PLUGINS ********************************************************************/
 
-	/* bootstrap colorpicker  */
-	.colorpicker-2x .colorpicker-saturation {
-		width: 200px;
-		height: 200px;
-		}
-
-	.colorpicker-2x .colorpicker-hue,
-	.colorpicker-2x .colorpicker-alpha {
-		width: 30px;
-		height: 200px;
-		}
-
-	.colorpicker-2x .colorpicker-color,
-	.colorpicker-2x .colorpicker-color div{
-		height: 30px;
-		}
-
 	/* jquery ui autocomplete styles */
 	.ui-widget {
 		margin: 0px;

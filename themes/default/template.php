@@ -17,9 +17,9 @@
 {*//external css files *}
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-tempusdominus.min.css.php'>
-	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-colorpicker.min.css.php'>
+	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/color_picker/color_picker.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/fontawesome/css/all.min.css.php'>
-	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202612161400'>
+	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202612241200'>
 {*//link to custom css file *}
 	{if !empty($settings.theme.custom_css)}
 		<link rel='stylesheet' type='text/css' href='{$settings.theme.custom_css}'>
@@ -61,7 +61,7 @@
 			});
 		{/literal}
 	</script>
-	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/bootstrap/js/bootstrap-colorpicker.min.js.php'></script>
+	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/color_picker/color_picker.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/bootstrap/js/bootstrap-pwstrength.min.js.php'></script>
 	<script language='JavaScript' type='text/javascript'>{literal}window.FontAwesomeConfig = { autoReplaceSvg: false }{/literal}</script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/fontawesome/js/all.min.js.php' defer></script>
@@ -629,28 +629,6 @@
 					{/if}
 
 			{literal}
-			});
-			{/literal}
-
-		//apply bootstrap colorpicker plugin
-			{literal}
-			$(function(){
-				$('.colorpicker').colorpicker({
-					align: 'left',
-					customClass: 'colorpicker-2x',
-					sliders: {
-						saturation: {
-							maxLeft: 200,
-							maxTop: 200
-						},
-						hue: {
-							maxTop: 200
-						},
-						alpha: {
-							maxTop: 200
-						}
-					}
-				});
 			});
 			{/literal}
 

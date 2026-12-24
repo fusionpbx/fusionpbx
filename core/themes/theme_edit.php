@@ -463,8 +463,8 @@
 				echo "	<input type='text' class='formfld colorpicker' id='colorpicker_$x' name='theme_settings[$x][theme_setting_value]' value=\"".escape($row['theme_setting_value'])."\">\n";
 				echo "	<div id='color_$x' style='display: inline-block; width: 15px; height: 15px; background: ".escape($row['theme_setting_value'])."; margin-right: 4px; vertical-align: middle; border: 1px solid ".escape(color_adjust($row['theme_setting_value'], -0.18))."; padding: -1px;'></div>\n";
 				echo "	<script>\n";
-				echo "	$('#colorpicker_$x').on('changeColor', function (event) {\n";
-				echo "		document.getElementById('color_$x').style.background = event.color.toHex();\n";
+				echo "	document.getElementById('colorpicker_$x').addEventListener('color_picker:change', function (event) {\n";
+				echo "		document.getElementById('color_$x').style.background = event.detail.color.hex;\n";
 				echo "		document.getElementById('theme_setting_enabled_$x').value = true;\n";
 				echo "	});\n";
 				echo "	</script>\n";
