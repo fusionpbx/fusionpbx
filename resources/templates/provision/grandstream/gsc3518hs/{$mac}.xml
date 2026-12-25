@@ -671,7 +671,9 @@
 
 		<!-- Ringtone Volume -->
 		<!-- Number: 0 - 15 -->
-		<item name="audio.volume.ring">8</item>
+		{if isset($grandstream_speaker_ring_volume)}
+		<item name="audio.volume.ring">{$grandstream_speaker_ring_volume}</item>
+		{/if}
 
 		<!-- Media Volume -->
 		<!-- Number: 0 - 15 -->

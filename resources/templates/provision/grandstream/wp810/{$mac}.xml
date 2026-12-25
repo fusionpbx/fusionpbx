@@ -638,7 +638,9 @@
     <!-- 0 - Default Ringtone -->
     <!-- Number: 0-81 -->
     <!-- Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_1)}
     <P1489>{$grandstream_distinctive_ringtone_1}</P1489>
+    {/if}
 
     <!-- Matching Incoming Caller ID. Matching Rule 2 -->
     <!-- String -->
@@ -652,7 +654,9 @@
     <!-- 0 - Default Ringtone -->
     <!-- Number: 0-81 -->
     <!-- Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_2)}
     <P1491>{$grandstream_distinctive_ringtone_2}</P1491>
+    {/if}
 
     <!-- Matching Incoming Caller ID. Matching Rule 3 -->
     <!-- String -->
@@ -662,7 +666,9 @@
     <!-- 0 - Default Ringtone -->
     <!-- Number: 0-81 -->
     <!-- Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_3)}
     <P1493>{$grandstream_distinctive_ringtone_3}</P1493>
+    {/if}
 
     <!-- Matching Incoming Caller ID. Matching Rule 4 -->
     <!-- String -->

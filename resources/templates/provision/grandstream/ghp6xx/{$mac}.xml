@@ -543,7 +543,9 @@
 			{if $grandstream_account_ring_tone_1 == 6}{$rt='Ring6'}{/if}
 			{if $grandstream_account_ring_tone_1 == 7}{$rt='Doorbell'}{/if}
 		{/if}
+		{if isset($grandstream_account_ring_tone_1)}
 		<item name="account.{$line}.ring.ringtone">{$rt}</item>
+		{/if}
 
 		<!-- Ignore Alert-Info header -->
 		<!-- Yes, No -->
@@ -558,7 +560,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_1)}
 		<item name="account.{$line}.ring.match.1.ringtone">{$grandstream_distinctive_ringtone_1}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 2 -->
 		{if isset($grandstream_distinctive_ringtone_name_2)}
@@ -569,7 +573,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_2)}
 		<item name="account.{$line}.ring.match.2.ringtone">{$grandstream_distinctive_ringtone_2}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 3 -->
 		{if isset($grandstream_distinctive_ringtone_name_3)}
@@ -580,7 +586,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_3)}
 		<item name="account.{$line}.ring.match.3.ringtone">{$grandstream_distinctive_ringtone_3}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 4 -->
 		{if isset($grandstream_distinctive_ringtone_name_4)}
@@ -591,7 +599,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_4)}
 		<item name="account.{$line}.ring.match.4.ringtone">{$grandstream_distinctive_ringtone_4}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 5 -->
 		{if isset($grandstream_distinctive_ringtone_name_5)}
@@ -602,7 +612,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_5)}
 		<item name="account.{$line}.ring.match.5.ringtone">{$grandstream_distinctive_ringtone_5}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 6 -->
 		{if isset($grandstream_distinctive_ringtone_name_6)}
@@ -613,7 +625,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_6)}
 		<item name="account.{$line}.ring.match.6.ringtone">{$grandstream_distinctive_ringtone_6}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 7 -->
 		{if isset($grandstream_distinctive_ringtone_name_7)}
@@ -625,7 +639,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_7)}
 		<item name="account.{$line}.ring.match.7.ringtone">{$grandstream_distinctive_ringtone_7}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 8 -->
 		{if isset($grandstream_distinctive_ringtone_name_8)}
@@ -636,7 +652,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_8)}
 		<item name="account.{$line}.ring.match.8.ringtone">{$grandstream_distinctive_ringtone_8}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 9 -->
 		{if isset($grandstream_distinctive_ringtone_name_9)}
@@ -647,7 +665,9 @@
 		
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_9)}
 		<item name="account.{$line}.ring.match.9.ringtone">{$grandstream_distinctive_ringtone_9}</item>
+		{/if}
 		
 		<!-- Match Incoming Caller ID. Matching Rule 10 -->
 		{if isset($grandstream_distinctive_ringtone_name_10)}
@@ -658,7 +678,9 @@
 
 		<!-- Distinctive Ring Tone -->
 		<!-- 0 - system ringtone, 1 - ring1, 2 - ring2, 3 - ring3, 4 - ring4, 5 - ring5, 6 - ring6, 7 - Doorbell -->
+		{if isset($grandstream_distinctive_ringtone_10)}
 		<item name="account.{$line}.ring.match.10.ringtone">{$grandstream_distinctive_ringtone_10}</item>
+		{/if}
 		
 		<!-- ############################################################################## -->
 		<!-- ##  Account 1/ Advanced Features-->
@@ -699,7 +721,7 @@
 		<!-- Account 1 MOH -->
   		<!-- On Hold Reminder Tone -->
 		<!-- Yes, No -->
-		<item name="account.{$line}.call.onholdremindertone">No</item>
+		<item name="account.{$line}.call.onholdremindertone">{if isset($grandstream_on_hold_reminder_tone)}{$grandstream_on_hold_reminder_tone}{else}No{/if}</item>
 
 		<!-- Music On Hold URI -->
 		<item name="account.{$line}.sip.musiconholduri"></item>
