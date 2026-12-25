@@ -816,7 +816,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_1)}
     <P1489>{$grandstream_distinctive_ringtone_1}</P1489>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 2 -->
     <!-- # String -->
@@ -826,7 +828,9 @@
     <!-- # -1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_2)}
     <P1491>{$grandstream_distinctive_ringtone_2}</P1491>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 3 -->
     <!-- # String -->
@@ -836,7 +840,9 @@
     <!-- # -1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_3)}
     <P1493>{$grandstream_distinctive_ringtone_3}</P1493>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 4 -->
     <!-- # String -->
@@ -846,7 +852,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_4)}
     <P6717>{$grandstream_distinctive_ringtone_4}</P6717>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 5 -->
     <!-- # String -->
@@ -856,7 +864,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_5)}
     <P6719>{$grandstream_distinctive_ringtone_5}</P6719>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 6 -->
     <!-- # String -->
@@ -866,7 +876,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_6)}
     <P6721>{$grandstream_distinctive_ringtone_6}</P6721>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 7 -->
     <!-- # String -->
@@ -876,7 +888,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_7)}
     <P26065>{$grandstream_distinctive_ringtone_7}</P26065>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 8 -->
     <!-- # String -->
@@ -886,7 +900,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_8)}
     <P26067>{$grandstream_distinctive_ringtone_8}</P26067>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 9 -->
     <!-- # String -->
@@ -896,7 +912,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_9)}
     <P26069>{$grandstream_distinctive_ringtone_9}</P26069>
+    {/if}
 
     <!-- # Matching Incoming Caller ID. Matching Rule 10 -->
     <!-- # String -->
@@ -906,7 +924,9 @@
     <!-- # 1 - No Ringtone, 0 - system ring tone, 1 - custom ring tone 1, 2 - custom ring tone 2, 3 - custom ring tone 3, 4 - silent, 5 - Default Ringtone. Default is 5. -->
     <!-- # Number: -1, 0, 1, 2, 3, 4, 5 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_10)}
     <P26097>{$grandstream_distinctive_ringtone_10}</P26097>
+    {/if}
 
     <!-- # Ring Timeout (in seconds). Default is 60 -->
     <!-- # Number: 30 - 3600 -->

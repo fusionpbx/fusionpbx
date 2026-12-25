@@ -1263,7 +1263,9 @@
 <!-- # -1 - No Rington Default is 0. -->
 <!-- # Number: -->
 <!-- # Mandatory -->
+{if isset($grandstream_distinctive_ringtone_2)}
 <P1491>{$grandstream_distinctive_ringtone_2}</P1491>
+{/if}
 
 <!-- # Matching Incoming Caller ID. Matching Rule 3 -->
 <!-- # String -->
@@ -1273,7 +1275,9 @@
 <!-- # -1 - No Ringtone Default is 0. -->
 <!-- # Number: -->
 <!-- # Mandatory -->
+{if isset($grandstream_distinctive_ringtone_3)}
 <P1493>{$grandstream_distinctive_ringtone_3}</P1493>
+{/if}
 
 <!-- ############################################################### -->
 <!-- # Account 2/Advanced Settings -->
