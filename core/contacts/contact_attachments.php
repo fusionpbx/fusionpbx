@@ -65,15 +65,6 @@
 			echo "</style>\n";
 			echo "<div id='contact_attachment_layer' style='display: none;'></div>\n";
 
-		//script
-			echo "<script>\n";
-			echo "	function display_attachment(id) {\n";
-			echo "		$('#contact_attachment_layer').load('contact_attachment.php?id=' + id + '&action=display', function(){\n";
-			echo "			$('#contact_attachment_layer').fadeIn(200);\n";
-			echo "		});\n";
-			echo "	}\n";
-			echo "</script>\n";
-
 		//show the content
 			echo "<div class='action_bar sub shrink'>\n";
 			echo "	<div class='heading'><b>".$text['label-attachments']."</b></div>\n";

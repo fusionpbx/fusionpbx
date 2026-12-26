@@ -2266,30 +2266,51 @@ if (!function_exists('key_press')) {
 		//check for element exceptions
 		if (is_array($exceptions)) {
 			if (sizeof($exceptions) > 0) {
-				$exceptions = "!$(e.target).is('" . implode(',', $exceptions) . "') && ";
+				$exceptions = "!(e.target.matches && e.target.matches('" . implode(',', $exceptions) . "')) && ";
 			}
 		}
-		//quote if selector is id or class
-		$subject = ($subject != 'window' && $subject != 'document') ? "'" . $subject . "'" : $subject;
+		//resolve the target (id, class, or the special keywords window and document)
+		$is_special_target = ($subject == 'window' || $subject == 'document');
 		//output script
 		echo "\n\n\n";
 		if ($script_wrapper) {
 			echo "<script language='JavaScript' type='text/javascript'>\n";
 		}
-		echo "	$(" . $subject . ").on('" . $direction . "', function(e) {\n";
-		echo "		if (" . $exceptions . $key_code . ") {\n";
-		if (!empty($prompt)) {
-			$action = (!empty($action)) ? $action : "alert('" . $key . "');";
-			echo "			if (confirm('" . $prompt . "')) {\n";
-			echo "				e.preventDefault();\n";
-			echo "				" . $action . "\n";
-			echo "			}\n";
-		} else {
-			echo "			e.preventDefault();\n";
-			echo "			" . $action . "\n";
+		if ($is_special_target) {
+			echo "	" . $subject . ".addEventListener('" . $direction . "', function(e) {\n";
+			echo "		if (" . $exceptions . $key_code . ") {\n";
+			if (!empty($prompt)) {
+				$action = (!empty($action)) ? $action : "alert('" . $key . "');";
+				echo "			if (confirm('" . $prompt . "')) {\n";
+				echo "				e.preventDefault();\n";
+				echo "				" . $action . "\n";
+				echo "			}\n";
+			} else {
+				echo "			e.preventDefault();\n";
+				echo "			" . $action . "\n";
+			}
+			echo "		}\n";
+			echo "	});\n";
 		}
-		echo "		}\n";
-		echo "	});\n";
+		else {
+			echo "	var key_press_elements = document.querySelectorAll('" . $subject . "');\n";
+			echo "	for (var key_press_i = 0; key_press_i < key_press_elements.length; key_press_i++) {\n";
+			echo "		key_press_elements[key_press_i].addEventListener('" . $direction . "', function(e) {\n";
+			echo "			if (" . $exceptions . $key_code . ") {\n";
+			if (!empty($prompt)) {
+				$action = (!empty($action)) ? $action : "alert('" . $key . "');";
+				echo "				if (confirm('" . $prompt . "')) {\n";
+				echo "					e.preventDefault();\n";
+				echo "					" . $action . "\n";
+				echo "				}\n";
+			} else {
+				echo "				e.preventDefault();\n";
+				echo "				" . $action . "\n";
+			}
+			echo "			}\n";
+			echo "		});\n";
+			echo "	}\n";
+		}
 		if ($script_wrapper) {
 			echo "</script>\n";
 		}

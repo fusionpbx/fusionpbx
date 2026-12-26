@@ -1269,7 +1269,7 @@ class menu {
 
 		$html .= "		</div>\n";
 
-		$html .= "		<button type='button' class='navbar-toggler' data-toggle='collapse' data-target='#main_navbar' aria-expanded='false' aria-controls='main_navbar' aria-label='Toggle Menu' onclick=\"$('#body_header_user_menu').fadeOut(200);\">\n";
+		$html .= "		<button type='button' class='navbar-toggler' data-toggle='collapse' data-target='#main_navbar' aria-expanded='false' aria-controls='main_navbar' aria-label='Toggle Menu' onclick=\"ui_effects.fade_out('body_header_user_menu', 200);\">\n";
 		$html .= "			<span class='fa-solid fa-bars'></span>\n";
 		$html .= "		</button>\n";
 
@@ -1374,8 +1374,8 @@ class menu {
 				$user_graphic = "<span style=\"display: inline-block; vertical-align: middle; width: 15px; height: 15px; border-radius: 50%; margin-top: -2px; background-image: url('" . PROJECT_PATH . "/core/contacts/contact_attachment.php?id=" . $_SESSION['user']['contact_image'] . "&action=download&sid=" . session_id() . "'); background-repeat: no-repeat; background-size: cover; background-position: center;\"></span>";
 			}
 			$html .= "		<li class='nav-item' style='anchor-name: --user-menu;'>\n";
-			$html .= "			<a class='nav-link header_user d-block d-sm-none' href='show:usermenu' title=\"" . escape($this->username) . "\" style='border-top: 1px solid " . ($this->settings->get('theme', 'menu_sub_background_color') ?? 'rgba(0,0,0,0.90)') . "' data-toggle='collapse' data-target='#main_navbar' onclick=\"event.preventDefault(); $('#body_header_user_menu').toggleFadeSlide();\">" . ($user_graphic ?? null) . "<span style='margin-left: 7px;'>" . escape($this->username) . "</span></a>";
-			$html .= "			<a class='nav-link header_user d-none d-sm-block' href='show:usermenu' title=\"" . escape($this->username) . "\" onclick=\"event.preventDefault(); $('#body_header_user_menu').toggleFadeSlide();\">" . ($user_graphic ?? null) . "<span class='d-none d-md-inline' style='margin-left: 7px;'>" . escape($this->username) . "</span></a>";
+			$html .= "			<a class='nav-link header_user d-block d-sm-none' href='show:usermenu' title=\"" . escape($this->username) . "\" style='border-top: 1px solid " . ($this->settings->get('theme', 'menu_sub_background_color') ?? 'rgba(0,0,0,0.90)') . "' data-toggle='collapse' data-target='#main_navbar' onclick=\"event.preventDefault(); ui_effects.toggle('body_header_user_menu', 200);\">" . ($user_graphic ?? null) . "<span style='margin-left: 7px;'>" . escape($this->username) . "</span></a>";
+			$html .= "			<a class='nav-link header_user d-none d-sm-block' href='show:usermenu' title=\"" . escape($this->username) . "\" onclick=\"event.preventDefault(); ui_effects.toggle('body_header_user_menu', 200);\">" . ($user_graphic ?? null) . "<span class='d-none d-md-inline' style='margin-left: 7px;'>" . escape($this->username) . "</span></a>";
 			$html .= "		</li>\n";
 		}
 
@@ -1567,7 +1567,7 @@ class menu {
 			$user_graphic = "		<span style=\"display: inline-block; vertical-align: middle; width: " . $user_graphic_size . "px; height: " . $user_graphic_size . "px; border-radius: 50%; margin-right: 7px; margin-top: " . ($user_graphic_size > 18 ? '-' . (ceil(($user_graphic_size - 18) / 2) - 4) : '-4') . "px; background-image: url('" . PROJECT_PATH . "/core/contacts/contact_attachment.php?id=" . $_SESSION['user']['contact_image'] . "&action=download&sid=" . session_id() . "'); background-repeat: no-repeat; background-size: cover; background-position: center;\"></span>";
 		}
 		$html .= "		<span style='anchor-name: --user-menu; display: inline-block; padding-right: 20px; font-size: 90%;'>\n";
-		$html .= "			<a href='show:usermenu' title=\"" . escape($this->username) . "\" onclick=\"event.preventDefault(); $('#body_header_user_menu').toggleFadeSlide();\">" . ($user_graphic ?? null) . "<span class='d-none d-sm-inline'>" . escape($this->username) . "</span></a>";
+		$html .= "			<a href='show:usermenu' title=\"" . escape($this->username) . "\" onclick=\"event.preventDefault(); ui_effects.toggle('body_header_user_menu', 200);\">" . ($user_graphic ?? null) . "<span class='d-none d-sm-inline'>" . escape($this->username) . "</span></a>";
 		$html .= "		</span>\n";
 		//domain name/selector (sm+)
 		if (!empty($this->username) && permission_exists('domain_select') && count($_SESSION['domains']) > 1 && $this->settings->get('theme', 'domain_visible') == 'true') {

@@ -522,14 +522,6 @@
 
 	echo "</form>";
 
-//hide password fields before submit
-	echo "<script>\n";
-	echo "	function submit_form() {\n";
-	echo "		hide_password_fields();\n";
-	echo "		$('form#frm').submit();\n";
-	echo "	}\n";
-	echo "</script>\n";
-
 //include the footer
 	require_once "resources/footer.php";
 

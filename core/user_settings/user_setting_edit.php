@@ -411,7 +411,7 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 		echo "	<input type='text' class='formfld' name='user_setting_category' id='user_setting_category' maxlength='255' value=\"".escape($user_setting_category)."\">\n";
 	}
 	else {
-		echo "	<select class='formfld' name='user_setting_category' id='user_setting_category' onchange=\"$('#user_setting_subcategory').trigger('focus');\">\n";
+		echo "	<select class='formfld' name='user_setting_category' id='user_setting_category' onchange=\"document.getElementById('user_setting_subcategory').focus();\">\n";
 		echo "		<option value=''></option>\n";
 		if (is_array($allowed_categories) && sizeof($allowed_categories) > 0) {
 			foreach ($allowed_categories as $category) {
@@ -570,7 +570,7 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 	else if ($user_setting_category == "theme" && substr_count($user_setting_subcategory, "_font") > 0 && $user_setting_name == "text") {
 		$user_setting_value = str_replace('"', "'", $user_setting_value);
 		if ($fonts = get_available_fonts('alpha')) {
-			echo "	<select class='formfld' id='sel_user_setting_value' onchange=\"if (this.selectedIndex == $('select#sel_user_setting_value option').length - 1) { $('#txt_user_setting_value').val('').fadeIn('fast'); $('#txt_user_setting_value').trigger('focus'); } else { $('#txt_user_setting_value').fadeOut('fast', function(){ $('#txt_user_setting_value').val($('#sel_user_setting_value').val()) }); } \">\n";
+			echo "	<select class='formfld' id='sel_user_setting_value' onchange=\"ui_helpers.setting_value_toggle(this, 'txt_user_setting_value');\">\n";
 			echo "		<option value=''></option>\n";
 			echo "		<optgroup label='".$text['label-web_fonts']."'>\n";
 			$option_found = false;
@@ -812,19 +812,8 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 	echo "</form>";
 
 	echo "<script>\n";
-	echo "	//hide/convert password fields then submit form\n";
-	echo "	function submit_form() {\n";
-	echo "		hide_password_fields();\n";
-	echo "		$('form#frm').submit();\n";
-	echo "	}\n";
-	echo "\n";
-	echo "	//define lowercase class\n";
-	echo "	$('.lowercase').on('blur',function(){ this.value = this.value.toLowerCase(); });";
-	echo "\n";
-	echo "	//show order if array\n";
-	echo "	$('#user_setting_name').on('keyup',function(){ \n";
-	echo "		(this.value.toLowerCase() == 'array') ? $('#tr_order').slideDown('fast') : $('#tr_order').slideUp('fast');\n";
-	echo "	});\n";
+	echo "	//initialize the setting form (shared helpers)\n";
+	echo "	ui_helpers.init_setting_form('user_setting_name');\n";
 	echo "</script>\n";
 
 //include the footer

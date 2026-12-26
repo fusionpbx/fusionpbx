@@ -412,7 +412,7 @@
 			echo "<script>\n";
 			foreach ($displayed_permissions as $application_name => $permission_count) {
 				if (!$permission_count) {
-					echo "$('.heading_".$application_name."').hide();\n";
+					echo "ui_helpers.set_display_all('.heading_".$application_name."', 'none');\n";
 				}
 			}
 			echo "</script>\n";

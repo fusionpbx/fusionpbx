@@ -527,7 +527,7 @@
 	elseif ($category == "theme" && substr_count($subcategory, "_font") > 0 && $name == "text") {
 		$default_setting_value = str_replace('"', "'", $default_setting_value);
 		if ($fonts = get_available_fonts('alpha')) {
-			echo "	<select class='formfld' id='sel_default_setting_value' onchange=\"if (this.selectedIndex == $('select#sel_default_setting_value option').length - 1) { $('#txt_default_setting_value').val('').fadeIn('fast'); $('#txt_default_setting_value').trigger('focus'); } else { $('#txt_default_setting_value').fadeOut('fast', function(){ $('#txt_default_setting_value').val($('#sel_default_setting_value').val()) }); } \">\n";
+			echo "	<select class='formfld' id='sel_default_setting_value' onchange=\"ui_helpers.setting_value_toggle(this, 'txt_default_setting_value');\">\n";
 			echo "		<option value=''></option>\n";
 			echo "		<optgroup label='".$text['label-web_fonts']."'>\n";
 			$option_found = false;
@@ -586,8 +586,8 @@
 	elseif ($category == "message" && $subcategory == "display_last" && $name == "text") {
 		$array = explode(' ',$default_setting_value);
 		if (!is_numeric($array[0])) { $array[1] = $array[0]; $array[0] = ''; }
-		echo "	<input type='text' class='formfld' id='default_setting_value_1' value=\"".escape($array[0])."\" onchange=\"$('#default_setting_value').val($('#default_setting_value_1').val() + ' ' + $('#default_setting_value_2 option:selected').val());\">\n";
-		echo "	<select class='formfld' id='default_setting_value_2' onchange=\"$('#default_setting_value').val($('#default_setting_value_1').val() + ' ' + $('#default_setting_value_2 option:selected').val());\">\n";
+		echo "	<input type='text' class='formfld' id='default_setting_value_1' value=\"".escape($array[0])."\" onchange=\"document.getElementById('default_setting_value').value = document.getElementById('default_setting_value_1').value + ' ' + document.getElementById('default_setting_value_2').value;\">\n";
+		echo "	<select class='formfld' id='default_setting_value_2' onchange=\"document.getElementById('default_setting_value').value = document.getElementById('default_setting_value_1').value + ' ' + document.getElementById('default_setting_value_2').value;\">\n";
 		echo "		<option value='hours' ".($array[1] == "hours" ? "selected='selected'" : null).">".$text['label-hours']."</option>\n";
 		echo "		<option value='days' ".($array[1] == "days" ? "selected='selected'" : null).">".$text['label-days']."</option>\n";
 		echo "		<option value='messages' ".($array[1] == "messages" ? "selected='selected'" : null).">".$text['label-messages']."</option>\n";
@@ -840,17 +840,8 @@
 	}
 
 	echo "<script>\n";
-	//hide password fields before submit
-		echo "	function submit_form() {\n";
-		echo "		hide_password_fields();\n";
-		echo "		$('form#frm').submit();\n";
-		echo "	}\n";
-	//define lowercase class
-		echo "	$('.lowercase').on('blur',function(){ this.value = this.value.toLowerCase(); });";
-	//show order if array
-		echo "	$('#default_setting_name').on('keyup',function(){ \n";
-		echo "		(this.value.toLowerCase() == 'array') ? $('#tr_order').slideDown('fast') : $('#tr_order').slideUp('fast');\n";
-		echo "	});\n";
+	//initialize the setting form (shared helpers)
+		echo "	ui_helpers.init_setting_form('default_setting_name');\n";
 	echo "</script>\n";
 
 //include the footer

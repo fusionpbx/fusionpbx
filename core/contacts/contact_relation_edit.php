@@ -271,17 +271,6 @@
 
 <?php
 
-//javascript to toggle input/select boxes
-	echo "<script type='text/javascript'>";
-	echo "	function toggle_custom(field) {";
-	echo "		$('#'+field).toggle();";
-	echo "		document.getElementById(field).selectedIndex = 0;";
-	echo "		document.getElementById(field+'_custom').value = '';";
-	echo "		$('#'+field+'_custom').toggle();";
-	echo "		if ($('#'+field+'_custom').is(':visible')) { $('#'+field+'_custom').trigger('focus'); } else { $('#'+field).trigger('focus'); }";
-	echo "	}";
-	echo "</script>";
-
 //show the content
 	echo "<form method='post' name='frm'>\n";
 
@@ -354,7 +343,7 @@
 		if ($input_toggle_style_switch) {
 			echo "	<span class='switch'>\n";
 		}
-		echo "		<select class='formfld' id='relation_reciprocal' name='relation_reciprocal' onchange=\"$('#reciprocal_label').slideToggle(400);\">\n";
+		echo "		<select class='formfld' id='relation_reciprocal' name='relation_reciprocal' onchange=\"ui_effects.slide_toggle('reciprocal_label', 400);\">\n";
 		echo "			<option value='false'>".$text['option-false']."</option>\n";
 		echo "			<option value='true'>".$text['option-true']."</option>\n";
 		echo "		</select>\n";

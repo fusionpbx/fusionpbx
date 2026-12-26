@@ -316,17 +316,20 @@
 
 //add the header
 	$document['title'] = $text['title-login'];
-	include "resources/header.php";
+	include __DIR__ . "/header.php";
 
 //show the content
+	echo "<script language='JavaScript' type='text/javascript' src='".PROJECT_PATH."/resources/javascript/ui_effects.js.php'></script>";
 	echo "<script>";
 	echo "	var speed = 350;";
 	echo "	function toggle_password_reset(hide_id, show_id, focus_id) {";
 	echo "		if (focus_id == undefined) { focus_id = ''; }";
-	echo "		$('#'+hide_id).slideToggle(speed, function() {";
-	echo "			$('#'+show_id).slideToggle(speed, function() {";
+	echo "		//slide the panels";
+	echo "		ui_effects.slide_toggle(hide_id, speed, function() {";
+	echo "			ui_effects.slide_toggle(show_id, speed, function() {";
 	echo "				if (focus_id != '') {";
-	echo "					$('#'+focus_id).trigger('focus');";
+	echo "					var focus_element = document.getElementById(focus_id);";
+	echo "					if (focus_element) { focus_element.focus(); }";
 	echo "				}";
 	echo "			});";
 	echo "		});";
@@ -367,34 +370,9 @@
 //request the new_password and the repeat_password
 	if (isset($_SESSION['valid_reset']) && $_SESSION['valid_reset']) {
 		echo "<script>\n";
-		echo "	function compare_passwords() {\n";
-		echo "		if (document.getElementById('password') === document.activeElement || document.getElementById('password_confirm') === document.activeElement) {\n";
-		echo "			if ($('#password').val() != '' || $('#password_confirm').val() != '') {\n";
-		echo "				if ($('#password').val() != $('#password_confirm').val()) {\n";
-		echo "					$('#password').removeClass('formfld_highlight_good');\n";
-		echo "					$('#password_confirm').removeClass('formfld_highlight_good');\n";
-		echo "					$('#password').addClass('formfld_highlight_bad');\n";
-		echo "					$('#password_confirm').addClass('formfld_highlight_bad');\n";
-		echo "				}\n";
-		echo "				else {\n";
-		echo "					$('#password').removeClass('formfld_highlight_bad');\n";
-		echo "					$('#password_confirm').removeClass('formfld_highlight_bad');\n";
-		echo "					$('#password').addClass('formfld_highlight_good');\n";
-		echo "					$('#password_confirm').addClass('formfld_highlight_good');\n";
-		echo "				}\n";
-		echo "			}\n";
-		echo "		}\n";
-		echo "		else {\n";
-		echo "			$('#password').removeClass('formfld_highlight_bad');\n";
-		echo "			$('#password_confirm').removeClass('formfld_highlight_bad');\n";
-		echo "			$('#password').removeClass('formfld_highlight_good');\n";
-		echo "			$('#password_confirm').removeClass('formfld_highlight_good');\n";
-		echo "		}\n";
-		echo "	}\n";
-
 		echo "	function check_password_strength(pwd) {\n";
 		echo "			return true;\n";
-		echo "		if ($('#password').val() != '' || $('#password_confirm').val() != '') {\n";
+		echo "		if (document.getElementById('password').value != '' || document.getElementById('password_confirm').value != '') {\n";
 		echo "			var msg_errors = [];\n";
 		if (is_numeric($user_setting['length']) && $user_setting['length'] != 0) {
 			echo "		var re = /.{".$user_setting['length'].",}/;\n"; //length
@@ -430,9 +408,6 @@
 		echo "		}\n";
 		echo "	}\n";
 
-		echo "	function show_strength_meter() {\n";
-		echo "		$('#pwstrength_progress').slideDown();\n";
-		echo "	}\n";
 		echo "</script>\n";
 
 		echo "<div id='reset_form' class='card'>\n";
@@ -451,17 +426,9 @@
 		echo "		</form>";
 		echo "	</div>\n";
 
-		echo "	<script>\n";
-		//echo "		$('#password').trigger('focus');\n";
-		// convert password fields to text
-		echo "		function submit_form() {\n";
-		echo "			hide_password_fields();\n";
-		echo "			$('form#frm').submit();\n";
-		echo "		}\n";
-		echo "	</script>\n";
 		echo "</div>";
 	}
 
 //add the footer
 	$login_page = true;
-	include "resources/footer.php";
+	include __DIR__ . "/footer.php";

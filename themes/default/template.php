@@ -62,6 +62,8 @@
 		{/literal}
 	</script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/color_picker/color_picker.js.php'></script>
+	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/javascript/ui_effects.js.php'></script>
+	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/javascript/ui_helpers.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/bootstrap/js/bootstrap-pwstrength.min.js.php'></script>
 	<script language='JavaScript' type='text/javascript'>{literal}window.FontAwesomeConfig = { autoReplaceSvg: false }{/literal}</script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/fontawesome/js/all.min.js.php' defer></script>
@@ -79,33 +81,6 @@
 
 {*//local javascript *}
 	<script language='JavaScript' type='text/javascript'>
-
-		//message bar display
-			{literal}
-			function display_message(msg, mood, delay) {
-				mood = mood !== undefined ? mood : 'default';
-				delay = delay !== undefined ? delay : {/literal}{$settings.theme.message_delay}{literal};
-				if (msg !== '') {
-					var message_text = $(document.createElement('div'));
-					message_text.addClass('message_text message_mood_'+mood);
-					message_text.html(msg);
-					message_text.on('click', function() {
-						var object = $(this);
-						object.stop(true);
-						$('#message_container').stop(true);
-						$('#message_container div').remove();
-						$('#message_container').css({'opacity': 1, 'height': 0});
-					} );
-					$('#message_container').append(message_text);
-					message_text.css({'height': 'auto'}).animate({opacity: 1}, 250, function(){
-						$('#message_container').delay(delay).animate({opacity: 0, 'height': 0}, 500, function() {
-							$('#message_container div').remove();
-							$('#message_container').animate({opacity: 1}, 300).css({'height': 'auto'});
-						});
-					});
-				}
-			}
-			{/literal}
 
 		{if $settings.theme.menu_style == 'side'}
 			//side menu visibility toggle
@@ -279,15 +254,6 @@
 		{/literal}
 
 		{$messages}
-
-		//message bar hide on hover
-			{literal}
-			$('#message_container').on('mouseenter',function() {
-				$('#message_container').stop(true);
-				$('#message_container div').remove();
-				$('#message_container').css({'opacity': 1, 'height': 0});
-			});
-			{/literal}
 
 		//domain selector controls
 			{if $domain_selector_enabled}

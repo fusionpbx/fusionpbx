@@ -264,7 +264,7 @@
 					if (substr($line, 0, 3) == '   ') { unset($response[$l]); }
 				}
 			}
-			echo "<button type='button' class='btn btn-default' style='float: right;' onclick=\"$('#source_preview_layer').fadeOut(200);\">".$text['button-close']."</button>\n";
+			echo "<button type='button' class='btn btn-default' style='float: right;' onclick=\"ui_effects.fade_out('source_preview_layer', 200);\">".$text['button-close']."</button>\n";
 			echo "<div class='title'>".$text['header-source_code_upgrade_preview']."</div>\n";
 			echo "<br><br>\n";
 			if (!empty($response) && is_array($response)) {
@@ -284,7 +284,7 @@
 			}
 			echo "<br><br>\n";
 			echo "<center>\n";
-			echo "	<button type='button' class='btn btn-default' style='margin-top: 15px;' onclick=\"$('#source_preview_layer').fadeOut(200);\">".$text['button-close']."</button>\n";
+			echo "	<button type='button' class='btn btn-default' style='margin-top: 15px;' onclick=\"ui_effects.fade_out('source_preview_layer', 200);\">".$text['button-close']."</button>\n";
 			echo "</center>\n";
 			exit;
 		}
@@ -299,6 +299,7 @@
 //include the header and set the title
 	$document['title'] = $text['title-upgrade'];
 	require_once "resources/header.php";
+	echo "<script language='JavaScript' type='text/javascript' src='".PROJECT_PATH."/resources/javascript/ui_effects.js.php'></script>\n";
 
 //source preview layer
 	echo "<div id='source_preview_layer' style='display: none;'>\n";
@@ -332,15 +333,15 @@
 	echo "<div class='card'>\n";
 	if (permission_exists("upgrade_source") && !is_dir("/usr/share/examples/fusionpbx") && is_writeable(dirname(__DIR__, 2)."/.git")) {
 		echo "<table width='100%' border='0' cellpadding='0' cellspacing='0'>\n";
-		echo "<tr onclick=\"$('#tr_applications').slideToggle('fast');\">\n";
+		echo "<tr onclick=\"ui_effects.slide_toggle('tr_applications', 200);\">\n";
 		echo "	<td width='30%' class='vncellreq' style='vertical-align: middle;'>\n";
 		echo "		<div style='".$step_container_style."'><span style='".$step_number_style."'>".$step."</span></div>";
 		echo "		<div class='mt-1'>".$text['label-upgrade_source']."</div>\n";
 		echo "	</td>\n";
 		echo "	<td width='70%' class='vtable' style='height: 50px; cursor: pointer;'>\n";
 		echo "		<div style='display: flex; align-items: center; margin-bottom: 3px;'>\n";
-		echo "			<input type='checkbox'id='view_source_code_options' onclick=\"event.stopPropagation(); if (!$(this).prop('checked')) { $('#do_source').prop('checked', false); $('.do_optional_app').prop('checked', false); } else { $('#tr_applications').slideDown('fast'); $('#do_source').prop('checked', true); $('.do_optional_app').prop('checked', true); }\">\n";
-		echo "			<span style='margin-left: 6px;' onclick=\"event.stopPropagation(); $('#tr_applications').slideToggle('fast');\">".$text['description-update_all_source_files']." (".$repos_count.")</span>\n";
+		echo "			<input type='checkbox'id='view_source_code_options' onclick=\"event.stopPropagation(); view_source_code_options_changed(this);\">\n";
+		echo "			<span style='margin-left: 6px;' onclick=\"event.stopPropagation(); ui_effects.slide_toggle('tr_applications', 200);\">".$text['description-update_all_source_files']." (".$repos_count.")</span>\n";
 		echo "		</div>\n";
 		echo "	</td>\n";
 		echo "</tr>\n";
@@ -446,14 +447,14 @@
 
 	if (permission_exists("menu_restore")) {
 		echo "<table width='100%' border='0' cellpadding='0' cellspacing='0'>\n";
-		echo "<tr onclick=\"document.getElementById('do_menu').checked = !document.getElementById('do_menu').checked; $('#sel_menu').fadeToggle('fast');\">\n";
+		echo "<tr onclick=\"document.getElementById('do_menu').checked = !document.getElementById('do_menu').checked; ui_effects.fade_toggle('sel_menu', 200);\">\n";
 		echo "	<td width='30%' class='vncellreq' style='vertical-align: middle;'>\n";
 		echo "		<div style='".$step_container_style."'><span style='".$step_number_style."'>".$step."</span></div>";
 		echo "		<div class='mt-1'>".$text['label-upgrade_menu']."</div>\n";
 		echo "	</td>\n";
 		echo "	<td width='70%' class='vtable' style='height: 50px; cursor: pointer;'>\n";
 		echo "		<div style='display: flex; align-items: center; margin-bottom: 3px;'>\n";
-		echo "			<input type='checkbox' name='action[menu_defaults]' id='do_menu' value='1' onclick=\"event.stopPropagation(); $('#sel_menu').fadeToggle('fast');\">";
+		echo "			<input type='checkbox' name='action[menu_defaults]' id='do_menu' value='1' onclick=\"event.stopPropagation(); ui_effects.fade_toggle('sel_menu', 200);\">";
 		echo "			<select name='sel_menu' id='sel_menu' class='formfld' style='display: none; vertical-align: middle; margin-left: 5px;' onclick=\"event.stopPropagation();\">";
 		$sql = "select * from v_menus order by menu_name asc;";
 		$result = $database->select($sql, null, 'all');
@@ -547,18 +548,30 @@
 
 //source preview script
 	echo "<script>\n";
+	echo "//checkbox handler for the source code options\n";
+	echo "function view_source_code_options_changed(checkbox) {\n";
+	echo "	if (!checkbox.checked) {\n";
+	echo "		ui_helpers.set_element_checked('do_source', false);\n";
+	echo "		ui_helpers.set_elements_checked('.do_optional_app', false);\n";
+	echo "	}\n";
+	echo "	else {\n";
+	echo "		ui_effects.slide_down('tr_applications', 200);\n";
+	echo "		ui_helpers.set_element_checked('do_source', true);\n";
+	echo "		ui_helpers.set_elements_checked('.do_optional_app', true);\n";
+	echo "	}\n";
+	echo "}\n";
 	echo "function source_preview(source, title) {\n";
-	echo "	$.ajax({\n";
-	echo "		url: ".json_encode((string) ($_SERVER['PHP_SELF'] ?? ''), JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT)." + '?preview=' + source + '&title=' + title,\n";
-	echo "		type: 'get',\n";
-	echo "		processData: false,\n";
-	echo "		contentType: false,\n";
-	echo "		cache: false,\n";
-	echo "		success: function(response){\n";
-	echo "			$('#source_preview_container').html(response);\n";
-	echo "			$('#source_preview_layer').fadeIn(400);\n";
-	echo "		}\n";
-	echo "	});\n";
+	echo "	var url = ".json_encode((string) ($_SERVER['PHP_SELF'] ?? ''), JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT)." + '?preview=' + encodeURIComponent(source) + '&title=' + encodeURIComponent(title);\n";
+	echo "	//fetch the preview and inject it into the layer\n";
+	echo "	fetch(url, { cache: 'no-store' })\n";
+	echo "		.then(function(response) { return response.text(); })\n";
+	echo "		.then(function(response) {\n";
+	echo "			var container = document.getElementById('source_preview_container');\n";
+	echo "			var layer = document.getElementById('source_preview_layer');\n";
+	echo "			if (container) { container.innerHTML = response; }\n";
+	echo "			if (layer) { ui_effects.fade_in(layer, 400); }\n";
+	echo "		})\n";
+	echo "		.catch(function() {});\n";
 	echo "}\n";
 	echo "</script>\n";
 

@@ -261,7 +261,7 @@
 		}
 	}
 
-	echo 		"<select name='template_language' id='template_language' class='formfld' style='margin-left: 18px;' onchange=\"$('#form_search').submit();\">\n";
+	echo 		"<select name='template_language' id='template_language' class='formfld' style='margin-left: 18px;' onchange=\"document.getElementById('form_search').submit();\">\n";
 	echo 			"<option value='' ".(!$category ? "selected='selected'" : null)." disabled='disabled'>".$text['label-language']."...</option>\n";
 	echo 			"<option value='all'>".$text['label-all']."</option>\n";
 	if (!empty($template_languages)) {
@@ -271,7 +271,7 @@
 	}
 	echo 		"</select>\n";
 
-	echo 		"<select name='category' id='category' class='formfld' style='margin-left: 18px;' onchange=\"$('#form_search').submit();\">\n";
+	echo 		"<select name='category' id='category' class='formfld' style='margin-left: 18px;' onchange=\"document.getElementById('form_search').submit();\">\n";
 	echo 			"<option value='' ".(!$category ? "selected='selected'" : null)." disabled='disabled'>".$text['label-category']."...</option>\n";
 	echo 			"<option value=''></option>\n";
 	if (!empty($template_categories)) {

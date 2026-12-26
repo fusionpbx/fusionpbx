@@ -309,20 +309,26 @@
 
 	</style>
 
-	<script language='JavaScript' type='text/javascript' src='<?php echo PROJECT_PATH; ?>/resources/jquery/jquery-3.6.1.min.js'></script>
-	<script src='https://code.jquery.com/jquery-migrate-3.1.0.js'></script>
 	<script type="text/javascript">
-		$(document).ready(function(){
+		document.addEventListener('DOMContentLoaded', function(){
 			//ajax for refresh
 			var refresh = 1500;
 			var source_url = 'contact_timer_inc.php?domain_uuid=<?php echo escape($domain_uuid); ?>&contact_uuid=<?php echo escape($contact_uuid); ?>&contact_time_uuid=<?php echo escape($contact_time_uuid); ?>';
 
 			var ajax_get = function () {
-				$.ajax({
-					url: source_url, success: function(response){
-						$("#ajax_reponse").html(response);
+				fetch(source_url, { cache: 'no-store' }).then(function(response){
+					return response.text();
+				}).then(function(response){
+					var element = document.getElementById('ajax_reponse');
+					if (element) {
+						element.innerHTML = response;
 					}
-				});
+					//the response carries the current time in a data attribute (read it instead of executing scripts)
+					var title_element = document.getElementById('title_text');
+					if (title_element && typeof set_title === 'function') {
+						set_title(title_element.getAttribute('data-title'));
+					}
+				}).catch(function(){});
 				setTimeout(ajax_get, refresh);
 			};
 			<?php if ($timer_state == 'running') { ?>
@@ -369,6 +375,6 @@
 	<?php } ?>
 	</center>
 	</form>
-	<?php if ($timer_state == 'stopped') { ?><script>$('#timer_description').trigger('focus');</script><?php } ?>
+	<?php if ($timer_state == 'stopped') { ?><script>document.getElementById('timer_description').focus();</script><?php } ?>
 </body>
 </html>

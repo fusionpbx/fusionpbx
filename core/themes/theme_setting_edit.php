@@ -311,7 +311,7 @@
 	elseif ($category == "theme" && substr_count($subcategory, "_font") > 0 && $name == "text") {
 		$theme_setting_value = str_replace('"', "'", $theme_setting_value);
 		if ($fonts = get_available_fonts('alpha')) {
-			echo "	<select class='formfld' id='sel_theme_setting_value' onchange=\"if (this.selectedIndex == $('select#sel_theme_setting_value option').length - 1) { $('#txt_theme_setting_value').val('').fadeIn('fast'); $('#txt_theme_setting_value').trigger('focus'); } else { $('#txt_theme_setting_value').fadeOut('fast', function(){ $('#txt_theme_setting_value').val($('#sel_theme_setting_value').val()) }); } \">\n";
+			echo "	<select class='formfld' id='sel_theme_setting_value' onchange=\"ui_helpers.setting_value_toggle(this, 'txt_theme_setting_value');\">\n";
 			echo "		<option value=''></option>\n";
 			echo "		<optgroup label='".$text['label-web_fonts']."'>\n";
 			$option_found = false;

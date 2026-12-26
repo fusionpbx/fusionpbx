@@ -260,8 +260,8 @@
 		echo button::create(['type'=>'submit','label'=>$text['button-save'],'icon'=>$settings->get('theme', 'button_icon_save'),'id'=>'btn_save','name'=>'btn_save','style'=>'display: none; margin-left: 15px;']);
 	}
 	echo "<span id='expand_contract'>\n";
-		echo button::create(['type'=>'button','label'=>$text['button-expand_all'],'icon'=>$settings->get('theme', 'button_icon_expand'),'id'=>'btn_expand','name'=>'btn_expand','style'=>($expanded_all ? 'display: none;' : null),'onclick'=>"$('.hud_details').slideDown('fast'); $(this).hide(); $('#btn_contract').show(); toggle_grid_row_span_all();"]);
-		echo button::create(['type'=>'button','label'=>$text['button-collapse_all'],'icon'=>$settings->get('theme', 'button_icon_contract'),'id'=>'btn_contract','name'=>'btn_contract','style'=>(!$expanded_all ? 'display: none;' : null),'onclick'=>"$('.hud_details').slideUp('fast'); $(this).hide(); $('#btn_expand').show(); toggle_grid_row_span_all();"]);
+		echo button::create(['type'=>'button','label'=>$text['button-expand_all'],'icon'=>$settings->get('theme', 'button_icon_expand'),'id'=>'btn_expand','name'=>'btn_expand','style'=>($expanded_all ? 'display: none;' : null),'onclick'=>"ui_effects.slide_down_all('.hud_details', 200); this.style.display = 'none'; document.getElementById('btn_contract').style.display = ''; toggle_grid_row_span_all();"]);
+		echo button::create(['type'=>'button','label'=>$text['button-collapse_all'],'icon'=>$settings->get('theme', 'button_icon_contract'),'id'=>'btn_contract','name'=>'btn_contract','style'=>(!$expanded_all ? 'display: none;' : null),'onclick'=>"ui_effects.slide_up_all('.hud_details', 200); this.style.display = 'none'; document.getElementById('btn_expand').style.display = ''; toggle_grid_row_span_all();"]);
 	echo "</span>\n";
 	if (permission_exists('dashboard_edit')) {
 		echo button::create(['type'=>'button','label'=>$text['button-edit'],'icon'=>$settings->get('theme', 'button_icon_edit'),'id'=>'btn_edit','name'=>'btn_edit','style'=>'margin-left: 15px;','onclick'=>"edit_mode('on');"]);
@@ -854,11 +854,13 @@ window.addEventListener('resize', update_parent_height);
 		function edit_mode(state) {
 
 			if (state == 'on') {
-				$('span#expand_contract, #btn_edit, #btn_add').hide();
-				$('.hud_box').addClass('editable');
-				$('#btn_back, #btn_save').show();
-				$('div.widget, div.parent_widget').attr('draggable',true).addClass('editable');
-				$('div.child_widget').attr('draggable',true).addClass('editable');
+				ui_helpers.set_display_all('span#expand_contract, #btn_edit, #btn_add', 'none');
+				ui_helpers.toggle_class_all('.hud_box', 'editable', true);
+				ui_helpers.set_display_all('#btn_back, #btn_save', '');
+				ui_helpers.set_draggable_all('div.widget, div.parent_widget', true);
+				ui_helpers.toggle_class_all('div.widget, div.parent_widget', 'editable', true);
+				ui_helpers.set_draggable_all('div.child_widget', true);
+				ui_helpers.toggle_class_all('div.child_widget', 'editable', true);
 
 				// Widget edit actions
 				document.querySelectorAll('.parent_widget > .hud_box').forEach(widget => {
@@ -969,10 +971,11 @@ window.addEventListener('resize', update_parent_height);
 				}
 			}
 			else { // off
-				$('div.widget, div.parent_widget, div.child_widget').attr('draggable',false).removeClass('editable');
-				$('.hud_box').removeClass('editable');
-				$('#btn_back, #btn_save').hide();
-				$('span#expand_contract, #btn_edit, #btn_add').show();
+				ui_helpers.set_draggable_all('div.widget, div.parent_widget, div.child_widget', false);
+				ui_helpers.toggle_class_all('div.widget, div.parent_widget, div.child_widget', 'editable', false);
+				ui_helpers.toggle_class_all('.hud_box', 'editable', false);
+				ui_helpers.set_display_all('#btn_back, #btn_save', 'none');
+				ui_helpers.set_display_all('span#expand_contract, #btn_edit, #btn_add', '');
 
 				document.querySelectorAll('.widget_edit_actions').forEach(element => element.remove());
 

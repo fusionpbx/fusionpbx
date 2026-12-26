@@ -62,15 +62,6 @@
 			echo "</style>\n";
 			echo "<div id='contact_attachment_layer' style='display: none;'></div>\n";
 
-		//display script
-			echo "<script>\n";
-			echo "	function display_attachment(id) {\n";
-			echo "		$('#contact_attachment_layer').load('contact_attachment.php?id=' + id + '&action=display', function(){\n";
-			echo "			$('#contact_attachment_layer').fadeIn(200);\n";
-			echo "		});\n";
-			echo "	}\n";
-			echo "</script>\n";
-
 		//show the content
 			echo "<div class='grid' style='grid-template-columns: 70px auto 75px;'>\n";
 			$x = 0;

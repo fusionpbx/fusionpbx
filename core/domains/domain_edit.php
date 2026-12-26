@@ -766,39 +766,42 @@
 
 //copy settings javascript
 	if (permission_exists("domain_select") && permission_exists("domain_setting_add") && !empty($_SESSION['domains']) && count($_SESSION['domains']) > 1) {
+		echo "<script language='javascript' type='text/javascript' src='".PROJECT_PATH."/resources/javascript/ui_effects.js.php'></script>\n";
 		echo "<script language='javascript' type='text/javascript'>\n";
 		echo "	var fade_speed = 400;\n";
 		echo "	function show_domains() {\n";
 		echo "		document.getElementById('action').value = 'copy';\n";
-		echo "		$('#button_copy').fadeOut(fade_speed, function() {\n";
-		echo "			$('#button_back').fadeIn(fade_speed);\n";
-		echo "			$('#target_domain_uuid').fadeIn(fade_speed);\n";
-		echo "			$('#button_paste').fadeIn(fade_speed);\n";
-		echo "		});";
-		echo "	}";
+		echo "		ui_effects.fade_out('button_copy', fade_speed, function() {\n";
+		echo "			ui_effects.fade_in('button_back', fade_speed);\n";
+		echo "			ui_effects.fade_in('target_domain_uuid', fade_speed);\n";
+		echo "			ui_effects.fade_in('button_paste', fade_speed);\n";
+		echo "		});\n";
+		echo "	}\n";
 		echo "	function hide_domains() {\n";
 		echo "		document.getElementById('action').value = '';\n";
-		echo "		$('#button_back').fadeOut(fade_speed);\n";
-		echo "		$('#target_domain_uuid').fadeOut(fade_speed);\n";
-		echo "		$('#button_paste').fadeOut(fade_speed, function() {\n";
-		echo "			$('#button_copy').fadeIn(fade_speed);\n";
+		echo "		ui_effects.fade_out('button_back', fade_speed);\n";
+		echo "		ui_effects.fade_out('target_domain_uuid', fade_speed);\n";
+		echo "		ui_effects.fade_out('button_paste', fade_speed, function() {\n";
+		echo "			ui_effects.fade_in('button_copy', fade_speed);\n";
 		echo "			document.getElementById('target_domain_uuid').selectedIndex = 0;\n";
 		echo "		});\n";
 		echo "	}\n";
 		echo "\n";
-		echo "	$(document).ready(function() {\n";
-		echo "		$('#domain_setting_search').trigger('focus');\n";
+		echo "	document.addEventListener('DOMContentLoaded', function() {\n";
+		echo "		var search_field = document.getElementById('domain_setting_search');\n";
+		echo "		if (search_field) { search_field.focus(); }\n";
 		if (!empty($search)) {
 			echo "		// scroll to previous category\n";
-			echo "		var category_span_id;\n";
 			echo "		var url = document.location.href;\n";
 			echo "		var hashindex = url.indexOf('#');\n";
-			echo "		if (hashindex == -1) { }\n";
-			echo "		else {\n";
-			echo "			category_span_id = url.substr(hashindex + 1);\n";
-			echo "		}\n";
-			echo "		if (category_span_id) {\n";
-			echo "			$('#page').animate({scrollTop: $('#anchor_'+category_span_id).offset().top - 200}, 'slow');\n";
+			echo "		if (hashindex != -1) {\n";
+			echo "			var category_span_id = url.substr(hashindex + 1);\n";
+			echo "			var anchor = document.getElementById('anchor_' + category_span_id);\n";
+			echo "			if (anchor) {\n";
+			echo "				//offset for the fixed header\n";
+			echo "				anchor.style.scrollMarginTop = '200px';\n";
+			echo "				anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });\n";
+			echo "			}\n";
 			echo "		}\n";
 		}
 		echo "	});\n";

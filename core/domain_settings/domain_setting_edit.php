@@ -435,7 +435,7 @@
 		echo "	<input type='text' class='formfld' name='domain_setting_category' id='domain_setting_category' maxlength='255' value=\"".escape($domain_setting_category)."\">\n";
 	}
 	else {
-		echo "	<select class='formfld' name='domain_setting_category' id='domain_setting_category' onchange=\"$('#domain_setting_subcategory').trigger('focus');\">\n";
+		echo "	<select class='formfld' name='domain_setting_category' id='domain_setting_category' onchange=\"document.getElementById('domain_setting_subcategory').focus();\">\n";
 		echo "		<option value=''></option>\n";
 		if (!empty($allowed_categories)) {
 			foreach ($allowed_categories as $category) {
@@ -595,7 +595,7 @@
 	elseif ($category == "theme" && substr_count($subcategory, "_font") > 0 && $name == "text") {
 		$row['domain_setting_value'] = str_replace('"', "'", $row['domain_setting_value']);
 		if ($fonts = get_available_fonts('alpha')) {
-			echo "	<select class='formfld' id='sel_domain_setting_value' onchange=\"if (this.selectedIndex == $('select#sel_domain_setting_value option').length - 1) { $('#txt_domain_setting_value').val('').fadeIn('fast'); $('#txt_domain_setting_value').trigger('focus'); } else { $('#txt_domain_setting_value').fadeOut('fast', function(){ $('#txt_domain_setting_value').val($('#sel_domain_setting_value').val()) }); } \">\n";
+			echo "	<select class='formfld' id='sel_domain_setting_value' onchange=\"ui_helpers.setting_value_toggle(this, 'txt_domain_setting_value');\">\n";
 			echo "		<option value=''></option>\n";
 			echo "		<optgroup label='".$text['label-web_fonts']."'>\n";
 			$option_found = false;
@@ -888,17 +888,8 @@
 	echo "</form>";
 
 	echo "<script>\n";
-	//hide/convert password fields then submit form
-	echo "	function submit_form() {\n";
-	echo "		hide_password_fields();\n";
-	echo "		$('form#frm').submit();\n";
-	echo "	}\n";
-	//define lowercase class
-	echo "	$('.lowercase').on('blur',function(){ this.value = this.value.toLowerCase(); });";
-	//show order if array
-	echo "	$('#domain_setting_name').on('keyup',function(){ \n";
-	echo "		(this.value.toLowerCase() == 'array') ? $('#tr_order').slideDown('fast') : $('#tr_order').slideUp('fast');\n";
-	echo "	});\n";
+	//initialize the setting form (shared helpers)
+	echo "	ui_helpers.init_setting_form('domain_setting_name');\n";
 	echo "</script>\n";
 
 //include the footer

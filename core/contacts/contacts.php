@@ -464,15 +464,6 @@
 
 	echo "</form>\n";
 
-//javascript
-	echo "<script>\n";
-	echo "	function display_attachment(id) {\n";
-	echo "		$('#contact_attachment_layer').load('contact_attachment.php?id=' + id + '&action=display', function(){\n";
-	echo "			$('#contact_attachment_layer').fadeIn(200);\n";
-	echo "		});\n";
-	echo "	}\n";
-	echo "</script>\n";
-
 //include the footer
 	require_once "resources/footer.php";
 

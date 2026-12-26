@@ -64,7 +64,8 @@
 		$time_now = strtotime(date("Y-m-d H:i:s"));
 		$time_diff = gmdate("H:i:s", ($time_now - $time_start));
 		echo $time_diff;
-		echo "<script id='title_script'>set_title('".$time_diff."');</script>";
+		//pass the current time to the parent page through a data attribute (the parent reads it after injecting the response)
+		echo "<span id='title_text' data-title='".escape($time_diff)."' style='display: none;'></span>";
 	}
 	unset ($sql, $parameters, $row);
 ?>

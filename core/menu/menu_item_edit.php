@@ -454,7 +454,7 @@
 		echo "<table cellpadding='0' cellspacing='0' border='0'>\n";
 		echo "	<tr>\n";
 		echo "		<td>\n";
-		echo "			<select class='formfld' name='menu_item_icon' id='selected_icon' onchange=\"if ($(this).val()) { $('#icons').slideUp(200); $('#icon_search').fadeOut(200, function() { $('#grid_icon').fadeIn(); }); $('#icon_color').show(); } else { $('#icon_color').hide(); }\">\n";
+		echo "			<select class='formfld' name='menu_item_icon' id='selected_icon' onchange=\"if (this.value) { ui_effects.slide_up('icons', 200); ui_effects.fade_out('icon_search', 200, function() { ui_effects.fade_in('grid_icon', 400); }); document.getElementById('icon_color').style.display = ''; } else { document.getElementById('icon_color').style.display = 'none'; }\">\n";
 		echo "				<option value=''></option>\n";
 		foreach ($font_awesome_icons as $icon) {
 			$selected = $menu_item_icon == implode(' ', $icon['classes']) ? "selected" : null;
@@ -463,8 +463,8 @@
 		echo "			</select>\n";
 		echo "		</td>\n";
 		echo "		<td style='padding: 0 0 0 5px;'>\n";
-		echo "			<button id='grid_icon' type='button' class='btn btn-default list_control_icon' style='font-size: 15px; padding-top: 1px; padding-left: 3px;' onclick=\"load_icons(); $(this).fadeOut(200, function() { $('#icons').fadeIn(200); $('#icon_search').fadeIn(200).focus(); });\"><span class='fa-solid fa-th'></span></button>";
-		echo "			<input id='icon_search' type='text' class='formfld' style='display: none;' onkeyup=\"if (this.value.length >= 3) { delay_submit(this.value); } else if (this.value == '') { load_icons(); } else { $('#icons').html(''); }\" placeholder=\"".$text['label-search']."\">\n";
+		echo "			<button id='grid_icon' type='button' class='btn btn-default list_control_icon' style='font-size: 15px; padding-top: 1px; padding-left: 3px;' onclick=\"load_icons(); ui_effects.fade_out(this, 200, function() { ui_effects.fade_in('icons', 200); var icon_search_field = document.getElementById('icon_search'); ui_effects.fade_in(icon_search_field, 200); icon_search_field.focus(); });\"><span class='fa-solid fa-th'></span></button>";
+		echo "			<input id='icon_search' type='text' class='formfld' style='display: none;' onkeyup=\"if (this.value.length >= 3) { delay_submit(this.value); } else if (this.value == '') { load_icons(); } else { document.getElementById('icons').innerHTML = ''; }\" placeholder=\"".$text['label-search']."\">\n";
 		echo "		</td>\n";
 		echo "	</tr>\n";
 		echo "</table>\n";

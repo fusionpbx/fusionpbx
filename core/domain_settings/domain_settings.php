@@ -189,23 +189,24 @@
 
 //copy settings javascript
 	if (permission_exists("domain_select") && permission_exists("domain_setting_add") && !empty($_SESSION['domains'])) {
+		echo "<script language='javascript' type='text/javascript' src='".PROJECT_PATH."/resources/javascript/ui_effects.js.php'></script>\n";
 		echo "<script language='javascript' type='text/javascript'>\n";
 		echo "	var fade_speed = 400;\n";
 		echo "	function show_domains() {\n";
-		echo "		$('#btn_copy').fadeOut(fade_speed, function() {\n";
-		echo "			$('#btn_copy_cancel').fadeIn(fade_speed);\n";
-		echo "			$('#target_domain').fadeIn(fade_speed);\n";
+		echo "		ui_effects.fade_out('btn_copy', fade_speed, function() {\n";
+		echo "			ui_effects.fade_in('btn_copy_cancel', fade_speed);\n";
+		echo "			ui_effects.fade_in('target_domain', fade_speed);\n";
 		echo "			if (typeof window.sync_domain_search_select_visibility === 'function') { window.sync_domain_search_select_visibility('target_domain'); }\n";
-		echo "			$('#btn_paste').fadeIn(fade_speed);\n";
+		echo "			ui_effects.fade_in('btn_paste', fade_speed);\n";
 		echo "			document.getElementById('domain_uuid_target').value = '';\n";
-		echo "		});";
-		echo "	}";
+		echo "		});\n";
+		echo "	}\n";
 		echo "	function hide_domains() {\n";
-		echo "		$('#btn_copy_cancel').fadeOut(fade_speed);\n";
-		echo "		$('#target_domain').fadeOut(fade_speed);\n";
-		echo "		$('#btn_paste').fadeOut(fade_speed, function() {\n";
+		echo "		ui_effects.fade_out('btn_copy_cancel', fade_speed);\n";
+		echo "		ui_effects.fade_out('target_domain', fade_speed);\n";
+		echo "		ui_effects.fade_out('btn_paste', fade_speed, function() {\n";
 		echo "			if (typeof window.sync_domain_search_select_visibility === 'function') { window.sync_domain_search_select_visibility('target_domain'); }\n";
-		echo "			$('#btn_copy').fadeIn(fade_speed);\n";
+		echo "			ui_effects.fade_in('btn_copy', fade_speed);\n";
 		echo "			document.getElementById('target_domain').selectedIndex = 0;\n";
 		echo "			document.getElementById('domain_uuid_target').value = '';\n";
 		echo "		});\n";

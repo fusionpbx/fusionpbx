@@ -260,17 +260,6 @@
 	}
 	require_once "resources/header.php";
 
-//javascript to toggle input/select boxes
-	echo "<script type='text/javascript'>";
-	echo "	function toggle_custom(field) {";
-	echo "		$('#'+field).toggle();";
-	echo "		document.getElementById(field).selectedIndex = 0;";
-	echo "		document.getElementById(field+'_custom').value = '';";
-	echo "		$('#'+field+'_custom').toggle();";
-	echo "		if ($('#'+field+'_custom').is(':visible')) { $('#'+field+'_custom').trigger('focus'); } else { $('#'+field).trigger('focus'); }";
-	echo "	}";
-	echo "</script>";
-
 //show the content
 	echo "<form method='post' name='frm' id='frm'>\n";
 
