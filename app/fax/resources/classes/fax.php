@@ -457,9 +457,14 @@ class fax {
 
 				//get necessary fax file details
 				if (is_array($uuids) && @sizeof($uuids) != 0) {
-					$sql                       = "select " . $this->uuid_prefix . "uuid as uuid, fax_mode, fax_file_path, fax_file_type from v_" . $this->table . " ";
-					$sql                       .= "where domain_uuid = :domain_uuid ";
-					$sql                       .= "and " . $this->uuid_prefix . "uuid in (" . implode(', ', $uuids) . ") ";
+					$sql = "select " . $this->uuid_prefix . "uuid as uuid, fax_mode, fax_file_path, fax_file_type from v_" . $this->table . " ";
+					$sql .= "where domain_uuid = :domain_uuid ";
+					$sql .= "and " . $this->uuid_prefix . "uuid in (" . implode(', ', $uuids) . ") ";
+					if (!permission_exists('fax_extension_view_domain')) {
+						//restrict to fax files belonging to fax extensions assigned to the user
+						$sql .= "and fax_uuid in (select fax_uuid from v_fax_users where user_uuid = :assigned_user_uuid) ";
+						$parameters['assigned_user_uuid'] = $this->user_uuid;
+					}
 					$parameters['domain_uuid'] = $this->domain_uuid;
 					$rows                      = $this->database->select($sql, $parameters, 'all');
 					if (is_array($rows) && @sizeof($rows) != 0) {
@@ -790,17 +795,24 @@ class fax {
 				$fax_files_toggled = 0;
 				foreach ($records as $x => $record) {
 					if (!empty($record['checked']) && $record['checked'] == 'true' && is_uuid($record['uuid'])) {
-						//get current read state
-						$sql                         = "select read_date from v_fax_files where fax_file_uuid = :fax_file_uuid";
+						//get current read state, restricted to the user's domain and assigned fax extensions
+						$sql = "select read_date from v_fax_files where fax_file_uuid = :fax_file_uuid and domain_uuid = :domain_uuid";
+						if (!permission_exists('fax_extension_view_domain')) {
+							$sql .= " and fax_uuid in (select fax_uuid from v_fax_users where user_uuid = :assigned_user_uuid)";
+							$parameters['assigned_user_uuid'] = $this->user_uuid;
+						}
 						$parameters['fax_file_uuid'] = $record['uuid'];
-						$read_date                   = $this->database->select($sql, $parameters, 'column');
+						$parameters['domain_uuid'] = $this->domain_uuid;
+						$row = $this->database->select($sql, $parameters, 'row');
 						unset($sql, $parameters);
 
-						//toggle read state
-						$array['fax_files'][$x]['fax_file_uuid'] = $record['uuid'];
-						$array['fax_files'][$x]['domain_uuid']   = $this->domain_uuid;
-						$array['fax_files'][$x]['read_date']     = empty($read_date) ? 'now()' : null;
-						$fax_files_toggled++;
+						//only toggle files that exist and belong to an assigned fax extension
+						if (is_array($row) && @sizeof($row) != 0) {
+							$array['fax_files'][$x]['fax_file_uuid'] = $record['uuid'];
+							$array['fax_files'][$x]['domain_uuid']   = $this->domain_uuid;
+							$array['fax_files'][$x]['read_date']     = empty($row['read_date']) ? 'now()' : null;
+							$fax_files_toggled++;
+						}
 					}
 				}
 				unset($records);
