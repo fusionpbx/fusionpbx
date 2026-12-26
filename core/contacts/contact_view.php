@@ -172,42 +172,19 @@
 	$document['title'] = $text['title-contact-edit'].($contact_name ? ': '.$contact_name : null);
 	require_once "resources/header.php";
 
-//determine qr branding
-	if (!empty($settings->get('theme', 'qr_brand_type')) && !empty($settings->get('theme', 'qr_brand_image')) && $settings->get('theme', 'qr_brand_type') == 'image') {
-		echo "<img id='img-buffer' style='display: none;' src='".$settings->get('theme', 'qr_brand_image')."'>";
-		$qr_option = "image: $('#img-buffer')[0],";
-		$qr_mode = '4';
-		$qr_size = '0.2';
-	}
-	elseif (!empty($settings->get('theme', 'qr_brand_type')) && empty($settings->get('theme', 'qr_brand_image')) && $settings->get('theme', 'qr_brand_type') == 'image') {
-		$qr_option = '';
-		$qr_mode = '3';
-		$qr_size = '0';
-	}
-	elseif (!empty($settings->get('theme', 'qr_brand_type')) && !empty($settings->get('theme', 'qr_brand_text')) && $settings->get('theme', 'qr_brand_type') == 'text') {
-		$qr_option = 'label: '.json_encode((string) $settings->get('theme', 'qr_brand_text'), JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT);
-		$qr_mode = '2';
-		$qr_size = '0.05';
-	}
-	elseif (!empty($settings->get('theme', 'qr_brand_type')) && $settings->get('theme', 'qr_brand_type') == 'none') {
-		$qr_option = '';
-		$qr_mode = '3';
-		$qr_size = '0';
-	}
-	else {
-		echo "<img id='img-buffer' style='display: none;' src='".PROJECT_PATH."/themes/".$settings->get('domain', 'template', 'default')."/images/qr_code.png'>";
-		$qr_option = "image: $('#img-buffer')[0],";
-		$qr_mode = '4';
-		$qr_size = '0.2';
-	}
-
 //qr code generation
 	$_GET['type'] = "text";
 	$qr_vcard = true;
 	include "contacts_vcard.php";
-	//encode the vCard before embedding it in the attribute: contact fields are stored raw and
-	//a double quote would otherwise break out of the value attribute (CWE-79)
-	echo "<input type='hidden' id='qr_vcard' value=\"".htmlspecialchars($qr_vcard, ENT_QUOTES, 'UTF-8')."\">";
+	//generate the qr code image with the theme branding (qr_brand_type: image, text or none)
+	require_once __DIR__ . "/contact_qrcode.php";
+	$qr_image = contact_qrcode_data_uri(
+		(string) $qr_vcard,
+		(string) $settings->get('theme', 'qr_brand_type'),
+		(string) $settings->get('theme', 'qr_brand_image'),
+		(string) $settings->get('theme', 'qr_brand_text'),
+		(string) $settings->get('domain', 'template', 'default')
+	);
 	echo "<style>";
 	echo "	#qr_code_container {";
 	echo "		z-index: 999999; ";
@@ -234,27 +211,10 @@
 	echo "		height: auto; ";
 	echo "	}";
 	echo "</style>";
-	echo "<script src='".PROJECT_PATH."/resources/jquery/jquery-qrcode.min.js'></script>";
-	echo "<script language='JavaScript' type='text/javascript'>";
-	echo "	$(document).ready(function() {";
-	echo "		$('#qr_code').qrcode({ ";
-	echo "			render: 'image', ";
-	echo "			minVersion: 6, ";
-	echo "			maxVersion: 40, ";
-	echo "			ecLevel: 'H', ";
-	echo "			size: 650, ";
-	echo "			radius: 0.2, ";
-	echo "			quiet: 6, ";
-	echo "			background: '#fff', ";
-	echo "			mode: ".$qr_mode.", ";
-	echo "			mSize: ".$qr_size.", ";
-	echo "			mPosX: 0.5, ";
-	echo "			mPosY: 0.5, ";
-	echo "			text: document.getElementById('qr_vcard').value, ";
-	echo "			".$qr_option;
-	echo "		});";
-	echo "	});";
-	echo "</script>";
+	echo "<script language='JavaScript' type='text/javascript' src='".PROJECT_PATH."/resources/javascript/ui_effects.js.php'></script>";
+	if (!empty($qr_image)) {
+		echo "<div id='qr_code_source' style='display: none;'><img src='".$qr_image."'></div>";
+	}
 
 //show the content
 	echo "<div class='action_bar' id='action_bar'>\n";
@@ -279,7 +239,7 @@
 		unset($sql, $parameters);
 		echo button::create(['type'=>'button','label'=>$text['button-timer'],'icon'=>'clock','style'=>$btn_style,'title'=>$time_start,'collapse'=>'hide-sm-dn','onclick'=>"window.open('contact_timer.php?domain_uuid=".urlencode($domain_uuid)."&contact_uuid=".urlencode($contact_uuid)."','contact_time_".escape($contact_uuid)."','width=300, height=375, top=30, left='+(screen.width - 350)+', menubar=no, scrollbars=no, status=no, toolbar=no, resizable=no');"]);
 	}
-	echo button::create(['type'=>'button','label'=>$text['button-qr_code'],'icon'=>'qrcode','collapse'=>'hide-sm-dn','onclick'=>"$('#qr_code_container').fadeIn(400);"]);
+	echo button::create(['type'=>'button','label'=>$text['button-qr_code'],'icon'=>'qrcode','collapse'=>'hide-sm-dn','onclick'=>"show_qr_code();"]);
 	echo button::create(['type'=>'button','label'=>$text['button-vcard'],'icon'=>'address-card','collapse'=>'hide-sm-dn','link'=>'contacts_vcard.php?id='.urlencode($contact_uuid).'&type=download']);
 	if (is_dir(dirname(__DIR__, 2).'/app/invoices')) {
 		echo button::create(['type'=>'button','label'=>$text['button-invoices'],'icon'=>'file-invoice-dollar','collapse'=>'hide-sm-dn','link'=>'../invoices/invoices.php?id='.urlencode($contact_uuid)]);
