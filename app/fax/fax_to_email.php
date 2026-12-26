@@ -102,7 +102,7 @@ if (!function_exists('tiff2pdf')) {
 			return false; //cannot create temporary directory
 		}
 
-		$cmd  = "tiffinfo " . correct_path($tiff_file_name) . ' | grep "Resolution:"';
+		$cmd  = "tiffinfo " . escapeshellarg(correct_path($tiff_file_name)) . ' | grep "Resolution:"';
 		$ok   = false;
 		$resp = exec_in_dir($dir_fax, $cmd, $ok);
 		if (!$ok) {
@@ -118,7 +118,7 @@ if (!function_exists('tiff2pdf')) {
 			$ppi_h = $tmp[2];
 		}
 
-		$cmd = "tiffinfo " . $tiff_file_name . ' | grep "Image Width:"';
+		$cmd = "tiffinfo " . escapeshellarg(correct_path($tiff_file_name)) . ' | grep "Image Width:"';
 		$resp = exec_in_dir($dir_fax, $cmd, $ok);
 		if (!$ok) {
 			echo "can not find fax size";
@@ -156,8 +156,8 @@ if (!function_exists('tiff2pdf')) {
 		$page_height = sprintf('%.4f', $page_height);
 
 		$cmd = implode(' ', array('tiff2pdf',
-			'-o', correct_path($pdf_file_name),
-			correct_path($tiff_file_name),
+			'-o', escapeshellarg(correct_path($pdf_file_name)),
+			escapeshellarg(correct_path($tiff_file_name)),
 		));
 
 		$resp = exec_in_dir($dir_fax, $cmd, $ok);
