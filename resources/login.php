@@ -67,6 +67,11 @@
 
 //send an email with the password reset link
 	if (!empty($action) && $action == 'request' && !empty($_REQUEST['email'])) {
+		//refuse the request when password reset is not enabled; a switched off setting is not loaded
+		if (empty($settings->get('login', 'password_reset_key', ''))) {
+			header("Location: /login.php");
+			exit;
+		}
 		if (valid_email($_REQUEST['email'])) {
 			//set the email address
 			$email = $_REQUEST['email'];
@@ -179,9 +184,18 @@
 
 //validate the password reset key
 	if (isset($action) && $action == 'define') {
+		//get the password reset key and refuse the link when password reset is not enabled;
+		//a switched off setting is not loaded, the empty default key would let anyone forge a link
+		$password_reset_key = $settings->get('login', 'password_reset_key', '');
+		if (empty($password_reset_key)) {
+			header("Location: /login.php");
+			message::add($text['message-password_reset_link_invalid'], 'negative', 5000);
+			exit;
+		}
+
 		//get the key and decrypt and parse it
 		$key = $_GET['key'];
-		$key_part = explode('|', decrypt($settings->get('login', 'password_reset_key', ''), $key));
+		$key_part = explode('|', decrypt($password_reset_key, $key));
 		list($username, $domain_uuid, $password_submitted, $timestamp) = $key_part;
 
 		if (count($key_part) != 4) {
@@ -211,11 +225,12 @@
 		$parameters['username'] = $username;
 		//$parameters['user_email'] = $user_email;
 		$row = $database->select($sql, $parameters, 'row');
-		$password_current = $row['password'];
+		$password_current = $row['password'] ?? '';
 		unset($sql, $parameters);
 
 		//the key has been validated set the reset flag
-		if ($username != '' && $password_submitted == $password_current) {
+		//require a stored password and never match an empty one ('' == null is true)
+		if ($username != '' && !empty($password_current) && hash_equals($password_current, $password_submitted)) {
 			$_SESSION['valid_username'] = $row['username'];
 			$_SESSION['valid_domain'] = $domain_uuid;
 			$_SESSION['valid_reset'] = true;
