@@ -192,7 +192,7 @@ class fax {
 		$dialplan_xml .= "		<action application=\"answer\" data=\"\"/>\n";
 		$dialplan_xml .= "		<action application=\"set\" data=\"fax_uuid=" . xml::sanitize($this->fax_uuid) . "\"/>\n";
 		$dialplan_xml .= "		<action application=\"set\" data=\"api_hangup_hook=lua app/fax/resources/scripts/hangup_rx.lua\"/>\n";
-		foreach ($_SESSION['fax']['variable'] as $data) {
+		foreach ((array) $this->settings->get('fax', 'variable') as $data) {
 			if (substr($data, 0, 8) == "inbound:") {
 				$dialplan_xml .= "		<action application=\"set\" data=\"" . xml::sanitize(substr($data, 8, strlen($data))) . "\"/>\n";
 			} elseif (substr($data, 0, 9) == "outbound:") {
@@ -213,7 +213,7 @@ class fax {
 		$dialplan["dialplan_name"]        = ($this->fax_name != '') ? $this->fax_name : format_phone($this->destination_number);
 		$dialplan["dialplan_number"]      = $this->fax_extension;
 		$dialplan["dialplan_context"]     = $this->domain_name;
-		$dialplan["dialplan_continue"]    = false;
+		$dialplan["dialplan_continue"]    = 'false';
 		$dialplan["dialplan_xml"]         = $dialplan_xml;
 		$dialplan["dialplan_order"]       = "40";
 		$dialplan["dialplan_enabled"]     = true;
