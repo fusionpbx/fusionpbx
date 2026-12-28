@@ -50,6 +50,56 @@
 		$action = "add";
 	}
 
+//verify the voicemail belongs to the current domain and that the user may access it
+//the list page and the message pages limit the voicemail boxes to the ones assigned
+//to the user; this page has to do the same, otherwise a user can read and change any
+//box of the domain by its uuid and move a box of another domain into this one
+	$voicemail_domain_access = permission_exists('voicemail_domain');
+	$checked_uuids = [];
+	foreach ([$_REQUEST["id"] ?? '', $_POST["voicemail_uuid"] ?? ''] as $value) {
+		if (is_uuid($value)) {
+			$checked_uuids[] = $value;
+		}
+	}
+
+	//a request without a uuid is only allowed for the users that may add a voicemail
+	if (empty($checked_uuids) && !permission_exists('voicemail_add')) {
+		echo "access denied";
+		exit;
+	}
+
+	//the voicemail ids of the extensions assigned to the user
+	$assigned_ids = [];
+	if (!empty($_SESSION['user']['extension']) && is_array($_SESSION['user']['extension'])) {
+		foreach ($_SESSION['user']['extension'] as $row) {
+			$assigned_ids[] = (string)(is_numeric($row['number_alias']) ? $row['number_alias'] : $row['user']);
+		}
+	}
+
+	foreach (array_unique($checked_uuids) as $checked_uuid) {
+		//the box must exist in the domain of the session
+		$sql = "select voicemail_id from v_voicemails ";
+		$sql .= "where domain_uuid = :domain_uuid ";
+		$sql .= "and voicemail_uuid = :voicemail_uuid ";
+		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+		$parameters['voicemail_uuid'] = $checked_uuid;
+		$row = $database->select($sql, $parameters, 'row');
+		unset($sql, $parameters);
+
+		//without the voicemail_domain permission the box must be assigned to the user
+		if (empty($row) || (!$voicemail_domain_access && !in_array((string)($row['voicemail_id'] ?? ''), $assigned_ids, true))) {
+			echo "access denied";
+			exit;
+		}
+
+		//without the voicemail_domain permission the number of the box can not be changed
+		if (!empty($_POST) && !$voicemail_domain_access) {
+			$_POST['voicemail_id'] = $row['voicemail_id'];
+			$_POST['voicemail_id_previous'] = $row['voicemail_id'];
+		}
+	}
+	unset($checked_uuids, $checked_uuid, $assigned_ids, $value, $row, $voicemail_domain_access);
+
 //set the defaults
 	$voicemail_id = '';
 	$voicemail_password = '';
