@@ -615,6 +615,8 @@
 				$sql = "select session_id from v_user_logs ";
 				$sql .= "where user_uuid = :user_uuid ";
 				$sql .= "and timestamp > NOW() - INTERVAL '4 hours' ";
+				//a password changed entry has the session of the person who set the password, that can be an administrator
+				$sql .= "and type <> 'Password Changed' ";
 				$parameters['user_uuid'] = $user_uuid;
 				$user_logs = $database->select($sql, $parameters, 'all');
 				foreach ($user_logs as $row) {
