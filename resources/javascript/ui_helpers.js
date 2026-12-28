@@ -172,10 +172,12 @@
 	//--- contacts ---
 
 	//load an attachment into the attachment layer and fade it in
-	const display_attachment = function (id) {
-		const layer = document.getElementById('contact_attachment_layer');
+	//the endpoint and layer default to the contact attachment pair; callers
+	//pass their own endpoint and layer id when the defaults do not apply
+	const display_attachment = function (id, endpoint, layer_id) {
+		const layer = document.getElementById(layer_id || 'contact_attachment_layer');
 		if (!layer) { return; }
-		fetch('contact_attachment.php?id=' + encodeURIComponent(id) + '&action=display', { cache: 'no-store' })
+		fetch((endpoint || 'contact_attachment.php') + '?id=' + encodeURIComponent(id) + '&action=display', { cache: 'no-store' })
 			.then(function (response) { return response.text(); })
 			.then(function (html) {
 				layer.innerHTML = html;

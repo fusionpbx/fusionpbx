@@ -1009,11 +1009,11 @@
 	echo "function update_dialplan_expression() {\n";
 	echo "	if ( document.getElementById('dialplan_expression_select').value == 'CUSTOM_PREFIX' ) {\n";
 	echo "		document.getElementById('outbound_prefix').value = '';\n";
-	echo "		$('#enter_custom_outbound_prefix_box').slideDown();\n";
+	echo "		ui_effects.slide_down('enter_custom_outbound_prefix_box');\n";
 	echo "	} else { \n";
 	echo "		document.getElementById('dialplan_expression').value += document.getElementById('dialplan_expression_select').value + '\\n';\n";
 	echo "		document.getElementById('outbound_prefix').value = '';\n";
-	echo "		$('#enter_custom_outbound_prefix_box').slideUp();\n";
+	echo "		ui_effects.slide_up('enter_custom_outbound_prefix_box');\n";
 	echo "	}\n";
 	echo "}\n";
 	echo "function update_outbound_prefix() {\n";

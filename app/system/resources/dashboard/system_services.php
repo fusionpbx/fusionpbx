@@ -150,7 +150,7 @@
 
 //show the results
 echo "<div class='hud_box'>\n";
-echo "	<div class='hud_content' ".($widget_details_state == 'disabled' ?: "onclick=\"$('#hud_system_services_details').slideToggle('fast');\""). ">\n";
+echo "	<div class='hud_content' ".($widget_details_state == 'disabled' ?: "onclick=\"ui_effects.slide_toggle('hud_system_services_details', 200);\""). ">\n";
 echo "		<span class='hud_title'>".escape($widget_label)."</span>\n";
 
 //doughnut chart
@@ -243,6 +243,6 @@ if ($widget_details_state != 'disabled') {
 
 	echo "		</table>\n";
 	echo "	</div>\n";
-	echo "<span class='hud_expander' onclick=\"$('#hud_system_services_details').slideToggle('fast');\"><span class='fas fa-ellipsis-h'></span></span>";
+	echo "<span class='hud_expander' onclick=\"ui_effects.slide_toggle('hud_system_services_details', 200);\"><span class='fas fa-ellipsis-h'></span></span>";
 }
 echo "</div>\n";

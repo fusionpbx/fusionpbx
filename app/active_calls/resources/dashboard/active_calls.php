@@ -72,7 +72,7 @@ $row_style["1"] = "row_style1";
 global $widget_chart_type;
 
 //icon and count
-echo "<div class='hud_content' ".($widget_details_state == "disabled" ?: "onclick=\"$('#hud_active_calls_details').slideToggle('fast');\"").">\n";
+echo "<div class='hud_content' ".($widget_details_state == "disabled" ?: "onclick=\"ui_effects.slide_toggle('hud_active_calls_details', 200);\"").">\n";
 	echo "<span class='hud_title'><a onclick=\"document.location.href='".PROJECT_PATH."/app/active_calls/active_calls.php'\">".escape($widget_label)."</a></span>\n";
 	if ($widget_chart_type == 'line') {
 		echo "<div class='hud_chart' style='width: 90%; height: 80%'>\n";

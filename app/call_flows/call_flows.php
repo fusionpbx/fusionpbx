@@ -184,7 +184,7 @@
 //javascript for toggle select box
 	echo "<script language='javascript' type='text/javascript'>\n";
 	echo "	function toggle_select() {\n";
-	echo "		$('#call_flow_feature').fadeToggle(400, function() {\n";
+	echo "		ui_effects.fade_toggle('call_flow_feature', 400, function() {\n";
 	echo "			document.getElementById('call_flow_feature').selectedIndex = 0;\n";
 	echo "			document.getElementById('call_flow_feature').focus();\n";
 	echo "		});\n";

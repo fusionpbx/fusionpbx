@@ -160,7 +160,7 @@
 	echo "<br /><br />\n";
 
 	if (permission_exists('system_status_sofia_status')) {
-		echo "<b><a href='javascript:void(0);' onclick=\"$('#sofia_status').slideToggle();\">".$text['title-sofia-status']."</a></b>\n";
+		echo "<b><a href='javascript:void(0);' onclick=\"ui_effects.slide_toggle('sofia_status');\">".$text['title-sofia-status']."</a></b>\n";
 		echo "<br />\n";
 
 		echo "<div id='sofia_status' style='margin-top: 20px; margin-bottom: 40px;'>";
@@ -282,7 +282,7 @@
 			}
 
 			echo "<div class='action_bar sub'>\n";
-			echo "	<div class='heading'><b><a href='javascript:void(0);' onclick=\"$('#".escape($sip_profile_name)."').slideToggle();\">".$text['title-sofia-status-profile']." ".urlencode($sip_profile_name)."</a></b></div>\n";
+			echo "	<div class='heading'><b><a href='javascript:void(0);' onclick=\"ui_effects.slide_toggle('".escape($sip_profile_name)."');\">".$text['title-sofia-status-profile']." ".urlencode($sip_profile_name)."</a></b></div>\n";
 			echo "	<div class='actions'>\n";
 			echo button::create(['type'=>'button','label'=>$text['button-flush_registrations'],'icon'=>'eraser','collapse'=>'hide-xs','link'=>'cmd.php?profile='.urlencode($sip_profile_name).'&action=flush_inbound_reg&'.$token['name'].'='.$token['hash']]);
 			echo button::create(['type'=>'button','label'=>$text['button-registrations'].' ('.$registration->count($sip_profile_name).')','icon'=>'phone-alt','collapse'=>'hide-xs','link'=>PROJECT_PATH.'/app/registrations/registrations.php?profile='.urlencode($sip_profile_name)]);
@@ -353,7 +353,7 @@
 //status
 	if ($event_socket->is_connected() && permission_exists('sip_status_switch_status')) {
 		$response = $event_socket->request("api status");
-		echo "<b><a href='javascript:void(0);' onclick=\"$('#status').slideToggle();\">".$text['title-status']."</a></b>\n";
+		echo "<b><a href='javascript:void(0);' onclick=\"ui_effects.slide_toggle('status');\">".$text['title-status']."</a></b>\n";
 		echo "<div id='status' style='margin-top: 20px; font-size: 9pt;'>";
 		echo "<div class='card'>\n";
 		echo "<pre style='margin-bottom: 0;'>";

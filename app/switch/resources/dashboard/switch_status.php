@@ -83,7 +83,7 @@
 	}
 
 //show the content
-	echo "<div class='hud_content' ".($widget_details_state == "disabled" ?: "onclick=\"$('#hud_switch_status_details').slideToggle('fast');\"").">\n";
+	echo "<div class='hud_content' ".($widget_details_state == "disabled" ?: "onclick=\"ui_effects.slide_toggle('hud_switch_status_details', 200);\"").">\n";
 	echo "	<span class='hud_title'>".escape($widget_label)."</span>\n";
 
 	if (!isset($widget_chart_type) || $widget_chart_type == "doughnut") {
@@ -187,7 +187,7 @@
 		echo "</div>";
 		//$n++;
 
-		echo "<span class='hud_expander' onclick=\"$('#hud_switch_status_details').slideToggle('fast');\"><span class='fas fa-ellipsis-h'></span></span>";
+		echo "<span class='hud_expander' onclick=\"ui_effects.slide_toggle('hud_switch_status_details', 200);\"><span class='fas fa-ellipsis-h'></span></span>";
 	}
 	echo "</div>\n";
 

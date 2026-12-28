@@ -258,7 +258,7 @@
 	echo "	<div class='heading'><b>".$text['title-email_queue']."</b><div class='count'>".number_format($num_rows)."</div></div>\n";
 	echo "	<div class='actions'>\n";
 	echo 		"<form id='form_test' class='inline' method='post' action='email_test.php' target='_blank'>\n";
-	echo button::create(['label'=>$text['button-test'],'icon'=>'tools','type'=>'button','id'=>'test_button','onclick'=>"$(this).fadeOut(400, function(){ $('span#form_test').fadeIn(400); $('#to').trigger('focus'); });"]);
+	echo button::create(['label'=>$text['button-test'],'icon'=>'tools','type'=>'button','id'=>'test_button','onclick'=>"ui_effects.fade_out(this, 400, function(){ ui_effects.fade_in('form_test', 400); document.getElementById('to').focus(); });"]);
 	echo "		<span id='form_test' style='display: none;'>\n";
 	echo "			<input type='text' class='txt' style='width: 150px;' name='to' id='to' placeholder='recipient@domain.com'>";
 	echo "			<input type='hidden' name='".escape($token['name'])."' value='".escape($token['hash'])."' >\n";
@@ -411,10 +411,10 @@
 	echo "			cache: false,\n";
 	echo "			success: function(response){\n";
 	echo "				$('#test_result_container').html(response);\n";
-	echo "				$('#test_result_layer').fadeIn(400);\n";
-	echo "				$('span#form_test').fadeOut(400, function(){\n";
-	echo "					$('#test_button').fadeIn(400);\n";
-	echo "					$('#to').val('');\n";
+	echo "				ui_effects.fade_in('test_result_layer', 400);\n";
+	echo "				ui_effects.fade_out('form_test', 400, function(){\n";
+	echo "					ui_effects.fade_in('test_button', 400);\n";
+	echo "					document.getElementById('to').value = '';\n";
 	echo "				});\n";
 	echo "			}\n";
 	echo "		});\n";

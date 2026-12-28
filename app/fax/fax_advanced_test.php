@@ -97,7 +97,7 @@
 	}
 
 //show the content
-	echo "<input type='button' class='btn' style='float: right;' value='".$text['button-close']."' onclick=\"$('#test_result_layer').fadeOut(200);\">\n";
+	echo "<input type='button' class='btn' style='float: right;' value='".$text['button-close']."' onclick=\"ui_effects.fade_out('test_result_layer', 200);\">\n";
 	echo "<b>".$text['header-advanced_fax_settings_test']."</b>\n";
 	echo "<br><br>\n";
 
@@ -153,5 +153,5 @@
 
 
 	echo "<center>\n";
-	echo "	<input type='button' class='btn' style='margin-top: 15px;' value='".$text['button-close']."' onclick=\"$('#test_result_layer').fadeOut(200);\">\n";
+	echo "	<input type='button' class='btn' style='margin-top: 15px;' value='".$text['button-close']."' onclick=\"ui_effects.fade_out('test_result_layer', 200);\">\n";
 	echo "</center>\n";

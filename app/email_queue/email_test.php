@@ -113,7 +113,7 @@
 	}
 
 //show the content
-	echo "<input type='button' class='btn' style='float: right;' value='".escape($text['button-close'])."' onclick=\"$('#test_result_layer').fadeOut(200);\">\n";
+	echo "<input type='button' class='btn' style='float: right;' value='".escape($text['button-close'])."' onclick=\"ui_effects.fade_out('test_result_layer', 200);\">\n";
 	echo "<b>".escape($text['header-email_test'])."</b>\n";
 	echo "<br><br>\n";
 
@@ -161,7 +161,7 @@
 
 	echo "<br><br>\n";
 	echo "<center>\n";
-	echo "	<input type='button' class='btn' style='margin-top: 15px;' value='".escape($text['button-close'])."' onclick=\"$('#test_result_layer').fadeOut(200);\">\n";
+	echo "	<input type='button' class='btn' style='margin-top: 15px;' value='".escape($text['button-close'])."' onclick=\"ui_effects.fade_out('test_result_layer', 200);\">\n";
 	echo "</center>\n";
 
 ?>

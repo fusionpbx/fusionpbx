@@ -789,15 +789,15 @@
 		echo "	var fade_speed = 400;\n";
 		echo "	function show_files() {\n";
 		echo "		document.getElementById('file_action').value = 'files';\n";
-		echo "		$('#button_files').fadeOut(fade_speed, function() {\n";
-		echo "			$('#target_file').fadeIn(fade_speed);\n";
-		echo "			$('#button_download').fadeIn(fade_speed);\n";
+		echo "		ui_effects.fade_out('button_files', fade_speed, function() {\n";
+		echo "			ui_effects.fade_in('target_file', fade_speed);\n";
+		echo "			ui_effects.fade_in('button_download', fade_speed);\n";
 		echo "		});";
 		echo "	}";
 		echo "	function hide_files() {\n";
 		echo "		document.getElementById('file_action').value = '';\n";
-		echo "		$('#button_download').fadeOut(fade_speed);\n";
-		echo "		$('#target_file').fadeOut(fade_speed);\n";
+		echo "		ui_effects.fade_out('button_download', fade_speed);\n";
+		echo "		ui_effects.fade_out('target_file', fade_speed);\n";
 		echo "		document.getElementById('target_file').selectedIndex = 0;\n";
 		echo "	}\n";
 		echo "	function download(d) {\n";
@@ -831,7 +831,7 @@
 			echo "			category_span_id = url.substr(hashindex + 1);\n";
 			echo "		}\n";
 			echo "		if (category_span_id) {\n";
-			echo "			$('#page').animate({scrollTop: $('#anchor_'+category_span_id).offset().top - 200}, 'slow');\n";
+			echo "			var anchor = document.getElementById('anchor_' + category_span_id); if (anchor) { anchor.style.scrollMarginTop = '200px'; /*offset for the fixed header*/ anchor.scrollIntoView({ behavior: 'smooth', block: 'start' }); }\n";
 			echo "		}\n";
 		}
 		echo "	});\n";

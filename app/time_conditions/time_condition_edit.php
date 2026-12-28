@@ -2471,7 +2471,7 @@ if ($action == 'update') {
 			echo "	<table border='0' cellpadding='2' cellspacing='0' style='margin: -2px;'>\n";
 			echo "		<tr>";
 			echo "			<td>";
-			echo button::create(['type'=>'button','label'=>$text['button-advanced'],'icon'=>'tools','onclick'=>"$(this).fadeOut(400, function() { $('#default_preset_destination').fadeIn(400); document.getElementById('default_preset_destination_description').innerHTML += '<br>".$text['description-presets_advanced']."'; });"]);
+			echo button::create(['type'=>'button','label'=>$text['button-advanced'],'icon'=>'tools','onclick'=>"ui_effects.fade_out(this, 400, function() { ui_effects.fade_in('default_preset_destination', 400); document.getElementById('default_preset_destination_description').innerHTML += '<br>".$text['description-presets_advanced']."'; });"]);
 			echo "				<span id='default_preset_destination' style='display: none;'>";
 			echo 				$destination->select('dialplan', 'default_preset_action', $dialplan_action ?? null);
 			echo "				</span>";

@@ -276,7 +276,7 @@
 	echo "<script language='javascript' type='text/javascript'>";
 	echo "	var fade_speed = 400;";
 	echo "	function toggle_select(select_id) {";
-	echo "		$('#'+select_id).fadeToggle(fade_speed, function() {";
+	echo "		ui_effects.fade_toggle(select_id, fade_speed, function() {";
 	echo "			document.getElementById(select_id).selectedIndex = 0;";
 	echo "			document.getElementById(select_id).focus();";
 	echo "		});";

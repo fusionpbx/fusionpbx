@@ -624,7 +624,7 @@
 	echo "			cache: false,\n";
 	echo "			success: function(response){\n";
 	echo "				$('#test_result_container').html(response);\n";
-	echo "				$('#test_result_layer').fadeIn(400);\n";
+	echo "				ui_effects.fade_in('test_result_layer', 400);\n";
 	echo "				$('#test_button').html(\"<span class='fa-solid fa-tools fa-fw'></span><span class='button-label pad'>".$text['button-test']."</span>\");\n";
 	echo "			}\n";
 	echo "		});\n";

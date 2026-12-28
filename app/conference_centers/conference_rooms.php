@@ -223,7 +223,7 @@
 //javascript for toggle select box
 	echo "<script language='javascript' type='text/javascript'>\n";
 	echo "	function toggle_select() {\n";
-	echo "		$('#conference_room_feature').fadeToggle(400, function() {\n";
+	echo "		ui_effects.fade_toggle('conference_room_feature', 400, function() {\n";
 	echo "			document.getElementById('conference_room_feature').selectedIndex = 0;\n";
 	echo "			document.getElementById('conference_room_feature').focus();\n";
 	echo "		});\n";

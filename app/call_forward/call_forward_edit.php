@@ -627,7 +627,7 @@
 	echo "				document.getElementById('forward_all_destination').focus();\n";
 	echo "          	document.getElementById('follow_me_enabled').value = 'false';\n";
 	echo "          	document.getElementById('do_not_disturb').value = 'false';\n";
-	echo "				$('#div_follow_me_settings').slideUp('fast');\n";
+	echo "				ui_effects.slide_up('div_follow_me_settings', 200);\n";
 	echo "          }\n";
 	echo "		}\n";
 	echo "	</script>\n";
@@ -748,11 +748,11 @@
 	echo "	<script>\n";
 	echo "		function changed_follow_me() {\n";
 	echo "			if (document.getElementById('follow_me_enabled').value == 'true'){\n";
-	echo "          	$('#div_follow_me_settings').slideDown('fast');\n";
+	echo "          	ui_effects.slide_down('div_follow_me_settings', 200);\n";
 	echo "          	document.getElementById('forward_all_enabled').value = 'false';\n";
 	echo "          	document.getElementById('do_not_disturb').value = 'false';\n";
 	echo "          } else {\n";
-	echo "          	$('#div_follow_me_settings').slideUp('fast');\n";
+	echo "          	ui_effects.slide_up('div_follow_me_settings', 200);\n";
 	echo "          }\n";
 	echo "		}\n";
 	echo "	</script>\n";

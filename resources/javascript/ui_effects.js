@@ -6,7 +6,7 @@
  * api:
  *		ui_effects.fade_in(element, duration, callback) - fade an element in
  *		ui_effects.fade_out(element, duration, callback) - fade an element out
- *		ui_effects.fade_toggle(element, duration) - toggle an element's fade state
+ *		ui_effects.fade_toggle(element, duration, callback) - toggle an element's fade state
  *		ui_effects.slide_down(element, duration, callback) - slide an element down
  *		ui_effects.slide_up(element, duration, callback) - slide an element up
  *		ui_effects.slide_toggle(element, duration, callback) - toggle an element's slide state
@@ -90,11 +90,11 @@
 		});
 	};
 
-	const fade_toggle = function (element, duration) {
+	const fade_toggle = function (element, duration, callback) {
 		element = get_element(element);
 		if (!element) { return; }
-		if (is_hidden(element)) { fade_in(element, duration); }
-		else { fade_out(element, duration); }
+		if (is_hidden(element)) { fade_in(element, duration, callback); }
+		else { fade_out(element, duration, callback); }
 	};
 
 	const slide_down = function (element, duration, callback) {
