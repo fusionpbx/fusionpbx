@@ -51,6 +51,9 @@ digit_timeout = "5000";
 --define the explode function
 	require "resources.functions.explode";
 
+--define the dial string sanitize functions
+	require "resources.functions.dial_string";
+
 if ( session:ready() ) then
 	session:answer( );
 	reference_number = session:getVariable("reference_number");
@@ -267,7 +270,7 @@ if ( session:ready() ) then
 			if (gateway) then
 				gateway_table = explode(",",gateway);
 				for index,value in pairs(gateway_table) do
-					session:execute("bridge", "{domain_uuid="..domain_uuid..",continue_on_fail=true,hangup_after_bridge=true,origination_caller_id_name="..caller_id_name..",origination_caller_id_number="..caller_id_number.."}sofia/gateway/"..value.."/"..destination_number);
+					session:execute("bridge", "{domain_uuid="..domain_uuid..",continue_on_fail=true,hangup_after_bridge=true,origination_caller_id_name="..dial_string_name(caller_id_name)..",origination_caller_id_number="..dial_string_number(caller_id_number).."}sofia/gateway/"..value.."/"..destination_number);
 				end
 			else
 				if (domain_uuid) then
