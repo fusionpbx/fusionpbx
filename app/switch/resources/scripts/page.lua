@@ -296,6 +296,9 @@ if ( session:ready() ) then
 				channel_result = api:executeString(cmd_string);
 			end
 
+		--set a unique id on the originated calls so they can be ended with the page
+			page_uuid = api:executeString("create_uuid");
+
 		--originate the calls
 			destination_count = 0;
 			if (delay ~= "true" or (dtmf_entered == 1 or silence_triggered == 1)) then
@@ -326,7 +329,7 @@ if ( session:ready() ) then
 										--this destination is the caller that initated the page
 									else
 										--originate the call
-										cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
+										cmd_string = "bgapi originate {page_uuid="..page_uuid..","..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
 										api:executeString(cmd_string);
 										destination_count = destination_count + 1;
 									end
@@ -338,7 +341,7 @@ if ( session:ready() ) then
 									--this destination is the caller that initated the page
 								else
 									--originate the call
-									cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
+									cmd_string = "bgapi originate {page_uuid="..page_uuid..","..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
 									api:executeString(cmd_string);
 									destination_count = destination_count + 1;
 								end
@@ -367,6 +370,9 @@ if ( session:ready() ) then
 					else
 						--join the moderator into the page
 							session:execute("conference", conference_bridge.."+flags{endconf,mintwo"..moderator_flag.."}");
+
+						--end calls that have not answered yet, otherwise they join after the caller has left and stay in the page/conference alone
+							response = api:executeString("sched_api +1 none hupall NORMAL_CLEARING page_uuid "..page_uuid);
 					end
 			else
 				--error tone due to no destinations
