@@ -469,6 +469,29 @@ if (!function_exists('if_group')) {
 	}
 }
 
+//check if a setting category may be copied to the session
+if (!function_exists('setting_category_allowed')) {
+	/**
+	 * Default, domain and user settings are copied to $_SESSION[category]. Refuse the names that
+	 * the application uses to hold the identity and the permissions of the signed in user.
+	 *
+	 * @param string $category The setting category.
+	 *
+	 * @return bool False when the category is reserved for the session state.
+	 */
+	function setting_category_allowed($category): bool {
+		$reserved = [
+			'permissions', 'groups', 'user', 'authorized',
+			'user_uuid', 'user_hash', 'domain_uuid', 'domain_name',
+			'domain_parent_uuid', 'previous_domain_uuid', 'context',
+			'session', 'settings', 'tokens', 'redirect_path',
+			'valid_reset', 'valid_username', 'valid_domain', 'valid_email',
+			'domains', 'tmp', 'file', 'back',
+		];
+		return !in_array(strtolower(trim((string)$category)), $reserved, true);
+	}
+}
+
 //check if the permission exists
 if (!function_exists('permission_exists')) {
 	/**

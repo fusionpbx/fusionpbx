@@ -114,6 +114,7 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 
 	//check for all required/authorized data
 		if (empty($user_setting_category) || (!empty($allowed_categories) && is_array($allowed_categories) && sizeof($allowed_categories) > 0 && !in_array(strtolower($user_setting_category), $allowed_categories))) { $msg .= $text['message-required'].$text['label-category']."<br>\n"; }
+		if (!empty($user_setting_category) && !setting_category_allowed($user_setting_category)) { $msg .= $text['message-required'].$text['label-category']."<br>\n"; }
 		if (empty($user_setting_subcategory)) { $msg .= $text['message-required'].$text['label-subcategory']."<br>\n"; }
 		if (empty($user_setting_name)) { $msg .= $text['message-required'].$text['label-type']."<br>\n"; }
 		//if (empty($user_setting_value)) { $msg .= $text['message-required'].$text['label-value']."<br>\n"; }
