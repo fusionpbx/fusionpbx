@@ -23,6 +23,7 @@
 	local route_to_bridge = require "resources.functions.route_to_bridge"
 	local Settings = require "resources.functions.lazy_settings"
 	require "resources.functions.trim";
+	require "resources.functions.dial_string";
 	require 'resources.functions.send_mail';
 
 --get the variables
@@ -505,10 +506,10 @@
 				--set the caller id
 					caller_id = '';
 					if (caller_id_name ~= nil) then
-						caller_id = "origination_caller_id_name='"..caller_id_name.."'"
+						caller_id = "origination_caller_id_name='"..dial_string_name(caller_id_name).."'"
 					end
 					if (caller_id_number ~= nil) then
-						caller_id = caller_id .. ",origination_caller_id_number="..caller_id_number;
+						caller_id = caller_id .. ",origination_caller_id_number="..dial_string_number(caller_id_number);
 					end
 
 				--ensure accountcode exists
