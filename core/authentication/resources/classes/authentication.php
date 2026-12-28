@@ -83,6 +83,36 @@ class authentication {
 		//use a login message when a login attempt fails
 		$failed_login_message = null;
 
+		//use the result of the method that failed when the authentication state is cleared
+		$failed_result = null;
+
+		//once an authentication method has identified the user, every following method
+		//must be processed for that same user. the identity comes from the stored result
+		//of the first method that authorized the login, never from the request. this
+		//prevents a later method (for example a second factor) from being completed for
+		//a different user than the one that passed the first method.
+		$identity = $this->identity();
+		if (!empty($identity)) {
+			//remove the username and the domain name from the request so that no plugin
+			//and get_domain() can point the session at a different user
+			unset($_GET['username'], $_POST['username'], $_REQUEST['username']);
+			unset($_GET['domain_name'], $_POST['domain_name'], $_REQUEST['domain_name']);
+
+			//restore the session to the identity of the first method
+			$_SESSION['username'] = $identity['username'];
+			$_SESSION['user_uuid'] = $identity['user_uuid'];
+			$_SESSION['contact_uuid'] = $identity['contact_uuid'] ?? null;
+			$_SESSION['domain_uuid'] = $identity['domain_uuid'];
+			$_SESSION['domain_name'] = $identity['domain_name'];
+
+			//process the following methods for the identified user
+			$this->domain_uuid = $identity['domain_uuid'];
+			$this->domain_name = $identity['domain_name'];
+			if (isset($this->username)) {
+				$this->username = $identity['username'];
+			}
+		}
+
 		//get the domain_name and domain_uuid
 		if (!isset($this->domain_name) || !isset($this->domain_uuid)) {
 			$this->get_domain();
@@ -234,6 +264,25 @@ class authentication {
 			}
 		}
 
+		//the identity of the first method that authorized the login: from a previous
+		//request or from the methods that ran above
+		if (empty($identity)) {
+			$identity = $this->identity();
+		}
+
+		//every authentication method must have authorized the same user
+		if ($authorized && !$remember_me_login && !empty($identity)) {
+			foreach ($_SESSION['authentication']['plugin'] as $row) {
+				if (($row['user_uuid'] ?? null) !== $identity['user_uuid']) {
+					$authorized = false;
+					$failed_login_message = "Authentication methods returned different users";
+					$failed_result = $row;
+					unset($_SESSION['authentication']);
+					break;
+				}
+			}
+		}
+
 		//user is authorized - get user settings, check user cidr
 		if ($authorized) {
 			//get the cidr restrictions from global, domain, and user default settings
@@ -295,6 +344,16 @@ class authentication {
 						}
 					}
 				}
+
+				//the session must be created for the user that the first authentication method
+				//identified; reject a result that names a different user
+				if ($authorized && !empty($identity) && !$remember_me_login && ($result['user_uuid'] ?? null) !== $identity['user_uuid']) {
+					$authorized = false;
+					$failed_login_message = "Authentication methods returned different users";
+					$failed_result = $result;
+					unset($_SESSION['authentication']);
+				}
+
 				// Check if they are still authorized after checking all user plugins then create the session
 				if ($authorized) {
 					// user passed all authentication mechanisms and is authorized to login
@@ -332,11 +391,25 @@ class authentication {
 
 		//log the attempt
 		if (!($remember_me_login && $authorized)) {
-			user_logs::add($_SESSION['authentication']['plugin'][$name], $failed_login_message);
+			user_logs::add($_SESSION['authentication']['plugin'][$name] ?? $failed_result ?? [], $failed_login_message);
 		}
 
 		//return the result
 		return $result ?? false;
+	}
+
+	/**
+	 * Get the user identified by the first authentication method that authorized the login
+	 *
+	 * @return array|null result of the authentication method or null when no method authorized the user yet
+	 */
+	private function identity() {
+		foreach ($_SESSION['authentication']['plugin'] ?? [] as $row) {
+			if (!empty($row['authorized']) && is_uuid($row['user_uuid'] ?? '')) {
+				return $row;
+			}
+		}
+		return null;
 	}
 
 	/**
