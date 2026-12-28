@@ -536,7 +536,7 @@ class authentication {
 				$name = $row['user_setting_name'];
 				$category = $row['user_setting_category'];
 				$subcategory = $row['user_setting_subcategory'];
-				if (isset($row['user_setting_value'])) {
+				if (isset($row['user_setting_value']) && setting_category_allowed($category)) {
 					if (empty($subcategory)) {
 						//$$category[$name] = $row['domain_setting_value'];
 						if ($name == "array") {
