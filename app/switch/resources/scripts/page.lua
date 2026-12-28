@@ -38,6 +38,9 @@ require "resources.functions.explode";
 --define the split function
 require "resources.functions.split";
 
+--define the dial string sanitize functions
+require "resources.functions.dial_string";
+
 --iterator over numbers.
 local function each_number(value)
 	local begin_value, end_value = split_first(value, "-", true)
@@ -326,7 +329,7 @@ if ( session:ready() ) then
 										--this destination is the caller that initated the page
 									else
 										--originate the call
-										cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
+										cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..dial_string_name(caller_id_name).."',origination_caller_id_number="..dial_string_number(caller_id_number).."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
 										api:executeString(cmd_string);
 										destination_count = destination_count + 1;
 									end
@@ -338,7 +341,7 @@ if ( session:ready() ) then
 									--this destination is the caller that initated the page
 								else
 									--originate the call
-									cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..caller_id_name.."',origination_caller_id_number="..caller_id_number.."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
+									cmd_string = "bgapi originate {"..auto_answer..","..alert_info..",hangup_after_bridge=false,rtp_secure_media="..rtp_secure_media..",origination_caller_id_name='"..dial_string_name(caller_id_name).."',origination_caller_id_number="..dial_string_number(caller_id_number).."}user/"..destination.."@"..domain_name.." conference:"..conference_bridge.."+"..flags.." inline";
 									api:executeString(cmd_string);
 									destination_count = destination_count + 1;
 								end
