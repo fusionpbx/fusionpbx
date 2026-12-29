@@ -60,6 +60,10 @@ if (count($_GET) > 0) {
 				echo 'access denied';
 				return;
 			}
+
+			//send a replacement token, the validated token is cleared the next time any token is created
+			$token_next = $token->create($_SERVER['PHP_SELF']);
+			header('Operator-Panel-Token: '.$token_next['name'].'='.$token_next['hash']);
 		}
 
 	//setup the event socket connection

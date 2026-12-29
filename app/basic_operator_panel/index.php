@@ -35,11 +35,6 @@
 		exit;
 	}
 
-//create tokens for the state changing endpoints (each validates against its own path)
-	$object = new token;
-	$token_exec = $object->create(dirname($_SERVER['PHP_SELF']) . '/exec.php');
-	$token_status = $object->create($_SERVER['PHP_SELF']);
-
 //add multi-lingual support
 	$language = new text;
 	$text = $language->get();
@@ -53,6 +48,10 @@
 				echo "access denied";
 				exit;
 			}
+
+		//send a replacement token, the validated token is cleared the next time any token is created
+			$token_next = $token->create($_SERVER['PHP_SELF']);
+			header('Operator-Panel-Token: '.$token_next['name'].'='.$token_next['hash']);
 
 		//validate the user status
 			$user_status = $_REQUEST['status'];
@@ -182,6 +181,11 @@
 		//stop execution
 			exit;
 	}
+
+//create tokens for the state changing endpoints (each validates against its own path)
+	$object = new token;
+	$token_exec = $object->create(dirname($_SERVER['PHP_SELF']) . '/exec.php');
+	$token_status = $object->create($_SERVER['PHP_SELF']);
 
 //set the title
 	$document['title'] = $text['title-operator_panel'];
@@ -423,14 +427,18 @@ unset($refresh_default);
 		}
 	}
 
+//current token for each endpoint, replaced after each command
+	var token_exec = '<?php echo $token_exec['name']; ?>=<?php echo $token_exec['hash']; ?>';
+	var token_status = '<?php echo $token_status['name']; ?>=<?php echo $token_status['hash']; ?>';
+
 //used by call control and ajax refresh functions
 	function send_cmd(url) {
 		//add the token for the endpoint being called (prevents cross site requests)
 		if (url.indexOf('exec.php') == 0) {
-			url += '&<?php echo $token_exec['name']; ?>=<?php echo $token_exec['hash']; ?>';
+			url += '&' + token_exec;
 		}
 		else if (url.indexOf('index.php') == 0) {
-			url += '&<?php echo $token_status['name']; ?>=<?php echo $token_status['hash']; ?>';
+			url += '&' + token_status;
 		}
 		if (window.XMLHttpRequest) {// code for IE7+, Firefox, Chrome, Opera, Safari
 			xmlhttp=new XMLHttpRequest();
@@ -440,6 +448,14 @@ unset($refresh_default);
 		}
 		xmlhttp.open("GET",url,false);
 		xmlhttp.send(null);
+
+		//keep the replacement token for the next command
+		var token_next = xmlhttp.getResponseHeader('Operator-Panel-Token');
+		if (token_next) {
+			if (url.indexOf('exec.php') == 0) { token_exec = token_next; }
+			else if (url.indexOf('index.php') == 0) { token_status = token_next; }
+		}
+
 		document.getElementById('cmd_response').innerHTML=xmlhttp.responseText;
 	}
 
