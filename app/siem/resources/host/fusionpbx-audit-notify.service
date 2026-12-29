@@ -1,0 +1,14 @@
+[Unit]
+Description=Deliver FusionPBX audit alert notices
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/php /usr/local/sbin/fusionpbx-audit-notify.php
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/run/postgresql
