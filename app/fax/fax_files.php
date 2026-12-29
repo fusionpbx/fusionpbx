@@ -46,6 +46,12 @@
 	$order_by = $_REQUEST["order_by"] ?? null;
 	$order = $_REQUEST["order"] ?? null;
 
+//get the box being viewed, only inbox and sent are accepted
+	$box = '';
+	if (isset($_REQUEST["box"]) && in_array($_REQUEST["box"], ['inbox', 'sent'])) {
+		$box = $_REQUEST["box"];
+	}
+
 //get the fax extension, the fax extension must be assigned to the user
 //this check runs before any action or download is processed so the request can not bypass it
 	$fax_uuid = '';
@@ -95,7 +101,9 @@
 //get the http post data
 	if (!empty($_POST['fax_files']) && is_array($_POST['fax_files'])) {
 		$action = $_POST['action'];
-		$box = $_POST['box'];
+		if (isset($_POST['box']) && in_array($_POST['box'], ['inbox', 'sent'])) {
+			$box = $_POST['box'];
+		}
 		$fax_files = $_POST['fax_files'];
 	}
 
@@ -105,7 +113,7 @@
 		$token = new token;
 		if (!$token->validate($_SERVER['PHP_SELF'])) {
 			message::add($text['message-invalid_token'], 'negative');
-			header('Location: fax_files.php?order_by='.$order_by.'&order='.$order.'&id='.$fax_uuid.'&box='.$box);
+			header('Location: fax_files.php?order_by='.urlencode((string)($order_by ?? '')).'&order='.($order == 'desc' ? 'desc' : 'asc').'&id='.urlencode($fax_uuid).'&box='.urlencode($box));
 			exit;
 		}
 		switch ($action) {
@@ -131,7 +139,7 @@
 				break;
 		}
 
-		header('Location: fax_files.php?order_by='.$order_by.'&order='.$order.'&id='.$fax_uuid.'&box='.$box);
+		header('Location: fax_files.php?order_by='.urlencode((string)($order_by ?? '')).'&order='.($order == 'desc' ? 'desc' : 'asc').'&id='.urlencode($fax_uuid).'&box='.urlencode($box));
 		exit;
 	}
 
@@ -211,7 +219,7 @@
 			$fax->fax_uuid = $fax_uuid;
 			$fax->order_by = $_GET['order_by'] ?? '';
 			$fax->order = $_GET['order'] ?? '';
-			$fax->box = $_GET['box'] ?? '';
+			$fax->box = $box;
 			$fax->download = $_GET['a'] == 'download_link' ? true : false;
 			$fax->fax_file_toggle($fax_files);
 			unset($fax, $fax_files);
@@ -283,10 +291,10 @@
 	$sql .= "from v_fax_files ";
 	$sql .= "where fax_uuid = :fax_uuid ";
 	$sql .= "and domain_uuid = :domain_uuid ";
-	if ($_REQUEST['box'] == 'inbox') {
+	if ($box == 'inbox') {
 		$sql .= "and fax_mode = 'rx' ";
 	}
-	if ($_REQUEST['box'] == 'sent') {
+	if ($box == 'sent') {
 		$sql .= "and fax_mode = 'tx' ";
 	}
 	$parameters['fax_uuid'] = $fax_uuid;
@@ -296,7 +304,7 @@
 
 //prepare to page the results
 	$rows_per_page = $settings->get('domain', 'paging', 50);
-	$param = "&id=".$fax_uuid."&box=".$_GET['box'].(!empty($_GET['order_by']) ? "&order_by=".$_GET['order_by'] : null).(!empty($_GET['order']) ? "&order=".$_GET['order'] : null);
+	$param = "&id=".urlencode($fax_uuid)."&box=".urlencode($box).(!empty($_GET['order_by']) ? "&order_by=".urlencode(preg_replace('#[^a-zA-Z0-9_\-]#', '', $_GET['order_by'])) : null).(!empty($_GET['order']) ? "&order=".urlencode(strtolower($_GET['order']) == 'desc' ? 'desc' : 'asc') : null);
 	$page = !empty($_GET['page']) && is_numeric($_GET['page']) ? $_GET['page'] : 0;
 	list($paging_controls, $rows_per_page) = paging($num_rows, $param, $rows_per_page);
 	list($paging_controls_mini, $rows_per_page) = paging($num_rows, $param, $rows_per_page, true);
@@ -323,10 +331,10 @@
 	$sql .= "from v_fax_files \n";
 	$sql .= "where fax_uuid = :fax_uuid \n";
 	$sql .= "and domain_uuid = :domain_uuid \n";
-	if ($_REQUEST['box'] == 'inbox') {
+	if ($box == 'inbox') {
 		$sql .= "and fax_mode = 'rx' \n";
 	}
-	if ($_REQUEST['box'] == 'sent') {
+	if ($box == 'sent') {
 		$sql .= "and fax_mode = 'tx' \n";
 	}
 	$parameters['fax_uuid'] = $fax_uuid;
@@ -339,10 +347,10 @@
 
 //set the fax directory for the box being viewed, it does not change per row
 	$dir_fax = null;
-	if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
+	if ($box == 'inbox' && permission_exists('fax_inbox_view')) {
 		$dir_fax = $dir_fax_inbox ?? null;
 	}
-	if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
+	if ($box == 'sent' && permission_exists('fax_sent_view')) {
 		$dir_fax = $dir_fax_sent ?? null;
 	}
 
@@ -389,10 +397,10 @@
 	$token = $object->create($_SERVER['PHP_SELF']);
 
 //include the header
-	if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
+	if ($box == 'inbox' && permission_exists('fax_inbox_view')) {
 		$document['title'] = escape($fax_name)." [".escape($fax_extension)."]: ".$text['title-inbox'];
 	}
-	if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
+	if ($box == 'sent' && permission_exists('fax_sent_view')) {
 		$document['title'] = escape($fax_name)." [".escape($fax_extension)."]: ".$text['title-sent_faxes'];
 	}
 	require_once "resources/header.php";
@@ -448,10 +456,10 @@
 //show the content
 	echo "<div class='action_bar' id='action_bar'>\n";
 	echo "	<div class='heading'>";
-	if ($_REQUEST['box'] == 'inbox' && permission_exists('fax_inbox_view')) {
+	if ($box == 'inbox' && permission_exists('fax_inbox_view')) {
 		echo "<b>".escape($fax_name)." [".escape($fax_extension)."]: ".$text['header-inbox']."</b><div class='count'>".number_format($num_rows)."</div>";
 	}
-	if ($_REQUEST['box'] == 'sent' && permission_exists('fax_sent_view')) {
+	if ($box == 'sent' && permission_exists('fax_sent_view')) {
 		echo "<b>".escape($fax_name)." [".escape($fax_extension)."]: ".$text['header-sent_faxes']."</b><div class='count'>".number_format($num_rows)."</div>";
 	}
 	echo "	</div>\n";
@@ -459,7 +467,7 @@
 
 	echo button::create(['type'=>'button','label'=>$text['button-back'],'icon'=>$settings->get('theme', 'button_icon_back'),'id'=>'btn_back','link'=>'fax.php']);
 	$margin_left = false;
-	if (permission_exists('fax_file_edit') && $_REQUEST['box'] == 'inbox' && $fax_files) {
+	if (permission_exists('fax_file_edit') && $box == 'inbox' && $fax_files) {
 		echo button::create(['type'=>'button','label'=>$text['button-toggle'],'icon'=>$settings->get('theme', 'button_icon_toggle'),'id'=>'btn_toggle','name'=>'btn_toggle','collapse'=>'hide-xs','style'=>'display: none; margin-left: 15px;','onclick'=>"modal_open('modal-toggle','btn_toggle');"]);
 		$margin_left = true;
 	}
@@ -473,7 +481,7 @@
 	echo "	<div style='clear: both;'></div>\n";
 	echo "</div>\n";
 
-	if (permission_exists('fax_file_edit') && $_REQUEST['box'] == 'inbox' && $fax_files) {
+	if (permission_exists('fax_file_edit') && $box == 'inbox' && $fax_files) {
 		echo modal::create(['id'=>'modal-toggle','type'=>'toggle','actions'=>button::create(['type'=>'button','label'=>$text['button-continue'],'icon'=>'check','id'=>'btn_toggle','style'=>'float: right; margin-left: 15px;','collapse'=>'never','onclick'=>"modal_close(); list_action_set('toggle'); list_form_submit('form_list');"])]);
 	}
 	if (permission_exists('fax_file_delete') && $fax_files) {
@@ -483,7 +491,7 @@
 	echo "<form id='form_list' method='post'>\n";
 	echo "<input type='hidden' id='action' name='action' value=''>\n";
 	echo "<input type='hidden' name='fax_uuid' value='".escape($fax_uuid)."'>\n";
-	echo "<input type='hidden' name='box' value='".escape($_REQUEST['box'])."'>\n";
+	echo "<input type='hidden' name='box' value='".escape($box)."'>\n";
 
 	echo "<div class='card'>\n";
 	echo "<table class='list'>\n";
@@ -493,19 +501,19 @@
 		echo "		<input type='checkbox' id='checkbox_all' name='checkbox_all' onclick='list_all_toggle(); checkbox_on_change(this);' ".(empty($fax_files) ? "style='visibility: hidden;'" : null).">\n";
 		echo "	</th>\n";
 	}
-	echo th_order_by('fax_caller_id_name', $text['label-fax_caller_id_name'], $order_by, $order, "&id=".$fax_uuid."&box=".$_GET['box']."&page=".$page);
-	echo th_order_by('fax_caller_id_number', $text['label-fax_caller_id_number'], $order_by, $order, "&id=".$fax_uuid."&box=".$_GET['box']."&page=".$page);
-	if ($_REQUEST['box'] == 'sent') {
+	echo th_order_by('fax_caller_id_name', $text['label-fax_caller_id_name'], $order_by, $order, null, null, ['id' => $fax_uuid, 'box' => $box, 'page' => $page]);
+	echo th_order_by('fax_caller_id_number', $text['label-fax_caller_id_number'], $order_by, $order, null, null, ['id' => $fax_uuid, 'box' => $box, 'page' => $page]);
+	if ($box == 'sent') {
 		if (permission_exists('fax_sent_recipient')) {
-			echo th_order_by('fax_recipient', $text['label-fax_recipient'], $order_by, $order, "&id=".$fax_uuid."&box=".$_GET['box']."&page=".$page);
+			echo th_order_by('fax_recipient', $text['label-fax_recipient'], $order_by, $order, null, null, ['id' => $fax_uuid, 'box' => $box, 'page' => $page]);
 		}
-		echo th_order_by('fax_destination', $text['label-fax_destination'], $order_by, $order, "&id=".$fax_uuid."&box=".$_GET['box']."&page=".$page);
+		echo th_order_by('fax_destination', $text['label-fax_destination'], $order_by, $order, null, null, ['id' => $fax_uuid, 'box' => $box, 'page' => $page]);
 	}
 	if (permission_exists('fax_download_view')) {
 		echo "<th>".$text['table-file']."</th>\n";
 	}
 	echo "<th width='10%'>".$text['table-view']."</th>\n";
-	echo th_order_by('fax_date', $text['label-fax_date'], $order_by, $order, "&id=".$fax_uuid."&box=".$_GET['box']."&page=".$page);
+	echo th_order_by('fax_date', $text['label-fax_date'], $order_by, $order, null, null, ['id' => $fax_uuid, 'box' => $box, 'page' => $page]);
 	echo "</tr>\n";
 
 	if (is_array($fax_files) && @sizeof($fax_files) != 0) {
@@ -586,18 +594,18 @@
 			}
 
 			//set fax as bold if unread and normal font weight if read
-			$bold = $_REQUEST['box'] == 'inbox' && empty($row['read_date_formatted']) ? 'font-weight: bold;' : null;
+			$bold = $box == 'inbox' && empty($row['read_date_formatted']) ? 'font-weight: bold;' : null;
 
 			$list_row_url = null;
 			if (permission_exists('fax_inbox_view') || permission_exists('fax_sent_view')) {
 				$list_row_url = "fax_files.php?id=".urlencode($fax_uuid);
 				$list_row_url .= "&fax_file_uuid=".urlencode($row['fax_file_uuid']);
 				$list_row_url .= "&a=download";
-				$list_row_url .= "&type=fax_".urlencode($_REQUEST['box']);
+				$list_row_url .= "&type=fax_".urlencode($box);
 				$list_row_url .= "&t=bin";
 				$list_row_url .= "&order_by=".urlencode($_REQUEST['order_by'] ?? '');
 				$list_row_url .= "&order=".urlencode($_REQUEST['order'] ?? '');
-				$list_row_url .= "&box=".urlencode($_REQUEST['box']);
+				$list_row_url .= "&box=".urlencode($box);
 				$list_row_url .= "&ext=".urlencode($fax_extension);
 				$list_row_url .= "&".$token['name']."=".$token['hash'];
 				$list_row_url .= "&filename=".urlencode($file);
@@ -612,7 +620,7 @@
 			}
 			echo "	<td style='".$bold."'>".escape($row['fax_caller_id_name'])."&nbsp;</td>\n";
 			echo "	<td style='".$bold."'>".escape(format_phone($row['fax_caller_id_number']))."&nbsp;</td>\n";
-			if ($_REQUEST['box'] == 'sent') {
+			if ($box == 'sent') {
 				if (permission_exists('fax_sent_recipient')) {
 					echo "	<td>".escape($row['fax_recipient'])."&nbsp;</td>\n";
 				}
@@ -645,7 +653,7 @@
 	echo "</form>\n";
 
 //unbold new fax rows when clicked/downloaded
-	if ($_REQUEST['box'] == 'inbox') {
+	if ($box == 'inbox') {
 		echo "<script>\n";
 		echo "	$(document).ready(function() {\n";
 		echo "		$('.list-row').each(function(i,e) {\n";
