@@ -72,6 +72,8 @@ dbh:query(sql, params, function(row)
 	call_flow_feature_code = row.call_flow_feature_code;
 	--call_flow_context = row.call_flow_context;
 	call_flow_status = row.call_flow_status;
+	call_flow_group = row.call_flow_group or '';
+	call_flow_domain_uuid = row.domain_uuid;
 	pin_number = row.call_flow_pin_number;
 	call_flow_label = row.call_flow_label;
 	call_flow_alternate_label = row.call_flow_alternate_label;
@@ -133,6 +135,14 @@ if (pin_required) then
 	end
 end
 
+--define the function used to update the phones that monitor a call flow
+local function turn_lamp(on, code, uuid)
+	presence_in.turn_lamp(on, code.."@"..domain_name, uuid);
+	if string.find(code, 'flow+', nil, true) ~= 1 then
+		presence_in.turn_lamp(on, 'flow+'..code.."@"..domain_name, uuid);
+	end
+end
+
 --if feature code toggle the status or send to the destination
 if (feature_code == "true") then
 
@@ -140,16 +150,7 @@ if (feature_code == "true") then
 		local toggle = (call_flow_status == "true") and "false" or "true"
 
 	-- turn the lamp
-		presence_in.turn_lamp( toggle == "false",
-			call_flow_feature_code.."@"..domain_name,
-			call_flow_uuid
-		);
-		if string.find(call_flow_feature_code, 'flow+', nil, true) ~= 1 then
-			presence_in.turn_lamp( toggle == "false",
-				'flow+'..call_flow_feature_code.."@"..domain_name,
-				call_flow_uuid
-			);
-		end
+		turn_lamp(toggle == "false", call_flow_feature_code, call_flow_uuid);
 
 	--active label
 		local active_flow_label = (toggle == "true") and call_flow_label or call_flow_alternate_label
@@ -164,6 +165,32 @@ if (feature_code == "true") then
 		dbh:query("UPDATE v_call_flows SET call_flow_status = :toggle WHERE call_flow_uuid = :call_flow_uuid", {
 			toggle = toggle, call_flow_uuid = call_flow_uuid
 		});
+
+	--only one call flow in a group can use its alternate destination, return the others to their main destination
+		if (toggle == "false" and #call_flow_group > 0) then
+			--get the other call flows in the group that use the alternate destination
+			local call_flows = {};
+			local sql = "SELECT call_flow_uuid, call_flow_feature_code FROM v_call_flows ";
+			sql = sql .. "WHERE domain_uuid = :domain_uuid ";
+			sql = sql .. "AND call_flow_group = :call_flow_group ";
+			sql = sql .. "AND call_flow_uuid <> :call_flow_uuid ";
+			sql = sql .. "AND call_flow_status = 'false' ";
+			local params = {domain_uuid = call_flow_domain_uuid, call_flow_group = call_flow_group, call_flow_uuid = call_flow_uuid};
+			dbh:query(sql, params, function(row)
+				table.insert(call_flows, {uuid = row.call_flow_uuid, feature_code = row.call_flow_feature_code or ''});
+			end);
+
+			--update the status and turn off the lamp
+			for _, row in ipairs(call_flows) do
+				dbh:query("UPDATE v_call_flows SET call_flow_status = 'true' WHERE call_flow_uuid = :call_flow_uuid", {
+					call_flow_uuid = row.uuid
+				});
+				if #row.feature_code > 0 then
+					turn_lamp(false, row.feature_code, row.uuid);
+				end
+				log.noticef("group=%s,status=true,uuid=%s", call_flow_group, row.uuid)
+			end
+		end
 
 	--answer
 		if (session:ready()) then

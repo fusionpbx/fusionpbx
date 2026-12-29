@@ -48,7 +48,7 @@
 	$show = is_string($_GET['show'] ?? null) ? $_GET['show'] : '';
 
 //limit the order by to the columns shown in the list
-	if (!in_array($order_by, ['domain_name', 'call_flow_name', 'call_flow_extension', 'call_flow_feature_code', 'call_flow_status', 'call_flow_context', 'call_flow_enabled', 'call_flow_description'], true)) {
+	if (!in_array($order_by, ['domain_name', 'call_flow_name', 'call_flow_extension', 'call_flow_feature_code', 'call_flow_status', 'call_flow_group', 'call_flow_context', 'call_flow_enabled', 'call_flow_description'], true)) {
 		$order_by = '';
 	}
 
@@ -115,6 +115,7 @@
 		$sql_search .= "lower(call_flow_name) like :search ";
 		$sql_search .= "or lower(call_flow_extension) like :search ";
 		$sql_search .= "or lower(call_flow_feature_code) like :search ";
+		$sql_search .= "or lower(call_flow_group) like :search ";
 		$sql_search .= "or lower(call_flow_context) like :search ";
 		$sql_search .= "or lower(call_flow_pin_number) like :search ";
 		$sql_search .= "or lower(call_flow_label) like :search ";
@@ -150,6 +151,7 @@
 	$sql .= "call_flow_feature_code, ";
 	$sql .= "call_flow_context, ";
 	$sql .= "call_flow_status, ";
+	$sql .= "call_flow_group, ";
 	$sql .= "call_flow_pin_number, ";
 	$sql .= "call_flow_label, ";
 	$sql .= "call_flow_sound, ";
@@ -264,6 +266,7 @@
 	echo th_order_by('call_flow_extension', $text['label-call_flow_extension'], $order_by, $order, null, null, $query_string);
 	echo th_order_by('call_flow_feature_code', $text['label-call_flow_feature_code'], $order_by, $order, null, null, $query_string);
 	echo th_order_by('call_flow_status', $text['label-call_flow_status'], $order_by, $order, null, null, $query_string);
+	echo th_order_by('call_flow_group', $text['label-call_flow_group'], $order_by, $order, null, "class='hide-sm-dn'", $query_string);
 	if (permission_exists('call_flow_context')) {
 		echo th_order_by('call_flow_context', $text['label-call_flow_context'], $order_by, $order, null, null, $query_string);
 	}
@@ -313,6 +316,7 @@
 				echo escape($status_label);
 			}
 			echo "	</td>\n";
+			echo "	<td class='hide-sm-dn'>".escape($row['call_flow_group'])."&nbsp;</td>\n";
 			if (permission_exists('call_flow_context')) {
 				echo "	<td>".escape($row['call_flow_context'])."&nbsp;</td>\n";
 			}

@@ -253,7 +253,7 @@ class call_flows {
 
 				if (!empty($uuids)) {
 					$sql = "select " . $this->uuid_prefix . "uuid as uuid, " . $this->toggle_field . " as toggle, ";
-					$sql .= "dialplan_uuid, call_flow_feature_code, call_flow_context from v_" . $this->table . " ";
+					$sql .= "dialplan_uuid, call_flow_feature_code, call_flow_group, call_flow_context from v_" . $this->table . " ";
 					if (permission_exists($this->permission_prefix . 'all')) {
 						$sql .= "where (domain_uuid = :domain_uuid or domain_uuid is null) ";
 					}
@@ -268,6 +268,7 @@ class call_flows {
 							$call_flows[$row['uuid']]['state'] = $row['toggle'];
 							$call_flows[$row['uuid']]['dialplan_uuid'] = $row['dialplan_uuid'];
 							$call_flows[$row['uuid']]['call_flow_feature_code'] = $row['call_flow_feature_code'];
+							$call_flows[$row['uuid']]['call_flow_group'] = $row['call_flow_group'];
 							$call_flow_contexts[] = $row['call_flow_context'];
 						}
 					}
@@ -276,9 +277,23 @@ class call_flows {
 
 				//build update array
 				$x = 0;
+				$active_groups = [];
 				foreach ($call_flows as $uuid => $call_flow) {
+					$new_state = $call_flow['state'] == $this->toggle_values[0] ? $this->toggle_values[1] : $this->toggle_values[0];
+
+					//only one call flow in a group can use its alternate destination, keep the first one selected
+					if ($this->toggle_field == 'call_flow_status' && $new_state == 'false' && !empty($call_flow['call_flow_group'])) {
+						if (in_array($call_flow['call_flow_group'], $active_groups, true)) {
+							$new_state = 'true';
+						}
+						else {
+							$active_groups[] = $call_flow['call_flow_group'];
+						}
+					}
+					$call_flows[$uuid]['new_state'] = $new_state;
+
 					$array[$this->table][$x][$this->uuid_prefix . 'uuid'] = $uuid;
-					$array[$this->table][$x][$this->toggle_field] = $call_flow['state'] == $this->toggle_values[0] ? $this->toggle_values[1] : $this->toggle_values[0];
+					$array[$this->table][$x][$this->toggle_field] = $new_state;
 					if ($this->toggle_field == 'call_flow_enabled') {
 						$array['dialplans'][$x]['dialplan_uuid'] = $call_flow['dialplan_uuid'];
 						$array['dialplans'][$x]['dialplan_enabled'] = $call_flow['state'] == $this->toggle_values[0] ? $this->toggle_values[1] : $this->toggle_values[0];
@@ -326,29 +341,10 @@ class call_flows {
 				//toggle the presence
 				if ($this->toggle_field != 'call_flow_enabled') {
 					foreach ($call_flows as $uuid => $row) {
-						//remove line breaks, they would break out of the event header
-						$call_flow_feature_code = preg_replace('#[\r\n]#', '', $row['call_flow_feature_code']);
-
-						//prepare the event
-						$cmd = "sendevent PRESENCE_IN\n";
-						$cmd .= "proto: flow\n";
-						$cmd .= "login: " . $call_flow_feature_code . "@" . $this->domain_name . "\n";
-						$cmd .= "from: " . $call_flow_feature_code . "@" . $this->domain_name . "\n";
-						$cmd .= "status: Active (1 waiting)\n";
-						$cmd .= "rpid: unknown\n";
-						$cmd .= "event_type: presence\n";
-						$cmd .= "alt_event_type: dialog\n";
-						$cmd .= "event_count: 1\n";
-						$cmd .= "unique-id: " . uuid() . "\n";
-						$cmd .= "Presence-Call-Direction: outbound\n";
-						if ($call_flow['state'] == 'true') {
-							$cmd .= "answer-state: confirmed\n";
-						} else {
-							$cmd .= "answer-state: terminated\n";
+						$this->send_presence($row['call_flow_feature_code'], $row['new_state']);
+						if ($row['new_state'] == 'false') {
+							$this->reset_group($uuid);
 						}
-
-						//send the event
-						$switch_result = event_socket::command($cmd);
 					}
 				}
 				unset($call_flows);
@@ -356,6 +352,89 @@ class call_flows {
 			}
 
 		}
+	}
+
+	/**
+	 * Returns the other call flows in the same group to their main destination.
+	 *
+	 * Only one call flow in a group can use its alternate destination at a time. Call this method after a call flow
+	 * is set to its alternate destination. Call flows without a group are not changed.
+	 *
+	 * @param string $call_flow_uuid The call flow that was set to its alternate destination.
+	 *
+	 * @return void No return value; this method modifies the database state and updates the presence.
+	 */
+	public function reset_group(string $call_flow_uuid): void {
+		//get the other call flows in the group that use the alternate destination
+		$sql = "select call_flow_uuid, call_flow_feature_code from v_call_flows ";
+		$sql .= "where domain_uuid = :domain_uuid ";
+		$sql .= "and call_flow_uuid <> :call_flow_uuid ";
+		$sql .= "and call_flow_status = 'false' ";
+		$sql .= "and length(call_flow_group) > 0 ";
+		$sql .= "and call_flow_group = ( ";
+		$sql .= "	select call_flow_group from v_call_flows ";
+		$sql .= "	where domain_uuid = :domain_uuid ";
+		$sql .= "	and call_flow_uuid = :call_flow_uuid ";
+		$sql .= ") ";
+		$parameters['domain_uuid'] = $this->domain_uuid;
+		$parameters['call_flow_uuid'] = $call_flow_uuid;
+		$call_flows = $this->database->select($sql, $parameters, 'all');
+		unset($sql, $parameters);
+		if (empty($call_flows)) {
+			return;
+		}
+
+		//build the update array
+		$array = [];
+		foreach ($call_flows as $x => $row) {
+			$array['call_flows'][$x]['call_flow_uuid'] = $row['call_flow_uuid'];
+			$array['call_flows'][$x]['call_flow_status'] = 'true';
+		}
+
+		//save the changes
+		$p = permissions::new();
+		$p->add('call_flow_edit', 'temp');
+		$this->database->save($array);
+		$p->delete('call_flow_edit', 'temp');
+
+		//update the presence
+		foreach ($call_flows as $row) {
+			$this->send_presence($row['call_flow_feature_code'], 'true');
+		}
+	}
+
+	/**
+	 * Updates the phones that monitor the call flow. The lamp is on when the alternate destination is used.
+	 *
+	 * @param string|null $call_flow_feature_code The feature code of the call flow.
+	 * @param string      $call_flow_status       The status of the call flow, 'true' or 'false'.
+	 *
+	 * @return void
+	 */
+	private function send_presence(?string $call_flow_feature_code, string $call_flow_status): void {
+		//remove line breaks, they would break out of the event header
+		$call_flow_feature_code = preg_replace('#[\r\n]#', '', $call_flow_feature_code ?? '');
+
+		//prepare the event
+		$cmd = "sendevent PRESENCE_IN\n";
+		$cmd .= "proto: flow\n";
+		$cmd .= "login: " . $call_flow_feature_code . "@" . $this->domain_name . "\n";
+		$cmd .= "from: " . $call_flow_feature_code . "@" . $this->domain_name . "\n";
+		$cmd .= "status: Active (1 waiting)\n";
+		$cmd .= "rpid: unknown\n";
+		$cmd .= "event_type: presence\n";
+		$cmd .= "alt_event_type: dialog\n";
+		$cmd .= "event_count: 1\n";
+		$cmd .= "unique-id: " . uuid() . "\n";
+		$cmd .= "Presence-Call-Direction: outbound\n";
+		if ($call_flow_status == 'false') {
+			$cmd .= "answer-state: confirmed\n";
+		} else {
+			$cmd .= "answer-state: terminated\n";
+		}
+
+		//send the event
+		event_socket::command($cmd);
 	}
 
 	/**
@@ -426,6 +505,10 @@ class call_flows {
 							$array[$this->table][$x][$this->uuid_prefix . 'uuid'] = $new_call_flow_uuid;
 							$array[$this->table][$x]['dialplan_uuid']             = $new_dialplan_uuid;
 							$array[$this->table][$x]['call_flow_description']     = trim($row['call_flow_description'] . ' (' . $text['label-copy'] . ')');
+							if (!empty($row['call_flow_group'])) {
+								//only one call flow in a group can use its alternate destination
+								$array[$this->table][$x]['call_flow_status'] = 'true';
+							}
 
 							//call flow dialplan record
 							$sql_2 = "select * from v_dialplans where dialplan_uuid = :dialplan_uuid";

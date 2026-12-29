@@ -50,6 +50,7 @@
 	$call_flow_alternate_label = '';
 	$call_flow_description = '';
 	$call_flow_status = '';
+	$call_flow_group = '';
 
 // Set variables from GET parameters
 	$page = is_numeric($_GET['page'] ?? '') ? $_GET['page'] : 0;
@@ -138,6 +139,7 @@
 			$call_flow_feature_code = is_string($_POST["call_flow_feature_code"] ?? null) ? $_POST["call_flow_feature_code"] : '';
 			//the status field is a boolean, allow only the values offered by the form
 			$call_flow_status = in_array($_POST["call_flow_status"] ?? '', ['true', 'false'], true) ? $_POST["call_flow_status"] : '';
+			$call_flow_group = is_string($_POST["call_flow_group"] ?? null) ? trim($_POST["call_flow_group"]) : '';
 			$call_flow_pin_number = is_string($_POST["call_flow_pin_number"] ?? null) ? $_POST["call_flow_pin_number"] : '';
 			$call_flow_label = is_string($_POST["call_flow_label"] ?? null) ? $_POST["call_flow_label"] : '';
 			$call_flow_sound = is_string($_POST["call_flow_sound"] ?? null) ? $_POST["call_flow_sound"] : '';
@@ -282,6 +284,7 @@
 			$array["call_flows"][$i]["call_flow_extension"] = $call_flow_extension;
 			$array["call_flows"][$i]["call_flow_feature_code"] = $call_flow_feature_code;
 			$array["call_flows"][$i]["call_flow_status"] = $call_flow_status;
+			$array["call_flows"][$i]["call_flow_group"] = $call_flow_group;
 			$array["call_flows"][$i]["call_flow_pin_number"] = $call_flow_pin_number;
 			$array["call_flows"][$i]["call_flow_label"] = $call_flow_label;
 			$array["call_flows"][$i]["call_flow_sound"] = $call_flow_sound;
@@ -315,6 +318,12 @@
 			$p->delete("dialplan_add", "temp");
 			$p->delete("dialplan_edit", "temp");
 
+		//only one call flow in a group can use its alternate destination
+			if ($call_flow_status == 'false') {
+				$obj = new call_flows;
+				$obj->reset_group($call_flow_uuid);
+			}
+
 		// Update subscribed endpoints
 		if (!empty($call_flow_feature_code)) {
 			$esl = event_socket::create();
@@ -332,7 +341,7 @@
 				$event .= "from: flow+".$call_flow_feature_code."@".$_SESSION['domain_name']."\n";
 				$event .= "login: flow+".$call_flow_feature_code."@".$_SESSION['domain_name']."\n";
 				$event .= "unique-id: ".$call_flow_uuid."\n";
-				if ($call_flow_status == "true") {
+				if ($call_flow_status == "false") {
 					$event .= "answer-state: confirmed\n";
 				} else {
 					$event .= "answer-state: terminated\n";
@@ -390,6 +399,7 @@
 				$call_flow_feature_code = $row["call_flow_feature_code"];
 				$call_flow_context = $row["call_flow_context"];
 				$call_flow_status = $row["call_flow_status"];
+				$call_flow_group = $row["call_flow_group"];
 				$call_flow_pin_number = $row["call_flow_pin_number"];
 				$call_flow_label = $row["call_flow_label"];
 				$call_flow_sound = $row["call_flow_sound"];
@@ -607,6 +617,17 @@
 	echo "	</select>\n";
 	echo "<br />\n";
 	echo $text['description-call_flow_status']."\n";
+	echo "</td>\n";
+	echo "</tr>\n";
+
+	echo "<tr>\n";
+	echo "<td class='vncell' valign='top' align='left' nowrap='nowrap'>\n";
+	echo "	".$text['label-call_flow_group']."\n";
+	echo "</td>\n";
+	echo "<td class='vtable' align='left'>\n";
+	echo "	<input class='formfld' type='text' name='call_flow_group' maxlength='255' value=\"".escape($call_flow_group)."\">\n";
+	echo "<br />\n";
+	echo $text['description-call_flow_group']."\n";
 	echo "</td>\n";
 	echo "</tr>\n";
 
