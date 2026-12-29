@@ -16,6 +16,8 @@
  *		ui_effects.fade_in_all(selector, duration) - fade every matching element in
  *		ui_effects.fade_out_all(selector, duration, callback) - fade every matching element out
  *		ui_effects.query_all(selector) - the elements matching a selector
+ *		ui_effects.show_element(element) - make an element visible (handles
+ *			elements hidden by a stylesheet rule, not only by an inline style)
  *
  * element: an element or an element id (string)
  * duration: milliseconds (defaults: fade in 400, fade out 200, slide 400)
@@ -42,6 +44,15 @@
 		return window.getComputedStyle(element).display === 'none';
 	};
 
+	//make the element visible. elements hidden with an inline "display: none"
+	//become visible by clearing the inline style; elements hidden by a
+	//stylesheet rule keep their hidden computed value when cleared, so fall
+	//back to an explicit visible value for those
+	const show_element = function (element) {
+		element.style.display = '';
+		if (is_hidden(element)) { element.style.display = 'block'; }
+	};
+
 	//run the callback after the effect duration
 	const after = function (duration, callback) {
 		window.setTimeout(function () {
@@ -58,7 +69,7 @@
 			after(0, callback);
 			return;
 		}
-		element.style.display = '';
+		show_element(element);
 		element.style.opacity = '0';
 		//commit the starting state before enabling the transition
 		void element.offsetHeight;
@@ -106,7 +117,7 @@
 			after(0, callback);
 			return;
 		}
-		element.style.display = '';
+		show_element(element);
 		const target = element.scrollHeight;
 		element.style.overflow = 'hidden';
 		element.style.height = '0px';
@@ -161,7 +172,7 @@
 		duration = (typeof duration === 'number') ? duration : 400;
 		if (is_hidden(element)) {
 			//show: fade in and expand
-			element.style.display = '';
+			show_element(element);
 			const target = element.scrollHeight;
 			element.style.opacity = '0';
 			element.style.height = '0px';
@@ -238,7 +249,8 @@
 		fade_out_all: fade_out_all,
 		//helpers (also used by the unit tests)
 		get_element: get_element,
-		is_hidden: is_hidden
+		is_hidden: is_hidden,
+		show_element: show_element
 	};
 
 	global.ui_effects = ui_effects;

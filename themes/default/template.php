@@ -100,44 +100,66 @@
 						{/literal}
 						{if $menu_side_state == 'hidden'}
 							{literal}
-							$('#menu_side_container').hide();
+							document.getElementById('menu_side_container').style.display = 'none';
 							{/literal}
 						{else}
 							{literal}
-							$('.menu_side_sub').slideUp(180).prev('[aria-expanded]').attr('aria-expanded', 'false');
-							$('.menu_side_item_title').hide();
+							var subs = document.querySelectorAll('.menu_side_sub');
+							for (var i = 0; i < subs.length; i++) {
+								ui_effects.slide_up(subs[i], 180);
+								var prev = subs[i].previousElementSibling;
+								if (prev && prev.hasAttribute('aria-expanded')) { prev.setAttribute('aria-expanded', 'false'); }
+							}
+							var titles = document.querySelectorAll('.menu_side_item_title');
+							for (var i = 0; i < titles.length; i++) { titles[i].style.display = 'none'; }
 							{/literal}
 							{if $settings.theme.menu_brand_type == 'image' || $settings.theme.menu_brand_type == 'image_text' || $settings.theme.menu_brand_type == ''}
 								{literal}
-								$('#menu_brand_image_expanded').fadeOut(180, function() {
-									$('#menu_brand_image_contracted').fadeIn(180);
+								ui_effects.fade_out('menu_brand_image_expanded', 180, function() {
+									ui_effects.fade_in('menu_brand_image_contracted', 180);
 								});
 								{/literal}
 							{else if $settings.theme.menu_brand_type == 'text'}
 								{literal}
-								$('.menu_brand_text').hide();
+								var brand_text = document.querySelectorAll('.menu_brand_text');
+								for (var i = 0; i < brand_text.length; i++) { brand_text[i].style.display = 'none'; }
 								{/literal}
 							{/if}
 							{literal}
-							$('.menu_side_control_state').hide();
-							$('.menu_side_item_main_sub_icons').hide();
-							$('.sub_arrows').removeClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}').addClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
-							$('#menu_side_container').animate({ width: '{/literal}{$settings.theme.menu_side_width_contracted}{literal}px' }, 180, function() {
+							var control_state = document.querySelectorAll('.menu_side_control_state');
+							for (var i = 0; i < control_state.length; i++) { control_state[i].style.display = 'none'; }
+							var main_sub_icons = document.querySelectorAll('.menu_side_item_main_sub_icons');
+							for (var i = 0; i < main_sub_icons.length; i++) { main_sub_icons[i].style.display = 'none'; }
+							var sub_arrows = document.querySelectorAll('.sub_arrows');
+							for (var i = 0; i < sub_arrows.length; i++) {
+								sub_arrows[i].classList.remove('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}');
+								sub_arrows[i].classList.add('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
+							}
+							var container = document.getElementById('menu_side_container');
+							container.style.transition = 'width 180ms ease';
+							container.style.width = '{/literal}{$settings.theme.menu_side_width_contracted}{literal}px';
+							setTimeout(function() {
+								container.style.transition = '';
 								menu_side_state_current = 'contracted';
-							});
+							}, 200);
 							{/literal}
 							{if $settings.theme.menu_side_toggle_body_width == 'shrink' || ($settings.theme.menu_side_state == 'expanded' && $settings.theme.menu_side_toggle_body_width == 'fixed')}
 								{literal}
-								if ($(window).width() >= 576) {
-									$('#content_container').animate({ width: $(window).width() - {/literal}{$settings.theme.menu_side_width_contracted}{literal} }, 250);
+								if (window.innerWidth >= 576) {
+									var content = document.getElementById('content_container');
+									content.style.transition = 'width 250ms ease';
+									content.style.width = (window.innerWidth - {/literal}{$settings.theme.menu_side_width_contracted}{literal}) + 'px';
+									setTimeout(function() { content.style.transition = ''; }, 270);
 								}
 								{/literal}
 							{/if}
 							{literal}
-							$('.menu_side_contract').hide();
-							$('.menu_side_expand').show();
-							if ($(window).width() < 576) {
-								$('#menu_side_container').hide();
+							var contract_btn = document.querySelectorAll('.menu_side_contract');
+							for (var i = 0; i < contract_btn.length; i++) { contract_btn[i].style.display = 'none'; }
+							var expand_btn = document.querySelectorAll('.menu_side_expand');
+							for (var i = 0; i < expand_btn.length; i++) { expand_btn[i].style.display = ''; }
+							if (window.innerWidth < 576) {
+								document.getElementById('menu_side_container').style.display = 'none';
 							}
 							{/literal}
 						{/if}
@@ -155,55 +177,75 @@
 					{/literal}
 					{if $menu_side_state == 'hidden'}
 						{literal}
-						$('.menu_side_contract').show();
+						var contract_btn = document.querySelectorAll('.menu_side_contract');
+						for (var i = 0; i < contract_btn.length; i++) { contract_btn[i].style.display = ''; }
 						{/literal}
 						{if $settings.theme.menu_brand_type == 'image' || $settings.theme.menu_brand_type == 'image_text' || $settings.theme.menu_brand_type == ''}
 							{literal}
-							$('#menu_brand_image_contracted').hide();
-							$('#menu_brand_image_expanded').show();
+							document.getElementById('menu_brand_image_contracted').style.display = 'none';
+							document.getElementById('menu_brand_image_expanded').style.display = '';
 							{/literal}
 						{/if}
 						{literal}
-						$('.menu_side_control_state').show();
-						$('.menu_brand_text').show();
-						$('.menu_side_item_main_sub_icons').show();
-						$('.menu_side_item_title').show();
-						if ($(window).width() < 576) {
-							$('#menu_side_container').width($(window).width());
+						var control_state = document.querySelectorAll('.menu_side_control_state');
+						for (var i = 0; i < control_state.length; i++) { control_state[i].style.display = ''; }
+						var brand_text = document.querySelectorAll('.menu_brand_text');
+						for (var i = 0; i < brand_text.length; i++) { brand_text[i].style.display = ''; }
+						var main_sub_icons = document.querySelectorAll('.menu_side_item_main_sub_icons');
+						for (var i = 0; i < main_sub_icons.length; i++) { main_sub_icons[i].style.display = ''; }
+						var titles = document.querySelectorAll('.menu_side_item_title');
+						for (var i = 0; i < titles.length; i++) { titles[i].style.display = ''; }
+						if (window.innerWidth < 576) {
+							document.getElementById('menu_side_container').style.width = window.innerWidth + 'px';
 						}
-						$('#menu_side_container').show();
+						document.getElementById('menu_side_container').style.display = '';
 						{/literal}
 					{else}
 						{if $settings.theme.menu_brand_type == 'image' || $settings.theme.menu_brand_type == 'image_text' ||$settings.theme.menu_brand_type == ''}
 							{literal}
-							$('#menu_brand_image_contracted').fadeOut(180);
+							ui_effects.fade_out('menu_brand_image_contracted', 180);
 							{/literal}
 						{/if}
 						{literal}
-						$('.menu_side_expand').hide();
-						$('.menu_side_contract').show();
-						$('#menu_side_container').show();
-						var menu_side_container_width = $(window).width() < 576 ? $(window).width() : '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px';
-						$('#menu_side_container').animate({ width: menu_side_container_width }, 180, function() {
+						var expand_btn = document.querySelectorAll('.menu_side_expand');
+						for (var i = 0; i < expand_btn.length; i++) { expand_btn[i].style.display = 'none'; }
+						var contract_btn = document.querySelectorAll('.menu_side_contract');
+						for (var i = 0; i < contract_btn.length; i++) { contract_btn[i].style.display = ''; }
+						var container = document.getElementById('menu_side_container');
+						container.style.display = '';
+						var menu_side_container_width = window.innerWidth < 576 ? window.innerWidth : '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px';
+						container.style.transition = 'width 180ms ease';
+						container.style.width = menu_side_container_width;
+						setTimeout(function() {
+							container.style.transition = '';
 							{/literal}
 							{if $settings.theme.menu_brand_type == 'image' || $settings.theme.menu_brand_type == 'image_text' || $settings.theme.menu_brand_type == ''}
 								{literal}
-								$('#menu_brand_image_expanded').fadeIn(180);
+								ui_effects.fade_in('menu_brand_image_expanded', 180);
 								{/literal}
 							{/if}
 							{literal}
-							$('.menu_side_control_state').fadeIn(180);
-							$('.menu_brand_text').fadeIn(180);
-							$('.menu_side_item_main_sub_icons').fadeIn(180);
-							$('.menu_side_item_title').fadeIn(180, function() {
-								menu_side_state_current = 'expanded';
-							});
-						});
+							var control_state = document.querySelectorAll('.menu_side_control_state');
+							for (var i = 0; i < control_state.length; i++) { ui_effects.fade_in(control_state[i], 180); }
+							var brand_text = document.querySelectorAll('.menu_brand_text');
+							for (var i = 0; i < brand_text.length; i++) { ui_effects.fade_in(brand_text[i], 180); }
+							var main_sub_icons = document.querySelectorAll('.menu_side_item_main_sub_icons');
+							for (var i = 0; i < main_sub_icons.length; i++) { ui_effects.fade_in(main_sub_icons[i], 180); }
+							var titles = document.querySelectorAll('.menu_side_item_title');
+							for (var i = 0; i < titles.length; i++) {
+								ui_effects.fade_in(titles[i], 180, function() {
+									menu_side_state_current = 'expanded';
+								});
+							}
+						}, 200);
 						{/literal}
 						{if $settings.theme.menu_side_toggle_body_width == 'shrink' || ($settings.theme.menu_side_state == 'expanded' && $settings.theme.menu_side_toggle_body_width == 'fixed')}
 							{literal}
-							if ($(window).width() >= 576) {
-								$('#content_container').animate({ width: $(window).width() - {/literal}{$settings.theme.menu_side_width_expanded}{literal} }, 250);
+							if (window.innerWidth >= 576) {
+								var content = document.getElementById('content_container');
+								content.style.transition = 'width 250ms ease';
+								content.style.width = (window.innerWidth - {/literal}{$settings.theme.menu_side_width_expanded}{literal}) + 'px';
+								setTimeout(function() { content.style.transition = ''; }, 270);
 							}
 							{/literal}
 						{/if}
@@ -212,20 +254,43 @@
 				}
 
 				function menu_side_item_toggle(item_id) {
-					$('#sub_arrow_'+item_id).toggleClass(['{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}','{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}']);
-					$('.sub_arrows').not('#sub_arrow_'+item_id).removeClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}').addClass('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
-					$('#sub_'+item_id).slideToggle(180, function() {
-						$(this).prev('[aria-expanded]').attr('aria-expanded', String($(this).is(':visible')));
-						{/literal}
-						{if $settings.theme.menu_side_item_main_sub_close != 'manual'}
-							{literal}
-							if (!$(this).is(':hidden')) {
-								$('.menu_side_sub').not($(this)).slideUp(180).prev('[aria-expanded]').attr('aria-expanded', 'false');
+					var arrow = document.getElementById('sub_arrow_'+item_id);
+					if (arrow) {
+						arrow.classList.toggle('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}');
+						arrow.classList.toggle('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
+					}
+					var all_arrows = document.querySelectorAll('.sub_arrows');
+					for (var i = 0; i < all_arrows.length; i++) {
+						if (all_arrows[i] !== arrow) {
+							all_arrows[i].classList.remove('{/literal}{$settings.theme.menu_side_item_main_sub_icon_contract}{literal}');
+							all_arrows[i].classList.add('{/literal}{$settings.theme.menu_side_item_main_sub_icon_expand}{literal}');
+						}
+					}
+					var sub = document.getElementById('sub_'+item_id);
+					if (sub) {
+						ui_effects.slide_toggle(sub, 180, function() {
+							var prev = sub.previousElementSibling;
+							if (prev && prev.hasAttribute('aria-expanded')) {
+								prev.setAttribute('aria-expanded', String(!ui_effects.is_hidden(sub)));
 							}
 							{/literal}
-						{/if}
-						{literal}
-					});
+							{if $settings.theme.menu_side_item_main_sub_close != 'manual'}
+								{literal}
+								if (!ui_effects.is_hidden(sub)) {
+									var all_subs = document.querySelectorAll('.menu_side_sub');
+									for (var i = 0; i < all_subs.length; i++) {
+										if (all_subs[i] !== sub) {
+											ui_effects.slide_up(all_subs[i], 180);
+											var other_prev = all_subs[i].previousElementSibling;
+											if (other_prev && other_prev.hasAttribute('aria-expanded')) { other_prev.setAttribute('aria-expanded', 'false'); }
+										}
+									}
+								}
+								{/literal}
+							{/if}
+							{literal}
+						});
+					}
 				}
 				{/literal}
 		{/if}
@@ -250,7 +315,7 @@
 	{/literal}
 
 	{literal}
-	$(document).ready(function() {
+	document.addEventListener('DOMContentLoaded', function() {
 		{/literal}
 
 		{$messages}
@@ -258,51 +323,86 @@
 		//domain selector controls
 			{if $domain_selector_enabled}
 				{literal}
-				$('.header_domain_selector_domain').on('click', function() { event.preventDefault(); show_domains(); });
-				$('#domains_hide').on('click', function() { hide_domains(); });
+				var domain_selector_triggers = document.querySelectorAll('.header_domain_selector_domain');
+				for (var i = 0; i < domain_selector_triggers.length; i++) {
+					domain_selector_triggers[i].addEventListener('click', function(e) { e.preventDefault(); show_domains(); });
+				}
+				var domains_hide_btn = document.getElementById('domains_hide');
+				if (domains_hide_btn) { domains_hide_btn.addEventListener('click', function() { hide_domains(); }); }
 
 				var domains_opener;
+				var domains_block_animating = false;
+				var domains_block_margin = 0;
 
 				function show_domains() {
 					if (!document.getElementById('domains_container').contains(document.activeElement)) { domains_opener = document.activeElement; }
-					$('#body_header_user_menu').fadeOut(200);
+					ui_effects.fade_out('body_header_user_menu', 200);
 					search_domains('domains_list');
 
-					$('#domains_visible').val(1);
-					var scrollbar_width = (window.innerWidth - $(window).width()); //gold: only solution that worked with body { overflow:auto } (add -ms-overflow-style: scrollbar; to <body> style for ie 10+)
+					document.getElementById('domains_visible').value = 1;
+					var scrollbar_width = (window.innerWidth - document.documentElement.clientWidth);
 					if (scrollbar_width > 0) {
-						$('body').css({'margin-right':scrollbar_width, 'overflow':'hidden'}); //disable body scroll bars
-						$('.navbar').css('margin-right',scrollbar_width); //adjust navbar margin to compensate
-						$('#domains_container').css('right',-scrollbar_width); //domain container right position to compensate
+						document.body.style.marginRight = scrollbar_width + 'px';
+						document.body.style.overflow = 'hidden';
+						var navbars = document.querySelectorAll('.navbar');
+						for (var i = 0; i < navbars.length; i++) { navbars[i].style.marginRight = scrollbar_width + 'px'; }
+						document.getElementById('domains_container').style.right = -scrollbar_width + 'px';
 					}
-					$('#domains_container').show();
-					$('#domains_block').animate({marginRight: '+=300'}, 400, function() {
-						$('#domains_search').trigger('focus');
-					});
+					//note: the container is hidden by the stylesheet (#domains_container { display: none }),
+					//so clearing the inline style is not enough - an explicit visible value is required
+					document.getElementById('domains_container').style.display = 'block';
+					var block = document.getElementById('domains_block');
+					domains_block_animating = true;
+					domains_block_margin += 300;
+					//commit the starting state before enabling the transition (the same pattern
+					//ui_effects uses): while the container is hidden the block is not rendered,
+					//so changing the margin in the same frame the container becomes visible
+					//would skip the animation and the panel would pop into place. Flushing the
+					//layout here makes the slide-in run with the same 400ms ease timing as the
+					//slide-out in hide_domains()
+					void block.offsetHeight;
+					block.style.transition = 'margin-right 400ms ease';
+					block.style.marginRight = domains_block_margin + 'px';
+					setTimeout(function() {
+						block.style.transition = '';
+						domains_block_animating = false;
+						document.getElementById('domains_search').focus();
+					}, 420);
 				}
 
 				function hide_domains() {
-					$('#domains_visible').val(0);
-					//stop queued/running animations so the cleanup below is deterministic
-					$('#domains_block').stop(true);
-					$('#domains_block').animate({marginRight: '-=300'}, 400, function() {
-						$('#domains_search').val('');
-						$('.navbar').css('margin-right','0'); //restore navbar margin
-						$('#domains_container').css('right','0'); //domain container right position
-						$('#domains_container').hide();
-						$('body').css({'margin-right':'0','overflow':'auto'}); //enable body scroll bars
+					document.getElementById('domains_visible').value = 0;
+					var block = document.getElementById('domains_block');
+					if (domains_block_animating) {
+						block.style.transition = 'none';
+						void block.offsetHeight;
+					}
+					domains_block_animating = true;
+					domains_block_margin -= 300;
+					block.style.transition = 'margin-right 400ms ease';
+					block.style.marginRight = domains_block_margin + 'px';
+					setTimeout(function() {
+						block.style.transition = '';
+						domains_block_animating = false;
+						document.getElementById('domains_search').value = '';
+						var navbars = document.querySelectorAll('.navbar');
+						for (var i = 0; i < navbars.length; i++) { navbars[i].style.marginRight = '0'; }
+						document.getElementById('domains_container').style.right = '0';
+						document.getElementById('domains_container').style.display = 'none';
+						document.body.style.marginRight = '0';
+						document.body.style.overflow = 'auto';
 						var restore_focus = document.getElementById('domains_container').contains(document.activeElement);
 						try { document.activeElement.blur(); } catch (e) {}
 						if (restore_focus && domains_opener) { domains_opener.focus(); }
-					});
-					//safety net: the overlay must never remain as an invisible
-					//full-height dead zone above the fixed menu (z-index 99990)
+					}, 420);
 					window.setTimeout(function() {
-						if ($('#domains_visible').val() == 0) {
-							$('.navbar').css('margin-right','0');
-							$('#domains_container').css('right','0');
-							$('#domains_container').hide();
-							$('body').css({'margin-right':'0','overflow':'auto'});
+						if (document.getElementById('domains_visible').value == 0) {
+							var navbars = document.querySelectorAll('.navbar');
+							for (var i = 0; i < navbars.length; i++) { navbars[i].style.marginRight = '0'; }
+							document.getElementById('domains_container').style.right = '0';
+							document.getElementById('domains_container').style.display = 'none';
+							document.body.style.marginRight = '0';
+							document.body.style.overflow = 'auto';
 						}
 					}, 800);
 				}
@@ -637,49 +737,75 @@
 
 		//generate resizeEnd event after window resize event finishes (used when side menu and on messages app)
 			{literal}
-			$(window).on('resize', function() {
-				if (this.resizeTO) { clearTimeout(this.resizeTO); }
-				this.resizeTO = setTimeout(function() { $(this).trigger('resizeEnd'); }, 180);
+			var resize_timer;
+			window.addEventListener('resize', function() {
+				if (resize_timer) { clearTimeout(resize_timer); }
+				resize_timer = setTimeout(function() {
+					var event = new Event('resizeEnd');
+					window.dispatchEvent(event);
+				}, 180);
 			});
 			{/literal}
 
 		//side menu: adjust content container width after window resize
 			{if $settings.theme.menu_style == 'side'}
 				{literal}
-				$(window).on('resizeEnd', function() {
-					if ($(window).width() < 576) {
+				window.addEventListener('resizeEnd', function() {
+					if (window.innerWidth < 576) {
 						if (menu_side_state_current == 'contracted') {
-							$('#menu_side_container').hide();
+							document.getElementById('menu_side_container').style.display = 'none';
 						}
 						if (menu_side_state_current == 'expanded') {
 							{/literal}
 							{if $menu_side_state != 'hidden'}
 								{literal}
-								$('#menu_side_container').show();
+								document.getElementById('menu_side_container').style.display = '';
 								{/literal}
 							{/if}
 							{literal}
-							$('#menu_side_container').animate({ width: $(window).width() }, 180);
+							var container = document.getElementById('menu_side_container');
+							container.style.transition = 'width 180ms ease';
+							container.style.width = window.innerWidth + 'px';
+							setTimeout(function() { container.style.transition = ''; }, 200);
 						}
-						$('#content_container').animate({ width: $(window).width() }, 100);
+						var content = document.getElementById('content_container');
+						content.style.transition = 'width 100ms ease';
+						content.style.width = window.innerWidth + 'px';
+						setTimeout(function() { content.style.transition = ''; }, 120);
 					}
 					else {
 						{/literal}
 						{if $menu_side_state == 'hidden'}
 							{literal}
-							$('#menu_side_container').animate({ width: '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px' }, 180);
-							$('#content_container').animate({ width: $(window).width() }, 100);
+							var container = document.getElementById('menu_side_container');
+							container.style.transition = 'width 180ms ease';
+							container.style.width = '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px';
+							setTimeout(function() { container.style.transition = ''; }, 200);
+							var content = document.getElementById('content_container');
+							content.style.transition = 'width 100ms ease';
+							content.style.width = window.innerWidth + 'px';
+							setTimeout(function() { content.style.transition = ''; }, 120);
 							{/literal}
 						{else}
 							{literal}
-							$('#menu_side_container').show();
+							document.getElementById('menu_side_container').style.display = '';
+							var container = document.getElementById('menu_side_container');
 							if (menu_side_state_current == 'expanded') {
-								$('#menu_side_container').animate({ width: '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px' }, 180, function() {
-									$('#content_container').animate({ width: $(window).width() - $('#menu_side_container').width() }, 100);
-								});
+								container.style.transition = 'width 180ms ease';
+								container.style.width = '{/literal}{$settings.theme.menu_side_width_expanded}{literal}px';
+								setTimeout(function() {
+									container.style.transition = '';
+									var content = document.getElementById('content_container');
+									content.style.transition = 'width 100ms ease';
+									content.style.width = (window.innerWidth - container.offsetWidth) + 'px';
+									setTimeout(function() { content.style.transition = ''; }, 120);
+								}, 200);
 							}
 							else {
-								$('#content_container').animate({ width: $(window).width() - $('#menu_side_container').width() }, 100);
+								var content = document.getElementById('content_container');
+								content.style.transition = 'width 100ms ease';
+								content.style.width = (window.innerWidth - container.offsetWidth) + 'px';
+								setTimeout(function() { content.style.transition = ''; }, 120);
 							}
 							{/literal}
 						{/if}
@@ -688,25 +814,19 @@
 				});
 				{/literal}
 			{/if}
-
 		//hide an open user menu in the body header or menu on scroll
 			{literal}
-			$(window).on('scroll', function() {
-				$('#body_header_user_menu').fadeOut(200);
+			window.addEventListener('scroll', function() {
+				ui_effects.fade_out('body_header_user_menu', 200);
 			});
-			$('div#main_content').on('click', function() {
-				$('#body_header_user_menu').fadeOut(200);
-			});
+			var main_content = document.getElementById('main_content');
+			if (main_content) {
+				main_content.addEventListener('click', function() {
+					ui_effects.fade_out('body_header_user_menu', 200);
+				});
+			}
 			{/literal}
 
-		//create function to mimic toggling fade and slide at the same time
-			{literal}
-			(function($){
-				$.fn.toggleFadeSlide = function(speed = 200, easing, callback){
-					return this.animate({opacity: 'toggle', height: 'toggle'}, speed, easing, callback);
-				};
-			})(jQuery);
-			{/literal}
 
 		//slide toggle
 			{literal}
@@ -1629,7 +1749,7 @@
 			{/literal}
 
 	{literal}
-	}); //document ready end
+	}); //DOMContentLoaded end
 	{/literal}
 
 
