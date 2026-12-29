@@ -59,6 +59,16 @@
 	$theme_button_icon_import = $settings->get('theme', 'button_icon_import', '');
 	$theme_button_icon_upload = $settings->get('theme', 'button_icon_upload', '');
 
+//validate the token before processing the post data
+	if (!empty($_POST) && (isset($_POST['data']) || !empty($_FILES['ulfile']['tmp_name']))) {
+		$token = new token;
+		if (!$token->validate($_SERVER['PHP_SELF'])) {
+			message::add($text['message-invalid_token'],'negative');
+			header('Location: voicemail_imports.php');
+			exit;
+		}
+	}
+
 //save the data to the csv file
 	if (isset($_POST['data'])) {
 		$file = $temp_dir."/voicemails-".$domain_name.".csv";
@@ -69,7 +79,7 @@
 //copy the csv file
 	//$_POST['submit'] == "Upload" &&
 	if (!empty($_FILES['ulfile']['tmp_name']) && is_uploaded_file($_FILES['ulfile']['tmp_name']) && permission_exists('voicemail_import')) {
-		if ($_POST['type'] == 'csv') {
+		if (($_POST['type'] ?? '') == 'csv' && strtolower(pathinfo($_FILES['ulfile']['name'], PATHINFO_EXTENSION)) == 'csv') {
 			$upload_name = basename($_FILES['ulfile']['name']);
 			move_uploaded_file($_FILES['ulfile']['tmp_name'], $temp_dir.'/'.$upload_name);
 			$save_msg = "Uploaded file to ".$temp_dir."/". htmlentities($upload_name);
