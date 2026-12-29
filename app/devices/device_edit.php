@@ -60,6 +60,30 @@
 		$device_uuid = uuid();
 	}
 
+//check the domain of the device when updating or deleting
+	if (!permission_exists('device_all')) {
+		$device_uuid_check = [];
+		if (!empty($_GET["id"]) && is_uuid($_GET["id"])) {
+			$device_uuid_check[] = $_GET["id"];
+		}
+		if (!empty($_POST["device_uuid"]) && is_uuid($_POST["device_uuid"])) {
+			$device_uuid_check[] = $_POST["device_uuid"];
+		}
+		foreach (array_unique($device_uuid_check) as $uuid_check) {
+			$sql = "select domain_uuid from v_devices ";
+			$sql .= "where device_uuid = :device_uuid ";
+			$parameters['device_uuid'] = $uuid_check;
+			$row = $database->select($sql, $parameters, 'row');
+			unset($sql, $parameters);
+			if (!empty($row) && !empty($row['domain_uuid']) && $row['domain_uuid'] != $_SESSION['domain_uuid']) {
+				echo "access denied";
+				exit;
+			}
+			unset($row);
+		}
+		unset($device_uuid_check);
+	}
+
 // Set variables from http GET parameters
 	$page = is_numeric($_GET['page'] ?? '') ? $_GET['page'] : 0;
 	$order_by = preg_replace('#[^a-zA-Z0-9_\-]#', '', $_GET['order_by'] ?? '');
