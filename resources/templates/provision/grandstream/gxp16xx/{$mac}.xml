@@ -506,7 +506,9 @@
 <!--  Number: 0, 1, 2, 3 -->
 <!--  Mandatory -->
 {if isset($grandstream_account_ring_tone_1)||$grandstream_account_ring_tone_1==0}
+{if isset($grandstream_account_ring_tone_1)}
 <P104>{$grandstream_account_ring_tone_1}</P104>
+{/if}
 {/if}
 
 <!--  Matching Incoming Caller ID. Matching Rule 1 -->
@@ -2707,7 +2709,9 @@
 <!--  Speaker Ring Volume. Default is 7 -->
 <!--  Number: 0 - 7 -->
 <!--  Mandatory -->
-<P8352>7</P8352>
+{if isset($grandstream_speaker_ring_volume)}
+<P8352>{$grandstream_speaker_ring_volume}</P8352>
+{/if}
 <!-- ############################################################################# -->
 <!-- #  Settings/Audio Control -->
 <!-- ############################################################################# -->

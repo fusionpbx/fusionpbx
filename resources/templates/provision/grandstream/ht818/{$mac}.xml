@@ -872,7 +872,9 @@
     <!-- # Distinctive Ring Tone Choice 1 -->
     <!-- # Number: 0-9 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_1)}
     <P870>{$grandstream_distinctive_ringtone_1}</P870>
+    {/if}
 
     <!-- # Choice 1 incoming caller ID -->
     <!-- # String -->
@@ -885,7 +887,9 @@
     <!-- # Distinctive Ring Tone Choice 2 -->
     <!-- # Number: 0-9 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_2)}
     <P872>{$grandstream_distinctive_ringtone_2}</P872>
+    {/if}
 
     <!-- # Choice 2 incoming caller ID -->
     <!-- # String -->
@@ -898,7 +902,9 @@
     <!-- # Distinctive Ring Tone Choice 3 -->
     <!-- # Number: 0-9 -->
     <!-- # Mandatory -->
+    {if isset($grandstream_distinctive_ringtone_3)}
     <P874>{$grandstream_distinctive_ringtone_3}</P874>
+    {/if}
 
     <!-- # Choice 3 incoming caller ID -->
     <!-- # String -->
