@@ -108,6 +108,11 @@
 
 //message action
 	if ($_GET['email_id'] != '') {
+		//validate the email id, it is used directly in the imap commands
+		if (!ctype_digit((string)$_GET['email_id'])) {
+			header("Location: fax.php");
+			exit;
+		}
 		$email_id = $_GET['email_id'];
 
 		//download attachment
@@ -225,11 +230,11 @@
 			echo "	<tr ".(($metadata[0]['seen'] == 0) ? "style='font-weight: bold;'" : null).">\n";
 			echo "		<td valign='top' class='".$row_style[$c]."'>".$caller_id_name."</td>\n";
 			echo "		<td valign='top' class='".$row_style[$c]."'>".$caller_id_number."</td>\n";
-			echo "		<td valign='top' class='".$row_style[$c]."'><a href='?id=".$fax_uuid."&email_id=".$email_id."&download'>".$file_name."</a></td>\n";
+			echo "		<td valign='top' class='".$row_style[$c]."'><a href='?id=".escape($fax_uuid)."&email_id=".escape($email_id)."&download'>".$file_name."</a></td>\n";
 			echo "		<td valign='top' class='".$row_style[$c]."'>".byte_convert($attachment['size'])."</td>\n";
-			echo "		<td valign='top' class='".$row_style[$c]."'>".$metadata[0]['date']."</td>\n";
+			echo "		<td valign='top' class='".$row_style[$c]."'>".escape($metadata[0]['date'])."</td>\n";
 			if (permission_exists('fax_inbox_delete')) {
-				echo "		<td style='width: 25px;' class='list_control_icons'><a href='?id=".$fax_uuid."&email_id=".$email_id."&delete' onclick=\"return confirm('".$text['confirm-delete']."')\">".$v_link_label_delete."</a></td>\n";
+				echo "		<td style='width: 25px;' class='list_control_icons'><a href='?id=".escape($fax_uuid)."&email_id=".escape($email_id)."&delete' onclick=\"return confirm('".$text['confirm-delete']."')\">".$v_link_label_delete."</a></td>\n";
 			}
 			echo "	</tr>\n";
 			$c = ($c) ? 0 : 1;
