@@ -43,6 +43,21 @@
 		$device_profile_uuid = $_REQUEST["id"];
 	}
 
+//check the domain of the device profile
+	if (!permission_exists('device_profile_all') && !empty($device_profile_uuid) && is_uuid($device_profile_uuid)) {
+		$sql = "select domain_uuid from v_device_profiles ";
+		$sql .= "where device_profile_uuid = :device_profile_uuid ";
+		$sql .= "and (domain_uuid = :domain_uuid or domain_uuid is null) ";
+		$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+		$parameters['device_profile_uuid'] = $device_profile_uuid;
+		$row = $database->select($sql, $parameters, 'row');
+		unset($sql, $parameters, $row);
+		if (empty($row)) {
+			echo "access denied";
+			exit;
+		}
+	}
+
 //get the device
 	$sql = "select * from v_device_profiles ";
 	$sql .= "where device_profile_uuid = :device_profile_uuid ";

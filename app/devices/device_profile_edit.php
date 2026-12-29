@@ -47,6 +47,31 @@
 		$action = "add";
 	}
 
+//check the domain of the device profile when updating or deleting
+	if (!permission_exists('device_profile_all')) {
+		$device_profile_uuid_check = [];
+		if (!empty($_GET["id"]) && is_uuid($_GET["id"])) {
+			$device_profile_uuid_check[] = $_GET["id"];
+		}
+		if (!empty($_POST["device_profile_uuid"]) && is_uuid($_POST["device_profile_uuid"])) {
+			$device_profile_uuid_check[] = $_POST["device_profile_uuid"];
+		}
+		foreach (array_unique($device_profile_uuid_check) as $uuid_check) {
+			$sql = "select domain_uuid from v_device_profiles ";
+			$sql .= "where device_profile_uuid = :device_profile_uuid ";
+			$sql .= "and (domain_uuid = :domain_uuid or domain_uuid is null) ";
+			$parameters['domain_uuid'] = $_SESSION['domain_uuid'];
+			$parameters['device_profile_uuid'] = $uuid_check;
+			$row = $database->select($sql, $parameters, 'row');
+			unset($sql, $parameters, $row);
+			if (empty($row)) {
+				echo "access denied";
+				exit;
+			}
+		}
+		unset($device_profile_uuid_check);
+	}
+
 //process the user data and save it to the database
 	if (count($_POST) > 0 && empty($_POST["persistformvar"])) {
 
