@@ -55,10 +55,10 @@
 
 //convert time format to 24 hour
 	if (!empty($start_stamp_begin)) {
-		$start_stamp_begin_formatted = ($settings->get('domain', 'time_format') == '24h' ? $start_stamp_begin : DateTime::createFromFormat('Y-m-d h:i a', $start_stamp_begin)->format('Y-m-d H:i'));
+		$start_stamp_begin_formatted = xml_cdr::format_date_filter($start_stamp_begin, $settings->get('domain', 'time_format'));
 	}
 	if (!empty($start_stamp_end)) {
-		$start_stamp_end_formatted = ($settings->get('domain', 'time_format') == '24h' ? $start_stamp_end : DateTime::createFromFormat('Y-m-d h:i a', $start_stamp_end)->format('Y-m-d H:i'));
+		$start_stamp_end_formatted = xml_cdr::format_date_filter($start_stamp_end, $settings->get('domain', 'time_format'), true);
 	}
 
 //get the summary
