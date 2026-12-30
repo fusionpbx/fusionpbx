@@ -559,7 +559,7 @@
 		}
 		if (!empty($end_stamp_end_formatted)) {
 			$sql .= "and end_stamp <= :end_stamp_end \n";
-			$parameters['end_stamp'] = $end_stamp_end_formatted.':59.999 '.$time_zone;
+			$parameters['end_stamp_end'] = $end_stamp_end_formatted.':59.999 '.$time_zone;
 		}
 	}
 	if (is_numeric($duration_min)) {
