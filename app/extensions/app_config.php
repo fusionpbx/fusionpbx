@@ -477,7 +477,7 @@
 		$apps[$x]['default_settings'][$y]['default_setting_category'] = "extension";
 		$apps[$x]['default_settings'][$y]['default_setting_subcategory'] = "form_layout";
 		$apps[$x]['default_settings'][$y]['default_setting_name'] = "text";
-		$apps[$x]['default_settings'][$y]['default_setting_value'] = "list";
+		$apps[$x]['default_settings'][$y]['default_setting_value'] = "tabs";
 		$apps[$x]['default_settings'][$y]['default_setting_enabled'] = "true";
 		$apps[$x]['default_settings'][$y]['default_setting_description'] = "Layout of the grouped settings on the extension edit form. \nOptions: list, grid, tabs. \ngrid - panels fill the width side by side \nlist - all panels stacked in one column \ntabs - one panel shown at a time.";
 		$y++;
