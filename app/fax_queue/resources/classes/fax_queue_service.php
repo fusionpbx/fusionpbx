@@ -100,21 +100,21 @@ class fax_queue_service extends service {
 			}
 
 			// Get the FAX messages that are waiting to send
-			$sql = "select * from v_fax_queue ";
-			$sql .= "where hostname = :hostname ";
-			$sql .= "and ( ";
-			$sql .= "	( ";
-			$sql .= "		(fax_status = 'waiting' or fax_status = 'trying' or fax_status = 'busy') ";
-			$sql .= "		and (fax_retry_date is null or floor(extract(epoch from now()) - extract(epoch from fax_retry_date)) > :retry_interval) ";
-			$sql .= "	)  ";
-			$sql .= "	or ( ";
-			$sql .= "		fax_status = 'sent' ";
-			$sql .= "		and fax_email_address is not null ";
-			$sql .= "		and fax_notify_date is null ";
-			$sql .= "	) ";
-			$sql .= ") ";
-			$sql .= "order by domain_uuid asc ";
-			$sql .= "limit :limit ";
+			$sql = "select * from v_fax_queue \n";
+			$sql .= "where hostname = :hostname \n";
+			$sql .= "and ( \n";
+			$sql .= "	( \n";
+			$sql .= "		(fax_status = 'waiting' or fax_status = 'trying' or fax_status = 'busy') \n";
+			$sql .= "		and (fax_retry_date is null or floor(extract(epoch from now()) - extract(epoch from fax_retry_date)) > :retry_interval) \n";
+			$sql .= "	)  \n";
+			$sql .= "	or ( \n";
+			$sql .= "		fax_status = 'sent' \n";
+			$sql .= "		and fax_email_address is not null \n";
+			$sql .= "		and fax_notify_date is null \n";
+			$sql .= "	) \n";
+			$sql .= ") \n";
+			$sql .= "order by domain_uuid asc \n";
+			$sql .= "limit :limit \n";
 			$parameters = array();
 			$parameters['hostname'] = $this->hostname;
 			$parameters['limit'] = $this->fax_queue_limit;
