@@ -2357,6 +2357,41 @@ class xml_cdr {
 	//$this->post();
 
 	/**
+	 * Convert a date filter value to the 'Y-m-d H:i' format used in the queries.
+	 *
+	 * Accepts the domain time format (12 or 24 hour) and also 'Y-m-d H:i', 'Y-m-d H:i:s'
+	 * and 'Y-m-d'. A date without a time is the start of the day, or the end of the day
+	 * when $end is true. Returns an empty string when the value can't be parsed so the
+	 * filter is ignored.
+	 *
+	 * @param mixed  $value       Date filter value from the request
+	 * @param string $time_format Domain time format setting, 12h or 24h
+	 * @param bool   $end         True for the end of a date range
+	 *
+	 * @return string Formatted date or an empty string
+	 */
+	public static function format_date_filter($value, $time_format = '', bool $end = false): string {
+		if (!is_string($value) || trim($value) === '') {
+			return '';
+		}
+		$value = trim($value);
+		$formats = ($time_format == '24h') ? ['Y-m-d H:i', 'Y-m-d h:i a'] : ['Y-m-d h:i a', 'Y-m-d H:i'];
+		$formats[] = 'Y-m-d H:i:s';
+		$formats[] = 'Y-m-d';
+		foreach ($formats as $format) {
+			$date_time = DateTime::createFromFormat('!'.$format, $value);
+			$errors = DateTime::getLastErrors();
+			if ($date_time !== false && empty($errors['warning_count'])) {
+				if ($format == 'Y-m-d' && $end) {
+					$date_time->setTime(23, 59);
+				}
+				return $date_time->format('Y-m-d H:i');
+			}
+		}
+		return '';
+	}
+
+	/**
 	 * Generates a user summary report.
 	 *
 	 * @return array User report summary
