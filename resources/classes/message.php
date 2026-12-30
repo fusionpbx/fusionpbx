@@ -60,7 +60,7 @@ class message {
 					}
 					//escape HTML characters in the content so it cannot break out of the script tag (e.g. </script>)
 					$message_parts = array_map(function ($message_part) {
-						return str_replace(array('<', '>'), array('&lt;', '&gt;'), (string)$message_part);
+						return str_replace(array('</script', '<!--'), array('&lt;/script', '&lt;!--'), (string)$message_part);
 					}, (array)($message['message'] ?? array()));
 					$message_text = str_replace(["\r\n", "\n", "\r"], '\\n', addslashes(join('<br/>', $message_parts)));
 					$message_delay = count($message['delay']) > 0 ? array_sum($message['delay']) / count($message['delay']) : 0;
