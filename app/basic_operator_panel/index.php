@@ -201,9 +201,6 @@
 <input type='hidden' class='formfld' id='vd_ext_to' value=''>
 <input type='hidden' class='formfld' id='sort1' value=''>
 
-<!-- autocomplete for contact lookup -->
-<link rel="stylesheet" type="text/css" href="<?php echo PROJECT_PATH; ?>/resources/jquery/jquery-ui.min.css">
-<script language="JavaScript" type="text/javascript" src="<?php echo PROJECT_PATH; ?>/resources/jquery/jquery-ui.min.js"></script>
 <script type="text/javascript">
 
 <?php
@@ -393,7 +390,8 @@ unset($refresh_default);
 				}
 				if (cmd != '') {
 					send_cmd(cmd);
-					$('#destination_'+from_ext+'_'+which).removeAttr('onblur');
+					var destination_input = document.getElementById('destination_'+from_ext+'_'+which);
+					if (destination_input) { destination_input.removeAttribute('onblur'); }
 					toggle_destination(from_ext, which);
 				}
 			}
@@ -462,61 +460,229 @@ unset($refresh_default);
 //hide/show destination input field
 	function toggle_destination(ext, which) {
 		refresh_stop();
+		var field = document.getElementById('destination_'+ext+'_'+which);
+		if (!field) { return; }
+		var form_id = 'frm_destination_'+ext+'_'+which;
+
 		if (which == 'call') {
-			if ($('#destination_'+ext+'_call').is(':visible')) {
-				$('#destination_'+ext+'_call').val('');
-				$('#destination_'+ext+'_call').autocomplete('destroy');
-				$('#destination_'+ext+'_call').hide(0, function() {
-					$('.call_control').children().attr('onmouseout', "refresh_start();");
-					$('.destination_control').attr('onmouseout', "refresh_start();");
-					refresh_start();
-				});
+			if (field.style.display != 'none') {
+				field.value = '';
+				autocomplete_destroy(field);
+				field.style.display = 'none';
+				set_destination_onmouseout('add');
+				refresh_start();
 			}
 			else {
-				$('#destination_'+ext+'_call').show(0, function() {
-					$('#destination_'+ext+'_call').trigger('focus');
-					$('#destination_'+ext+'_call').autocomplete({
-						source: "autocomplete.php",
-						minLength: 3,
-						select: function(event, ui) {
-							$('#destination_'+ext+'_call').val(ui.item.value);
-							$('#frm_destination_'+ext+'_call').submit();
-						}
-					});
-					$('.call_control').children().removeAttr('onmouseout');
-					$('.destination_control').removeAttr('onmouseout');
-				});
+				field.style.display = '';
+				field.focus();
+				autocomplete_init(field, form_id);
+				set_destination_onmouseout('remove');
 			}
 		}
 		else if (which == 'transfer') {
-			if ($('#destination_'+ext+'_transfer').is(':visible')) {
-				$('#destination_'+ext+'_transfer').val('');
-				$('#destination_'+ext+'_transfer').autocomplete('destroy');
-				$('#destination_'+ext+'_transfer').hide(0, function() {
-					$('#op_caller_details_'+ext).show();
-					$('.call_control').children().attr('onmouseout', "refresh_start();");
-					$('.destination_control').attr('onmouseout', "refresh_start();");
-					refresh_start();
-				});
+			var caller_details = document.getElementById('op_caller_details_'+ext);
+			if (field.style.display != 'none') {
+				field.value = '';
+				autocomplete_destroy(field);
+				field.style.display = 'none';
+				if (caller_details) { caller_details.style.display = ''; }
+				set_destination_onmouseout('add');
+				refresh_start();
 			}
 			else {
-				$('#op_caller_details_'+ext).hide(0, function() {
-					$('#destination_'+ext+'_transfer').show(0, function() {
-						$('#destination_'+ext+'_transfer').trigger('focus');
-						$('#destination_'+ext+'_transfer').autocomplete({
-							source: "autocomplete.php",
-							minLength: 3,
-							select: function(event, ui) {
-								$('#destination_'+ext+'_transfer').val(ui.item.value);
-								$('#frm_destination_'+ext+'_transfer').submit();
-							}
-						});
-						$('.call_control').children().removeAttr('onmouseout');
-						$('.destination_control').removeAttr('onmouseout');
-					});
-				});
+				if (caller_details) { caller_details.style.display = 'none'; }
+				field.style.display = '';
+				field.focus();
+				autocomplete_init(field, form_id);
+				set_destination_onmouseout('remove');
 			}
 		}
+	}
+
+	//add or remove the onmouseout attribute on the call controls and the destination controls
+	function set_destination_onmouseout(action) {
+		var elements = [];
+		var call_controls = document.querySelectorAll('.call_control');
+		for (var i = 0; i < call_controls.length; i++) {
+			var children = call_controls[i].children;
+			for (var j = 0; j < children.length; j++) {
+				elements.push(children[j]);
+			}
+		}
+		var destination_controls = document.querySelectorAll('.destination_control');
+		for (var k = 0; k < destination_controls.length; k++) {
+			elements.push(destination_controls[k]);
+		}
+		for (var x = 0; x < elements.length; x++) {
+			if (action == 'add') {
+				elements[x].setAttribute('onmouseout', 'refresh_start();');
+			}
+			else {
+				elements[x].removeAttribute('onmouseout');
+			}
+		}
+	}
+
+//simple autocomplete
+	var autocomplete_instances = {};
+
+	function autocomplete_init(input, form_id) {
+		//destroy any existing instance for this input
+		autocomplete_destroy(input);
+
+		//create the suggestion menu
+		var menu = document.createElement('ul');
+		menu.className = 'op_autocomplete';
+		menu.style.display = 'none';
+		document.body.appendChild(menu);
+
+		//store the instance with references to the event handlers so they can be removed later
+		var instance = {
+			input: input,
+			menu: menu,
+			form_id: form_id,
+			items: [],
+			selected: -1,
+			request: 0
+		};
+		instance.on_input = function() { autocomplete_search(instance); };
+		instance.on_keydown = function(event) { autocomplete_keydown(instance, event); };
+		instance.on_blur = function() {
+			window.setTimeout(function() {
+				if (autocomplete_instances[input.id] === instance) { autocomplete_close(instance); }
+			}, 200);
+		};
+		autocomplete_instances[input.id] = instance;
+
+		input.addEventListener('input', instance.on_input);
+		input.addEventListener('keydown', instance.on_keydown);
+		input.addEventListener('blur', instance.on_blur);
+	}
+
+	function autocomplete_destroy(input) {
+		var instance = autocomplete_instances[input.id];
+		if (!instance) { return; }
+		input.removeEventListener('input', instance.on_input);
+		input.removeEventListener('keydown', instance.on_keydown);
+		input.removeEventListener('blur', instance.on_blur);
+		if (instance.menu.parentNode) { instance.menu.parentNode.removeChild(instance.menu); }
+		delete autocomplete_instances[input.id];
+	}
+
+	function autocomplete_search(instance) {
+		var term = instance.input.value.replace(/^\s+|\s+$/g, '');
+		if (term.length < 3) { autocomplete_close(instance); return; }
+
+		//ignore stale responses from previous requests
+		var request = ++instance.request;
+		var xmlHttp = new XMLHttpRequest();
+		xmlHttp.open('GET', 'autocomplete.php?term=' + encodeURIComponent(term), true);
+		xmlHttp.onreadystatechange = function() {
+			if (xmlHttp.readyState == 4) {
+				if (request !== instance.request) { return; } //stale response
+				if (xmlHttp.status == 200 && xmlHttp.responseText != '') {
+					try {
+						autocomplete_render(instance, JSON.parse(xmlHttp.responseText));
+					}
+					catch (err) {
+						autocomplete_close(instance);
+					}
+				}
+				else {
+					autocomplete_close(instance);
+				}
+			}
+		};
+		xmlHttp.send(null);
+	}
+
+	function autocomplete_render(instance, items) {
+		//the input may have been removed from the page by an ajax refresh
+		if (!document.body.contains(instance.input)) { autocomplete_destroy(instance.input); return; }
+
+		instance.items = items;
+		instance.selected = -1;
+
+		var menu = instance.menu;
+		menu.innerHTML = '';
+		if (!Array.isArray(items) || items.length < 1) { autocomplete_close(instance); return; }
+
+		for (var i = 0; i < items.length; i++) {
+			var item = document.createElement('li');
+			item.textContent = items[i].label;
+			item.setAttribute('data-index', i);
+			//use mousedown so the selection happens before the input blurs
+			item.addEventListener('mousedown', function(event) {
+				event.preventDefault();
+				autocomplete_select(instance, parseInt(this.getAttribute('data-index'), 10));
+			});
+			menu.appendChild(item);
+		}
+
+		//position the menu below the input
+		var rect = instance.input.getBoundingClientRect();
+		menu.style.left = (rect.left + window.pageXOffset) + 'px';
+		menu.style.top = (rect.bottom + window.pageYOffset) + 'px';
+		menu.style.minWidth = rect.width + 'px';
+		menu.style.display = 'block';
+	}
+
+	function autocomplete_keydown(instance, event) {
+		if (instance.menu.style.display == 'none') { return; }
+		if (event.key === 'ArrowDown' || event.keyCode === 40) {
+			event.preventDefault();
+			instance.selected = (instance.selected + 1) % instance.items.length;
+			autocomplete_highlight(instance);
+		}
+		else if (event.key === 'ArrowUp' || event.keyCode === 38) {
+			event.preventDefault();
+			instance.selected = (instance.selected - 1 + instance.items.length) % instance.items.length;
+			autocomplete_highlight(instance);
+		}
+		else if (event.key === 'Enter' || event.keyCode === 13) {
+			if (instance.selected > -1) {
+				event.preventDefault();
+				autocomplete_select(instance, instance.selected);
+			}
+			//otherwise allow the form to submit normally
+		}
+		else if (event.key === 'Escape' || event.keyCode === 27) {
+			autocomplete_close(instance);
+		}
+	}
+
+	function autocomplete_highlight(instance) {
+		var items = instance.menu.children;
+		for (var i = 0; i < items.length; i++) {
+			items[i].className = (i === instance.selected) ? 'op_autocomplete_selected' : '';
+		}
+	}
+
+	function autocomplete_close(instance) {
+		instance.items = [];
+		instance.selected = -1;
+		instance.menu.innerHTML = '';
+		instance.menu.style.display = 'none';
+	}
+
+	function autocomplete_select(instance, index) {
+		var item = instance.items[index];
+		if (!item) { return; }
+		instance.input.value = item.value;
+		autocomplete_close(instance);
+		var form = document.getElementById(instance.form_id);
+		if (!form) { return; }
+		//trigger the form's submit event so the onsubmit handler runs
+		var event;
+		try {
+			event = new Event('submit', {bubbles: true, cancelable: true});
+		}
+		catch (err) {
+			event = document.createEvent('Event');
+			event.initEvent('submit', true, true);
+		}
+		form.dispatchEvent(event);
+		if (!event.defaultPrevented) { form.submit(); }
 	}
 
 	function get_transfer_cmd(uuid, destination) {
@@ -602,6 +768,24 @@ unset($refresh_default);
 		border-collapse: collapse;
 		border: none;
 		}
+	.op_autocomplete {
+		position: absolute;
+		z-index: 9999;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		background-color: #ffffff;
+		border: 1px solid #cccccc;
+		box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+		cursor: pointer;
+	}
+	.op_autocomplete li {
+		padding: 3px 8px;
+		white-space: nowrap;
+	}
+	.op_autocomplete li.op_autocomplete_selected {
+		background-color: #dbe5f0;
+	}
 </style>
 
 <?php
