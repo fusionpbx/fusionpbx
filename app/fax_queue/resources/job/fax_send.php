@@ -381,8 +381,10 @@
 
 		//define the fax file
 			$common_variables = '';
-			$common_variables = "accountcode='"                  . escape_quote($fax_accountcode) . "',";
-			$common_variables .= "sip_h_accountcode='"           . escape_quote($fax_accountcode) . "',";
+			//only include the accountcode when set, the originate command has a length limit
+			if (!empty($fax_accountcode)) {
+				$common_variables .= "accountcode='" . escape_quote($fax_accountcode) . "',";
+			}
 			$common_variables .= "domain_uuid="                  . $domain_uuid . ",";
 			$common_variables .= "domain_name="                  . $domain_name . ",";
 			$common_variables .= "origination_caller_id_name='"  . escape_quote($fax_caller_id_name) . "',";
@@ -460,16 +462,14 @@
 
 		//build a list of fax variables
 			$dial_string = $common_variables;
-			$dial_string .= $fax_options.",";
+			$fax_options = trim((string) $fax_options, ',');
+			if (!empty($fax_options)) {
+				$dial_string .= $fax_options.",";
+			}
 			$dial_string .= "fax_uuid="            . $fax_uuid . ",";
 			$dial_string .= "fax_queue_uuid="      . $fax_queue_uuid . ",";
-			$dial_string .= "mailto_address='"     . escape_quote($fax_email_address) . "',";
-			$dial_string .= "mailfrom_address='"   . escape_quote($email_from) . "',";
-			$dial_string .= "fax_retry_attempts="  . $fax_retry_count . ",";
-			$dial_string .= "fax_retry_limit="     . $retry_limit . ",";
 			$dial_string .= "fax_recipient='"      . escape_quote($fax_recipient) . "',";
 			//$dial_string .= "fax_retry_sleep=180,";
-			$dial_string .= "fax_verbose=true,";
 			//$dial_string .= "fax_use_ecm=off,";
 			$dial_string .= "absolute_codec_string='PCMU,PCMA',";
 			$dial_string .= "api_hangup_hook='lua app/fax/resources/scripts/hangup_tx.lua'";

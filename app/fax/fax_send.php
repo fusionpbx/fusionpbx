@@ -780,8 +780,10 @@ if (!function_exists('fax_split_dtmf')) {
 		$fax_file = $dir_fax_sent."/".$fax_instance_uuid.".tif";
 		$common_variables = "fax_queue_uuid=".$fax_queue_uuid.",";
 		$common_variables .= "fax_uuid="   . $fax_uuid . ",";
-		$common_variables .= "accountcode='".$fax_accountcode."',";
-		$common_variables .= "sip_h_accountcode='".$fax_accountcode."',";
+		//only include the accountcode when set, the originate command has a length limit
+		if (!empty($fax_accountcode)) {
+			$common_variables .= "accountcode='".$fax_accountcode."',";
+		}
 		$common_variables .= "domain_uuid=".$domain_uuid.",";
 		$common_variables .= "domain_name=".$domain_name.",";
 		if (!empty($fax_caller_id_name)) {
@@ -840,9 +842,12 @@ if (!function_exists('fax_split_dtmf')) {
 
 				//build the fax dial string
 				$dial_string = $common_variables;
-				$dial_string .= $fax_variables;
-				$dial_string .= "mailto_address='"     . $mail_to_address   . "',";
-				$dial_string .= "mailfrom_address='"   . $mail_from_address . "',";
+				$fax_variables = trim((string) $fax_variables, ',');
+				if (!empty($fax_variables)) {
+					$dial_string .= $fax_variables.",";
+				}
+				//$dial_string .= "mailto_address='"     . $mail_to_address   . "',";
+				//$dial_string .= "mailfrom_address='"   . $mail_from_address . "',";
 				//$dial_string .= "fax_uri="             . $fax_uri           . ",";
 				//$dial_string .= "fax_retry_attempts=1" . ",";
 				//$dial_string .= "fax_retry_limit=20"   . ",";
