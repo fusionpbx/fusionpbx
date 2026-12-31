@@ -72,7 +72,7 @@ class datepicker {
 	 *
 	 * @param array $array An array containing the input attributes: type, name, id, value,
 	 *                     placeholder, title, style, class, disabled, min_date, max_date,
-	 *                     week_start, time_format, locale, labels and range.
+	 *                     week_start, time_format, locale, labels, range and onchange.
 	 *
 	 * @return string The created datepicker element as a string.
 	 */
@@ -125,6 +125,7 @@ class datepicker {
 		$input .= " value='" . escape($array['value'] ?? '') . "'";
 		$input .= !empty($array['placeholder']) ? " placeholder='" . escape($array['placeholder']) . "'" : null;
 		$input .= !empty($array['title']) ? " title='" . escape($array['title']) . "'" : null;
+		$input .= !empty($array['onchange']) ? " onchange='" . escape($array['onchange']) . "'" : null;
 		$input .= !empty($array['style']) ? " style='" . escape($array['style']) . "'" : null;
 		$input .= isset($array['disabled']) && $array['disabled'] ? " disabled='disabled'" : null;
 		$input .= " autocomplete='off'";
@@ -144,9 +145,12 @@ class datepicker {
 	 * Emits the widget assets. Only the script tag is emitted here, it is valid
 	 * anywhere in the body; the stylesheet is injected by the script itself.
 	 *
+	 * Pages that build their inputs with javascript instead of create() can call
+	 * this directly to load the widget, then attach it with datepicker.init().
+	 *
 	 * @return string The asset tags, or an empty string when already emitted.
 	 */
-	private static function assets() {
+	public static function assets() {
 		if (self::$assets_loaded) {
 			return '';
 		}
