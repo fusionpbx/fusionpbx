@@ -23,7 +23,7 @@ $text['title-emergency_logs']['ru-ru'] = "Журналы аварийных си
 $text['title-emergency_logs']['sv-se'] = "Nödloggar";
 $text['title-emergency_logs']['uk-ua'] = "Журнали надзвичайних ситуацій";
 $text['title-emergency_logs']['tr-tr'] = "Acil Durum Günlükleri";
-$text['title-emergency_logs']['zh-cn'] = "紧急日志";
+$text['title-emergency_logs']['zh-cn'] = "紧急呼叫日志";
 $text['title-emergency_logs']['ja-jp'] = "緊急ログ";
 $text['title-emergency_logs']['ko-kr'] = "비상 기록";
 
@@ -50,7 +50,7 @@ $text['title_description-emergency_logs']['ru-ru'] = "Отслеживайте �
 $text['title_description-emergency_logs']['sv-se'] = "Spåra nödsamtal inklusive information om tid, datum och ursprunglig anknytning.";
 $text['title_description-emergency_logs']['uk-ua'] = "Відстежуйте екстрені дзвінки, включно з деталями часу, дати та вихідного розширення.";
 $text['title_description-emergency_logs']['tr-tr'] = "Acil durum çağrılarını, saat, tarih ve gelen dahili numara gibi ayrıntılarla takip edin.";
-$text['title_description-emergency_logs']['zh-cn'] = "跟踪紧急呼叫，包括时间、日期和发起分机号的详细信息。";
+$text['title_description-emergency_logs']['zh-cn'] = "记录紧急呼叫的日期、时间和主叫分机等信息。";
 $text['title_description-emergency_logs']['ja-jp'] = "時間、日付、発信元内線番号の詳細を含む緊急通話を追跡します。";
 $text['title_description-emergency_logs']['ko-kr'] = "시간, 날짜, 발신 내선 번호 등의 세부 정보를 포함하여 긴급 전화를 추적합니다.";
 
@@ -131,7 +131,7 @@ $text['label-emergency_extension']['ru-ru'] = "Расширение";
 $text['label-emergency_extension']['sv-se'] = "Förlängning";
 $text['label-emergency_extension']['uk-ua'] = "Розширення";
 $text['label-emergency_extension']['tr-tr'] = "Eklenti";
-$text['label-emergency_extension']['zh-cn'] = "扩大";
+$text['label-emergency_extension']['zh-cn'] = "分机";
 $text['label-emergency_extension']['ja-jp'] = "拡大";
 $text['label-emergency_extension']['ko-kr'] = "확대";
 
@@ -185,7 +185,7 @@ $text['label-emergency_call_status']['ru-ru'] = "Статус звонка";
 $text['label-emergency_call_status']['sv-se'] = "Samtalsstatus";
 $text['label-emergency_call_status']['uk-ua'] = "Стан дзвінка";
 $text['label-emergency_call_status']['tr-tr'] = "Arama Durumu";
-$text['label-emergency_call_status']['zh-cn'] = "通话状态";
+$text['label-emergency_call_status']['zh-cn'] = "呼叫状态";
 $text['label-emergency_call_status']['ja-jp'] = "通話状態";
 $text['label-emergency_call_status']['ko-kr'] = "통화 상태";
 
@@ -212,7 +212,7 @@ $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
 $text['label-recording']['tr-tr'] = "Kayıt";
-$text['label-recording']['zh-cn'] = "记录";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "録音";
 $text['label-recording']['ko-kr'] = "녹음";
 
@@ -269,7 +269,7 @@ $text['template-emergency_heading']['ru-ru'] = 'Экстренное уведо�
 $text['template-emergency_heading']['sv-se'] = 'Akut avisering';
 $text['template-emergency_heading']['uk-ua'] = 'Термінове сповіщення';
 $text['template-emergency_heading']['tr-tr'] = 'Acil Durum Bildirimi';
-$text['template-emergency_heading']['zh-cn'] = '紧急通知';
+$text['template-emergency_heading']['zh-cn'] = '紧急呼叫通知';
 $text['template-emergency_heading']['ja-jp'] = '緊急通知';
 $text['template-emergency_heading']['ko-kr'] = '긴급 알림';
 
@@ -296,7 +296,7 @@ $text['template-emergency_intro']['ru-ru'] = 'Ваша телефонная си
 $text['template-emergency_intro']['sv-se'] = 'Ett akut meddelande har genererats av ditt telesystem.';
 $text['template-emergency_intro']['uk-ua'] = 'Ваша телефонна система створила термінове сповіщення.';
 $text['template-emergency_intro']['tr-tr'] = 'Telefon sisteminiz tarafından bir acil durum bildirimi oluşturuldu.';
-$text['template-emergency_intro']['zh-cn'] = '您的电话系统已生成紧急通知。';
+$text['template-emergency_intro']['zh-cn'] = '您的电话系统生成了一条紧急呼叫通知。';
 $text['template-emergency_intro']['ja-jp'] = '電話システムにより緊急通知が生成されました。';
 $text['template-emergency_intro']['ko-kr'] = '전화 시스템에서 긴급 알림이 생성되었습니다.';
 
@@ -323,7 +323,7 @@ $text['template-emergency_from']['ru-ru'] = 'Отправитель';
 $text['template-emergency_from']['sv-se'] = 'Avsändare';
 $text['template-emergency_from']['uk-ua'] = 'Відправник';
 $text['template-emergency_from']['tr-tr'] = 'Gönderen';
-$text['template-emergency_from']['zh-cn'] = '发件人';
+$text['template-emergency_from']['zh-cn'] = '主叫方';
 $text['template-emergency_from']['ja-jp'] = '差出人';
 $text['template-emergency_from']['ko-kr'] = '보낸 사람';
 
@@ -350,7 +350,7 @@ $text['template-emergency_name']['ru-ru'] = 'Экстренное имя';
 $text['template-emergency_name']['sv-se'] = 'Nödnamn';
 $text['template-emergency_name']['uk-ua'] = 'Екстрена назва';
 $text['template-emergency_name']['tr-tr'] = 'Acil Ad';
-$text['template-emergency_name']['zh-cn'] = '紧急名称';
+$text['template-emergency_name']['zh-cn'] = '紧急呼叫主叫名称';
 $text['template-emergency_name']['ja-jp'] = '緊急名称';
 $text['template-emergency_name']['ko-kr'] = '긴급 이름';
 
@@ -377,7 +377,7 @@ $text['template-emergency_number']['ru-ru'] = 'Экстренный номер';
 $text['template-emergency_number']['sv-se'] = 'Nödnummer';
 $text['template-emergency_number']['uk-ua'] = 'Екстрений номер';
 $text['template-emergency_number']['tr-tr'] = 'Acil Numara';
-$text['template-emergency_number']['zh-cn'] = '紧急号码';
+$text['template-emergency_number']['zh-cn'] = '紧急呼叫主叫号码';
 $text['template-emergency_number']['ja-jp'] = '緊急電話番号';
 $text['template-emergency_number']['ko-kr'] = '긴급 번호';
 
@@ -458,6 +458,6 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';

@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Отображает системную информацию о состоянии Памяти, Процессора и Дисковых накопителей.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "查看和管理 SIP 配置和网关的状态。";
 
 	//permission details
 		$y=0;

@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Destinationer";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Номери";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Destinasyonlar";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "目的地";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "呼叫目的地";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "行き先";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "목적지";
 	$apps[$x]['menu'][$y]['uuid'] = "fd2a708a-ff03-c707-c19d-5a4194375eba";
@@ -59,7 +59,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Destinationssammanfattning";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Резюме призначення";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Hedef Özeti";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "目的地概要";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "目的地汇总";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "目的地の概要";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "목적지 요약";
 	$apps[$x]['menu'][$y]['uuid'] = "47f7b1a4-1ea2-4068-8e14-b1c13c489bd2";
@@ -94,7 +94,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Målkarta";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Карта напрямків";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Yönlendirme Haritası";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "目的地地图";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "目的地一览";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "目的地マップ";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "목적지 지도";
 	$apps[$x]['menu'][$y]['uuid'] = "fbc720fc-d550-44cd-ad0b-0a25223d9299";

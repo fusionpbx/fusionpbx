@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "拨号计划根据条件和上下文设置呼叫目的地，可将呼叫送至网关、自动总机、外部号码、脚本等。";
 
 	//destination details
 		$y = 0;

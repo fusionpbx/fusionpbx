@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Управление mod_translate";
 		$apps[$x]['description']['sv-se'] = "Hantera mod_translate";  //translation provided by Google Translate
 		$apps[$x]['description']['uk-ua'] = "управління mod_translate";  //translation provided by Google Translate
+		$apps[$x]['description']['zh-cn'] = "管理号码变换模块 mod_translation。";
 		$apps[$x]['minimum_version'] = "4.3.2";
 
 	//permission details

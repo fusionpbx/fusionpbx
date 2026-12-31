@@ -23,7 +23,7 @@ $text['title-status']['ru-ru'] = "Статус";
 $text['title-status']['sv-se'] = "Status";
 $text['title-status']['uk-ua'] = "Стан";
 $text['title-status']['tr-tr'] = "Durum";
-$text['title-status']['zh-cn'] = "地位";
+$text['title-status']['zh-cn'] = "状态";
 $text['title-status']['ja-jp'] = "ステータス";
 $text['title-status']['ko-kr'] = "상태";
 
@@ -50,7 +50,7 @@ $text['title-sofia-status-profile']['ru-ru'] = "Профиль статуса so
 $text['title-sofia-status-profile']['sv-se'] = "sofia status profil";
 $text['title-sofia-status-profile']['uk-ua'] = "sofia status profile ";
 $text['title-sofia-status-profile']['tr-tr'] = "sofya durum profili";
-$text['title-sofia-status-profile']['zh-cn'] = "索菲亚状态简介";
+$text['title-sofia-status-profile']['zh-cn'] = "Sofia 配置状态";
 $text['title-sofia-status-profile']['ja-jp'] = "ソフィアのステータスプロフィール";
 $text['title-sofia-status-profile']['ko-kr'] = "소피아 상태 프로필";
 
@@ -77,7 +77,7 @@ $text['title-sofia-status']['ru-ru'] = "sofia статус";
 $text['title-sofia-status']['sv-se'] = "sofia status";
 $text['title-sofia-status']['uk-ua'] = "sofia status ";
 $text['title-sofia-status']['tr-tr'] = "sofya durumu";
-$text['title-sofia-status']['zh-cn'] = "索菲亚地位";
+$text['title-sofia-status']['zh-cn'] = "Sofia 状态";
 $text['title-sofia-status']['ja-jp'] = "ソフィアのステータス";
 $text['title-sofia-status']['ko-kr'] = "소피아 상태";
 
@@ -104,7 +104,7 @@ $text['title-sip_status']['ru-ru'] = "SIP Статус";
 $text['title-sip_status']['sv-se'] = "SIP Status";
 $text['title-sip_status']['uk-ua'] = "Стан SIP";
 $text['title-sip_status']['tr-tr'] = "SIP Durumu";
-$text['title-sip_status']['zh-cn'] = "状态";
+$text['title-sip_status']['zh-cn'] = "SIP 状态";
 $text['title-sip_status']['ja-jp'] = "SIPステータス";
 $text['title-sip_status']['ko-kr'] = "SIP 상태";
 
@@ -131,7 +131,7 @@ $text['label-action']['ru-ru'] = "Действие";
 $text['label-action']['sv-se'] = "Åtgärd";
 $text['label-action']['uk-ua'] = "Дія";
 $text['label-action']['tr-tr'] = "Aksiyon";
-$text['label-action']['zh-cn'] = "行动";
+$text['label-action']['zh-cn'] = "操作";
 $text['label-action']['ja-jp'] = "アクション";
 $text['label-action']['ko-kr'] = "행동";
 
@@ -185,7 +185,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "消息";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -239,7 +239,7 @@ $text['label-profile']['ru-ru'] = "Профили";
 $text['label-profile']['sv-se'] = "Profiler";
 $text['label-profile']['uk-ua'] = "Профілі";
 $text['label-profile']['tr-tr'] = "Profil";
-$text['label-profile']['zh-cn'] = "轮廓";
+$text['label-profile']['zh-cn'] = "SIP 配置";
 $text['label-profile']['ja-jp'] = "プロフィール";
 $text['label-profile']['ko-kr'] = "프로필";
 
@@ -293,7 +293,7 @@ $text['description-sip_status']['ru-ru'] = "Просмотр и управлен
 $text['description-sip_status']['sv-se'] = "Visa och hantera status för systemprofiler och gateways.";
 $text['description-sip_status']['uk-ua'] = "Перегляд і керування статусом системних профілів і шлюзів.";
 $text['description-sip_status']['tr-tr'] = "Sistem profillerinin ve ağ geçitlerinin durumunu görüntüleyin ve yönetin.";
-$text['description-sip_status']['zh-cn'] = "查看和管理系统配置文件和网关的状态。";
+$text['description-sip_status']['zh-cn'] = "查看和管理系统中各 SIP 配置和网关的状态。";
 $text['description-sip_status']['ja-jp'] = "システム プロファイルとゲートウェイのステータスを表示および管理します。";
 $text['description-sip_status']['ko-kr'] = "시스템 프로필 및 게이트웨이의 상태를 보고 관리합니다.";
 
@@ -320,7 +320,7 @@ $text['error-event-socket']['ru-ru'] = "Не удалось подключить
 $text['error-event-socket']['sv-se'] = "Kontakten till 'Event Socket' misslyckades.";
 $text['error-event-socket']['uk-ua'] = "Помилка підключення до сокета подій";
 $text['error-event-socket']['tr-tr'] = "Olay Soketine bağlantı başarısız oldu.";
-$text['error-event-socket']['zh-cn'] = "与事件套接字的连接失败。";
+$text['error-event-socket']['zh-cn'] = "连接事件套接字失败。";
 $text['error-event-socket']['ja-jp'] = "イベントソケットへの接続に失敗しました。";
 $text['error-event-socket']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
@@ -401,7 +401,7 @@ $text['button-reload_acl']['ru-ru'] = "Перезагрузить ACL ";
 $text['button-reload_acl']['sv-se'] = "Ladda Om ACL";
 $text['button-reload_acl']['uk-ua'] = "Перезагрузити ACL ";
 $text['button-reload_acl']['tr-tr'] = "ACL'yi yeniden yükle";
-$text['button-reload_acl']['zh-cn'] = "重新加载 ACL";
+$text['button-reload_acl']['zh-cn'] = "重新加载访问控制列表（ACL）";
 $text['button-reload_acl']['ja-jp'] = "ACLのリロード";
 $text['button-reload_acl']['ko-kr'] = "ACL 다시 로드";
 
@@ -428,7 +428,7 @@ $text['button-registrations']['ru-ru'] = "Регистрация";
 $text['button-registrations']['sv-se'] = "Registreringar";
 $text['button-registrations']['uk-ua'] = "Реєстрації";
 $text['button-registrations']['tr-tr'] = "Kayıtlar";
-$text['button-registrations']['zh-cn'] = "登记";
+$text['button-registrations']['zh-cn'] = "注册信息";
 $text['button-registrations']['ja-jp'] = "登録";
 $text['button-registrations']['ko-kr'] = "등록";
 
@@ -455,7 +455,7 @@ $text['button-flush_registrations']['ru-ru'] = "Сбросить регистр�
 $text['button-flush_registrations']['sv-se'] = "'Flush' Registreringar";
 $text['button-flush_registrations']['uk-ua'] = "Скинути реєстрації";
 $text['button-flush_registrations']['tr-tr'] = "Flush Kayıtları";
-$text['button-flush_registrations']['zh-cn'] = "同花顺注册";
+$text['button-flush_registrations']['zh-cn'] = "清除注册记录";
 $text['button-flush_registrations']['ja-jp'] = "フラッシュ登録";
 $text['button-flush_registrations']['ko-kr'] = "플러시 등록";
 
@@ -482,7 +482,7 @@ $text['button-flush_cache']['ru-ru'] = "Сбросить кеш память";
 $text['button-flush_cache']['sv-se'] = "Flush Cache ";
 $text['button-flush_cache']['uk-ua'] = "Скинути кеш";
 $text['button-flush_cache']['tr-tr'] = "Önbelleği Temizle";
-$text['button-flush_cache']['zh-cn'] = "刷新缓存";
+$text['button-flush_cache']['zh-cn'] = "清除缓存";
 $text['button-flush_cache']['ja-jp'] = "キャッシュのフラッシュ";
 $text['button-flush_cache']['ko-kr'] = "플러시 캐시";
 

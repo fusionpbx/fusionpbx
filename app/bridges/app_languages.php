@@ -23,7 +23,7 @@ $text['title-bridges']['ru-ru'] = "Мосты";
 $text['title-bridges']['sv-se'] = "Bryggor";
 $text['title-bridges']['uk-ua'] = "Мости";
 $text['title-bridges']['tr-tr'] = "Köprüler";
-$text['title-bridges']['zh-cn'] = "桥梁";
+$text['title-bridges']['zh-cn'] = "呼叫桥接";
 $text['title-bridges']['ja-jp'] = "橋";
 $text['title-bridges']['ko-kr'] = "교량";
 
@@ -50,7 +50,7 @@ $text['title-bridge']['ru-ru'] = "Мост";
 $text['title-bridge']['sv-se'] = "Brygga";
 $text['title-bridge']['uk-ua'] = "Міст";
 $text['title-bridge']['tr-tr'] = "Köprü";
-$text['title-bridge']['zh-cn'] = "桥";
+$text['title-bridge']['zh-cn'] = "呼叫桥接";
 $text['title-bridge']['ja-jp'] = "橋";
 $text['title-bridge']['ko-kr'] = "다리";
 
@@ -77,7 +77,7 @@ $text['title_description-bridge']['ru-ru'] = "Добавьте оператор�
 $text['title_description-bridge']['sv-se'] = "Lägg till bryggsatser till destinationsvallistan.";
 $text['title_description-bridge']['uk-ua'] = "Додайте оператори моста до списку вибору призначення.";
 $text['title_description-bridge']['tr-tr'] = "Hedef seçim listesine köprü ifadeleri ekleyin.";
-$text['title_description-bridge']['zh-cn'] = "将桥接语句添加到目标选择列表。";
+$text['title_description-bridge']['zh-cn'] = "在目的地选项中添加桥接指令。";
 $text['title_description-bridge']['ja-jp'] = "宛先選択リストにブリッジ ステートメントを追加します。";
 $text['title_description-bridge']['ko-kr'] = "대상 선택 목록에 브리지 문을 추가합니다.";
 
@@ -104,7 +104,7 @@ $text['label-bridge_import']['ru-ru'] = "Импорт моста";
 $text['label-bridge_import']['sv-se'] = "Bridge Import";
 $text['label-bridge_import']['uk-ua'] = "Імпорт міст";
 $text['label-bridge_import']['tr-tr'] = "Köprü İçe Aktarımı";
-$text['label-bridge_import']['zh-cn'] = "桥导入";
+$text['label-bridge_import']['zh-cn'] = "导入桥接配置";
 $text['label-bridge_import']['ja-jp'] = "ブリッジインポート";
 $text['label-bridge_import']['ko-kr'] = "브릿지 임포트";
 
@@ -131,7 +131,7 @@ $text['label-bridge_name']['ru-ru'] = "Имя";
 $text['label-bridge_name']['sv-se'] = "namn";
 $text['label-bridge_name']['uk-ua'] = "Імя";
 $text['label-bridge_name']['tr-tr'] = "İsim";
-$text['label-bridge_name']['zh-cn'] = "姓名";
+$text['label-bridge_name']['zh-cn'] = "名称";
 $text['label-bridge_name']['ja-jp'] = "名前";
 $text['label-bridge_name']['ko-kr'] = "이름";
 
@@ -185,7 +185,7 @@ $text['label-bridge_action']['ru-ru'] = "Действие";
 $text['label-bridge_action']['sv-se'] = "Aktion";
 $text['label-bridge_action']['uk-ua'] = "Дія";
 $text['label-bridge_action']['tr-tr'] = "Aksiyon";
-$text['label-bridge_action']['zh-cn'] = "行动";
+$text['label-bridge_action']['zh-cn'] = "操作";
 $text['label-bridge_action']['ja-jp'] = "アクション";
 $text['label-bridge_action']['ko-kr'] = "행동";
 
@@ -212,7 +212,7 @@ $text['description-bridge_action']['ru-ru'] = "Выберите действие
 $text['description-bridge_action']['sv-se'] = "Välj broåtgärd.";
 $text['description-bridge_action']['uk-ua'] = "Виберіть дію моста.";
 $text['description-bridge_action']['tr-tr'] = "Köprü eylemini seçin.";
-$text['description-bridge_action']['zh-cn'] = "选择桥接动作。";
+$text['description-bridge_action']['zh-cn'] = "选择桥接操作。";
 $text['description-bridge_action']['ja-jp'] = "ブリッジアクションを選択します。";
 $text['description-bridge_action']['ko-kr'] = "브리지 작업을 선택합니다.";
 
@@ -293,7 +293,7 @@ $text['label-bridge_enabled']['ru-ru'] = "Включено";
 $text['label-bridge_enabled']['sv-se'] = "Aktiverad";
 $text['label-bridge_enabled']['uk-ua'] = "Увімкнено";
 $text['label-bridge_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-bridge_enabled']['zh-cn'] = "启用";
+$text['label-bridge_enabled']['zh-cn'] = "已启用";
 $text['label-bridge_enabled']['ja-jp'] = "有効";
 $text['label-bridge_enabled']['ko-kr'] = "사용";
 
@@ -348,7 +348,7 @@ $text['label-bridge_description']['sv-se'] = "Beskrivning";
 $text['label-bridge_description']['uk-ua'] = "Опис";
 $text['label-bridge_description']['tr-tr'] = "Açıklama";
 $text['label-bridge_description']['tr-tr'] = "Tanım";
-$text['label-bridge_description']['zh-cn'] = "描述";
+$text['label-bridge_description']['zh-cn'] = "说明";
 $text['label-bridge_description']['ja-jp'] = "説明";
 $text['label-bridge_description']['ko-kr'] = "설명";
 
@@ -402,7 +402,7 @@ $text['label-bridge_profile']['ru-ru'] = "Профиль";
 $text['label-bridge_profile']['sv-se'] = "Profil";
 $text['label-bridge_profile']['uk-ua'] = "Профіль";
 $text['label-bridge_profile']['tr-tr'] = "Profil";
-$text['label-bridge_profile']['zh-cn'] = "轮廓";
+$text['label-bridge_profile']['zh-cn'] = "SIP 配置";
 $text['label-bridge_profile']['ja-jp'] = "プロフィール";
 $text['label-bridge_profile']['ko-kr'] = "프로필";
 
@@ -429,7 +429,7 @@ $text['description-bridge_profile']['ru-ru'] = "Выберите профиль,
 $text['description-bridge_profile']['sv-se'] = "Definiera inställningar för denna profil.";
 $text['description-bridge_profile']['uk-ua'] = "Введіть профіль тут.";
 $text['description-bridge_profile']['tr-tr'] = "Profili buraya girin.";
-$text['description-bridge_profile']['zh-cn'] = "在此处输入个人资料。";
+$text['description-bridge_profile']['zh-cn'] = "输入 SIP 配置名称。";
 $text['description-bridge_profile']['ja-jp'] = "ここにプロフィールを入力します。";
 $text['description-bridge_profile']['ko-kr'] = "여기에 프로필을 입력하세요.";
 
@@ -483,7 +483,7 @@ $text['description-bridge_variables']['ru-ru'] = "Установите знач�
 $text['description-bridge_variables']['sv-se'] = "Ställ in ett värde för variabeln.";
 $text['description-bridge_variables']['uk-ua'] = "Установіть значення для змінної.";
 $text['description-bridge_variables']['tr-tr'] = "Değişken için bir değer belirleyin.";
-$text['description-bridge_variables']['zh-cn'] = "为变量设置一个值。";
+$text['description-bridge_variables']['zh-cn'] = "设置变量的值。";
 $text['description-bridge_variables']['ja-jp'] = "変数の値を設定します。";
 $text['description-bridge_variables']['ko-kr'] = "변수의 값을 설정합니다.";
 
@@ -564,7 +564,7 @@ $text['description-bridge_variables']['ru-ru'] = "Установите знач�
 $text['description-bridge_variables']['sv-se'] = "Ställ in ett värde för variabeln.";
 $text['description-bridge_variables']['uk-ua'] = "Установіть значення для змінної.";
 $text['description-bridge_variables']['tr-tr'] = "Değişken için bir değer belirleyin.";
-$text['description-bridge_variables']['zh-cn'] = "为变量设置一个值。";
+$text['description-bridge_variables']['zh-cn'] = "设置变量的值。";
 $text['description-bridge_variables']['ja-jp'] = "変数の値を設定します。";
 $text['description-bridge_variables']['ko-kr'] = "변수의 값을 설정합니다.";
 
@@ -591,7 +591,7 @@ $text['label-destination_number']['ru-ru'] = "Номер назначения";
 $text['label-destination_number']['sv-se'] = "Destinationsnummer";
 $text['label-destination_number']['uk-ua'] = "Номер призначення";
 $text['label-destination_number']['tr-tr'] = "Hedef numara";
-$text['label-destination_number']['zh-cn'] = "目的地号码";
+$text['label-destination_number']['zh-cn'] = "目的号码";
 $text['label-destination_number']['ja-jp'] = "宛先番号";
 $text['label-destination_number']['ko-kr'] = "대상 번호";
 
@@ -618,7 +618,7 @@ $text['description-destination_number']['ru-ru'] = "Установите ном�
 $text['description-destination_number']['sv-se'] = "Ställ in destinationsnumret för åtgärden.";
 $text['description-destination_number']['uk-ua'] = "Встановіть номер призначення для дії.";
 $text['description-destination_number']['tr-tr'] = "Eylemin hedef numarasını ayarlayın.";
-$text['description-destination_number']['zh-cn'] = "设置操作的目标号码。";
+$text['description-destination_number']['zh-cn'] = "设置此操作的目的号码。";
 $text['description-destination_number']['ja-jp'] = "アクションの宛先番号を設定します。";
 $text['description-destination_number']['ko-kr'] = "작업의 대상 번호를 설정합니다.";
 

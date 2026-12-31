@@ -23,7 +23,7 @@ $text['title-dialplan-outbound-add']['ru-ru'] = "Маршрутизация Ис
 $text['title-dialplan-outbound-add']['sv-se'] = "Utgående samtalsrutt";
 $text['title-dialplan-outbound-add']['uk-ua'] = "Маршрутизація вихідних дзвінків";
 $text['title-dialplan-outbound-add']['tr-tr'] = "Giden Çağrı Yönlendirme";
-$text['title-dialplan-outbound-add']['zh-cn'] = "出站呼叫路由";
+$text['title-dialplan-outbound-add']['zh-cn'] = "呼出路由";
 $text['title-dialplan-outbound-add']['ja-jp'] = "アウトバウンドコールルーティング";
 $text['title-dialplan-outbound-add']['ko-kr'] = "발신 통화 라우팅";
 
@@ -50,7 +50,7 @@ $text['message-provide']['ru-ru'] = "Пожалуйста предоставьт
 $text['message-provide']['sv-se'] = "Var God Ange";
 $text['message-provide']['uk-ua'] = "Будь ласка, надайте";
 $text['message-provide']['tr-tr'] = "Lütfen Sağlayın";
-$text['message-provide']['zh-cn'] = "请提供";
+$text['message-provide']['zh-cn'] = "请填写";
 $text['message-provide']['ja-jp'] = "どうか提供してください";
 $text['message-provide']['ko-kr'] = "제공 부탁드립니다";
 
@@ -77,7 +77,7 @@ $text['message-add-options2']['ru-ru'] = "Выберите альтернати�
 $text['message-add-options2']['sv-se'] = "Välj en annan gateway som ett alternativ att använda om den andra misslyckas.";
 $text['message-add-options2']['uk-ua'] = "Виберіть  інший шлюз в якості альтернативи, якщо другого використати не вдається .";
 $text['message-add-options2']['tr-tr'] = "İkincisi başarısız olursa alternatif olarak başka bir ağ geçidi seçin.";
-$text['message-add-options2']['zh-cn'] = "如果第二个网关出现故障，请选择另一个网关作为替代方案。";
+$text['message-add-options2']['zh-cn'] = "选择备用网关 1 不可用时使用的网关。";
 $text['message-add-options2']['ja-jp'] = "2 番目のゲートウェイが失敗した場合に使用する代替ゲートウェイとして別のゲートウェイを選択します。";
 $text['message-add-options2']['ko-kr'] = "두 번째 게이트웨이가 실패할 경우 사용할 대안으로 다른 게이트웨이를 선택하십시오.";
 
@@ -104,7 +104,7 @@ $text['message-add-options1']['ru-ru'] = "Выберите альтернати�
 $text['message-add-options1']['sv-se'] = "Välj en annan gateway som ett alternativ att använda om den första misslyckas.";
 $text['message-add-options1']['uk-ua'] = "Виберіть  інший шлюз в якості альтернативи, якщо першого використати не вдається .";
 $text['message-add-options1']['tr-tr'] = "İlk ağ geçidi başarısız olursa alternatif olarak başka bir ağ geçidi seçin.";
-$text['message-add-options1']['zh-cn'] = "如果第一个网关失败，请选择另一个网关作为替代方法。";
+$text['message-add-options1']['zh-cn'] = "选择首选网关故障时使用的备用网关。";
 $text['message-add-options1']['ja-jp'] = "最初のゲートウェイが失敗した場合に使用する代替ゲートウェイとして別のゲートウェイを選択します。";
 $text['message-add-options1']['ko-kr'] = "첫 번째 게이트웨이가 실패할 경우 사용할 대안으로 다른 게이트웨이를 선택하십시오.";
 
@@ -131,7 +131,7 @@ $text['message-add-options']['ru-ru'] = "Выберите шлюз для исп
 $text['message-add-options']['sv-se'] = "Välj den gateway som ska användas med den här utgående routen.";
 $text['message-add-options']['uk-ua'] = "Виберіть шлюз для цього вихідного маршруту";
 $text['message-add-options']['tr-tr'] = "Bu giden rota ile kullanılacak ağ geçidini seçin.";
-$text['message-add-options']['zh-cn'] = "选择用于此出站路由的网关。";
+$text['message-add-options']['zh-cn'] = "选择此呼出路由使用的网关。";
 $text['message-add-options']['ja-jp'] = "この送信ルートで使用するゲートウェイを選択します。";
 $text['message-add-options']['ko-kr'] = "이 아웃바운드 경로에 사용할 게이트웨이를 선택하십시오.";
 
@@ -158,7 +158,7 @@ $text['label-toll_allow']['ru-ru'] = "Разрешить ВСЕ";
 $text['label-toll_allow']['sv-se'] = "Tillåta fjärrsamtal";
 $text['label-toll_allow']['uk-ua'] = "TOLL дозволено";
 $text['label-toll_allow']['tr-tr'] = "Geçiş ücretine izin ver";
-$text['label-toll_allow']['zh-cn'] = "通行费允许";
+$text['label-toll_allow']['zh-cn'] = "呼出权限";
 $text['label-toll_allow']['ja-jp'] = "有料通行許可";
 $text['label-toll_allow']['ko-kr'] = "통행료 허용";
 
@@ -185,7 +185,7 @@ $text['label-pin_number']['ru-ru'] = "PIN-код";
 $text['label-pin_number']['sv-se'] = "PIN-kod";
 $text['label-pin_number']['uk-ua'] = "PIN-код";
 $text['label-pin_number']['tr-tr'] = "PIN Numarası";
-$text['label-pin_number']['zh-cn'] = "PIN码";
+$text['label-pin_number']['zh-cn'] = "个人识别号码（PIN）";
 $text['label-pin_number']['ja-jp'] = "PIN番号";
 $text['label-pin_number']['ko-kr'] = "PIN 번호";
 
@@ -212,7 +212,7 @@ $text['label-pin_database']['ru-ru'] = "База данных PIN";
 $text['label-pin_database']['sv-se'] = "PIN-databas";
 $text['label-pin_database']['uk-ua'] = "База даних PIN";
 $text['label-pin_database']['tr-tr'] = "PIN Veritabanı";
-$text['label-pin_database']['zh-cn'] = "PIN数据库";
+$text['label-pin_database']['zh-cn'] = "PIN 码数据库";
 $text['label-pin_database']['ja-jp'] = "PINデータベース";
 $text['label-pin_database']['ko-kr'] = "PIN 데이터베이스";
 
@@ -239,7 +239,7 @@ $text['label-sip-gateway']['ru-ru'] = "SIP Шлюз";
 $text['label-sip-gateway']['sv-se'] = "SIP Gateways";
 $text['label-sip-gateway']['uk-ua'] = "SIP Шлюз";
 $text['label-sip-gateway']['tr-tr'] = "SIP Ağ Geçitleri";
-$text['label-sip-gateway']['zh-cn'] = "SIP网关";
+$text['label-sip-gateway']['zh-cn'] = "SIP 网关";
 $text['label-sip-gateway']['ja-jp'] = "SIPゲートウェイ";
 $text['label-sip-gateway']['ko-kr'] = "SIP 게이트웨이";
 
@@ -266,7 +266,7 @@ $text['label-prefix']['ru-ru'] = "Префикс";
 $text['label-prefix']['sv-se'] = "Prefix";
 $text['label-prefix']['uk-ua'] = "Префікс";
 $text['label-prefix']['tr-tr'] = "Önek";
-$text['label-prefix']['zh-cn'] = "字首";
+$text['label-prefix']['zh-cn'] = "前缀";
 $text['label-prefix']['ja-jp'] = "プレフィックス";
 $text['label-prefix']['ko-kr'] = "접두사";
 
@@ -293,7 +293,7 @@ $text['label-outbound-routes']['ru-ru'] = "Исходящие маршруты";
 $text['label-outbound-routes']['sv-se'] = "Utgående rutt";
 $text['label-outbound-routes']['uk-ua'] = "Вихідні маршрути";
 $text['label-outbound-routes']['tr-tr'] = "Giden Rotalar";
-$text['label-outbound-routes']['zh-cn'] = "出境航线";
+$text['label-outbound-routes']['zh-cn'] = "呼出路由";
 $text['label-outbound-routes']['ja-jp'] = "往路";
 $text['label-outbound-routes']['ko-kr'] = "아웃바운드 경로";
 
@@ -320,7 +320,7 @@ $text['label-north_america_intl']['ru-ru'] = "Северная Америка М
 $text['label-north_america_intl']['sv-se'] = "Nordamerika International";
 $text['label-north_america_intl']['uk-ua'] = "Північна Америка (міжнародний)";
 $text['label-north_america_intl']['tr-tr'] = "Kuzey Amerika Uluslararası";
-$text['label-north_america_intl']['zh-cn'] = "北美国际";
+$text['label-north_america_intl']['zh-cn'] = "从北美拨打国际电话";
 $text['label-north_america_intl']['ja-jp'] = "北米国際";
 $text['label-north_america_intl']['ko-kr'] = "북미 국제";
 
@@ -374,7 +374,7 @@ $text['label-north_america_islands']['ru-ru'] = "Северная Америка
 $text['label-north_america_islands']['sv-se'] = "Nordamerika";
 $text['label-north_america_islands']['uk-ua'] = "Північна Америка";
 $text['label-north_america_islands']['tr-tr'] = "Kuzey Amerika Adaları";
-$text['label-north_america_islands']['zh-cn'] = "北美群岛";
+$text['label-north_america_islands']['zh-cn'] = "北美岛屿地区";
 $text['label-north_america_islands']['ja-jp'] = "北アメリカ諸島";
 $text['label-north_america_islands']['ko-kr'] = "북미 제도";
 
@@ -401,7 +401,7 @@ $text['label-limit']['ru-ru'] = "Лимит";
 $text['label-limit']['sv-se'] = "Begränsningar";
 $text['label-limit']['uk-ua'] = "Обмеження";
 $text['label-limit']['tr-tr'] = "Sınır";
-$text['label-limit']['zh-cn'] = "限制";
+$text['label-limit']['zh-cn'] = "并发呼出上限";
 $text['label-limit']['ja-jp'] = "限界";
 $text['label-limit']['ko-kr'] = "한계";
 
@@ -428,7 +428,7 @@ $text['label-intl']['ru-ru'] = "Международный";
 $text['label-intl']['sv-se'] = "International";
 $text['label-intl']['uk-ua'] = "Міжнародний";
 $text['label-intl']['tr-tr'] = "Uluslararası";
-$text['label-intl']['zh-cn'] = "国际的";
+$text['label-intl']['zh-cn'] = "国际";
 $text['label-intl']['ja-jp'] = "国際的";
 $text['label-intl']['ko-kr'] = "국제적인";
 
@@ -509,7 +509,7 @@ $text['label-europe_intl']['ru-ru'] = "Европа Международный";
 $text['label-europe_intl']['sv-se'] = "Europe International";
 $text['label-europe_intl']['uk-ua'] = "Європа (міжнародний)";
 $text['label-europe_intl']['tr-tr'] = "Avrupa Uluslararası";
-$text['label-europe_intl']['zh-cn'] = "欧洲国际";
+$text['label-europe_intl']['zh-cn'] = "从欧洲拨打国际电话";
 $text['label-europe_intl']['ja-jp'] = "ヨーロッパ国際";
 $text['label-europe_intl']['ko-kr'] = "유럽 인터내셔널";
 
@@ -536,7 +536,7 @@ $text['label-dialplan-expression']['ru-ru'] = "Регулярные Выраже
 $text['label-dialplan-expression']['sv-se'] = "Nummerplan Uttryck";
 $text['label-dialplan-expression']['uk-ua'] = "Вираз маршрутизації";
 $text['label-dialplan-expression']['tr-tr'] = "Arama planı İfadesi";
-$text['label-dialplan-expression']['zh-cn'] = "拨号方案表达式";
+$text['label-dialplan-expression']['zh-cn'] = "拨号计划表达式";
 $text['label-dialplan-expression']['ja-jp'] = "ダイヤルプラン式";
 $text['label-dialplan-expression']['ko-kr'] = "다이얼플랜 표현식";
 
@@ -563,7 +563,7 @@ $text['label-custom_outbound_prefix']['ru-ru'] = "Наберите собств�
 $text['label-custom_outbound_prefix']['sv-se'] = "Ring anpassat prefix, sedan siffror";
 $text['label-custom_outbound_prefix']['uk-ua'] = "Наберіть префікс а потім цифри";
 $text['label-custom_outbound_prefix']['tr-tr'] = "Özel öneki çevirin, ardından Rakamları girin";
-$text['label-custom_outbound_prefix']['zh-cn'] = "拨打自定义前缀，然后拨打数字";
+$text['label-custom_outbound_prefix']['zh-cn'] = "先拨自定义前缀，再拨号码";
 $text['label-custom_outbound_prefix']['ja-jp'] = "カスタム プレフィックス、次に数字をダイヤルします";
 $text['label-custom_outbound_prefix']['ko-kr'] = "사용자 지정 접두사를 누른 다음 Digits를 누릅니다.";
 
@@ -590,7 +590,7 @@ $text['label-alt2']['ru-ru'] = "Вариант 2";
 $text['label-alt2']['sv-se'] = "Alternativ 2";
 $text['label-alt2']['uk-ua'] = "Інший 2";
 $text['label-alt2']['tr-tr'] = "Alternatif 2";
-$text['label-alt2']['zh-cn'] = "备用 2";
+$text['label-alt2']['zh-cn'] = "备用网关 2";
 $text['label-alt2']['ja-jp'] = "代替 2";
 $text['label-alt2']['ko-kr'] = "대체 2";
 
@@ -617,7 +617,7 @@ $text['label-alt1']['ru-ru'] = "Вариант 1";
 $text['label-alt1']['sv-se'] = "Alternativ 1";
 $text['label-alt1']['uk-ua'] = "Інший 1";
 $text['label-alt1']['tr-tr'] = "Alternatif 1";
-$text['label-alt1']['zh-cn'] = "备用 1";
+$text['label-alt1']['zh-cn'] = "备用网关 1";
 $text['label-alt1']['ja-jp'] = "代替 1";
 $text['label-alt1']['ko-kr'] = "대체 1";
 
@@ -671,7 +671,7 @@ $text['label-accountcode']['ru-ru'] = "Код Учетной Записи";
 $text['label-accountcode']['sv-se'] = "Konto Kod";
 $text['label-accountcode']['uk-ua'] = "Код облікового запису";
 $text['label-accountcode']['tr-tr'] = "Hesap Kodu";
-$text['label-accountcode']['zh-cn'] = "帐户代码";
+$text['label-accountcode']['zh-cn'] = "计费代码";
 $text['label-accountcode']['ja-jp'] = "口座番号";
 $text['label-accountcode']['ko-kr'] = "계정 코드";
 
@@ -698,7 +698,7 @@ $text['label-9d9']['ru-ru'] = "Наберите 9, затем 9 цифр";
 $text['label-9d9']['sv-se'] = "Ring 9, sedan 9 siffror";
 $text['label-9d9']['uk-ua'] = "Наберіть 9, а потім 9 цифр";
 $text['label-9d9']['tr-tr'] = "9'u ve ardından 9 Rakamı çevirin";
-$text['label-9d9']['zh-cn'] = "拨 9，然后拨 9 位数字";
+$text['label-9d9']['zh-cn'] = "先拨 9，再拨 9 位号码";
 $text['label-9d9']['ja-jp'] = "9 をダイヤルし、次に 9 桁をダイヤルします";
 $text['label-9d9']['ko-kr'] = "9를 누른 다음 9자리를 누릅니다.";
 
@@ -725,7 +725,7 @@ $text['label-9d8']['ru-ru'] = "Наберите 9, затем 8 цифр";
 $text['label-9d8']['sv-se'] = "Ring 9, sedan 8 siffror";
 $text['label-9d8']['uk-ua'] = "Наберіть 9, а потім 8 цифр";
 $text['label-9d8']['tr-tr'] = "9'u ve ardından 8 Haneyi çevirin";
-$text['label-9d8']['zh-cn'] = "先拨 9，然后拨 8 位数字";
+$text['label-9d8']['zh-cn'] = "先拨 9，再拨 8 位号码";
 $text['label-9d8']['ja-jp'] = "9 をダイヤルし、次に 8 桁をダイヤルします";
 $text['label-9d8']['ko-kr'] = "9를 누른 다음 8자리를 누릅니다.";
 
@@ -752,7 +752,7 @@ $text['label-9d7']['ru-ru'] = "Наберите 9, затем 7 цифр";
 $text['label-9d7']['sv-se'] = "Ring 9, sedan 7 siffror";
 $text['label-9d7']['uk-ua'] = "Наберіть 9, а потім 7 цифр";
 $text['label-9d7']['tr-tr'] = "9'u ve ardından 7 Rakamı çevirin";
-$text['label-9d7']['zh-cn'] = "拨 9，然后拨 7 位数字";
+$text['label-9d7']['zh-cn'] = "先拨 9，再拨 7 位号码";
 $text['label-9d7']['ja-jp'] = "9 をダイヤルし、次に 7 桁をダイヤルします";
 $text['label-9d7']['ko-kr'] = "9를 누른 다음 7자리를 누릅니다.";
 
@@ -779,7 +779,7 @@ $text['label-9d6']['ru-ru'] = "Наберите 9, затем 6 цифр";
 $text['label-9d6']['sv-se'] = "Ring 9, sedan 6 siffror";
 $text['label-9d6']['uk-ua'] = "Наберіть 9, а потім 6 цифр";
 $text['label-9d6']['tr-tr'] = "9'u ve ardından 6 Rakamı çevirin";
-$text['label-9d6']['zh-cn'] = "拨 9，然后拨 6 位数字";
+$text['label-9d6']['zh-cn'] = "先拨 9，再拨 6 位号码";
 $text['label-9d6']['ja-jp'] = "9 をダイヤルし、次に 6 桁をダイヤルします";
 $text['label-9d6']['ko-kr'] = "9를 누른 다음 6자리를 누릅니다.";
 
@@ -806,7 +806,7 @@ $text['label-9d5']['ru-ru'] = "Наберите 9, затем 5 цифр";
 $text['label-9d5']['sv-se'] = "Ring 9, sedan 5 siffror";
 $text['label-9d5']['uk-ua'] = "Наберіть 9, а потім 5 цифр";
 $text['label-9d5']['tr-tr'] = "9'u ve ardından 5 Rakamı çevirin";
-$text['label-9d5']['zh-cn'] = "先拨 9，然后拨 5 位数";
+$text['label-9d5']['zh-cn'] = "先拨 9，再拨 5 位号码";
 $text['label-9d5']['ja-jp'] = "9 をダイヤルし、次に 5 桁をダイヤルします";
 $text['label-9d5']['ko-kr'] = "9를 누른 다음 5자리를 누릅니다.";
 
@@ -833,7 +833,7 @@ $text['label-9d4']['ru-ru'] = "Наберите 9, затем 4 цифры";
 $text['label-9d4']['sv-se'] = "Ring 9, sedan 4 siffror";
 $text['label-9d4']['uk-ua'] = "Наберіть 9, а потім 4 цифр";
 $text['label-9d4']['tr-tr'] = "9'u ve ardından 4 Rakamı çevirin";
-$text['label-9d4']['zh-cn'] = "拨 9，然后拨 4 位数字";
+$text['label-9d4']['zh-cn'] = "先拨 9，再拨 4 位号码";
 $text['label-9d4']['ja-jp'] = "9 をダイヤルし、次に 4 桁をダイヤルします";
 $text['label-9d4']['ko-kr'] = "9를 누른 다음 4자리를 누릅니다.";
 
@@ -860,7 +860,7 @@ $text['label-9d3']['ru-ru'] = "Наберите 9, затем 3 цифры";
 $text['label-9d3']['sv-se'] = "Ring 9, sedan 3 siffror";
 $text['label-9d3']['uk-ua'] = "Наберіть 9, а потім 3 цифр";
 $text['label-9d3']['tr-tr'] = "9'u ve ardından 3 Rakamı çevirin";
-$text['label-9d3']['zh-cn'] = "拨 9，然后拨 3 位数字";
+$text['label-9d3']['zh-cn'] = "先拨 9，再拨 3 位号码";
 $text['label-9d3']['ja-jp'] = "9 をダイヤルし、次に 3 桁をダイヤルします";
 $text['label-9d3']['ko-kr'] = "9를 누른 다음 3자리를 누릅니다.";
 
@@ -887,7 +887,7 @@ $text['label-9d2']['ru-ru'] = "Наберите 9, затем 2 цифры";
 $text['label-9d2']['sv-se'] = "Ring 9, sedan 2 siffror";
 $text['label-9d2']['uk-ua'] = "Наберіть 9, а потім 2 цифр";
 $text['label-9d2']['tr-tr'] = "9'u ve ardından 2 Rakamı çevirin";
-$text['label-9d2']['zh-cn'] = "拨 9，然后拨 2 位数字";
+$text['label-9d2']['zh-cn'] = "先拨 9，再拨 2 位号码";
 $text['label-9d2']['ja-jp'] = "9 をダイヤルし、次に 2 桁をダイヤルします";
 $text['label-9d2']['ko-kr'] = "9를 누른 다음 2자리를 누릅니다.";
 
@@ -914,7 +914,7 @@ $text['label-9d11']['ru-ru'] = "Наберите 9, затем 11 цифр";
 $text['label-9d11']['sv-se'] = "Ring 9, sedan 11 siffror";
 $text['label-9d11']['uk-ua'] = "Наберіть 9, а потім 11 цифр";
 $text['label-9d11']['tr-tr'] = "9'u ve ardından 11 Haneyi çevirin";
-$text['label-9d11']['zh-cn'] = "先拨 9，然后拨 11 位数字";
+$text['label-9d11']['zh-cn'] = "先拨 9，再拨 11 位号码";
 $text['label-9d11']['ja-jp'] = "9 をダイヤルしてから 11 桁をダイヤルします";
 $text['label-9d11']['ko-kr'] = "9를 누른 다음 11자리를 누릅니다.";
 
@@ -941,7 +941,7 @@ $text['label-9d10']['ru-ru'] = "Наберите 9, затем 10 цифр";
 $text['label-9d10']['sv-se'] = "Ring 9, sedan 10 siffror";
 $text['label-9d10']['uk-ua'] = "Наберіть 9, а потім 10 цифр";
 $text['label-9d10']['tr-tr'] = "9'u ve ardından 10 Haneyi çevirin";
-$text['label-9d10']['zh-cn'] = "先拨 9，然后拨 11 位数字";
+$text['label-9d10']['zh-cn'] = "先拨 9，再拨 10 位号码";
 $text['label-9d10']['ja-jp'] = "9 をダイヤルしてから 11 桁をダイヤルします";
 $text['label-9d10']['ko-kr'] = "9를 누른 다음 11자리를 누릅니다.";
 
@@ -968,7 +968,7 @@ $text['label-9d.12-20']['ru-ru'] = "Наберите 9, затем Междун�
 $text['label-9d.12-20']['sv-se'] = "Ring 9, sedan International";
 $text['label-9d.12-20']['uk-ua'] = "Наберіть 9, а потім міжнародний номер";
 $text['label-9d.12-20']['tr-tr'] = "9'u tuşlayın, ardından Uluslararası'yı arayın";
-$text['label-9d.12-20']['zh-cn'] = "拨 9，然后拨国际";
+$text['label-9d.12-20']['zh-cn'] = "先拨 9，再拨国际号码";
 $text['label-9d.12-20']['ja-jp'] = "9 にダイヤルし、次に国際電話にダイヤルします";
 $text['label-9d.12-20']['ko-kr'] = "9번을 누른 다음 국제선을 누릅니다.";
 
@@ -995,7 +995,7 @@ $text['label-9d']['ru-ru'] = "9 Цифр";
 $text['label-9d']['sv-se'] = "9 Siffror";
 $text['label-9d']['uk-ua'] = "9 цифр";
 $text['label-9d']['tr-tr'] = "9 Rakam";
-$text['label-9d']['zh-cn'] = "9位数";
+$text['label-9d']['zh-cn'] = "9 位号码";
 $text['label-9d']['ja-jp'] = "9桁";
 $text['label-9d']['ko-kr'] = "9자리";
 
@@ -1022,7 +1022,7 @@ $text['label-911']['ru-ru'] = "911 Служба Спасения";
 $text['label-911']['sv-se'] = "911 Nödfall";
 $text['label-911']['uk-ua'] = "911 Екстрена";
 $text['label-911']['tr-tr'] = "911 Acil";
-$text['label-911']['zh-cn'] = "911紧急情况";
+$text['label-911']['zh-cn'] = "911 紧急呼叫路由（也匹配 933）";
 $text['label-911']['ja-jp'] = "911 緊急通報";
 $text['label-911']['ko-kr'] = "911 비상";
 
@@ -1049,7 +1049,7 @@ $text['label-988']['ru-ru'] = "988 Национальная линия спас�
 $text['label-988']['sv-se'] = "988 nationell självmordsförebyggande livlina";
 $text['label-988']['uk-ua'] = "988 Національна лінія запобігання самогубствам";
 $text['label-988']['tr-tr'] = "988 Ulusal İntihar Önleme Yardım Hattı";
-$text['label-988']['zh-cn'] = "988全国预防自杀热线";
+$text['label-988']['zh-cn'] = "988 美国全国自杀预防热线";
 $text['label-988']['ja-jp'] = "988 全国自殺予防ライフライン";
 $text['label-988']['ko-kr'] = "988 전국자살예방생명의전화";
 
@@ -1076,7 +1076,7 @@ $text['label-8d']['ru-ru'] = "8 Цифр";
 $text['label-8d']['sv-se'] = "8 Siffror";
 $text['label-8d']['uk-ua'] = "8 цифр";
 $text['label-8d']['tr-tr'] = "8 Haneli";
-$text['label-8d']['zh-cn'] = "8位数字";
+$text['label-8d']['zh-cn'] = "8 位号码";
 $text['label-8d']['ja-jp'] = "8桁";
 $text['label-8d']['ko-kr'] = "8자리";
 
@@ -1130,7 +1130,7 @@ $text['label-inum']['ru-ru'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['sv-se'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['uk-ua'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['tr-tr'] = "iNum 0118335100xxxxxxxx";
-$text['label-inum']['zh-cn'] = "iNum 0118335100xxxxxxxx";
+$text['label-inum']['zh-cn'] = "iNum 0118835100xxxxxxxx";
 $text['label-inum']['ja-jp'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['ko-kr'] = "iNum 0118335100xxxxxxxx";
 
@@ -1157,7 +1157,7 @@ $text['label-711']['ru-ru'] = "711 TTY";
 $text['label-711']['sv-se'] = "711 TTY";
 $text['label-711']['uk-ua'] = "711 TTY";
 $text['label-711']['tr-tr'] = "711 TTY";
-$text['label-711']['zh-cn'] = "711 TTY";
+$text['label-711']['zh-cn'] = "711 文本电话（TTY）";
 $text['label-711']['ja-jp'] = "711 TTY";
 $text['label-711']['ko-kr'] = "711 TTY";
 
@@ -1184,7 +1184,7 @@ $text['label-7d']['ru-ru'] = "7 Цифр Локальный";
 $text['label-7d']['sv-se'] = "7 Siffror Lokalt";
 $text['label-7d']['uk-ua'] = "7 цифр";
 $text['label-7d']['tr-tr'] = "7 Haneli Yerel";
-$text['label-7d']['zh-cn'] = "7 位数字本地";
+$text['label-7d']['zh-cn'] = "7 位本地号码";
 $text['label-7d']['ja-jp'] = "ローカル7桁";
 $text['label-7d']['ko-kr'] = "7자리 로컬";
 
@@ -1211,7 +1211,7 @@ $text['label-6d']['ru-ru'] = "6 Цифр";
 $text['label-6d']['sv-se'] = "6 Siffror";
 $text['label-6d']['uk-ua'] = "6 цифр";
 $text['label-6d']['tr-tr'] = "6 Haneli";
-$text['label-6d']['zh-cn'] = "6位数字";
+$text['label-6d']['zh-cn'] = "6 位号码";
 $text['label-6d']['ja-jp'] = "6桁";
 $text['label-6d']['ko-kr'] = "6자리";
 
@@ -1238,7 +1238,7 @@ $text['label-5d']['ru-ru'] = "5 Цифр";
 $text['label-5d']['sv-se'] = "5 Siffror";
 $text['label-5d']['uk-ua'] = "5 цифр";
 $text['label-5d']['tr-tr'] = "5 Haneli";
-$text['label-5d']['zh-cn'] = "5位数";
+$text['label-5d']['zh-cn'] = "5 位号码";
 $text['label-5d']['ja-jp'] = "5桁";
 $text['label-5d']['ko-kr'] = "5자리";
 
@@ -1265,7 +1265,7 @@ $text['label-4d']['ru-ru'] = "4 Цифры";
 $text['label-4d']['sv-se'] = "4 Siffror";
 $text['label-4d']['uk-ua'] = "4 цифри";
 $text['label-4d']['tr-tr'] = "4 Haneli";
-$text['label-4d']['zh-cn'] = "4位数";
+$text['label-4d']['zh-cn'] = "4 位号码";
 $text['label-4d']['ja-jp'] = "4桁";
 $text['label-4d']['ko-kr'] = "4자리";
 
@@ -1292,7 +1292,7 @@ $text['label-411']['ru-ru'] = "411 Справочная";
 $text['label-411']['sv-se'] = "411 Informationen";
 $text['label-411']['uk-ua'] = "411 Довідка";
 $text['label-411']['tr-tr'] = "411 Bilgi";
-$text['label-411']['zh-cn'] = "411信息";
+$text['label-411']['zh-cn'] = "411 查号服务";
 $text['label-411']['ja-jp'] = "411情報";
 $text['label-411']['ko-kr'] = "411 정보";
 
@@ -1319,7 +1319,7 @@ $text['label-3d']['ru-ru'] = "3 Цифры";
 $text['label-3d']['sv-se'] = "3 Siffror";
 $text['label-3d']['uk-ua'] = "3 цифри";
 $text['label-3d']['tr-tr'] = "3 Haneli";
-$text['label-3d']['zh-cn'] = "3位数";
+$text['label-3d']['zh-cn'] = "3 位号码";
 $text['label-3d']['ja-jp'] = "3桁";
 $text['label-3d']['ko-kr'] = "3자리";
 
@@ -1346,7 +1346,7 @@ $text['label-311']['ru-ru'] = "311 Справочная";
 $text['label-311']['sv-se'] = "311 Information";
 $text['label-311']['uk-ua'] = "311 Довідка";
 $text['label-311']['tr-tr'] = "311 Bilgi";
-$text['label-311']['zh-cn'] = "311信息";
+$text['label-311']['zh-cn'] = "311 信息服务";
 $text['label-311']['ja-jp'] = "311情報";
 $text['label-311']['ko-kr'] = "311 정보";
 
@@ -1373,7 +1373,7 @@ $text['label-2d']['ru-ru'] = "2 Цифры";
 $text['label-2d']['sv-se'] = "2 Siffror";
 $text['label-2d']['uk-ua'] = "2 цифри";
 $text['label-2d']['tr-tr'] = "2 Haneli";
-$text['label-2d']['zh-cn'] = "2位数";
+$text['label-2d']['zh-cn'] = "2 位号码";
 $text['label-2d']['ja-jp'] = "2桁";
 $text['label-2d']['ko-kr'] = "2자리";
 
@@ -1400,7 +1400,7 @@ $text['label-11d']['ru-ru'] = "11 Цифр Длинная дистанция";
 $text['label-11d']['sv-se'] = "11 Siffror Långdistans";
 $text['label-11d']['uk-ua'] = "11 цифр міжміського номера";
 $text['label-11d']['tr-tr'] = "11 Haneli Uzun Mesafe";
-$text['label-11d']['zh-cn'] = "11位长途";
+$text['label-11d']['zh-cn'] = "11 位长途号码";
 $text['label-11d']['ja-jp'] = "11桁の長距離";
 $text['label-11d']['ko-kr'] = "11자리 장거리";
 
@@ -1427,7 +1427,7 @@ $text['label-10d']['ru-ru'] = "10 Цифр Длинная дистанция";
 $text['label-10d']['sv-se'] = "10 Siffror Långdistans";
 $text['label-10d']['uk-ua'] = "10 цифр міжміського номера";
 $text['label-10d']['tr-tr'] = "10 Haneli Uzun Mesafe";
-$text['label-10d']['zh-cn'] = "10位长途";
+$text['label-10d']['zh-cn'] = "10 位长途号码";
 $text['label-10d']['ja-jp'] = "10桁の長距離";
 $text['label-10d']['ko-kr'] = "10자리 장거리";
 
@@ -1454,7 +1454,7 @@ $text['description-shortcut']['ru-ru'] = "Ярлык для создания з�
 $text['description-shortcut']['sv-se'] = "Genväg för att skapa utgående nummerplan för denna Gateway.";
 $text['description-shortcut']['uk-ua'] = "Ярлик для створення маршрутизації вихідного дзвінка для цього шлюзу.";
 $text['description-shortcut']['tr-tr'] = "اختصار لإنشاء إدخالات خطة الاتصال الصادرة لهذه البوابة.";
-$text['description-shortcut']['zh-cn'] = "为该网关创建出站拨号方案条目的快捷方式。";
+$text['description-shortcut']['zh-cn'] = "为此网关快速创建呼出拨号计划条目。";
 $text['description-shortcut']['ja-jp'] = "このゲートウェイの発信ダイヤルプラン エントリを作成するためのショートカット。";
 $text['description-shortcut']['ko-kr'] = "이 게이트웨이에 대한 아웃바운드 다이얼플랜 항목을 만드는 바로 가기입니다.";
 
@@ -1481,7 +1481,7 @@ $text['description-outbound-routes']['ru-ru'] = "Исходящие Планы �
 $text['description-outbound-routes']['sv-se'] = "Utgående nummerplan har ett eller flera villkor som matchas till attribut av ett samtal. När ett samtal matchar villkoren ringer sedan samtalet till gateway:en.";
 $text['description-outbound-routes']['uk-ua'] = "Плани набору вихідних дзвінків мають умови, які відповідають  атрибутам дзвінка. Коли дзвінок відповідає умовам, то він спрямовується на шлюзу.";
 $text['description-outbound-routes']['tr-tr'] = "Giden arama planlarında, bir çağrının nitelikleriyle eşleşen bir veya daha fazla koşul bulunur. Bir çağrı koşullarla eşleştiğinde, çağrı ağ geçidine yönlendirilir.";
-$text['description-outbound-routes']['zh-cn'] = "出站拨号方案具有一个或多个与呼叫属性匹配的条件。 当呼叫匹配条件时，呼叫然后被路由到网关。";
+$text['description-outbound-routes']['zh-cn'] = "呼出拨号计划使用一个或多个条件匹配呼叫属性。呼叫满足条件后，系统将其送至相应网关。";
 $text['description-outbound-routes']['ja-jp'] = "発信ダイヤルプランには、通話の属性に一致する 1 つ以上の条件があります。 コールが条件に一致すると、コールはゲートウェイにルーティングされます。";
 $text['description-outbound-routes']['ko-kr'] = "아웃바운드 다이얼플랜에는 통화 속성과 일치하는 조건이 하나 이상 있습니다. 통화가 조건과 일치하면 통화가 게이트웨이로 라우팅됩니다.";
 
@@ -1508,7 +1508,7 @@ $text['description-order']['ru-ru'] = "Выберите порядок набо�
 $text['description-order']['sv-se'] = "Välj ordnings numret. Numret på ordning bestämmer ordningen på de utgående routerna när det finns fler än en.";
 $text['description-order']['uk-ua'] = "Виберіть порядковий номер. Він визначає порядок  використання маршрутів вихідних дзвінків";
 $text['description-order']['tr-tr'] = "Sipariş numarasını seçin. Sipariş numarası, birden fazla olduğunda giden rotaların sırasını belirler.";
-$text['description-order']['zh-cn'] = "选择订单号。 当有多个路由时，序号决定出路由的顺序。";
+$text['description-order']['zh-cn'] = "选择顺序号。有多条呼出路由时，顺序号决定匹配顺序。";
 $text['description-order']['ja-jp'] = "注文番号を選択してください。 アウトバウンド ルートが複数ある場合は、順序番号によってアウトバウンド ルートの順序が決まります。";
 $text['description-order']['ko-kr'] = "주문번호를 선택하세요. 순서 번호는 아웃바운드 경로가 둘 이상인 경우 순서를 결정합니다.";
 
@@ -1535,7 +1535,7 @@ $text['description-limit']['ru-ru'] = "Введите лимит, чтобы о�
 $text['description-limit']['sv-se'] = "Ange en begränsning för att begränsa antal utgående samtal.";
 $text['description-limit']['uk-ua'] = "Введіть обмеження кількість вихідних дзвінків.";
 $text['description-limit']['tr-tr'] = "Giden arama sayısını sınırlamak için sınır girin.";
-$text['description-limit']['zh-cn'] = "输入限制以限制呼出电话的数量。";
+$text['description-limit']['zh-cn'] = "输入允许同时呼出的通话数上限。";
 $text['description-limit']['ja-jp'] = "発信通話の数を制限するには、limit を入力します。";
 $text['description-limit']['ko-kr'] = "아웃바운드 통화 수를 제한하려면 한도를 입력합니다.";
 
@@ -1562,7 +1562,7 @@ $text['description-enter-prefix']['ru-ru'] = "Введите номер преф
 $text['description-enter-prefix']['sv-se'] = "Ange ett prefixnummer som ska läggas till i början av destinationsnumret.";
 $text['description-enter-prefix']['uk-ua'] = "Введіть префікс, щоб додати на початок номера";
 $text['description-enter-prefix']['tr-tr'] = "Hedef numaranın başına eklenecek bir önek numarası girin.";
-$text['description-enter-prefix']['zh-cn'] = "输入要添加到目标号码开头的前缀号码。";
+$text['description-enter-prefix']['zh-cn'] = "输入要添加到目的号码前的数字前缀。";
 $text['description-enter-prefix']['ja-jp'] = "宛先番号の先頭に追加するプレフィックス番号を入力します。";
 $text['description-enter-prefix']['ko-kr'] = "대상 번호의 시작 부분에 추가할 접두사 번호를 입력합니다.";
 
@@ -1589,7 +1589,7 @@ $text['description-enter-custom_outbound_prefix']['ru-ru'] = "Ввод поль�
 $text['description-enter-custom_outbound_prefix']['sv-se'] = "Ange det egna utgående prefixet";
 $text['description-enter-custom_outbound_prefix']['uk-ua'] = "Введіть префікс вихідного дзвінка";
 $text['description-enter-custom_outbound_prefix']['tr-tr'] = "Özel giden öneki girin";
-$text['description-enter-custom_outbound_prefix']['zh-cn'] = "输入自定义出站前缀";
+$text['description-enter-custom_outbound_prefix']['zh-cn'] = "输入自定义呼出前缀。";
 $text['description-enter-custom_outbound_prefix']['ja-jp'] = "カスタムの送信プレフィックスを入力してください";
 $text['description-enter-custom_outbound_prefix']['ko-kr'] = "맞춤 아웃바운드 프리픽스를 입력하세요.";
 
@@ -1616,7 +1616,7 @@ $text['description-enabled']['ru-ru'] = "Включить или отключи�
 $text['description-enabled']['sv-se'] = "Välj att aktivera eller inaktivera utgående route.";
 $text['description-enabled']['uk-ua'] = "Виберіть щоб включити або відключити маршрут";
 $text['description-enabled']['tr-tr'] = "Giden rotayı etkinleştirmeyi veya devre dışı bırakmayı seçin.";
-$text['description-enabled']['zh-cn'] = "选择启用或禁用出站路由。";
+$text['description-enabled']['zh-cn'] = "选择是否启用此呼出路由。";
 $text['description-enabled']['ja-jp'] = "アウトバウンドルートを有効にするか無効にするかを選択します。";
 $text['description-enabled']['ko-kr'] = "아웃바운드 경로를 활성화 또는 비활성화하도록 선택합니다.";
 
@@ -1643,7 +1643,7 @@ $text['description-toll_allow']['ru-ru'] = "Установите имя разр
 $text['description-toll_allow']['sv-se'] = "Ange namn på tillstånd för vägavgift.";
 $text['description-toll_allow']['uk-ua'] = "Вкажіть ім'я дозволу на оплату мита.";
 $text['description-toll_allow']['tr-tr'] = "Ücret izni adı ayarlanır.";
-$text['description-toll_allow']['zh-cn'] = "设置通行费允许名称。";
+$text['description-toll_allow']['zh-cn'] = "设置使用此路由所需的呼出权限名称。";
 $text['description-toll_allow']['ja-jp'] = "通行料許可の名前を設定します。";
 $text['description-toll_allow']['ko-kr'] = "통행료 허용 이름을 설정하세요.";
 
@@ -1670,7 +1670,7 @@ $text['description-pin_number']['ru-ru'] = "Требуется ввод PIN-ко
 $text['description-pin_number']['sv-se'] = "PIN-nummer krävs.";
 $text['description-pin_number']['uk-ua'] = "Вимагається введення PIN-коду.";
 $text['description-pin_number']['tr-tr'] = "PIN numarası gereklidir.";
-$text['description-pin_number']['zh-cn'] = "需要输入PIN号码。";
+$text['description-pin_number']['zh-cn'] = "设置后，呼出时须输入此 PIN 码。";
 $text['description-pin_number']['ja-jp'] = "PIN番号が必要です。";
 $text['description-pin_number']['ko-kr'] = "PIN 번호가 필요합니다.";
 
@@ -1697,7 +1697,7 @@ $text['description-pin_database']['ru-ru'] = "Требуется PIN-код из
 $text['description-pin_database']['sv-se'] = "Kräver ett PIN-nummer från databasen.";
 $text['description-pin_database']['uk-ua'] = "Вимагає PIN-код з бази даних.";
 $text['description-pin_database']['tr-tr'] = "Veritabanından bir PIN numarası gerektirir.";
-$text['description-pin_database']['zh-cn'] = "要求从数据库中提供PIN号码.";
+$text['description-pin_database']['zh-cn'] = "要求输入数据库中已有的 PIN 码。";
 $text['description-pin_database']['ja-jp'] = "データベースからPIN番号を要求します。";
 $text['description-pin_database']['ko-kr'] = "데이터베이스에서 PIN 번호를 요구합니다.";
 
@@ -1724,7 +1724,7 @@ $text['description-accountcode']['ru-ru'] = "Введите Код Аккаун�
 $text['description-accountcode']['sv-se'] = "Ange accountcode.";
 $text['description-accountcode']['uk-ua'] = "Введіть код облікового запису";
 $text['description-accountcode']['tr-tr'] = "Hesap kodunu giriniz.";
-$text['description-accountcode']['zh-cn'] = "输入帐户代码。";
+$text['description-accountcode']['zh-cn'] = "输入计费代码。";
 $text['description-accountcode']['ja-jp'] = "アカウントコードを入力します。";
 $text['description-accountcode']['ko-kr'] = "계정코드를 입력하세요.";
 

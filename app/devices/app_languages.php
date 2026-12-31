@@ -75,7 +75,7 @@ $text['title-device_import']['ru-ru'] = "Импорт устройства";
 $text['title-device_import']['sv-se'] = "Enhetsimport";
 $text['title-device_import']['uk-ua'] = "Імпорт пристрою";
 $text['title-device_import']['tr-tr'] = "Cihaz İçe Aktarma";
-$text['title-device_import']['zh-cn'] = "设备导入";
+$text['title-device_import']['zh-cn'] = "导入设备";
 $text['title-device_import']['ja-jp'] = "デバイスのインポート";
 $text['title-device_import']['ko-kr'] = "장치 가져오기";
 
@@ -102,7 +102,7 @@ $text['title-device_export']['ru-ru'] = "Экспорт устройств";
 $text['title-device_export']['sv-se'] = "Enhetsexport";
 $text['title-device_export']['uk-ua'] = "Експорт пристрою";
 $text['title-device_export']['tr-tr'] = "Cihaz Dışa Aktarma";
-$text['title-device_export']['zh-cn'] = "设备导出";
+$text['title-device_export']['zh-cn'] = "导出设备";
 $text['title-device_export']['ja-jp'] = "デバイスのエクスポート";
 $text['title-device_export']['ko-kr'] = "장치 내보내기";
 
@@ -128,7 +128,7 @@ $text['title-device_profiles']['ro-ro'] = "Profiluri dispozitiv";
 $text['title-device_profiles']['ru-ru'] = "Профили устройств";
 $text['title-device_profiles']['sv-se'] = "Enhetsprofiler";
 $text['title-device_profiles']['uk-ua'] = "Профілі пристроїв";
-$text['title-device_profiles']['zh-cn'] = "设备配置文件";
+$text['title-device_profiles']['zh-cn'] = "设备配置方案";
 $text['title-device_profiles']['ja-jp'] = "デバイスプロファイル";
 $text['title-device_profiles']['ko-kr'] = "장치 프로필";
 
@@ -154,7 +154,7 @@ $text['title-device_profile']['ro-ro'] = "Profilul dispozitivului";
 $text['title-device_profile']['ru-ru'] = "Профиль устройства";
 $text['title-device_profile']['sv-se'] = "Enhetsprofil";
 $text['title-device_profile']['uk-ua'] = "Профіль пристрою";
-$text['title-device_profile']['zh-cn'] = "设备配置文件”";
+$text['title-device_profile']['zh-cn'] = "设备配置方案";
 $text['title-device_profile']['ja-jp'] = "デバイスプロファイル」";
 $text['title-device_profile']['ko-kr'] = "장치 프로필";
 
@@ -180,7 +180,7 @@ $text['title-device_keys']['ro-ro'] = "Tastele dispozitivului";
 $text['title-device_keys']['ru-ru'] = "Кнопки клавиатуры";
 $text['title-device_keys']['sv-se'] = "Enhets Knappar";
 $text['title-device_keys']['uk-ua'] = "Ключі пристрою";
-$text['title-device_keys']['zh-cn'] = "设备密钥";
+$text['title-device_keys']['zh-cn'] = "设备按键";
 $text['title-device_keys']['ja-jp'] = "デバイスキー";
 $text['title-device_keys']['ko-kr'] = "장치 키";
 
@@ -206,7 +206,7 @@ $text['title-device_key']['ro-ro'] = "Cheia dispozitivului";
 $text['title-device_key']['ru-ru'] = "Кнопка клавиатуры";
 $text['title-device_key']['sv-se'] = "Enhets Knapp";
 $text['title-device_key']['uk-ua'] = "ключ пристрою";
-$text['title-device_key']['zh-cn'] = "设备密钥";
+$text['title-device_key']['zh-cn'] = "设备按键";
 $text['title-device_key']['ja-jp'] = "デバイスキー";
 $text['title-device_key']['ko-kr'] = "장치 키";
 
@@ -232,7 +232,7 @@ $text['select-global']['ro-ro'] = "Global";
 $text['select-global']['ru-ru'] = "Глобально";
 $text['select-global']['sv-se'] = "Global";
 $text['select-global']['uk-ua'] = "Головна";
-$text['select-global']['zh-cn'] = "全球的";
+$text['select-global']['zh-cn'] = "全局";
 $text['select-global']['ja-jp'] = "グローバル";
 $text['select-global']['ko-kr'] = "글로벌";
 
@@ -258,7 +258,7 @@ $text['message_device']['ro-ro'] = "Introduceți noua adresă";
 $text['message_device']['ru-ru'] = "Введите новый адрес";
 $text['message_device']['sv-se'] = "Fyll i den nya adressen";
 $text['message_device']['uk-ua'] = "Введіть нову адресу";
-$text['message_device']['zh-cn'] = "输入新的 地址";
+$text['message_device']['zh-cn'] = "输入新的设备地址";
 $text['message_device']['ja-jp'] = "新しいアドレスを入力してください";
 $text['message_device']['ko-kr'] = "새 주소를 입력하십시오";
 
@@ -284,7 +284,7 @@ $text['message-maximum_devices']['ro-ro'] = "Dispozitive maxime:";
 $text['message-maximum_devices']['ru-ru'] = "Максимальное количество устройств:";
 $text['message-maximum_devices']['sv-se'] = "Max Antal Enheter";
 $text['message-maximum_devices']['uk-ua'] = "Максимальна кількість пристроїв";
-$text['message-maximum_devices']['zh-cn'] = "最大设备：";
+$text['message-maximum_devices']['zh-cn'] = "设备数量上限：";
 $text['message-maximum_devices']['ja-jp'] = "最大デバイス数:";
 $text['message-maximum_devices']['ko-kr'] = "최대 장치:";
 
@@ -336,7 +336,7 @@ $text['message-duplicate']['ro-ro'] = "Duplicat detectat";
 $text['message-duplicate']['ru-ru'] = "Обнаружено дублирование";
 $text['message-duplicate']['sv-se'] = "Dubblett Upptäckt";
 $text['message-duplicate']['uk-ua'] = "Знайдено дублікат";
-$text['message-duplicate']['zh-cn'] = "重复检测";
+$text['message-duplicate']['zh-cn'] = "检测到重复项";
 $text['message-duplicate']['ja-jp'] = "重複が検出されました";
 $text['message-duplicate']['ko-kr'] = "중복 감지됨";
 
@@ -362,7 +362,7 @@ $text['message-command_sent']['ro-ro'] = "Comanda trimisă";
 $text['message-command_sent']['ru-ru'] = "Команда отправлена";
 $text['message-command_sent']['sv-se'] = "Kommando skickat";
 $text['message-command_sent']['uk-ua'] = "Команда надіслана";
-$text['message-command_sent']['zh-cn'] = "命令发送";
+$text['message-command_sent']['zh-cn'] = "命令已发送";
 $text['message-command_sent']['ja-jp'] = "コマンド送信";
 $text['message-command_sent']['ko-kr'] = "보낸 명령";
 
@@ -388,7 +388,7 @@ $text['label-zero_sp_touch']['ro-ro'] = "Zero-Sp-Touch";
 $text['label-zero_sp_touch']['ru-ru'] = "Zero-Sp-Touch";
 $text['label-zero_sp_touch']['sv-se'] = "Zero-Sp-Touch";
 $text['label-zero_sp_touch']['uk-ua'] = "Зеро-Сп-Touch";
-$text['label-zero_sp_touch']['zh-cn'] = "零接触";
+$text['label-zero_sp_touch']['zh-cn'] = "零接触配置（Zero-Sp-Touch）";
 $text['label-zero_sp_touch']['ja-jp'] = "ゼロスプタッチ";
 $text['label-zero_sp_touch']['ko-kr'] = "Zero-Sp-터치";
 
@@ -414,7 +414,7 @@ $text['label-zero_touch']['ro-ro'] = "Zero Touch";
 $text['label-zero_touch']['ru-ru'] = "Zero Touch";
 $text['label-zero_touch']['sv-se'] = "Zero Touch";
 $text['label-zero_touch']['uk-ua'] = "Зеро Сенсор";
-$text['label-zero_touch']['zh-cn'] = "零接触";
+$text['label-zero_touch']['zh-cn'] = "零接触配置";
 $text['label-zero_touch']['ja-jp'] = "ゼロタッチ";
 $text['label-zero_touch']['ko-kr'] = "제로터치";
 
@@ -466,7 +466,7 @@ $text['label-xml_phonebook']['ro-ro'] = "Agenda telefonică XML";
 $text['label-xml_phonebook']['ru-ru'] = "Адресная книга XML";
 $text['label-xml_phonebook']['sv-se'] = "XML Telefonbok";
 $text['label-xml_phonebook']['uk-ua'] = "Електронна пошта";
-$text['label-xml_phonebook']['zh-cn'] = "XML电话簿";
+$text['label-xml_phonebook']['zh-cn'] = "XML 电话簿";
 $text['label-xml_phonebook']['ja-jp'] = "XML電話帳";
 $text['label-xml_phonebook']['ko-kr'] = "XML 전화번호부";
 
@@ -492,7 +492,7 @@ $text['label-xml_group']['ro-ro'] = "Grupul XML";
 $text['label-xml_group']['ru-ru'] = "Группы XML";
 $text['label-xml_group']['sv-se'] = "XML Grupp";
 $text['label-xml_group']['uk-ua'] = "XML Груп";
-$text['label-xml_group']['zh-cn'] = "XML集团";
+$text['label-xml_group']['zh-cn'] = "XML 组";
 $text['label-xml_group']['ja-jp'] = "XMLグループ";
 $text['label-xml_group']['ko-kr'] = "XML 그룹";
 
@@ -544,7 +544,7 @@ $text['label-voicemail']['ro-ro'] = "Mesageria vocală";
 $text['label-voicemail']['ru-ru'] = "Голосовая почта";
 $text['label-voicemail']['sv-se'] = "Röstbrevlåda";
 $text['label-voicemail']['uk-ua'] = "Голосова пошта";
-$text['label-voicemail']['zh-cn'] = "语音信箱";
+$text['label-voicemail']['zh-cn'] = "话音信箱";
 $text['label-voicemail']['ja-jp'] = "ボイスメール";
 $text['label-voicemail']['ko-kr'] = "음성사서함";
 
@@ -596,7 +596,7 @@ $text['label-user_id']['ro-ro'] = "ID-ul de utilizator";
 $text['label-user_id']['ru-ru'] = "ID пользователя";
 $text['label-user_id']['sv-se'] = "Användar ID";
 $text['label-user_id']['uk-ua'] = "Ідентифікатор користувача";
-$text['label-user_id']['zh-cn'] = "用户身份";
+$text['label-user_id']['zh-cn'] = "用户 ID";
 $text['label-user_id']['ja-jp'] = "ユーザーID";
 $text['label-user_id']['ko-kr'] = "사용자 아이디";
 
@@ -622,7 +622,7 @@ $text['label-url_record']['ro-ro'] = "Înregistrare URL";
 $text['label-url_record']['ru-ru'] = "URL записей";
 $text['label-url_record']['sv-se'] = "URL Post";
 $text['label-url_record']['uk-ua'] = "Контакти Запис";
-$text['label-url_record']['zh-cn'] = "网址记录";
+$text['label-url_record']['zh-cn'] = "URL 录音";
 $text['label-url_record']['ja-jp'] = "URLレコード";
 $text['label-url_record']['ko-kr'] = "URL 레코드";
 
@@ -674,7 +674,7 @@ $text['label-transfer']['ro-ro'] = "Transfer";
 $text['label-transfer']['ru-ru'] = "Перевод";
 $text['label-transfer']['sv-se'] = "Överföring";
 $text['label-transfer']['uk-ua'] = "Передача";
-$text['label-transfer']['zh-cn'] = "转移";
+$text['label-transfer']['zh-cn'] = "转接";
 $text['label-transfer']['ja-jp'] = "移行";
 $text['label-transfer']['ko-kr'] = "옮기다";
 
@@ -726,7 +726,7 @@ $text['label-switch_account_up']['ro-ro'] = "Schimbați contul în sus";
 $text['label-switch_account_up']['ru-ru'] = "FreeSwitch учетная запись доступна";
 $text['label-switch_account_up']['sv-se'] = "Switch Konto Igång";
 $text['label-switch_account_up']['uk-ua'] = "Переключити обліковий запис";
-$text['label-switch_account_up']['zh-cn'] = "切换帐户";
+$text['label-switch_account_up']['zh-cn'] = "切换到上一账户";
 $text['label-switch_account_up']['ja-jp'] = "アカウントを切り替える";
 $text['label-switch_account_up']['ko-kr'] = "계정 전환";
 
@@ -752,7 +752,7 @@ $text['label-switch_account_down']['ro-ro'] = "Comutați contul în jos";
 $text['label-switch_account_down']['ru-ru'] = "FreeSwitch учетная запись недоступна";
 $text['label-switch_account_down']['sv-se'] = "Switch Konto Avstängd";
 $text['label-switch_account_down']['uk-ua'] = "Переключити обліковий запис вниз";
-$text['label-switch_account_down']['zh-cn'] = "向下切换帐户";
+$text['label-switch_account_down']['zh-cn'] = "切换到下一账户";
 $text['label-switch_account_down']['ja-jp'] = "アカウントを停止する";
 $text['label-switch_account_down']['ko-kr'] = "계정을 아래로 전환";
 
@@ -778,7 +778,7 @@ $text['label-status']['ro-ro'] = "stare";
 $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -829,7 +829,7 @@ $text['label-speed_dial_active']['ro-ro'] = "Apelare rapidă activă";
 $text['label-speed_dial_active']['ru-ru'] = "Быстрый набор включен";
 $text['label-speed_dial_active']['sv-se'] = "Kortnummer Aktiv";
 $text['label-speed_dial_active']['uk-ua'] = "Швидкий набір активовано";
-$text['label-speed_dial_active']['zh-cn'] = "快速拨号激活";
+$text['label-speed_dial_active']['zh-cn'] = "启用快速拨号";
 $text['label-speed_dial_active']['ja-jp'] = "短縮ダイヤルがアクティブです";
 $text['label-speed_dial_active']['ko-kr'] = "단축 다이얼 활성";
 
@@ -907,7 +907,7 @@ $text['label-sms']['ro-ro'] = "SMS";
 $text['label-sms']['ru-ru'] = "SMS";
 $text['label-sms']['sv-se'] = "SMS";
 $text['label-sms']['uk-ua'] = "SMS";
-$text['label-sms']['zh-cn'] = "SMS";
+$text['label-sms']['zh-cn'] = "短信（SMS）";
 $text['label-sms']['ja-jp'] = "SMS";
 $text['label-sms']['ko-kr'] = "SMS 메시지";
 
@@ -933,7 +933,7 @@ $text['label-sip_transport']['ro-ro'] = "Transport";
 $text['label-sip_transport']['ru-ru'] = "Транспорт";
 $text['label-sip_transport']['sv-se'] = "Transport";
 $text['label-sip_transport']['uk-ua'] = "Транспорт";
-$text['label-sip_transport']['zh-cn'] = "运输";
+$text['label-sip_transport']['zh-cn'] = "传输协议";
 $text['label-sip_transport']['ja-jp'] = "輸送";
 $text['label-sip_transport']['ko-kr'] = "수송";
 
@@ -959,7 +959,7 @@ $text['label-sip_port']['ro-ro'] = "Port";
 $text['label-sip_port']['ru-ru'] = "Порт";
 $text['label-sip_port']['sv-se'] = "Port";
 $text['label-sip_port']['uk-ua'] = "Порт";
-$text['label-sip_port']['zh-cn'] = "港口";
+$text['label-sip_port']['zh-cn'] = "端口";
 $text['label-sip_port']['ja-jp'] = "ポート";
 $text['label-sip_port']['ko-kr'] = "포트";
 
@@ -1063,7 +1063,7 @@ $text['label-server_address_primary']['ro-ro'] = "adresa primara";
 $text['label-server_address_primary']['ru-ru'] = "Адрес сервера";
 $text['label-server_address_primary']['sv-se'] = "Serveradress";
 $text['label-server_address_primary']['uk-ua'] = "Головна";
-$text['label-server_address_primary']['zh-cn'] = "主要地址";
+$text['label-server_address_primary']['zh-cn'] = "主地址";
 $text['label-server_address_primary']['ja-jp'] = "プライマリアドレス";
 $text['label-server_address_primary']['ko-kr'] = "기본 주소";
 
@@ -1089,7 +1089,7 @@ $text['label-server_address_secondary']['ro-ro'] = "Adresa secundara";
 $text['label-server_address_secondary']['ru-ru'] = "Адрес сервера";
 $text['label-server_address_secondary']['sv-se'] = "Serveradress";
 $text['label-server_address_secondary']['uk-ua'] = "Додаткова адреса";
-$text['label-server_address_secondary']['zh-cn'] = "二级地址";
+$text['label-server_address_secondary']['zh-cn'] = "备用地址";
 $text['label-server_address_secondary']['ja-jp'] = "二次アドレス";
 $text['label-server_address_secondary']['ko-kr'] = "보조 주소";
 
@@ -1115,7 +1115,7 @@ $text['label-register_expires']['ro-ro'] = "Registrul expiră";
 $text['label-register_expires']['ru-ru'] = "Время жизни регистрации";
 $text['label-register_expires']['sv-se'] = "Registrering Utgår";
 $text['label-register_expires']['uk-ua'] = "Статус на сервери";
-$text['label-register_expires']['zh-cn'] = "注册过期";
+$text['label-register_expires']['zh-cn'] = "注册有效期";
 $text['label-register_expires']['ja-jp'] = "登録の有効期限が切れる";
 $text['label-register_expires']['ko-kr'] = "등록 만료";
 
@@ -1193,7 +1193,7 @@ $text['label-record']['ro-ro'] = "Record";
 $text['label-record']['ru-ru'] = "Запись";
 $text['label-record']['sv-se'] = "Spela In";
 $text['label-record']['uk-ua'] = "Запис";
-$text['label-record']['zh-cn'] = "记录";
+$text['label-record']['zh-cn'] = "录音";
 $text['label-record']['ja-jp'] = "記録";
 $text['label-record']['ko-kr'] = "기록";
 
@@ -1219,7 +1219,7 @@ $text['label-pickup']['ro-ro'] = "Ridica";
 $text['label-pickup']['ru-ru'] = "Перехват";
 $text['label-pickup']['sv-se'] = "Plocka";
 $text['label-pickup']['uk-ua'] = "Приват";
-$text['label-pickup']['zh-cn'] = "捡起";
+$text['label-pickup']['zh-cn'] = "代接";
 $text['label-pickup']['ja-jp'] = "選び出す";
 $text['label-pickup']['ko-kr'] = "찾다";
 
@@ -1245,7 +1245,7 @@ $text['label-public_hold']['ro-ro'] = "Aur public";
 $text['label-public_hold']['ru-ru'] = "Общее удержание";
 $text['label-public_hold']['sv-se'] = "Gemensam Vänt";
 $text['label-public_hold']['uk-ua'] = "Громадський тримач";
-$text['label-public_hold']['zh-cn'] = "公金";
+$text['label-public_hold']['zh-cn'] = "公用保持";
 $text['label-public_hold']['ja-jp'] = "パブリックゴールド";
 $text['label-public_hold']['ko-kr'] = "퍼블릭 골드";
 
@@ -1271,7 +1271,7 @@ $text['label-programmable']['ro-ro'] = "Programabil";
 $text['label-programmable']['ru-ru'] = "Программируемый";
 $text['label-programmable']['sv-se'] = "Programmerbar";
 $text['label-programmable']['uk-ua'] = "Програмується";
-$text['label-programmable']['zh-cn'] = "可编程的";
+$text['label-programmable']['zh-cn'] = "可编程";
 $text['label-programmable']['ja-jp'] = "プログラム可能";
 $text['label-programmable']['ko-kr'] = "프로그래밍 가능";
 
@@ -1297,7 +1297,7 @@ $text['label-device_profile_name']['ro-ro'] = "Nume";
 $text['label-device_profile_name']['ru-ru'] = "Название";
 $text['label-device_profile_name']['sv-se'] = "Namn";
 $text['label-device_profile_name']['uk-ua'] = "Назва";
-$text['label-device_profile_name']['zh-cn'] = "姓名";
+$text['label-device_profile_name']['zh-cn'] = "名称";
 $text['label-device_profile_name']['ja-jp'] = "名前";
 $text['label-device_profile_name']['ko-kr'] = "이름";
 
@@ -1323,7 +1323,7 @@ $text['label-device_profile_enabled']['ro-ro'] = "Activat";
 $text['label-device_profile_enabled']['ru-ru'] = "Включено";
 $text['label-device_profile_enabled']['sv-se'] = "Aktiverad";
 $text['label-device_profile_enabled']['uk-ua'] = "Включено";
-$text['label-device_profile_enabled']['zh-cn'] = "启用";
+$text['label-device_profile_enabled']['zh-cn'] = "已启用";
 $text['label-device_profile_enabled']['ja-jp'] = "有効";
 $text['label-device_profile_enabled']['ko-kr'] = "사용";
 
@@ -1349,7 +1349,7 @@ $text['label-profile_domain']['ro-ro'] = "Domeniu";
 $text['label-profile_domain']['ru-ru'] = "Домен";
 $text['label-profile_domain']['sv-se'] = "Domän";
 $text['label-profile_domain']['uk-ua'] = "Домен";
-$text['label-profile_domain']['zh-cn'] = "领域";
+$text['label-profile_domain']['zh-cn'] = "域";
 $text['label-profile_domain']['ja-jp'] = "ドメイン";
 $text['label-profile_domain']['ko-kr'] = "도메인";
 
@@ -1375,7 +1375,7 @@ $text['label-device_profile_description']['ro-ro'] = "Descriere";
 $text['label-device_profile_description']['ru-ru'] = "Описание";
 $text['label-device_profile_description']['sv-se'] = "Beskrivning";
 $text['label-device_profile_description']['uk-ua'] = "Опис";
-$text['label-device_profile_description']['zh-cn'] = "描述";
+$text['label-device_profile_description']['zh-cn'] = "说明";
 $text['label-device_profile_description']['ja-jp'] = "説明";
 $text['label-device_profile_description']['ko-kr'] = "설명";
 
@@ -1401,7 +1401,7 @@ $text['label-profile']['ro-ro'] = "Profil";
 $text['label-profile']['ru-ru'] = "Профиль";
 $text['label-profile']['sv-se'] = "Profil";
 $text['label-profile']['uk-ua'] = "Профіль";
-$text['label-profile']['zh-cn'] = "轮廓";
+$text['label-profile']['zh-cn'] = "配置方案";
 $text['label-profile']['ja-jp'] = "プロフィール";
 $text['label-profile']['ko-kr'] = "프로필";
 
@@ -1427,7 +1427,7 @@ $text['label-private']['ro-ro'] = "Privat";
 $text['label-private']['ru-ru'] = "Скрытный";
 $text['label-private']['sv-se'] = "Privat";
 $text['label-private']['uk-ua'] = "Опис";
-$text['label-private']['zh-cn'] = "私人的";
+$text['label-private']['zh-cn'] = "私有";
 $text['label-private']['ja-jp'] = "プライベート";
 $text['label-private']['ko-kr'] = "사적인";
 
@@ -1453,7 +1453,7 @@ $text['label-private_hold']['ro-ro'] = "Reținere privată";
 $text['label-private_hold']['ru-ru'] = "Частный держатель";
 $text['label-private_hold']['sv-se'] = "Privat Hold";
 $text['label-private_hold']['uk-ua'] = "Приватний тримач";
-$text['label-private_hold']['zh-cn'] = "私人持有";
+$text['label-private_hold']['zh-cn'] = "私有保持";
 $text['label-private_hold']['ja-jp'] = "プライベートホールド";
 $text['label-private_hold']['ko-kr'] = "프라이빗 홀드";
 
@@ -1479,7 +1479,7 @@ $text['label-presence_watcher']['ro-ro'] = "Observator de prezență";
 $text['label-presence_watcher']['ru-ru'] = "Наблюдаемый статус присутствия";
 $text['label-presence_watcher']['sv-se'] = "Närvaro Hantering";
 $text['label-presence_watcher']['uk-ua'] = "Попереднє годинник";
-$text['label-presence_watcher']['zh-cn'] = "私有 HoldPresence 观察者";
+$text['label-presence_watcher']['zh-cn'] = "状态订阅者";
 $text['label-presence_watcher']['ja-jp'] = "プライベート ホールドプレゼンス ウォッチャー";
 $text['label-presence_watcher']['ko-kr'] = "프라이빗 홀드Presence Watcher";
 
@@ -1505,7 +1505,7 @@ $text['label-presence']['ro-ro'] = "Prezenţă";
 $text['label-presence']['ru-ru'] = "Статус присутствия";
 $text['label-presence']['sv-se'] = "Närvaro";
 $text['label-presence']['uk-ua'] = "Закінчення";
-$text['label-presence']['zh-cn'] = "在场";
+$text['label-presence']['zh-cn'] = "在线状态";
 $text['label-presence']['ja-jp'] = "面前";
 $text['label-presence']['ko-kr'] = "있음";
 
@@ -1531,7 +1531,7 @@ $text['label-prefix']['ro-ro'] = "Prefix";
 $text['label-prefix']['ru-ru'] = "Префикс";
 $text['label-prefix']['sv-se'] = "Prefix";
 $text['label-prefix']['uk-ua'] = "Префікс";
-$text['label-prefix']['zh-cn'] = "字首";
+$text['label-prefix']['zh-cn'] = "前缀";
 $text['label-prefix']['ja-jp'] = "プレフィックス";
 $text['label-prefix']['ko-kr'] = "접두사";
 
@@ -1557,7 +1557,7 @@ $text['label-paging']['ro-ro'] = "Paging";
 $text['label-paging']['ru-ru'] = "Пейджинг";
 $text['label-paging']['sv-se'] = "Personsökning";
 $text['label-paging']['uk-ua'] = "Партії";
-$text['label-paging']['zh-cn'] = "分页";
+$text['label-paging']['zh-cn'] = "广播";
 $text['label-paging']['ja-jp'] = "ページング";
 $text['label-paging']['ko-kr'] = "페이징";
 
@@ -1583,7 +1583,7 @@ $text['label-p2t']['ro-ro'] = "Apăsați pentru a vorbi";
 $text['label-p2t']['ru-ru'] = "Push to Talk";
 $text['label-p2t']['sv-se'] = "Push to Talk ";
 $text['label-p2t']['uk-ua'] = "Пошта розмови";
-$text['label-p2t']['zh-cn'] = "一键通";
+$text['label-p2t']['zh-cn'] = "按键通话（PTT）";
 $text['label-p2t']['ja-jp'] = "プッシュトゥトーク";
 $text['label-p2t']['ko-kr'] = "눌러서 말하기";
 
@@ -1609,7 +1609,7 @@ $text['label-outbound_proxy_primary']['ro-ro'] = "Proxy de ieșire principal";
 $text['label-outbound_proxy_primary']['ru-ru'] = "Исходящий прокси-сервер";
 $text['label-outbound_proxy_primary']['sv-se'] = "Utgående Proxy";
 $text['label-outbound_proxy_primary']['uk-ua'] = "Вихідний проксі Первинний";
-$text['label-outbound_proxy_primary']['zh-cn'] = "出站代理主要";
+$text['label-outbound_proxy_primary']['zh-cn'] = "主出站代理服务器";
 $text['label-outbound_proxy_primary']['ja-jp'] = "アウトバウンドプロキシプライマリ";
 $text['label-outbound_proxy_primary']['ko-kr'] = "아웃바운드 프록시 기본";
 
@@ -1635,7 +1635,7 @@ $text['label-outbound_proxy_secondary']['ro-ro'] = "Proxy de ieșire secundar";
 $text['label-outbound_proxy_secondary']['ru-ru'] = "Исходящий прокси-сервер";
 $text['label-outbound_proxy_secondary']['sv-se'] = "Utgående Proxy";
 $text['label-outbound_proxy_secondary']['uk-ua'] = "Вихідний проксі вторинний";
-$text['label-outbound_proxy_secondary']['zh-cn'] = "出站代理辅助";
+$text['label-outbound_proxy_secondary']['zh-cn'] = "备用出站代理服务器";
 $text['label-outbound_proxy_secondary']['ja-jp'] = "送信プロキシ セカンダリ";
 $text['label-outbound_proxy_secondary']['ko-kr'] = "아웃바운드 프록시 보조";
 
@@ -1661,7 +1661,7 @@ $text['label-primary']['ro-ro'] = "Primar";
 $text['label-primary']['ru-ru'] = "Основной";
 $text['label-primary']['sv-se'] = "Primär";
 $text['label-primary']['uk-ua'] = "Первинний";
-$text['label-primary']['zh-cn'] = "基本的";
+$text['label-primary']['zh-cn'] = "首选";
 $text['label-primary']['ja-jp'] = "主要な";
 $text['label-primary']['ko-kr'] = "주요한";
 
@@ -1687,7 +1687,7 @@ $text['label-secondary']['ro-ro'] = "Secundar";
 $text['label-secondary']['ru-ru'] = "Резервный";
 $text['label-secondary']['sv-se'] = "Sekundär";
 $text['label-secondary']['uk-ua'] = "Вторинний";
-$text['label-secondary']['zh-cn'] = "中学";
+$text['label-secondary']['zh-cn'] = "备用";
 $text['label-secondary']['ja-jp'] = "二次";
 $text['label-secondary']['ko-kr'] = "중고등 학년";
 
@@ -1713,7 +1713,7 @@ $text['label-orbit']['ro-ro'] = "Parcare + Orbită";
 $text['label-orbit']['ru-ru'] = "Общая парковка";
 $text['label-orbit']['sv-se'] = "Park + Orbit ";
 $text['label-orbit']['uk-ua'] = "Парк + Орбіт";
-$text['label-orbit']['zh-cn'] = "公园+轨道";
+$text['label-orbit']['zh-cn'] = "驻留到指定泊位";
 $text['label-orbit']['ja-jp'] = "パーク + オービット";
 $text['label-orbit']['ko-kr'] = "공원 + 궤도";
 
@@ -1739,7 +1739,7 @@ $text['label-normal']['ro-ro'] = "Normal";
 $text['label-normal']['ru-ru'] = "Нормальный";
 $text['label-normal']['sv-se'] = "Vanligt";
 $text['label-normal']['uk-ua'] = "Звичайно";
-$text['label-normal']['zh-cn'] = "普通的";
+$text['label-normal']['zh-cn'] = "普通";
 $text['label-normal']['ja-jp'] = "普通";
 $text['label-normal']['ko-kr'] = "정상";
 
@@ -1765,7 +1765,7 @@ $text['label-new_sms']['ro-ro'] = "SMS nou";
 $text['label-new_sms']['ru-ru'] = "Новое SMS";
 $text['label-new_sms']['sv-se'] = "Nytt SMS";
 $text['label-new_sms']['uk-ua'] = "Нові SMS";
-$text['label-new_sms']['zh-cn'] = "新短信";
+$text['label-new_sms']['zh-cn'] = "新建短信";
 $text['label-new_sms']['ja-jp'] = "新しいSMS";
 $text['label-new_sms']['ko-kr'] = "새 SMS";
 
@@ -1817,7 +1817,7 @@ $text['label-multicast_page']['ro-ro'] = "Pagina multicast";
 $text['label-multicast_page']['ru-ru'] = "Широковещательное оповещение";
 $text['label-multicast_page']['sv-se'] = "Muticast Sida";
 $text['label-multicast_page']['uk-ua'] = "Веб-сайт";
-$text['label-multicast_page']['zh-cn'] = "组播页面";
+$text['label-multicast_page']['zh-cn'] = "组播广播";
 $text['label-multicast_page']['ja-jp'] = "マルチキャストページ";
 $text['label-multicast_page']['ko-kr'] = "멀티캐스트 페이지";
 
@@ -1895,7 +1895,7 @@ $text['label-memory']['ro-ro'] = "Memorie";
 $text['label-memory']['ru-ru'] = "Память";
 $text['label-memory']['sv-se'] = "Minne";
 $text['label-memory']['uk-ua'] = "Пам’ять";
-$text['label-memory']['zh-cn'] = "记忆";
+$text['label-memory']['zh-cn'] = "存储键";
 $text['label-memory']['ja-jp'] = "メモリー";
 $text['label-memory']['ko-kr'] = "메모리";
 
@@ -1973,7 +1973,7 @@ $text['label-lines']['ro-ro'] = "Linii";
 $text['label-lines']['ru-ru'] = "Линии";
 $text['label-lines']['sv-se'] = "Linjer";
 $text['label-lines']['uk-ua'] = "Лінії";
-$text['label-lines']['zh-cn'] = "线条";
+$text['label-lines']['zh-cn'] = "线路";
 $text['label-lines']['ja-jp'] = "ライン";
 $text['label-lines']['ko-kr'] = "윤곽";
 
@@ -1999,7 +1999,7 @@ $text['label-line_number']['ro-ro'] = "Numărul de linie";
 $text['label-line_number']['ru-ru'] = "Номер линии";
 $text['label-line_number']['sv-se'] = "Linje Nummer";
 $text['label-line_number']['uk-ua'] = "Номер лінії";
-$text['label-line_number']['zh-cn'] = "电话号码";
+$text['label-line_number']['zh-cn'] = "线路编号";
 $text['label-line_number']['ja-jp'] = "行番号";
 $text['label-line_number']['ko-kr'] = "라인 번호";
 
@@ -2025,7 +2025,7 @@ $text['label-line']['ro-ro'] = "Linia";
 $text['label-line']['ru-ru'] = "Линия";
 $text['label-line']['sv-se'] = "Linje";
 $text['label-line']['uk-ua'] = "Лінія";
-$text['label-line']['zh-cn'] = "线";
+$text['label-line']['zh-cn'] = "线路";
 $text['label-line']['ja-jp'] = "ライン";
 $text['label-line']['ko-kr'] = "선";
 
@@ -2103,7 +2103,7 @@ $text['label-keys']['ro-ro'] = "Keys";
 $text['label-keys']['ru-ru'] = "Кнопки";
 $text['label-keys']['sv-se'] = "Nycklar";
 $text['label-keys']['uk-ua'] = "Головна";
-$text['label-keys']['zh-cn'] = "钥匙";
+$text['label-keys']['zh-cn'] = "按键";
 $text['label-keys']['ja-jp'] = "キー";
 $text['label-keys']['ko-kr'] = "열쇠";
 
@@ -2155,7 +2155,7 @@ $text['label-key_event']['ro-ro'] = "Eveniment cheie";
 $text['label-key_event']['ru-ru'] = "Событие кнопки";
 $text['label-key_event']['sv-se'] = "Knapp Händelse";
 $text['label-key_event']['uk-ua'] = "Ключові події";
-$text['label-key_event']['zh-cn'] = "关键事件";
+$text['label-key_event']['zh-cn'] = "按键事件";
 $text['label-key_event']['ja-jp'] = "主要なイベント";
 $text['label-key_event']['ko-kr'] = "주요 이벤트";
 
@@ -2181,7 +2181,7 @@ $text['label-ivr']['ro-ro'] = "IVR";
 $text['label-ivr']['ru-ru'] = "Глосовое меню (IVR)";
 $text['label-ivr']['sv-se'] = "IVR";
 $text['label-ivr']['uk-ua'] = "Голосове меню";
-$text['label-ivr']['zh-cn'] = "IVR";
+$text['label-ivr']['zh-cn'] = "交互式话音应答（IVR）";
 $text['label-ivr']['ja-jp'] = "IVR";
 $text['label-ivr']['ko-kr'] = "IVR";
 
@@ -2207,7 +2207,7 @@ $text['label-intercom']['ro-ro'] = "Interfon";
 $text['label-intercom']['ru-ru'] = "Внутренняя связь";
 $text['label-intercom']['sv-se'] = "Intercom";
 $text['label-intercom']['uk-ua'] = "Контакти";
-$text['label-intercom']['zh-cn'] = "对讲机";
+$text['label-intercom']['zh-cn'] = "对讲";
 $text['label-intercom']['ja-jp'] = "インターホン";
 $text['label-intercom']['ko-kr'] = "기내 통화 장치";
 
@@ -2233,7 +2233,7 @@ $text['label-hot_desking']['ro-ro'] = "Hot Desking";
 $text['label-hot_desking']['ru-ru'] = "Горячие столы";
 $text['label-hot_desking']['sv-se'] = "Hot Desking";
 $text['label-hot_desking']['uk-ua'] = "Гарячий стіл";
-$text['label-hot_desking']['zh-cn'] = "轮用桌";
+$text['label-hot_desking']['zh-cn'] = "分机漫游（Hot Desking）";
 $text['label-hot_desking']['ja-jp'] = "ホットデスク";
 $text['label-hot_desking']['ko-kr'] = "핫 데스킹";
 
@@ -2259,7 +2259,7 @@ $text['label-hold']['ro-ro'] = "Ține";
 $text['label-hold']['ru-ru'] = "Стойте.";
 $text['label-hold']['sv-se'] = "Håll";
 $text['label-hold']['uk-ua'] = "Прованс";
-$text['label-hold']['zh-cn'] = "抓住";
+$text['label-hold']['zh-cn'] = "保持";
 $text['label-hold']['ja-jp'] = "所有";
 $text['label-hold']['ko-kr'] = "잡고 있다";
 
@@ -2285,7 +2285,7 @@ $text['label-history']['ro-ro'] = "Istorie";
 $text['label-history']['ru-ru'] = "История";
 $text['label-history']['sv-se'] = "Historia";
 $text['label-history']['uk-ua'] = "Історія";
-$text['label-history']['zh-cn'] = "历史";
+$text['label-history']['zh-cn'] = "通话记录";
 $text['label-history']['ja-jp'] = "歴史";
 $text['label-history']['ko-kr'] = "역사";
 
@@ -2311,7 +2311,7 @@ $text['label-group_pickup']['ro-ro'] = "Preluare de grup";
 $text['label-group_pickup']['ru-ru'] = "Группа перехвата";
 $text['label-group_pickup']['sv-se'] = "Plocka Grupp";
 $text['label-group_pickup']['uk-ua'] = "Груповий Пікап";
-$text['label-group_pickup']['zh-cn'] = "团体取件";
+$text['label-group_pickup']['zh-cn'] = "组内代接";
 $text['label-group_pickup']['ja-jp'] = "グループピックアップ";
 $text['label-group_pickup']['ko-kr'] = "그룹픽업";
 
@@ -2337,7 +2337,7 @@ $text['label-group_listening']['ro-ro'] = "Ascultarea în grup";
 $text['label-group_listening']['ru-ru'] = "Группа перехвата";
 $text['label-group_listening']['sv-se'] = "Plocka Grupp";
 $text['label-group_listening']['uk-ua'] = "Групові прослуховування";
-$text['label-group_listening']['zh-cn'] = "群听";
+$text['label-group_listening']['zh-cn'] = "集体收听";
 $text['label-group_listening']['ja-jp'] = "グループリスニング";
 $text['label-group_listening']['ko-kr'] = "그룹 듣기";
 
@@ -2389,7 +2389,7 @@ $text['label-call_forward_noanswer']['ro-ro'] = "Redirecționare apel fără ră
 $text['label-call_forward_noanswer']['ru-ru'] = "Переадресация вызова при отсутствии ответа";
 $text['label-call_forward_noanswer']['sv-se'] = "Omdirigera samtal vid ingen svar";
 $text['label-call_forward_noanswer']['uk-ua'] = "Перенаправлення дзвінка без відповіді";
-$text['label-call_forward_noanswer']['zh-cn'] = "无应答时呼叫转移";
+$text['label-call_forward_noanswer']['zh-cn'] = "无应答呼叫转移";
 $text['label-call_forward_noanswer']['ja-jp'] = "応答しない場合のコール転送";
 $text['label-call_forward_noanswer']['ko-kr'] = "응답하지 않을 때 콜 전환";
 
@@ -2415,7 +2415,7 @@ $text['label-call_forward_busy']['ro-ro'] = "Redirecționare apel ocupat";
 $text['label-call_forward_busy']['ru-ru'] = "Переадресация при занятости";
 $text['label-call_forward_busy']['sv-se'] = "Anropsförväxling vid upptaget";
 $text['label-call_forward_busy']['uk-ua'] = "Перенаправлення виклику при зайнятості";
-$text['label-call_forward_busy']['zh-cn'] = "忙碌时呼叫转移";
+$text['label-call_forward_busy']['zh-cn'] = "遇忙呼叫转移";
 $text['label-call_forward_busy']['ja-jp'] = "忙しいときに転送";
 $text['label-call_forward_busy']['ko-kr'] = "통화 중일 때 전환";
 
@@ -2467,7 +2467,7 @@ $text['label-empty']['ro-ro'] = "Gol";
 $text['label-empty']['ru-ru'] = "Empty";
 $text['label-empty']['sv-se'] = "Tom";
 $text['label-empty']['uk-ua'] = "Зручність";
-$text['label-empty']['zh-cn'] = "空的";
+$text['label-empty']['zh-cn'] = "空";
 $text['label-empty']['ja-jp'] = "空";
 $text['label-empty']['ko-kr'] = "비어 있는";
 
@@ -2519,7 +2519,7 @@ $text['label-flash']['ro-ro'] = "Flash";
 $text['label-flash']['ru-ru'] = "Flash";
 $text['label-flash']['sv-se'] = "Flash";
 $text['label-flash']['uk-ua'] = "Плеймейт";
-$text['label-flash']['zh-cn'] = "闪光";
+$text['label-flash']['zh-cn'] = "拍叉簧（Flash）";
 $text['label-flash']['ja-jp'] = "閃光";
 $text['label-flash']['ko-kr'] = "플래시";
 
@@ -2545,7 +2545,7 @@ $text['label-icom']['ro-ro'] = "Icom";
 $text['label-icom']['ru-ru'] = "Icom";
 $text['label-icom']['sv-se'] = "Icom";
 $text['label-icom']['uk-ua'] = "Іком";
-$text['label-icom']['zh-cn'] = "爱康";
+$text['label-icom']['zh-cn'] = "对讲（Icom）";
 $text['label-icom']['ja-jp'] = "アイコム";
 $text['label-icom']['ko-kr'] = "아이컴";
 
@@ -2571,7 +2571,7 @@ $text['label-lcr']['ro-ro'] = "LCR";
 $text['label-lcr']['ru-ru'] = "LCR";
 $text['label-lcr']['sv-se'] = "LCR";
 $text['label-lcr']['uk-ua'] = "ЛКР";
-$text['label-lcr']['zh-cn'] = "LCR";
+$text['label-lcr']['zh-cn'] = "回拨上次来电（LCR）";
 $text['label-lcr']['ja-jp'] = "LCR";
 $text['label-lcr']['ko-kr'] = "LCR";
 
@@ -2597,7 +2597,7 @@ $text['label-monitored_call_park']['ro-ro'] = "Parcare de apeluri monitorizată"
 $text['label-monitored_call_park']['ru-ru'] = "Monitored Call Park";
 $text['label-monitored_call_park']['sv-se'] = "Monitored Call Park";
 $text['label-monitored_call_park']['uk-ua'] = "Моніторинг Call Park";
-$text['label-monitored_call_park']['zh-cn'] = "모니터링된 통화 지정보류";
+$text['label-monitored_call_park']['zh-cn'] = "带监视的呼叫驻留";
 $text['label-monitored_call_park']['ja-jp'] = "監視対象コール パーク";
 $text['label-monitored_call_park']['ko-kr'] = "모니터링된 통화 지정보류";
 
@@ -2623,7 +2623,7 @@ $text['label-multicast_paging']['ro-ro'] = "Paginare multicast";
 $text['label-multicast_paging']['ru-ru'] = "Multicast Paging";
 $text['label-multicast_paging']['sv-se'] = "Multicast Paging";
 $text['label-multicast_paging']['uk-ua'] = "мультиcast відео";
-$text['label-multicast_paging']['zh-cn'] = "组播寻呼";
+$text['label-multicast_paging']['zh-cn'] = "组播广播";
 $text['label-multicast_paging']['ja-jp'] = "マルチキャストページング";
 $text['label-multicast_paging']['ko-kr'] = "멀티캐스트 페이징";
 
@@ -2649,7 +2649,7 @@ $text['label-park']['ro-ro'] = "Parc";
 $text['label-park']['ru-ru'] = "Парковка";
 $text['label-park']['sv-se'] = "Parkera";
 $text['label-park']['uk-ua'] = "Паркінг";
-$text['label-park']['zh-cn'] = "公园";
+$text['label-park']['zh-cn'] = "呼叫驻留";
 $text['label-park']['ja-jp'] = "公園";
 $text['label-park']['ko-kr'] = "공원";
 
@@ -2674,7 +2674,7 @@ $text['label-park_return']['pt-pt'] = "Parque de regresso";
 $text['label-park_return']['ro-ro'] = "Întoarcere la parc";
 $text['label-park_return']['ru-ru'] = "Парковка Return";
 $text['label-park_return']['sv-se'] = "Parkera Return";
-$text['label-park_return']['zh-cn'] = "返回公园";
+$text['label-park_return']['zh-cn'] = "驻留回叫";
 $text['label-park_return']['ja-jp'] = "パークリターン";
 $text['label-park_return']['ko-kr'] = "파크 리턴";
 
@@ -2700,7 +2700,7 @@ $text['label-phonelock']['ro-ro'] = "Telefon blocat";
 $text['label-phonelock']['ru-ru'] = "Блокировка телефона";
 $text['label-phonelock']['sv-se'] = "Telefonlås";
 $text['label-phonelock']['uk-ua'] = "Телефонний замок";
-$text['label-phonelock']['zh-cn'] = "手机锁";
+$text['label-phonelock']['zh-cn'] = "话机锁";
 $text['label-phonelock']['ja-jp'] = "携帯のロック";
 $text['label-phonelock']['ko-kr'] = "전화 잠금";
 
@@ -2726,7 +2726,7 @@ $text['label-speed_dial_conf']['ro-ro'] = "Speed Dial Conf";
 $text['label-speed_dial_conf']['ru-ru'] = "Speed Dial Conf";
 $text['label-speed_dial_conf']['sv-se'] = "speed dial conf";
 $text['label-speed_dial_conf']['uk-ua'] = "Швидкість Dial Conf";
-$text['label-speed_dial_conf']['zh-cn'] = "快速拨号会议";
+$text['label-speed_dial_conf']['zh-cn'] = "快速拨号并加入会议";
 $text['label-speed_dial_conf']['ja-jp'] = "短縮ダイヤル会議";
 $text['label-speed_dial_conf']['ko-kr'] = "단축 다이얼 회의";
 
@@ -2752,7 +2752,7 @@ $text['label-speed_dial_mwi']['ro-ro'] = "Apelare rapidă MWI";
 $text['label-speed_dial_mwi']['ru-ru'] = "Speed Dial MWI";
 $text['label-speed_dial_mwi']['sv-se'] = "Speed Dial MWI";
 $text['label-speed_dial_mwi']['uk-ua'] = "Швидкість Dial MWI";
-$text['label-speed_dial_mwi']['zh-cn'] = "快速拨号 MWI";
+$text['label-speed_dial_mwi']['zh-cn'] = "快速拨号及留言提示";
 $text['label-speed_dial_mwi']['ja-jp'] = "短縮ダイヤル MWI";
 $text['label-speed_dial_mwi']['ko-kr'] = "단축 다이얼 MWI";
 
@@ -2778,7 +2778,7 @@ $text['label-mwi']['ro-ro'] = "MWI";
 $text['label-mwi']['ru-ru'] = "MWI";
 $text['label-mwi']['sv-se'] = "MWI";
 $text['label-mwi']['uk-ua'] = "Мотор";
-$text['label-mwi']['zh-cn'] = "MWI";
+$text['label-mwi']['zh-cn'] = "留言等待指示（MWI）";
 $text['label-mwi']['ja-jp'] = "MWI";
 $text['label-mwi']['ko-kr'] = "MWI";
 
@@ -2804,7 +2804,7 @@ $text['label-speed_dial_xfer']['ro-ro'] = "Apelare rapidă Xfer";
 $text['label-speed_dial_xfer']['ru-ru'] = "Speed Dial Xfer";
 $text['label-speed_dial_xfer']['sv-se'] = "Speed Dial Xfer";
 $text['label-speed_dial_xfer']['uk-ua'] = "Швидкість Dial Xfer";
-$text['label-speed_dial_xfer']['zh-cn'] = "快速拨号转移";
+$text['label-speed_dial_xfer']['zh-cn'] = "快速拨号转接";
 $text['label-speed_dial_xfer']['ja-jp'] = "スピード ダイヤル転送";
 $text['label-speed_dial_xfer']['ko-kr'] = "단축 다이얼 Xfer";
 
@@ -2830,7 +2830,7 @@ $text['label-sprecode']['ro-ro'] = "Sprecode";
 $text['label-sprecode']['ru-ru'] = "Sprecode";
 $text['label-sprecode']['sv-se'] = "Sprecode";
 $text['label-sprecode']['uk-ua'] = "Поштовий індекс";
-$text['label-sprecode']['zh-cn'] = "废代码";
+$text['label-sprecode']['zh-cn'] = "业务接入码（Sprecode）";
 $text['label-sprecode']['ja-jp'] = "ウェイストコード";
 $text['label-sprecode']['ko-kr'] = "폐기물 코드";
 
@@ -2882,7 +2882,7 @@ $text['label-forward']['ro-ro'] = "Redirecţiona";
 $text['label-forward']['ru-ru'] = "Переадресация";
 $text['label-forward']['sv-se'] = "Vidarekoppla";
 $text['label-forward']['uk-ua'] = "Вступ";
-$text['label-forward']['zh-cn'] = "向前";
+$text['label-forward']['zh-cn'] = "呼叫转移";
 $text['label-forward']['ja-jp'] = "前方";
 $text['label-forward']['ko-kr'] = "앞으로";
 
@@ -2908,7 +2908,7 @@ $text['label-extension']['ro-ro'] = "Extensie";
 $text['label-extension']['ru-ru'] = "Внутренний номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення (Extention)";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -2934,7 +2934,7 @@ $text['label-expansion']['ro-ro'] = "Expansiune";
 $text['label-expansion']['ru-ru'] = "Донабор";
 $text['label-expansion']['sv-se'] = "Tillsats";
 $text['label-expansion']['uk-ua'] = "Розгортання";
-$text['label-expansion']['zh-cn'] = "扩张";
+$text['label-expansion']['zh-cn'] = "扩展模块";
 $text['label-expansion']['ja-jp'] = "拡張";
 $text['label-expansion']['ko-kr'] = "확장";
 
@@ -2960,7 +2960,7 @@ $text['label-eventlist_blf']['ro-ro'] = "Eventlist BLF";
 $text['label-eventlist_blf']['ru-ru'] = "Список событий BLF";
 $text['label-eventlist_blf']['sv-se'] = "Eventlist BLF";
 $text['label-eventlist_blf']['uk-ua'] = "Список подій BLF";
-$text['label-eventlist_blf']['zh-cn'] = "事件列表 BLF";
+$text['label-eventlist_blf']['zh-cn'] = "事件列表忙灯（BLF）";
 $text['label-eventlist_blf']['ja-jp'] = "イベント一覧 BLF";
 $text['label-eventlist_blf']['ko-kr'] = "이벤트 목록 BLF";
 
@@ -2986,7 +2986,7 @@ $text['label-dtmf']['ro-ro'] = "DTMF";
 $text['label-dtmf']['ru-ru'] = "DTMF";
 $text['label-dtmf']['sv-se'] = "DTMF";
 $text['label-dtmf']['uk-ua'] = "ДТМФ";
-$text['label-dtmf']['zh-cn'] = "DTMF";
+$text['label-dtmf']['zh-cn'] = "双音多频（DTMF）";
 $text['label-dtmf']['ja-jp'] = "DTMF";
 $text['label-dtmf']['ko-kr'] = "DTMF";
 
@@ -3038,7 +3038,7 @@ $text['label-domain']['ro-ro'] = "Domeniu";
 $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -3064,7 +3064,7 @@ $text['label-dnd']['ro-ro'] = "Nu deranjați";
 $text['label-dnd']['ru-ru'] = "просьба не беспокоить";
 $text['label-dnd']['sv-se'] = "Stör ej";
 $text['label-dnd']['uk-ua'] = "Не турбувати";
-$text['label-dnd']['zh-cn'] = "请勿打扰";
+$text['label-dnd']['zh-cn'] = "免打扰（DND）";
 $text['label-dnd']['ja-jp'] = "邪魔しないでください";
 $text['label-dnd']['ko-kr'] = "방해하지 마";
 
@@ -3116,7 +3116,7 @@ $text['label-directory']['ro-ro'] = "Director";
 $text['label-directory']['ru-ru'] = "Каталог";
 $text['label-directory']['sv-se'] = "Katalog";
 $text['label-directory']['uk-ua'] = "Головна";
-$text['label-directory']['zh-cn'] = "目录";
+$text['label-directory']['zh-cn'] = "电话簿";
 $text['label-directory']['ja-jp'] = "ディレクトリ";
 $text['label-directory']['ko-kr'] = "예배 규칙서";
 
@@ -3142,7 +3142,7 @@ $text['label-dial_dtmf']['ro-ro'] = "Formați DTMF";
 $text['label-dial_dtmf']['ru-ru'] = "Набор DTMF";
 $text['label-dial_dtmf']['sv-se'] = "Ring DTMF";
 $text['label-dial_dtmf']['uk-ua'] = "Діал ДТМФ";
-$text['label-dial_dtmf']['zh-cn'] = "拨打双音多频";
+$text['label-dial_dtmf']['zh-cn'] = "发送 DTMF";
 $text['label-dial_dtmf']['ja-jp'] = "DTMFをダイヤルする";
 $text['label-dial_dtmf']['ko-kr'] = "다이얼 DTMF";
 
@@ -3168,7 +3168,7 @@ $text['label-device_vendor']['ro-ro'] = "Furnizor";
 $text['label-device_vendor']['ru-ru'] = "Производитель";
 $text['label-device_vendor']['sv-se'] = "Tillverkare";
 $text['label-device_vendor']['uk-ua'] = "Про компанію";
-$text['label-device_vendor']['zh-cn'] = "小贩";
+$text['label-device_vendor']['zh-cn'] = "厂商";
 $text['label-device_vendor']['ja-jp'] = "ベンダー";
 $text['label-device_vendor']['ko-kr'] = "공급업체";
 
@@ -3194,7 +3194,7 @@ $text['label-device_location']['ro-ro'] = "Introduceți locația dispozitivului.
 $text['label-device_location']['ru-ru'] = "Местоположение";
 $text['label-device_location']['sv-se'] = "Ange enhetens plats.";
 $text['label-device_location']['uk-ua'] = "Введіть розташування пристрою.";
-$text['label-device_location']['zh-cn'] = "地点";
+$text['label-device_location']['zh-cn'] = "位置";
 $text['label-device_location']['ja-jp'] = "位置";
 $text['label-device_location']['ko-kr'] = "위치";
 
@@ -3246,7 +3246,7 @@ $text['label-device_key_vendor']['ro-ro'] = "Furnizor";
 $text['label-device_key_vendor']['ru-ru'] = "Производитель";
 $text['label-device_key_vendor']['sv-se'] = "Tillverkare";
 $text['label-device_key_vendor']['uk-ua'] = "Про компанію";
-$text['label-device_key_vendor']['zh-cn'] = "小贩";
+$text['label-device_key_vendor']['zh-cn'] = "厂商";
 $text['label-device_key_vendor']['ja-jp'] = "ベンダー";
 $text['label-device_key_vendor']['ko-kr'] = "공급업체";
 
@@ -3376,7 +3376,7 @@ $text['label-device_setting_value']['ro-ro'] = "Valoare";
 $text['label-device_setting_value']['ru-ru'] = "Значение";
 $text['label-device_setting_value']['sv-se'] = "Värde";
 $text['label-device_setting_value']['uk-ua'] = "Ціна";
-$text['label-device_setting_value']['zh-cn'] = "价值";
+$text['label-device_setting_value']['zh-cn'] = "值";
 $text['label-device_setting_value']['ja-jp'] = "価値";
 $text['label-device_setting_value']['ko-kr'] = "값";
 
@@ -3402,7 +3402,7 @@ $text['label-device_setting_name']['ro-ro'] = "Nume";
 $text['label-device_setting_name']['ru-ru'] = "Название";
 $text['label-device_setting_name']['sv-se'] = "Namn";
 $text['label-device_setting_name']['uk-ua'] = "Ім'я";
-$text['label-device_setting_name']['zh-cn'] = "姓名";
+$text['label-device_setting_name']['zh-cn'] = "名称";
 $text['label-device_setting_name']['ja-jp'] = "名前";
 $text['label-device_setting_name']['ko-kr'] = "이름";
 
@@ -3428,7 +3428,7 @@ $text['label-device_setting_description']['ro-ro'] = "Descriere";
 $text['label-device_setting_description']['ru-ru'] = "Описание";
 $text['label-device_setting_description']['sv-se'] = "Beskrivning";
 $text['label-device_setting_description']['uk-ua'] = "Опис";
-$text['label-device_setting_description']['zh-cn'] = "描述";
+$text['label-device_setting_description']['zh-cn'] = "说明";
 $text['label-device_setting_description']['ja-jp'] = "説明";
 $text['label-device_setting_description']['ko-kr'] = "설명";
 
@@ -3454,7 +3454,7 @@ $text['label-device_profiles']['ro-ro'] = "Profiluri";
 $text['label-device_profiles']['ru-ru'] = "Профили";
 $text['label-device_profiles']['sv-se'] = "Profiler";
 $text['label-device_profiles']['uk-ua'] = "Профіль";
-$text['label-device_profiles']['zh-cn'] = "简介";
+$text['label-device_profiles']['zh-cn'] = "配置方案";
 $text['label-device_profiles']['ja-jp'] = "プロフィール";
 $text['label-device_profiles']['ko-kr'] = "프로필";
 
@@ -3480,7 +3480,7 @@ $text['label-device_enabled']['ro-ro'] = "Activat";
 $text['label-device_enabled']['ru-ru'] = "Включено";
 $text['label-device_enabled']['sv-se'] = "Aktiverad";
 $text['label-device_enabled']['uk-ua'] = "Увімкнути";
-$text['label-device_enabled']['zh-cn'] = "启用";
+$text['label-device_enabled']['zh-cn'] = "已启用";
 $text['label-device_enabled']['ja-jp'] = "有効";
 $text['label-device_enabled']['ko-kr'] = "사용";
 
@@ -3532,7 +3532,7 @@ $text['label-device_profile']['ro-ro'] = "Profil";
 $text['label-device_profile']['ru-ru'] = "Профили";
 $text['label-device_profile']['sv-se'] = "Profiler";
 $text['label-device_profile']['uk-ua'] = "Профіль";
-$text['label-device_profile']['zh-cn'] = "轮廓";
+$text['label-device_profile']['zh-cn'] = "配置方案";
 $text['label-device_profile']['ja-jp'] = "プロフィール";
 $text['label-device_profile']['ko-kr'] = "프로필";
 
@@ -3558,7 +3558,7 @@ $text['label-device_profile_keys']['ro-ro'] = "Chei";
 $text['label-device_profile_keys']['ru-ru'] = "Кнопки";
 $text['label-device_profile_keys']['sv-se'] = "Knappar";
 $text['label-device_profile_keys']['uk-ua'] = "Головна";
-$text['label-device_profile_keys']['zh-cn'] = "钥匙";
+$text['label-device_profile_keys']['zh-cn'] = "按键";
 $text['label-device_profile_keys']['ja-jp'] = "キー";
 $text['label-device_profile_keys']['ko-kr'] = "열쇠";
 
@@ -3610,7 +3610,7 @@ $text['label-device_model']['ro-ro'] = "Model";
 $text['label-device_model']['ru-ru'] = "Модель";
 $text['label-device_model']['sv-se'] = "Modell";
 $text['label-device_model']['uk-ua'] = "Модель";
-$text['label-device_model']['zh-cn'] = "模型";
+$text['label-device_model']['zh-cn'] = "型号";
 $text['label-device_model']['ja-jp'] = "モデル";
 $text['label-device_model']['ko-kr'] = "모델";
 
@@ -3636,7 +3636,7 @@ $text['label-device_address']['ro-ro'] = "Adresa";
 $text['label-device_address']['ru-ru'] = "адрес";
 $text['label-device_address']['sv-se'] = "MAC-adress";
 $text['label-device_address']['uk-ua'] = "Адреса";
-$text['label-device_address']['zh-cn'] = "地址";
+$text['label-device_address']['zh-cn'] = "设备地址";
 $text['label-device_address']['ja-jp'] = "アドレス";
 $text['label-device_address']['ko-kr'] = "주소";
 
@@ -3714,7 +3714,7 @@ $text['label-device_key_value']['ro-ro'] = "Valoare";
 $text['label-device_key_value']['ru-ru'] = "Значение";
 $text['label-device_key_value']['sv-se'] = "Värde";
 $text['label-device_key_value']['uk-ua'] = "Ціна";
-$text['label-device_key_value']['zh-cn'] = "价值";
+$text['label-device_key_value']['zh-cn'] = "值";
 $text['label-device_key_value']['ja-jp'] = "価値";
 $text['label-device_key_value']['ko-kr'] = "값";
 
@@ -3766,7 +3766,7 @@ $text['label-device_key_subtype']['ro-ro'] = "Subtip";
 $text['label-device_key_subtype']['ru-ru'] = "Тип";
 $text['label-device_key_subtype']['sv-se'] = "Typ";
 $text['label-device_key_subtype']['uk-ua'] = "Підтип";
-$text['label-device_key_subtype']['zh-cn'] = "亚型";
+$text['label-device_key_subtype']['zh-cn'] = "子类型";
 $text['label-device_key_subtype']['ja-jp'] = "サブタイプ";
 $text['label-device_key_subtype']['ko-kr'] = "하위 유형";
 
@@ -3792,7 +3792,7 @@ $text['label-device_key_line']['ro-ro'] = "Linia";
 $text['label-device_key_line']['ru-ru'] = "Линия";
 $text['label-device_key_line']['sv-se'] = "Linje";
 $text['label-device_key_line']['uk-ua'] = "Лінія";
-$text['label-device_key_line']['zh-cn'] = "线";
+$text['label-device_key_line']['zh-cn'] = "线路";
 $text['label-device_key_line']['ja-jp'] = "ライン";
 $text['label-device_key_line']['ko-kr'] = "선";
 
@@ -3870,7 +3870,7 @@ $text['label-device_key_id']['ro-ro'] = "Cheie";
 $text['label-device_key_id']['ru-ru'] = "Кнопка";
 $text['label-device_key_id']['sv-se'] = "Knapp";
 $text['label-device_key_id']['uk-ua'] = "Головна";
-$text['label-device_key_id']['zh-cn'] = "钥匙";
+$text['label-device_key_id']['zh-cn'] = "按键";
 $text['label-device_key_id']['ja-jp'] = "鍵";
 $text['label-device_key_id']['ko-kr'] = "열쇠";
 
@@ -3896,7 +3896,7 @@ $text['label-device_key_extension']['ro-ro'] = "Extensie";
 $text['label-device_key_extension']['ru-ru'] = "Внутренний номер";
 $text['label-device_key_extension']['sv-se'] = "Anknytning";
 $text['label-device_key_extension']['uk-ua'] = "Розширення";
-$text['label-device_key_extension']['zh-cn'] = "扩大";
+$text['label-device_key_extension']['zh-cn'] = "分机";
 $text['label-device_key_extension']['ja-jp'] = "拡大";
 $text['label-device_key_extension']['ko-kr'] = "확대";
 
@@ -3974,7 +3974,7 @@ $text['label-device_description']['ro-ro'] = "Descriere";
 $text['label-device_description']['ru-ru'] = "Описание";
 $text['label-device_description']['sv-se'] = "Beskrivning";
 $text['label-device_description']['uk-ua'] = "Опис";
-$text['label-device_description']['zh-cn'] = "描述";
+$text['label-device_description']['zh-cn'] = "说明";
 $text['label-device_description']['ja-jp'] = "説明";
 $text['label-device_description']['ko-kr'] = "설명";
 
@@ -4000,7 +4000,7 @@ $text['label-device_status']['ro-ro'] = "stare";
 $text['label-device_status']['ru-ru'] = "Статус";
 $text['label-device_status']['sv-se'] = "Status";
 $text['label-device_status']['uk-ua'] = "Стан";
-$text['label-device_status']['zh-cn'] = "地位";
+$text['label-device_status']['zh-cn'] = "状态";
 $text['label-device_status']['ja-jp'] = "スターテス";
 $text['label-device_status']['ko-kr'] = "상태";
 
@@ -4052,7 +4052,7 @@ $text['label-conference']['ro-ro'] = "Conferinţă";
 $text['label-conference']['ru-ru'] = "Конференция";
 $text['label-conference']['sv-se'] = "Konferenskonferens";
 $text['label-conference']['uk-ua'] = "Новини";
-$text['label-conference']['zh-cn'] = "会议";
+$text['label-conference']['zh-cn'] = "电话会议";
 $text['label-conference']['ja-jp'] = "会議";
 $text['label-conference']['ko-kr'] = "회의";
 
@@ -4078,7 +4078,7 @@ $text['label-call_return']['ro-ro'] = "Sunați Retur";
 $text['label-call_return']['ru-ru'] = "Возврат вызова";
 $text['label-call_return']['sv-se'] = "Tillbakaringning";
 $text['label-call_return']['uk-ua'] = "Зворотній дзвінок";
-$text['label-call_return']['zh-cn'] = "回电";
+$text['label-call_return']['zh-cn'] = "回拨";
 $text['label-call_return']['ja-jp'] = "コールリターン";
 $text['label-call_return']['ko-kr'] = "콜 리턴";
 
@@ -4104,7 +4104,7 @@ $text['label-call_pickup']['ro-ro'] = "Preluare apel";
 $text['label-call_pickup']['ru-ru'] = "Перехват вызова";
 $text['label-call_pickup']['sv-se'] = "Plocka Samtal";
 $text['label-call_pickup']['uk-ua'] = "Дзвоните до Пікап";
-$text['label-call_pickup']['zh-cn'] = "代接电话";
+$text['label-call_pickup']['zh-cn'] = "呼叫代接";
 $text['label-call_pickup']['ja-jp'] = "コールピックアップ";
 $text['label-call_pickup']['ko-kr'] = "콜 픽업";
 
@@ -4156,7 +4156,7 @@ $text['label-call_agent']['ro-ro'] = "Apelați agentul";
 $text['label-call_agent']['ru-ru'] = "Вызов агента";
 $text['label-call_agent']['sv-se'] = "Agent Samtal";
 $text['label-call_agent']['uk-ua'] = "Дзвоните до агента";
-$text['label-call_agent']['zh-cn'] = "呼叫代理";
+$text['label-call_agent']['zh-cn'] = "呼叫座席";
 $text['label-call_agent']['ja-jp'] = "エージェントに電話をかける";
 $text['label-call_agent']['ko-kr'] = "콜 에이전트";
 
@@ -4234,7 +4234,7 @@ $text['label-broadsoft_phonebook']['ro-ro'] = "Agenda telefonică Broadsoft";
 $text['label-broadsoft_phonebook']['ru-ru'] = "Телефонная книга Broadsoft";
 $text['label-broadsoft_phonebook']['sv-se'] = "Broadsoft Telefonbok";
 $text['label-broadsoft_phonebook']['uk-ua'] = "Веб-камера";
-$text['label-broadsoft_phonebook']['zh-cn'] = "Broadsoft 电话簿";
+$text['label-broadsoft_phonebook']['zh-cn'] = "BroadSoft 电话簿";
 $text['label-broadsoft_phonebook']['ja-jp'] = "ブロードソフト電話帳";
 $text['label-broadsoft_phonebook']['ko-kr'] = "브로드소프트 전화번호부";
 
@@ -4260,7 +4260,7 @@ $text['label-broadsoft_group']['ro-ro'] = "Grupul Broadsoft";
 $text['label-broadsoft_group']['ru-ru'] = "Группа Broadsoft";
 $text['label-broadsoft_group']['sv-se'] = "Broadsoft Group";
 $text['label-broadsoft_group']['uk-ua'] = "Broadsoft Група";
-$text['label-broadsoft_group']['zh-cn'] = "博软集团";
+$text['label-broadsoft_group']['zh-cn'] = "BroadSoft 组";
 $text['label-broadsoft_group']['ja-jp'] = "ブロードソフトグループ";
 $text['label-broadsoft_group']['ko-kr'] = "브로드소프트 그룹";
 
@@ -4286,7 +4286,7 @@ $text['label-blf_bxfer']['ro-ro'] = "BLF Blind Xfer";
 $text['label-blf_bxfer']['ru-ru'] = "BLF Blind Xfer";
 $text['label-blf_bxfer']['sv-se'] = "BLF Blind Xfer";
 $text['label-blf_bxfer']['uk-ua'] = "BLF Блінд Xfer";
-$text['label-blf_bxfer']['zh-cn'] = "BLF 盲转移";
+$text['label-blf_bxfer']['zh-cn'] = "忙灯盲转";
 $text['label-blf_bxfer']['ja-jp'] = "BLF ブラインドエクスファー";
 $text['label-blf_bxfer']['ko-kr'] = "BLF 블라인드 엑스퍼";
 
@@ -4312,7 +4312,7 @@ $text['label-blf_axfer']['ro-ro'] = "BLF a participat la Xfer";
 $text['label-blf_axfer']['ru-ru'] = "BLF Attended Xfer";
 $text['label-blf_axfer']['sv-se'] = "BLF Attended Xfer";
 $text['label-blf_axfer']['uk-ua'] = "БЛ Забутий Xfer";
-$text['label-blf_axfer']['zh-cn'] = "BLF 参加 Xfer";
+$text['label-blf_axfer']['zh-cn'] = "忙灯咨询转接";
 $text['label-blf_axfer']['ja-jp'] = "BLF 出席 Xfer";
 $text['label-blf_axfer']['ko-kr'] = "BLF 참석 Xfer";
 
@@ -4338,7 +4338,7 @@ $text['label-blf_xfer']['ro-ro'] = "BLF Xfer";
 $text['label-blf_xfer']['ru-ru'] = "BLF Xfer";
 $text['label-blf_xfer']['sv-se'] = "BLF Xfer";
 $text['label-blf_xfer']['uk-ua'] = "ксфер";
-$text['label-blf_xfer']['zh-cn'] = "BLF交换器";
+$text['label-blf_xfer']['zh-cn'] = "忙灯转接";
 $text['label-blf_xfer']['ja-jp'] = "BLF ファー";
 $text['label-blf_xfer']['ko-kr'] = "BLF Xfer";
 
@@ -4364,7 +4364,7 @@ $text['label-blf_list']['ro-ro'] = "Lista BLF";
 $text['label-blf_list']['ru-ru'] = "Список BLF";
 $text['label-blf_list']['sv-se'] = "BLF List";
 $text['label-blf_list']['uk-ua'] = "БЛ Список";
-$text['label-blf_list']['zh-cn'] = "BLF列表";
+$text['label-blf_list']['zh-cn'] = "忙灯列表";
 $text['label-blf_list']['ja-jp'] = "BLF リスト";
 $text['label-blf_list']['ko-kr'] = "BLF 목록";
 
@@ -4390,7 +4390,7 @@ $text['label-blf']['ro-ro'] = "BLF";
 $text['label-blf']['ru-ru'] = "BLF";
 $text['label-blf']['sv-se'] = "BLF";
 $text['label-blf']['uk-ua'] = "БЛ";
-$text['label-blf']['zh-cn'] = "忙碌灯场";
+$text['label-blf']['zh-cn'] = "忙灯（BLF）";
 $text['label-blf']['ja-jp'] = "にぎやかなランプフィールド";
 $text['label-blf']['ko-kr'] = "바쁜 램프 필드";
 
@@ -4416,7 +4416,7 @@ $text['label-blf_new']['ro-ro'] = "BLF/Apel nou";
 $text['label-blf_new']['ru-ru'] = "BLF/Новый вызов";
 $text['label-blf_new']['sv-se'] = "BLF/Nytt samtal";
 $text['label-blf_new']['uk-ua'] = "BLF/Новий дзвінок";
-$text['label-blf_new']['zh-cn'] = "BLF/新呼叫";
+$text['label-blf_new']['zh-cn'] = "忙灯／发起呼叫";
 $text['label-blf_new']['ja-jp'] = "BLF/新規コール";
 $text['label-blf_new']['ko-kr'] = "BLF/신규 통화";
 
@@ -4442,7 +4442,7 @@ $text['label-blf_new_video']['ro-ro'] = "Apel video nou BLF";
 $text['label-blf_new_video']['ru-ru'] = "BLF New Video Call";
 $text['label-blf_new_video']['sv-se'] = "BLF New Video Call";
 $text['label-blf_new_video']['uk-ua'] = "BLF Новий відео";
-$text['label-blf_new_video']['zh-cn'] = "BLF 新视频通话";
+$text['label-blf_new_video']['zh-cn'] = "忙灯／发起视频呼叫";
 $text['label-blf_new_video']['ja-jp'] = "BLF の新しいビデオ通話";
 $text['label-blf_new_video']['ko-kr'] = "BLF 새 화상 통화";
 
@@ -4468,7 +4468,7 @@ $text['label-blf_conference']['ro-ro'] = "BLF/Conferință";
 $text['label-blf_conference']['ru-ru'] = "BLF/Conference";
 $text['label-blf_conference']['sv-se'] = "BLF/Conference";
 $text['label-blf_conference']['uk-ua'] = "BLF / Конференція";
-$text['label-blf_conference']['zh-cn'] = "BLF/会议";
+$text['label-blf_conference']['zh-cn'] = "忙灯／会议";
 $text['label-blf_conference']['ja-jp'] = "BLF/カンファレンス";
 $text['label-blf_conference']['ko-kr'] = "BLF/컨퍼런스";
 
@@ -4494,7 +4494,7 @@ $text['label-callers']['ro-ro'] = "Apelanți";
 $text['label-callers']['ru-ru'] = "Звонящие";
 $text['label-callers']['sv-se'] = "Uppringare";
 $text['label-callers']['uk-ua'] = "Дзвінки";
-$text['label-callers']['zh-cn'] = "来电者";
+$text['label-callers']['zh-cn'] = "来电记录";
 $text['label-callers']['ja-jp'] = "発信者";
 $text['label-callers']['ko-kr'] = "발신자";
 
@@ -4520,7 +4520,7 @@ $text['label-xfer']['ro-ro'] = "Xfer";
 $text['label-xfer']['ru-ru'] = "Xfer";
 $text['label-xfer']['sv-se'] = "Xfer";
 $text['label-xfer']['uk-ua'] = "Хфер";
-$text['label-xfer']['zh-cn'] = "Xfer";
+$text['label-xfer']['zh-cn'] = "转接";
 $text['label-xfer']['ja-jp'] = "Xfer";
 $text['label-xfer']['ko-kr'] = "Xfer";
 
@@ -4546,7 +4546,7 @@ $text['label-automata']['ro-ro'] = "Automate";
 $text['label-automata']['ru-ru'] = "Автоматы";
 $text['label-automata']['sv-se'] = "Automata";
 $text['label-automata']['uk-ua'] = "автомати";
-$text['label-automata']['zh-cn'] = "自动机";
+$text['label-automata']['zh-cn'] = "自动监视（Automata）";
 $text['label-automata']['ja-jp'] = "オートマトン";
 $text['label-automata']['ko-kr'] = "오토마타";
 
@@ -4572,7 +4572,7 @@ $text['label-messages']['ro-ro'] = "Mesaje";
 $text['label-messages']['ru-ru'] = "Сообщения";
 $text['label-messages']['sv-se'] = "mMddelanden";
 $text['label-messages']['uk-ua'] = "повідомлення";
-$text['label-messages']['zh-cn'] = "讯息";
+$text['label-messages']['zh-cn'] = "消息";
 $text['label-messages']['ja-jp'] = "メッセージ";
 $text['label-messages']['ko-kr'] = "메시지";
 
@@ -4624,7 +4624,7 @@ $text['label-null']['ro-ro'] = "Nul";
 $text['label-null']['ru-ru'] = "Нулевой";
 $text['label-null']['sv-se'] = "Null";
 $text['label-null']['uk-ua'] = "Нуль";
-$text['label-null']['zh-cn'] = "无效的";
+$text['label-null']['zh-cn'] = "无";
 $text['label-null']['ja-jp'] = "ヌル";
 $text['label-null']['ko-kr'] = "없는";
 
@@ -4676,7 +4676,7 @@ $text['label-direct_pickup']['ro-ro'] = "Ridicare directă";
 $text['label-direct_pickup']['ru-ru'] = "Прямой пикап";
 $text['label-direct_pickup']['sv-se'] = "Direkt pickup";
 $text['label-direct_pickup']['uk-ua'] = "Прямий пікап";
-$text['label-direct_pickup']['zh-cn'] = "直接取件";
+$text['label-direct_pickup']['zh-cn'] = "指定代接";
 $text['label-direct_pickup']['ja-jp'] = "直接引き取り";
 $text['label-direct_pickup']['ko-kr'] = "직접 픽업";
 
@@ -4754,7 +4754,7 @@ $text['label-auth_id']['ro-ro'] = "ID de autentificare";
 $text['label-auth_id']['ru-ru'] = "ID аутентификации";
 $text['label-auth_id']['sv-se'] = "Auth ID";
 $text['label-auth_id']['uk-ua'] = "Ідентифікатор";
-$text['label-auth_id']['zh-cn'] = "验证码";
+$text['label-auth_id']['zh-cn'] = "认证 ID";
 $text['label-auth_id']['ja-jp'] = "認証ID";
 $text['label-auth_id']['ko-kr'] = "인증 ID";
 
@@ -4780,7 +4780,7 @@ $text['label-action_url']['ro-ro'] = "Adresa URL a acțiunii";
 $text['label-action_url']['ru-ru'] = "Адрес действия";
 $text['label-action_url']['sv-se'] = "Åtgärd URL";
 $text['label-action_url']['uk-ua'] = "URL-адреса дії";
-$text['label-action_url']['zh-cn'] = "操作网址";
+$text['label-action_url']['zh-cn'] = "操作 URL";
 $text['label-action_url']['ja-jp'] = "アクション URL";
 $text['label-action_url']['ko-kr'] = "작업 URL";
 
@@ -4806,7 +4806,7 @@ $text['label-acd']['ro-ro'] = "ACD";
 $text['label-acd']['ru-ru'] = "ACD";
 $text['label-acd']['sv-se'] = "ACD";
 $text['label-acd']['uk-ua'] = "АКД";
-$text['label-acd']['zh-cn'] = "ACD";
+$text['label-acd']['zh-cn'] = "自动呼叫分配（ACD）";
 $text['label-acd']['ja-jp'] = "ACD";
 $text['label-acd']['ko-kr'] = "ACD";
 
@@ -4910,7 +4910,7 @@ $text['label-advisory_message']['ro-ro'] = "Mesaj de consiliere activat/dezactiv
 $text['label-advisory_message']['ru-ru'] = "Консультативное сообщение вкл./выкл.";
 $text['label-advisory_message']['sv-se'] = "Rådgivande meddelande på/av";
 $text['label-advisory_message']['uk-ua'] = "Консультативне повідомлення про /";
-$text['label-advisory_message']['zh-cn'] = "咨询消息开/关";
+$text['label-advisory_message']['zh-cn'] = "开启或关闭提示消息";
 $text['label-advisory_message']['ja-jp'] = "アドバイザリーメッセージのオン/オフ";
 $text['label-advisory_message']['ko-kr'] = "주의 메시지 켜기/끄기";
 
@@ -4936,7 +4936,7 @@ $text['label-pc_application']['ro-ro'] = "Aplicație PC";
 $text['label-pc_application']['ru-ru'] = "PC-приложение";
 $text['label-pc_application']['sv-se'] = "PC Applikation";
 $text['label-pc_application']['uk-ua'] = "Застосування ПК";
-$text['label-pc_application']['zh-cn'] = "电脑应用";
+$text['label-pc_application']['zh-cn'] = "计算机应用";
 $text['label-pc_application']['ja-jp'] = "パソコンアプリケーション";
 $text['label-pc_application']['ko-kr'] = "PC 신청";
 
@@ -4962,7 +4962,7 @@ $text['label-headset_on_off']['ro-ro'] = "Setul cu cască pornit/oprit";
 $text['label-headset_on_off']['ru-ru'] = "Гарнитура вкл./выкл.";
 $text['label-headset_on_off']['sv-se'] = "Headset  på/av";
 $text['label-headset_on_off']['uk-ua'] = "Заголовок/офф";
-$text['label-headset_on_off']['zh-cn'] = "耳机开/关";
+$text['label-headset_on_off']['zh-cn'] = "开启或关闭耳机";
 $text['label-headset_on_off']['ja-jp'] = "ヘッドセットのオン/オフ";
 $text['label-headset_on_off']['ko-kr'] = "헤드셋 켜기/끄기";
 
@@ -4988,7 +4988,7 @@ $text['label-rss_feed']['ro-ro'] = "Flux RSS";
 $text['label-rss_feed']['ru-ru'] = "RSS-лента";
 $text['label-rss_feed']['sv-se'] = "RSS Feed";
 $text['label-rss_feed']['uk-ua'] = "RSS канали";
-$text['label-rss_feed']['zh-cn'] = "RSS订阅";
+$text['label-rss_feed']['zh-cn'] = "RSS 订阅";
 $text['label-rss_feed']['ja-jp'] = "RSSフィード";
 $text['label-rss_feed']['ko-kr'] = "RSS 피드";
 
@@ -5014,7 +5014,7 @@ $text['label-html_application']['ro-ro'] = "Aplicație HTML";
 $text['label-html_application']['ru-ru'] = "HTML-приложение";
 $text['label-html_application']['sv-se'] = "HTML Application";
 $text['label-html_application']['uk-ua'] = "JavaScript licenses API Веб-сайт";
-$text['label-html_application']['zh-cn'] = "应用程式";
+$text['label-html_application']['zh-cn'] = "HTML 应用";
 $text['label-html_application']['ja-jp'] = "HTMLアプリケーション";
 $text['label-html_application']['ko-kr'] = "HTML 애플리케이션";
 
@@ -5040,7 +5040,7 @@ $text['label-speed_dial_blf']['ro-ro'] = "Apelare rapidă + BLF";
 $text['label-speed_dial_blf']['ru-ru'] = "Быстрый набор + BLF";
 $text['label-speed_dial_blf']['sv-se'] = "Speed Dial + BLF";
 $text['label-speed_dial_blf']['uk-ua'] = "Швидкість Dial + BLF";
-$text['label-speed_dial_blf']['zh-cn'] = "快速拨号 + BLF";
+$text['label-speed_dial_blf']['zh-cn'] = "快速拨号和忙灯";
 $text['label-speed_dial_blf']['ja-jp'] = "スピードダイヤル + BLF";
 $text['label-speed_dial_blf']['ko-kr'] = "단축 다이얼 + BLF";
 
@@ -5118,7 +5118,7 @@ $text['label-received_calls']['ro-ro'] = "Apeluri primite";
 $text['label-received_calls']['ru-ru'] = "Принятые вызовы";
 $text['label-received_calls']['sv-se'] = "Mottagna Samtal";
 $text['label-received_calls']['uk-ua'] = "Отримані дзвінки";
-$text['label-received_calls']['zh-cn'] = "接到电话";
+$text['label-received_calls']['zh-cn'] = "已接来电";
 $text['label-received_calls']['ja-jp'] = "呼び出しを受けました";
 $text['label-received_calls']['ko-kr'] = "수신 한 전화들";
 
@@ -5170,7 +5170,7 @@ $text['label-enable_account']['ro-ro'] = "Activați/dezactivați contul SIP";
 $text['label-enable_account']['ru-ru'] = "Включение/отключение учетной записи SIP";
 $text['label-enable_account']['sv-se'] = "Aktivera/Avaktivera SIP Konto";
 $text['label-enable_account']['uk-ua'] = "Увімкнути/Disable SIP Написати";
-$text['label-enable_account']['zh-cn'] = "启用/禁用 SIP 帐户";
+$text['label-enable_account']['zh-cn'] = "启用或禁用 SIP 账户";
 $text['label-enable_account']['ja-jp'] = "SIP アカウントの有効化/無効化";
 $text['label-enable_account']['ko-kr'] = "SIP 계정 활성화/비활성화";
 
@@ -5222,7 +5222,7 @@ $text['label-paging_list']['ro-ro'] = "Lista de paginare";
 $text['label-paging_list']['ru-ru'] = "Список для Пейджинга";
 $text['label-paging_list']['sv-se'] = "Paging List";
 $text['label-paging_list']['uk-ua'] = "Список зображень";
-$text['label-paging_list']['zh-cn'] = "分页列表";
+$text['label-paging_list']['zh-cn'] = "广播列表";
 $text['label-paging_list']['ja-jp'] = "ページングリスト";
 $text['label-paging_list']['ko-kr'] = "페이징 목록";
 
@@ -5248,7 +5248,7 @@ $text['label-auto_answer_intercom']['ro-ro'] = "Interfon cu răspuns automat";
 $text['label-auto_answer_intercom']['ru-ru'] = "Интерком с автоматическим ответом";
 $text['label-auto_answer_intercom']['sv-se'] = "Auto svar Intercom";
 $text['label-auto_answer_intercom']['uk-ua'] = "Автовідповідача Intercom";
-$text['label-auto_answer_intercom']['zh-cn'] = "自动应答对讲";
+$text['label-auto_answer_intercom']['zh-cn'] = "自动应答对讲呼叫";
 $text['label-auto_answer_intercom']['ja-jp'] = "自動応答インターホン";
 $text['label-auto_answer_intercom']['ko-kr'] = "자동 응답 인터콤";
 
@@ -5274,7 +5274,7 @@ $text['label-acd_sign_on_off']['ro-ro'] = "Pornire/Dezactivare ACD";
 $text['label-acd_sign_on_off']['ru-ru'] = "ACD Запись";
 $text['label-acd_sign_on_off']['sv-se'] = "acd sign on/off";
 $text['label-acd_sign_on_off']['uk-ua'] = "АКД Увійти / Реєстрація";
-$text['label-acd_sign_on_off']['zh-cn'] = "ACD 登录/关闭";
+$text['label-acd_sign_on_off']['zh-cn'] = "ACD 签入／签出";
 $text['label-acd_sign_on_off']['ja-jp'] = "ACD サインオン/オフ";
 $text['label-acd_sign_on_off']['ko-kr'] = "ACD 사인 온/오프";
 
@@ -5326,7 +5326,7 @@ $text['label-block_anonymous_call']['ro-ro'] = "Blocați apelul anonim";
 $text['label-block_anonymous_call']['ru-ru'] = "Blockный телефон";
 $text['label-block_anonymous_call']['sv-se'] = "Blockera anonymt samtal";
 $text['label-block_anonymous_call']['uk-ua'] = "Блок Анонім";
-$text['label-block_anonymous_call']['zh-cn'] = "阻止匿名电话";
+$text['label-block_anonymous_call']['zh-cn'] = "拦截匿名来电";
 $text['label-block_anonymous_call']['ja-jp'] = "匿名通話をブロックする";
 $text['label-block_anonymous_call']['ko-kr'] = "익명 전화 차단";
 
@@ -5352,7 +5352,7 @@ $text['label-block_caller_id']['ro-ro'] = "Blocați ID-ul apelantului";
 $text['label-block_caller_id']['ru-ru'] = "ID Block Caller";
 $text['label-block_caller_id']['sv-se'] = "block caller id";
 $text['label-block_caller_id']['uk-ua'] = "Код блока";
-$text['label-block_caller_id']['zh-cn'] = "阻止来电显示";
+$text['label-block_caller_id']['zh-cn'] = "隐藏主叫号码";
 $text['label-block_caller_id']['ja-jp'] = "発信者番号をブロックする";
 $text['label-block_caller_id']['ko-kr'] = "발신자 ID 차단";
 
@@ -5378,7 +5378,7 @@ $text['label-busy_lamp_field']['ro-ro'] = "Câmp de lampă ocupat";
 $text['label-busy_lamp_field']['ru-ru'] = "Занятое поле Ламп";
 $text['label-busy_lamp_field']['sv-se'] = "Upptaget Lampfält";
 $text['label-busy_lamp_field']['uk-ua'] = "Поле для сміття";
-$text['label-busy_lamp_field']['zh-cn'] = "忙碌灯场";
+$text['label-busy_lamp_field']['zh-cn'] = "忙灯（BLF）";
 $text['label-busy_lamp_field']['ja-jp'] = "にぎやかなランプフィールド";
 $text['label-busy_lamp_field']['ko-kr'] = "바쁜 램프 필드";
 
@@ -5404,7 +5404,7 @@ $text['label-call_appearance']['ro-ro'] = "Apariția apelului";
 $text['label-call_appearance']['ru-ru'] = "Внешний вид";
 $text['label-call_appearance']['sv-se'] = "Call utseende";
 $text['label-call_appearance']['uk-ua'] = "Дзвоните до Зовнішній вигляд";
-$text['label-call_appearance']['zh-cn'] = "通话状态";
+$text['label-call_appearance']['zh-cn'] = "呼叫线位";
 $text['label-call_appearance']['ja-jp'] = "コールアピアランス";
 $text['label-call_appearance']['ko-kr'] = "통화 모양";
 
@@ -5430,7 +5430,7 @@ $text['label-call_park_monitor']['ro-ro'] = "Call Park Monitor";
 $text['label-call_park_monitor']['ru-ru'] = "Наблюдение за парком";
 $text['label-call_park_monitor']['sv-se'] = "call park monitor";
 $text['label-call_park_monitor']['uk-ua'] = "Call Park монітор";
-$text['label-call_park_monitor']['zh-cn'] = "呼叫驻留监视器";
+$text['label-call_park_monitor']['zh-cn'] = "呼叫驻留监视";
 $text['label-call_park_monitor']['ja-jp'] = "コールパークモニター";
 $text['label-call_park_monitor']['ko-kr'] = "통화 지정보류 모니터";
 
@@ -5482,7 +5482,7 @@ $text['label-disposition_code']['ro-ro'] = "Cod Dispozitiv";
 $text['label-disposition_code']['ru-ru'] = "Код смещения";
 $text['label-disposition_code']['sv-se'] = "Dispositionskod";
 $text['label-disposition_code']['uk-ua'] = "Код відправлення";
-$text['label-disposition_code']['zh-cn'] = "处置代码";
+$text['label-disposition_code']['zh-cn'] = "处理结果代码";
 $text['label-disposition_code']['ja-jp'] = "処分コード";
 $text['label-disposition_code']['ko-kr'] = "처분 코드";
 
@@ -5508,7 +5508,7 @@ $text['label-do_not_disturb']['ro-ro'] = "Nu deranjați";
 $text['label-do_not_disturb']['ru-ru'] = "Не беспокоить";
 $text['label-do_not_disturb']['sv-se'] = "Stör ej";
 $text['label-do_not_disturb']['uk-ua'] = "Не турбувати";
-$text['label-do_not_disturb']['zh-cn'] = "请勿打扰";
+$text['label-do_not_disturb']['zh-cn'] = "免打扰";
 $text['label-do_not_disturb']['ja-jp'] = "邪魔しないでください";
 $text['label-do_not_disturb']['ko-kr'] = "방해하지 마";
 
@@ -5534,7 +5534,7 @@ $text['label-do_not_ring']['ro-ro'] = "Nu suna";
 $text['label-do_not_ring']['ru-ru'] = "Не звоните";
 $text['label-do_not_ring']['sv-se'] = "Ring inte";
 $text['label-do_not_ring']['uk-ua'] = "Не кільце";
-$text['label-do_not_ring']['zh-cn'] = "请勿响铃";
+$text['label-do_not_ring']['zh-cn'] = "禁止振铃";
 $text['label-do_not_ring']['ja-jp'] = "鳴らさないでください";
 $text['label-do_not_ring']['ko-kr'] = "울리지 마세요";
 
@@ -5560,7 +5560,7 @@ $text['label-exec_filter_on_off']['ro-ro'] = "Exec Filter On/Off";
 $text['label-exec_filter_on_off']['ru-ru'] = "Фильтр Эксека";
 $text['label-exec_filter_on_off']['sv-se'] = "Exec Filter on/off";
 $text['label-exec_filter_on_off']['uk-ua'] = "Фільтр Exec на / Off";
-$text['label-exec_filter_on_off']['zh-cn'] = "执行过滤器开/关";
+$text['label-exec_filter_on_off']['zh-cn'] = "开启或关闭经理来电筛选";
 $text['label-exec_filter_on_off']['ja-jp'] = "実行フィルターのオン/オフ";
 $text['label-exec_filter_on_off']['ko-kr'] = "실행 필터 켜기/끄기";
 
@@ -5586,7 +5586,7 @@ $text['label-exec_assistant']['ro-ro'] = "Asistent executiv";
 $text['label-exec_assistant']['ru-ru'] = "Помощник руководителя";
 $text['label-exec_assistant']['sv-se'] = "Exec assistent";
 $text['label-exec_assistant']['uk-ua'] = "Ексекретний помічник";
-$text['label-exec_assistant']['zh-cn'] = "行政助理";
+$text['label-exec_assistant']['zh-cn'] = "经理助理";
 $text['label-exec_assistant']['ja-jp'] = "エグゼクティブアシスタント";
 $text['label-exec_assistant']['ko-kr'] = "임원 비서";
 
@@ -5612,7 +5612,7 @@ $text['label-hoteling']['ro-ro'] = "Hotelare";
 $text['label-hoteling']['ru-ru'] = "Отели";
 $text['label-hoteling']['sv-se'] = "Hotell";
 $text['label-hoteling']['uk-ua'] = "Готель";
-$text['label-hoteling']['zh-cn'] = "酒店式";
+$text['label-hoteling']['zh-cn'] = "共享工位（Hoteling）";
 $text['label-hoteling']['ja-jp'] = "ホテル宿泊";
 $text['label-hoteling']['ko-kr'] = "호텔링";
 
@@ -5638,7 +5638,7 @@ $text['label-line_monitor']['ro-ro'] = "Monitor de linie";
 $text['label-line_monitor']['ru-ru'] = "Линейный монитор";
 $text['label-line_monitor']['sv-se'] = "linje monitor";
 $text['label-line_monitor']['uk-ua'] = "Лінійний монітор";
-$text['label-line_monitor']['zh-cn'] = "线路监控";
+$text['label-line_monitor']['zh-cn'] = "线路监视";
 $text['label-line_monitor']['ja-jp'] = "ラインモニター";
 $text['label-line_monitor']['ko-kr'] = "라인 모니터";
 
@@ -5664,7 +5664,7 @@ $text['label-next_tab']['ro-ro'] = "Următoarea filă";
 $text['label-next_tab']['ru-ru'] = "Следующий вклад";
 $text['label-next_tab']['sv-se'] = "Nästa Tab";
 $text['label-next_tab']['uk-ua'] = "Закладка";
-$text['label-next_tab']['zh-cn'] = "下一个标签";
+$text['label-next_tab']['zh-cn'] = "下一标签页";
 $text['label-next_tab']['ja-jp'] = "次のタブ";
 $text['label-next_tab']['ko-kr'] = "다음 탭";
 
@@ -5716,7 +5716,7 @@ $text['label-page_group_1']['ro-ro'] = "Grupul de pagini 1";
 $text['label-page_group_1']['ru-ru'] = "Группа страниц 1";
 $text['label-page_group_1']['sv-se'] = "sida grupp 1";
 $text['label-page_group_1']['uk-ua'] = "Сайт: www.facebook.com";
-$text['label-page_group_1']['zh-cn'] = "页面组 1";
+$text['label-page_group_1']['zh-cn'] = "广播组 1";
 $text['label-page_group_1']['ja-jp'] = "ページグループ1";
 $text['label-page_group_1']['ko-kr'] = "페이지 그룹 1";
 
@@ -5742,7 +5742,7 @@ $text['label-page_group_2']['ro-ro'] = "Grupul de pagini 2";
 $text['label-page_group_2']['ru-ru'] = "Группа страниц 2";
 $text['label-page_group_2']['sv-se'] = "sida grupp 2";
 $text['label-page_group_2']['uk-ua'] = "Група сторінок 2";
-$text['label-page_group_2']['zh-cn'] = "页面组 2";
+$text['label-page_group_2']['zh-cn'] = "广播组 2";
 $text['label-page_group_2']['ja-jp'] = "ページグループ 2";
 $text['label-page_group_2']['ko-kr'] = "페이지 그룹 2";
 
@@ -5768,7 +5768,7 @@ $text['label-presence_monitor']['ro-ro'] = "Monitor de prezență";
 $text['label-presence_monitor']['ru-ru'] = "Монитор присутствия";
 $text['label-presence_monitor']['sv-se'] = "Närvaro Monitor";
 $text['label-presence_monitor']['uk-ua'] = "Попередній монітор";
-$text['label-presence_monitor']['zh-cn'] = "存在监视器";
+$text['label-presence_monitor']['zh-cn'] = "在线状态监视";
 $text['label-presence_monitor']['ja-jp'] = "プレゼンスモニター";
 $text['label-presence_monitor']['ko-kr'] = "프레즌스 모니터";
 
@@ -5820,7 +5820,7 @@ $text['label-add_to_conference']['ro-ro'] = "Adăugați la conferință";
 $text['label-add_to_conference']['ru-ru'] = "Добавление к Конференции";
 $text['label-add_to_conference']['sv-se'] = "Lägg till i konferensen";
 $text['label-add_to_conference']['uk-ua'] = "Додати на конференцію";
-$text['label-add_to_conference']['zh-cn'] = "添加到会议";
+$text['label-add_to_conference']['zh-cn'] = "加入会议";
 $text['label-add_to_conference']['ja-jp'] = "会議に追加";
 $text['label-add_to_conference']['ko-kr'] = "회의에 추가";
 
@@ -5846,7 +5846,7 @@ $text['label-custom']['ro-ro'] = "Personalizat";
 $text['label-custom']['ru-ru'] = "Пользователь";
 $text['label-custom']['sv-se'] = "Anpassad";
 $text['label-custom']['uk-ua'] = "Користування";
-$text['label-custom']['zh-cn'] = "风俗";
+$text['label-custom']['zh-cn'] = "自定义";
 $text['label-custom']['ja-jp'] = "カスタム";
 $text['label-custom']['ko-kr'] = "관습";
 
@@ -5872,7 +5872,7 @@ $text['label-mobile_line']['ro-ro'] = "Linie mobilă";
 $text['label-mobile_line']['ru-ru'] = "Мобильная линия";
 $text['label-mobile_line']['sv-se'] = "Mobilnummer";
 $text['label-mobile_line']['uk-ua'] = "Мобільна лінія";
-$text['label-mobile_line']['zh-cn'] = "手机号码";
+$text['label-mobile_line']['zh-cn'] = "移动线路";
 $text['label-mobile_line']['ja-jp'] = "携帯番号";
 $text['label-mobile_line']['ko-kr'] = "휴대폰 번호";
 
@@ -5924,7 +5924,7 @@ $text['label-logout']['ro-ro'] = "Deconectare";
 $text['label-logout']['ru-ru'] = "Выйти";
 $text['label-logout']['sv-se'] = "Logga ut";
 $text['label-logout']['uk-ua'] = "Вийти";
-$text['label-logout']['zh-cn'] = "退出";
+$text['label-logout']['zh-cn'] = "退出登录";
 $text['label-logout']['ja-jp'] = "ログアウト";
 $text['label-logout']['ko-kr'] = "로그아웃";
 
@@ -6003,7 +6003,7 @@ $text['header-device_import']['ru-ru'] = "Импорт устройства";
 $text['header-device_import']['sv-se'] = "Enhetsimport";
 $text['header-device_import']['uk-ua'] = "Імпорт пристрою";
 $text['header-device_import']['tr-tr'] = "Cihaz İçe Aktarma";
-$text['header-device_import']['zh-cn'] = "设备导入";
+$text['header-device_import']['zh-cn'] = "导入设备";
 $text['header-device_import']['ja-jp'] = "デバイスのインポート";
 $text['header-device_import']['ko-kr'] = "장치 가져오기";
 
@@ -6030,7 +6030,7 @@ $text['header-device_export']['ru-ru'] = "Экспорт устройств";
 $text['header-device_export']['sv-se'] = "Enhetsexport";
 $text['header-device_export']['uk-ua'] = "Експорт пристрою";
 $text['header-device_export']['tr-tr'] = "Cihaz Dışa Aktarma";
-$text['header-device_export']['zh-cn'] = "设备导出";
+$text['header-device_export']['zh-cn'] = "导出设备";
 $text['header-device_export']['ja-jp'] = "デバイスのエクスポート";
 $text['header-device_export']['ko-kr'] = "장치 내보내기";
 
@@ -6056,7 +6056,7 @@ $text['header-profiles']['ro-ro'] = "Profiluri";
 $text['header-profiles']['ru-ru'] = "Профили";
 $text['header-profiles']['sv-se'] = "Profiler";
 $text['header-profiles']['uk-ua'] = "Профіль";
-$text['header-profiles']['zh-cn'] = "简介";
+$text['header-profiles']['zh-cn'] = "配置方案";
 $text['header-profiles']['ja-jp'] = "プロフィール";
 $text['header-profiles']['ko-kr'] = "프로필";
 
@@ -6082,7 +6082,7 @@ $text['header-profile']['ro-ro'] = "Profil";
 $text['header-profile']['ru-ru'] = "Профиль";
 $text['header-profile']['sv-se'] = "Profil";
 $text['header-profile']['uk-ua'] = "Профіль";
-$text['header-profile']['zh-cn'] = "轮廓";
+$text['header-profile']['zh-cn'] = "配置方案";
 $text['header-profile']['ja-jp'] = "プロフィール";
 $text['header-profile']['ko-kr'] = "프로필";
 
@@ -6162,7 +6162,7 @@ $text['description-device_export']['ru-ru'] = "Выберите поля, кот
 $text['description-device_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-device_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-device_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-device_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-device_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-device_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-device_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
 
@@ -6188,7 +6188,7 @@ $text['description-user']['ro-ro'] = "Atribuiți un utilizator acestui dispoziti
 $text['description-user']['ru-ru'] = "Назначить пользователя этому устройству.";
 $text['description-user']['sv-se'] = "Tilldela en användare till den här enheten.";
 $text['description-user']['uk-ua'] = "Призначення користувача Цей пристрій.";
-$text['description-user']['zh-cn'] = "将用户分配给此设备。";
+$text['description-user']['zh-cn'] = "为此设备分配用户。";
 $text['description-user']['ja-jp'] = "このデバイスにユーザーを割り当てます。";
 $text['description-user']['ko-kr'] = "이 장치에 사용자를 할당합니다.";
 
@@ -6240,7 +6240,7 @@ $text['description-sip_transport']['ro-ro'] = "Introduceți protocolul de transp
 $text['description-sip_transport']['ru-ru'] = "Введите транспортный протокол SIP.";
 $text['description-sip_transport']['sv-se'] = "Fyll i SIP transport protokoll.";
 $text['description-sip_transport']['uk-ua'] = "Введіть протокол SIP.";
-$text['description-sip_transport']['zh-cn'] = "输入 SIP 传输协议。";
+$text['description-sip_transport']['zh-cn'] = "选择 SIP 传输协议。";
 $text['description-sip_transport']['ja-jp'] = "SIP トランスポート プロトコルを入力します。";
 $text['description-sip_transport']['ko-kr'] = "SIP 전송 프로토콜을 입력합니다.";
 
@@ -6318,7 +6318,7 @@ $text['description-register_expires']['ro-ro'] = "Introduceți ora de expirare p
 $text['description-register_expires']['ru-ru'] = "Введите время жизни SIP-регистрации.";
 $text['description-register_expires']['sv-se'] = "Fyll i 'expire' tiden för SIP registreringen.";
 $text['description-register_expires']['uk-ua'] = "Введіть час закінчення реєстрації SIP.";
-$text['description-register_expires']['zh-cn'] = "输入 SIP 注册的到期时间。";
+$text['description-register_expires']['zh-cn'] = "输入 SIP 注册有效期。";
 $text['description-register_expires']['ja-jp'] = "SIP 登録の有効期限を入力します。";
 $text['description-register_expires']['ko-kr'] = "SIP 등록 만료 시간을 입력합니다.";
 
@@ -6344,7 +6344,7 @@ $text['description-device_profiles']['ro-ro'] = "Definiți un set de chei ca pro
 $text['description-device_profiles']['ru-ru'] = "Определите набор кнопок в качестве профиля. Любые изменения в профиле влияют на все устройства, которым он назначен.";
 $text['description-device_profiles']['sv-se'] = "Definiera en uppsättning nycklar som en profil. Eventuella ändringar i profilen påverkar alla enheter som tilldelats profilen.";
 $text['description-device_profiles']['uk-ua'] = "Визначення набору ключів як профілю. Будь-які зміни до впливу профілю всі пристрої, призначені для профілю.";
-$text['description-device_profiles']['zh-cn'] = "将一组键定义为配置文件。 对配置文件的任何更改都会影响分配给该配置文件的所有设备。";
+$text['description-device_profiles']['zh-cn'] = "将一组按键定义为配置方案。更改方案将影响使用它的所有设备。";
 $text['description-device_profiles']['ja-jp'] = "キーのセットをプロファイルとして定義します。 プロファイルを変更すると、プロファイルに割り当てられているすべてのデバイスに影響します。";
 $text['description-device_profiles']['ko-kr'] = "키 집합을 프로필로 정의합니다. 프로필에 대한 모든 변경 사항은 프로필에 할당된 모든 장치에 영향을 미칩니다.";
 
@@ -6370,7 +6370,7 @@ $text['description-profile_name']['ro-ro'] = "Introduceți un nume pentru a iden
 $text['description-profile_name']['ru-ru'] = "Введите имя для идентификации этого профиля.";
 $text['description-profile_name']['sv-se'] = "Fyll i ett namn för att identifiera denna profil.";
 $text['description-profile_name']['uk-ua'] = "Введіть ім'я, щоб визначити цей профіль.";
-$text['description-profile_name']['zh-cn'] = "输入名称以标识此配置文件。";
+$text['description-profile_name']['zh-cn'] = "为此配置方案输入一个便于识别的名称。";
 $text['description-profile_name']['ja-jp'] = "このプロファイルを識別する名前を入力します。";
 $text['description-profile_name']['ko-kr'] = "이 프로필을 식별할 이름을 입력하십시오.";
 
@@ -6396,7 +6396,7 @@ $text['description-profile_enabled']['ro-ro'] = "Selectați starea curentă a ac
 $text['description-profile_enabled']['ru-ru'] = "Выберите текущее состояние этого профиля.";
 $text['description-profile_enabled']['sv-se'] = "Välj status för denna profil.";
 $text['description-profile_enabled']['uk-ua'] = "Виберіть поточний стан даного профілю.";
-$text['description-profile_enabled']['zh-cn'] = "选择此配置文件的当前状态。";
+$text['description-profile_enabled']['zh-cn'] = "选择此配置方案的当前状态。";
 $text['description-profile_enabled']['ja-jp'] = "このプロファイルの現在の状態を選択します。";
 $text['description-profile_enabled']['ko-kr'] = "이 프로필의 현재 상태를 선택합니다.";
 
@@ -6422,7 +6422,7 @@ $text['description-profile_description']['ro-ro'] = "Detalii suplimentare despre
 $text['description-profile_description']['ru-ru'] = "Дополнительная информация об этом профиле.";
 $text['description-profile_description']['sv-se'] = "Ytterligare detaljer för denna profil.";
 $text['description-profile_description']['uk-ua'] = "Додаткові деталі про цей профіль.";
-$text['description-profile_description']['zh-cn'] = "有关此配置文件的其他详细信息。";
+$text['description-profile_description']['zh-cn'] = "此配置方案的补充说明。";
 $text['description-profile_description']['ja-jp'] = "このプロファイルに関する追加の詳細。";
 $text['description-profile_description']['ko-kr'] = "이 프로필에 대한 추가 세부정보입니다.";
 
@@ -6448,7 +6448,7 @@ $text['description-profile2']['ro-ro'] = "Selectați un profil de cheie și/sau 
 $text['description-profile2']['ru-ru'] = "Выберите профиль кнопки и/или определите пользовательские кнопки ниже.";
 $text['description-profile2']['sv-se'] = "Välj en Knapp-profil och / eller definiera anpassade knappar nedan.";
 $text['description-profile2']['uk-ua'] = "Виберіть ключовий профіль і / або визначити спеціальні ключі нижче.";
-$text['description-profile2']['zh-cn'] = "选择一个密钥配置文件和/或在下面定义自定义密钥。";
+$text['description-profile2']['zh-cn'] = "选择按键配置方案，也可以在下方自定义按键。";
 $text['description-profile2']['ja-jp'] = "キー プロファイルを選択するか、以下のカスタム キーを定義します。";
 $text['description-profile2']['ko-kr'] = "키 프로필을 선택하거나 아래에서 사용자 정의 키를 정의하십시오.";
 
@@ -6474,7 +6474,7 @@ $text['description-profile']['ro-ro'] = "Definiți setările pentru acest profil
 $text['description-profile']['ru-ru'] = "Определите настройки для этого профиля.";
 $text['description-profile']['sv-se'] = "Definiera inställningar för denna profil.";
 $text['description-profile']['uk-ua'] = "Визначте налаштування цього профілю.";
-$text['description-profile']['zh-cn'] = "定义此配置文件的设置。";
+$text['description-profile']['zh-cn'] = "为此配置方案定义设置项。";
 $text['description-profile']['ja-jp'] = "このプロファイルの設定を定義します。";
 $text['description-profile']['ko-kr'] = "이 프로필에 대한 설정을 정의합니다.";
 
@@ -6526,7 +6526,7 @@ $text['description-outbound_proxy']['ro-ro'] = "Introduceți proxy-ul de ieșire
 $text['description-outbound_proxy']['ru-ru'] = "Введите исходящий прокси-сервер.";
 $text['description-outbound_proxy']['sv-se'] = "Fyll i utgående proxy.";
 $text['description-outbound_proxy']['uk-ua'] = "Введіть вихідний проксі.";
-$text['description-outbound_proxy']['zh-cn'] = "输入出站代理。";
+$text['description-outbound_proxy']['zh-cn'] = "输入出站代理服务器地址。";
 $text['description-outbound_proxy']['ja-jp'] = "送信プロキシを入力します。";
 $text['description-outbound_proxy']['ko-kr'] = "아웃바운드 프록시를 입력합니다.";
 
@@ -6552,7 +6552,7 @@ $text['description-line_number']['ro-ro'] = "Selectați un număr de linie.";
 $text['description-line_number']['ru-ru'] = "Выберите номер линии.";
 $text['description-line_number']['sv-se'] = "Välj ett linje nummer.";
 $text['description-line_number']['uk-ua'] = "Виберіть номер рядка.";
-$text['description-line_number']['zh-cn'] = "选择行号。";
+$text['description-line_number']['zh-cn'] = "选择线路编号。";
 $text['description-line_number']['ja-jp'] = "行番号を選択します。";
 $text['description-line_number']['ko-kr'] = "줄 번호를 선택합니다.";
 
@@ -6578,7 +6578,7 @@ $text['description-extension']['ro-ro'] = "Atribuiți numerele de extensie și d
 $text['description-extension']['ru-ru'] = "Назначение внутренних номеров и линий устройству.";
 $text['description-extension']['sv-se'] = "Tilldela anknytning och linje nummer till enheten.";
 $text['description-extension']['uk-ua'] = "Призначте подовжувачі і рядки до пристрою.";
-$text['description-extension']['zh-cn'] = "为设备分配分机号和线路号。";
+$text['description-extension']['zh-cn'] = "为设备分配分机号和线路编号。";
 $text['description-extension']['ja-jp'] = "内線番号と回線番号をデバイスに割り当てます。";
 $text['description-extension']['ko-kr'] = "장치에 내선 번호와 회선 번호를 할당합니다.";
 
@@ -6630,7 +6630,7 @@ $text['description-devices']['ro-ro'] = "Devices are endpoints that register to 
 $text['description-devices']['ru-ru'] = "Устройства - это конечные точки, которые регистрируются в одном или нескольких внутренних номерах. Они добавляются в список вручную или автоматически, когда устройство запрашивает информацию о предоставлении ресурсов через HTTP/HTTPS.";
 $text['description-devices']['sv-se'] = "Enheter är ändpunkter som registrerar till en eller flera anknytningar. De läggs till i listan manuellt eller automatiskt när enheten provisionerar sig via HTTP / HTTPS. ";
 $text['description-devices']['uk-ua'] = "Пристрої є кінцевими точками, які реєструються на одне або більше розширення. Вони додаються до списку вручну або автоматично, коли пристрій вимагає надання інформації через HTTP/HTTPS.";
-$text['description-devices']['zh-cn'] = "设备是注册到一个或多个分机的端点。 当设备通过 HTTP/HTTPS 请求配置信息时，它们会被手动或自动添加到列表中。";
+$text['description-devices']['zh-cn'] = "设备是注册到一个或多个分机的终端。可手动添加设备，也可在设备通过 HTTP 或 HTTPS 请求配置时自动添加。";
 $text['description-devices']['ja-jp'] = "デバイスは、1 つ以上の拡張機能に登録するエンドポイントです。 これらは、デバイスが HTTP/HTTPS 経由でプロビジョニング情報を要求したときに、手動または自動でリストに追加されます。";
 $text['description-devices']['ko-kr'] = "장치는 하나 이상의 확장에 등록하는 끝점입니다. 장치가 HTTP/HTTPS를 통해 프로비저닝 정보를 요청하면 수동 또는 자동으로 목록에 추가됩니다.";
 
@@ -6656,7 +6656,7 @@ $text['description-device_vendor']['ro-ro'] = "Definește lista furnizorilor uti
 $text['description-device_vendor']['ru-ru'] = "Определяет список поставщиков оборудования.";
 $text['description-device_vendor']['sv-se'] = "Definierar listan över leverantörer som används med provisioning-enheter.";
 $text['description-device_vendor']['uk-ua'] = "Визначте перелік постачальників, які використовуються при налаштуванні пристроїв.";
-$text['description-device_vendor']['zh-cn'] = "定义与配置设备一起使用的供应商列表。";
+$text['description-device_vendor']['zh-cn'] = "定义设备自动配置支持的厂商列表。";
 $text['description-device_vendor']['ja-jp'] = "プロビジョニングデバイスで使用されるベンダーのリストを定義します。";
 $text['description-device_vendor']['ko-kr'] = "프로비저닝 장치와 함께 사용되는 공급업체 목록을 정의합니다.";
 
@@ -6708,7 +6708,7 @@ $text['description-device_serial_number']['ro-ro'] = "Introduceți numărul seri
 $text['description-device_serial_number']['ru-ru'] = "Введите серийный номер устройства.";
 $text['description-device_serial_number']['sv-se'] = "Ange enhetens serienummer.";
 $text['description-device_serial_number']['uk-ua'] = "Введіть серійний номер пристрою.";
-$text['description-device_serial_number']['zh-cn'] = "请输入设备的序列号。";
+$text['description-device_serial_number']['zh-cn'] = "输入设备序列号。";
 $text['description-device_serial_number']['ja-jp'] = "デバイスのシリアル番号を入力してください。";
 $text['description-device_serial_number']['ko-kr'] = "기기의 일련 번호를 입력하세요.";
 
@@ -6760,7 +6760,7 @@ $text['description-device_template']['ro-ro'] = "Selectați un șablon.";
 $text['description-device_template']['ru-ru'] = "Выберите шаблон.";
 $text['description-device_template']['sv-se'] = "Välj en mall.";
 $text['description-device_template']['uk-ua'] = "Виберіть шаблон.";
-$text['description-device_template']['zh-cn'] = "选择一个模板。";
+$text['description-device_template']['zh-cn'] = "选择模板。";
 $text['description-device_template']['ja-jp'] = "テンプレートを選択します。";
 $text['description-device_template']['ko-kr'] = "템플릿을 선택합니다.";
 
@@ -6786,7 +6786,7 @@ $text['description-device_enabled']['ro-ro'] = "Activați sau dezactivați furni
 $text['description-device_enabled']['ru-ru'] = "Включить или отключить автонастройку этого устройства.";
 $text['description-device_enabled']['sv-se'] = "Aktivera eller av-aktivera provisionerna för denna enhet.";
 $text['description-device_enabled']['uk-ua'] = "Увімкнути або вимкнути надання цього пристрою.";
-$text['description-device_enabled']['zh-cn'] = "启用或禁用此设备的配置。";
+$text['description-device_enabled']['zh-cn'] = "启用或禁用此设备的自动配置。";
 $text['description-device_enabled']['ja-jp'] = "このデバイスのプロビジョニングを有効または無効にします。";
 $text['description-device_enabled']['ko-kr'] = "이 장치에 대한 프로비저닝을 활성화 또는 비활성화합니다.";
 
@@ -6838,7 +6838,7 @@ $text['description-device_address']['ro-ro'] = "Introduceți adresa.";
 $text['description-device_address']['ru-ru'] = "Введите адрес.";
 $text['description-device_address']['sv-se'] = "Fyll i adress.";
 $text['description-device_address']['uk-ua'] = "Введіть адресу.";
-$text['description-device_address']['zh-cn'] = "输入 地址。";
+$text['description-device_address']['zh-cn'] = "输入设备地址（通常为 MAC 地址）。";
 $text['description-device_address']['ja-jp'] = "アドレスを入力します。";
 $text['description-device_address']['ko-kr'] = "주소를 입력합니다.";
 
@@ -6916,7 +6916,7 @@ $text['description-device_key_type']['ro-ro'] = "Selectați tipul de cheie.";
 $text['description-device_key_type']['ru-ru'] = "Выберите тип кнопки.";
 $text['description-device_key_type']['sv-se'] = "Väl typ av knapp.";
 $text['description-device_key_type']['uk-ua'] = "Виберіть тип ключа.";
-$text['description-device_key_type']['zh-cn'] = "选择密钥类型。";
+$text['description-device_key_type']['zh-cn'] = "选择按键类型。";
 $text['description-device_key_type']['ja-jp'] = "鍵の種類を選択します。";
 $text['description-device_key_type']['ko-kr'] = "키 유형을 선택합니다.";
 
@@ -6942,7 +6942,7 @@ $text['description-device_key_line']['ro-ro'] = "Selectați numărul liniei.";
 $text['description-device_key_line']['ru-ru'] = "Выберите номер линии.";
 $text['description-device_key_line']['sv-se'] = "Välj linje nummer.";
 $text['description-device_key_line']['uk-ua'] = "Виберіть номер рядка.";
-$text['description-device_key_line']['zh-cn'] = "选择行号。";
+$text['description-device_key_line']['zh-cn'] = "选择线路编号。";
 $text['description-device_key_line']['ja-jp'] = "行番号を選択します。";
 $text['description-device_key_line']['ko-kr'] = "줄 번호를 선택합니다.";
 
@@ -7020,7 +7020,7 @@ $text['description-device_key_extension']['ro-ro'] = "Introduceți extensia.";
 $text['description-device_key_extension']['ru-ru'] = "Введите внутренний номер.";
 $text['description-device_key_extension']['sv-se'] = "Fyll i anknytning.";
 $text['description-device_key_extension']['uk-ua'] = "Введіть розширення.";
-$text['description-device_key_extension']['zh-cn'] = "输入扩展名。";
+$text['description-device_key_extension']['zh-cn'] = "输入分机号。";
 $text['description-device_key_extension']['ja-jp'] = "拡張子を入力します。";
 $text['description-device_key_extension']['ko-kr'] = "확장자를 입력합니다.";
 
@@ -7072,7 +7072,7 @@ $text['description-device_key']['ro-ro'] = "Selectați cheia.";
 $text['description-device_key']['ru-ru'] = "Выберите кнопку.";
 $text['description-device_key']['sv-se'] = "Välj knapp.";
 $text['description-device_key']['uk-ua'] = "Виберіть ключ.";
-$text['description-device_key']['zh-cn'] = "选择键。";
+$text['description-device_key']['zh-cn'] = "选择按键。";
 $text['description-device_key']['ja-jp'] = "キーを選択します。";
 $text['description-device_key']['ko-kr'] = "키를 선택합니다.";
 
@@ -7150,7 +7150,7 @@ $text['description-device']['ro-ro'] = "Următoarele informații sunt utilizate 
 $text['description-device']['ru-ru'] = "Следующая информация используется для настройки устройств.";
 $text['description-device']['sv-se'] = "Följande används för att provisionera ändpunkter.";
 $text['description-device']['uk-ua'] = "Для надання кінцевих точок використовується наступна інформація.";
-$text['description-device']['zh-cn'] = "以下信息用于配置端点。";
+$text['description-device']['zh-cn'] = "以下信息用于自动配置终端。";
 $text['description-device']['ja-jp'] = "次の情報は、エンドポイントをプロビジョニングするために使用されます。";
 $text['description-device']['ko-kr'] = "다음 정보는 엔드포인트를 프로비저닝하는 데 사용됩니다.";
 
@@ -7176,7 +7176,7 @@ $text['description-auth_id']['ro-ro'] = "Introduceți ID-ul de autentificare.";
 $text['description-auth_id']['ru-ru'] = "Введите ID аутентификации.";
 $text['description-auth_id']['sv-se'] = "Fyll i auth ID.";
 $text['description-auth_id']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
-$text['description-auth_id']['zh-cn'] = "输入授权 ID。";
+$text['description-auth_id']['zh-cn'] = "输入认证 ID。";
 $text['description-auth_id']['ja-jp'] = "認証IDを入力します。";
 $text['description-auth_id']['ko-kr'] = "인증 ID를 입력합니다.";
 
@@ -7202,7 +7202,7 @@ $text['button-profiles']['ro-ro'] = "Profiluri";
 $text['button-profiles']['ru-ru'] = "Профили";
 $text['button-profiles']['sv-se'] = "Profiler";
 $text['button-profiles']['uk-ua'] = "Профіль";
-$text['button-profiles']['zh-cn'] = "简介";
+$text['button-profiles']['zh-cn'] = "配置方案";
 $text['button-profiles']['ja-jp'] = "プロフィール";
 $text['button-profiles']['ko-kr'] = "프로필";
 
@@ -7254,7 +7254,7 @@ $text['title-device_vendors']['ro-ro'] = "Furnizori de dispozitive";
 $text['title-device_vendors']['ru-ru'] = "Производители";
 $text['title-device_vendors']['sv-se'] = "Tillverkare";
 $text['title-device_vendors']['uk-ua'] = "Постачальники пристроїв";
-$text['title-device_vendors']['zh-cn'] = "设备供应商";
+$text['title-device_vendors']['zh-cn'] = "设备厂商";
 $text['title-device_vendors']['ja-jp'] = "デバイスベンダー";
 $text['title-device_vendors']['ko-kr'] = "장치 공급업체";
 
@@ -7280,7 +7280,7 @@ $text['description-device_vendors']['ro-ro'] = "Definește lista furnizorilor ut
 $text['description-device_vendors']['ru-ru'] = "Определяет список поставщиков оборудования.";
 $text['description-device_vendors']['sv-se'] = "Definierar listan över leverantörer som används med provisioning-enheter.";
 $text['description-device_vendors']['uk-ua'] = "Визначте перелік постачальників, які використовуються при налаштуванні пристроїв.";
-$text['description-device_vendors']['zh-cn'] = "定义与配置设备一起使用的供应商列表。";
+$text['description-device_vendors']['zh-cn'] = "定义设备自动配置支持的厂商列表。";
 $text['description-device_vendors']['ja-jp'] = "プロビジョニングデバイスで使用されるベンダーのリストを定義します。";
 $text['description-device_vendors']['ko-kr'] = "프로비저닝 장치와 함께 사용되는 공급업체 목록을 정의합니다.";
 
@@ -7306,7 +7306,7 @@ $text['title-device_vendor']['ro-ro'] = "Furnizor de dispozitive";
 $text['title-device_vendor']['ru-ru'] = "Производитель";
 $text['title-device_vendor']['sv-se'] = "Tillverkare";
 $text['title-device_vendor']['uk-ua'] = "Виробник пристрою";
-$text['title-device_vendor']['zh-cn'] = "设备供应商";
+$text['title-device_vendor']['zh-cn'] = "设备厂商";
 $text['title-device_vendor']['ja-jp'] = "デバイスベンダー";
 $text['title-device_vendor']['ko-kr'] = "장치 공급업체";
 
@@ -7332,7 +7332,7 @@ $text['title-device_vendor_functions']['ro-ro'] = "Funcțiile furnizorului";
 $text['title-device_vendor_functions']['ru-ru'] = "Функции поставщика";
 $text['title-device_vendor_functions']['sv-se'] = "Leverantörsfunktioner";
 $text['title-device_vendor_functions']['uk-ua'] = "Функції постачальника";
-$text['title-device_vendor_functions']['zh-cn'] = "供应商职能";
+$text['title-device_vendor_functions']['zh-cn'] = "厂商功能";
 $text['title-device_vendor_functions']['ja-jp'] = "ベンダー機能";
 $text['title-device_vendor_functions']['ko-kr'] = "공급업체 기능";
 
@@ -7358,7 +7358,7 @@ $text['title-device_vendor_function']['ro-ro'] = "Funcția de furnizor";
 $text['title-device_vendor_function']['ru-ru'] = "Функция поставщика";
 $text['title-device_vendor_function']['sv-se'] = "Leverantörsfunktion";
 $text['title-device_vendor_function']['uk-ua'] = "Функція постачальника";
-$text['title-device_vendor_function']['zh-cn'] = "供应商职能";
+$text['title-device_vendor_function']['zh-cn'] = "厂商功能";
 $text['title-device_vendor_function']['ja-jp'] = "ベンダー機能";
 $text['title-device_vendor_function']['ko-kr'] = "벤더 기능";
 
@@ -7384,7 +7384,7 @@ $text['button-vendors']['ro-ro'] = "Furnizori";
 $text['button-vendors']['ru-ru'] = "Производители";
 $text['button-vendors']['sv-se'] = "Tillverkare";
 $text['button-vendors']['uk-ua'] = "Аксесуари";
-$text['button-vendors']['zh-cn'] = "供应商";
+$text['button-vendors']['zh-cn'] = "厂商";
 $text['button-vendors']['ja-jp'] = "ベンダー";
 $text['button-vendors']['ko-kr'] = "벤더";
 
@@ -7437,6 +7437,6 @@ $text['label-required']['ru-ru'] = "Необходимый";
 $text['label-required']['sv-se'] = "Krav";
 $text['label-required']['uk-ua'] = "вимагається";
 $text['label-required']['tr-tr'] = "Gerekli";
-$text['label-required']['zh-cn'] = "必需的";
+$text['label-required']['zh-cn'] = "必填";
 $text['label-required']['ja-jp'] = "必要";
 $text['label-required']['ko-kr'] = "필수의";

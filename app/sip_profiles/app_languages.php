@@ -23,7 +23,7 @@ $text['title-sip_profiles']['ru-ru'] = "Профили SIP";
 $text['title-sip_profiles']['sv-se'] = "SIP Profiler";
 $text['title-sip_profiles']['uk-ua'] = "SIP профілі";
 $text['title-sip_profiles']['tr-tr'] = "SIP Profilleri";
-$text['title-sip_profiles']['zh-cn'] = "内容提要";
+$text['title-sip_profiles']['zh-cn'] = "SIP 配置";
 $text['title-sip_profiles']['ja-jp'] = "SIPプロフィール";
 $text['title-sip_profiles']['ko-kr'] = "SIP 프로필";
 
@@ -50,7 +50,7 @@ $text['title-sip_profile']['ru-ru'] = "Профиль SIP";
 $text['title-sip_profile']['sv-se'] = "SIP Profil";
 $text['title-sip_profile']['uk-ua'] = "SIP профіль";
 $text['title-sip_profile']['tr-tr'] = "SIP Profili";
-$text['title-sip_profile']['zh-cn'] = "SIP简介";
+$text['title-sip_profile']['zh-cn'] = "SIP 配置";
 $text['title-sip_profile']['ja-jp'] = "SIP プロファイル";
 $text['title-sip_profile']['ko-kr'] = "SIP 프로필";
 
@@ -104,7 +104,7 @@ $text['title-sip_profile_domain']['ru-ru'] = "Домен";
 $text['title-sip_profile_domain']['sv-se'] = "Domän";
 $text['title-sip_profile_domain']['uk-ua'] = "Головна";
 $text['title-sip_profile_domain']['tr-tr'] = "İhtisas";
-$text['title-sip_profile_domain']['zh-cn'] = "领域";
+$text['title-sip_profile_domain']['zh-cn'] = "域";
 $text['title-sip_profile_domain']['ja-jp'] = "ドメイン";
 $text['title-sip_profile_domain']['ko-kr'] = "도메인";
 
@@ -131,7 +131,7 @@ $text['title-sip_profile_setting']['ru-ru'] = "Настройки профиля
 $text['title-sip_profile_setting']['sv-se'] = "Profilinställning";
 $text['title-sip_profile_setting']['uk-ua'] = "Налаштування профілю";
 $text['title-sip_profile_setting']['tr-tr'] = "Profil Ayarı";
-$text['title-sip_profile_setting']['zh-cn'] = "配置文件设置";
+$text['title-sip_profile_setting']['zh-cn'] = "配置项";
 $text['title-sip_profile_setting']['ja-jp'] = "プロファイル設定";
 $text['title-sip_profile_setting']['ko-kr'] = "프로필 설정";
 
@@ -158,7 +158,7 @@ $text['label-sip_profile_name']['ru-ru'] = "Название";
 $text['label-sip_profile_name']['sv-se'] = "Namn";
 $text['label-sip_profile_name']['uk-ua'] = "Назва";
 $text['label-sip_profile_name']['tr-tr'] = "İsim";
-$text['label-sip_profile_name']['zh-cn'] = "姓名";
+$text['label-sip_profile_name']['zh-cn'] = "名称";
 $text['label-sip_profile_name']['ja-jp'] = "名前";
 $text['label-sip_profile_name']['ko-kr'] = "이름";
 
@@ -185,7 +185,7 @@ $text['label-sip_profile_value']['ru-ru'] = "Значение";
 $text['label-sip_profile_value']['sv-se'] = "Värde";
 $text['label-sip_profile_value']['uk-ua'] = "Значення";
 $text['label-sip_profile_value']['tr-tr'] = "Değer";
-$text['label-sip_profile_value']['zh-cn'] = "价值";
+$text['label-sip_profile_value']['zh-cn'] = "值";
 $text['label-sip_profile_value']['ja-jp'] = "価値";
 $text['label-sip_profile_value']['ko-kr'] = "값";
 
@@ -212,7 +212,7 @@ $text['label-sip_profile_enabled']['ru-ru'] = "Включено";
 $text['label-sip_profile_enabled']['sv-se'] = "Aktiverad";
 $text['label-sip_profile_enabled']['uk-ua'] = "Включено";
 $text['label-sip_profile_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-sip_profile_enabled']['zh-cn'] = "启用";
+$text['label-sip_profile_enabled']['zh-cn'] = "已启用";
 $text['label-sip_profile_enabled']['ja-jp'] = "有効";
 $text['label-sip_profile_enabled']['ko-kr'] = "사용";
 
@@ -239,7 +239,7 @@ $text['label-sip_profile_description']['ru-ru'] = "Описание";
 $text['label-sip_profile_description']['sv-se'] = "Beskrivning";
 $text['label-sip_profile_description']['uk-ua'] = "Опис";
 $text['label-sip_profile_description']['tr-tr'] = "Tanım";
-$text['label-sip_profile_description']['zh-cn'] = "描述";
+$text['label-sip_profile_description']['zh-cn'] = "说明";
 $text['label-sip_profile_description']['ja-jp'] = "説明";
 $text['label-sip_profile_description']['ko-kr'] = "설명";
 
@@ -266,7 +266,7 @@ $text['label-sip_profile_domain_name']['ru-ru'] = "Название";
 $text['label-sip_profile_domain_name']['sv-se'] = "Namn";
 $text['label-sip_profile_domain_name']['uk-ua'] = "Назва";
 $text['label-sip_profile_domain_name']['tr-tr'] = "İsim";
-$text['label-sip_profile_domain_name']['zh-cn'] = "姓名";
+$text['label-sip_profile_domain_name']['zh-cn'] = "名称";
 $text['label-sip_profile_domain_name']['ja-jp'] = "名前";
 $text['label-sip_profile_domain_name']['ko-kr'] = "이름";
 
@@ -347,7 +347,7 @@ $text['label-sip_profile_setting_name']['ru-ru'] = "Название";
 $text['label-sip_profile_setting_name']['sv-se'] = "Namn";
 $text['label-sip_profile_setting_name']['uk-ua'] = "Назва";
 $text['label-sip_profile_setting_name']['tr-tr'] = "İsim";
-$text['label-sip_profile_setting_name']['zh-cn'] = "姓名";
+$text['label-sip_profile_setting_name']['zh-cn'] = "名称";
 $text['label-sip_profile_setting_name']['ja-jp'] = "名前";
 $text['label-sip_profile_setting_name']['ko-kr'] = "이름";
 
@@ -374,7 +374,7 @@ $text['label-sip_profile_setting_value']['ru-ru'] = "Значение";
 $text['label-sip_profile_setting_value']['sv-se'] = "Värde";
 $text['label-sip_profile_setting_value']['uk-ua'] = "Значення";
 $text['label-sip_profile_setting_value']['tr-tr'] = "Değer";
-$text['label-sip_profile_setting_value']['zh-cn'] = "价值";
+$text['label-sip_profile_setting_value']['zh-cn'] = "值";
 $text['label-sip_profile_setting_value']['ja-jp'] = "価値";
 $text['label-sip_profile_setting_value']['ko-kr'] = "값";
 
@@ -401,7 +401,7 @@ $text['label-sip_profile_setting_enabled']['ru-ru'] = "Включено";
 $text['label-sip_profile_setting_enabled']['sv-se'] = "Aktiverad";
 $text['label-sip_profile_setting_enabled']['uk-ua'] = "Включено";
 $text['label-sip_profile_setting_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-sip_profile_setting_enabled']['zh-cn'] = "启用";
+$text['label-sip_profile_setting_enabled']['zh-cn'] = "已启用";
 $text['label-sip_profile_setting_enabled']['ja-jp'] = "有効";
 $text['label-sip_profile_setting_enabled']['ko-kr'] = "사용";
 
@@ -428,7 +428,7 @@ $text['label-sip_profile_setting_description']['ru-ru'] = "Описание";
 $text['label-sip_profile_setting_description']['sv-se'] = "Beskrivning";
 $text['label-sip_profile_setting_description']['uk-ua'] = "Опис";
 $text['label-sip_profile_setting_description']['tr-tr'] = "Tanım";
-$text['label-sip_profile_setting_description']['zh-cn'] = "描述";
+$text['label-sip_profile_setting_description']['zh-cn'] = "说明";
 $text['label-sip_profile_setting_description']['ja-jp'] = "説明";
 $text['label-sip_profile_setting_description']['ko-kr'] = "설명";
 
@@ -509,7 +509,7 @@ $text['label-new_sip_profile_name']['ru-ru'] = "Введите новое уни
 $text['label-new_sip_profile_name']['sv-se'] = "Ange ett nytt unikt SIP-profilnamn";
 $text['label-new_sip_profile_name']['uk-ua'] = "Введіть нове унікальне ім’я профілю SIP";
 $text['label-new_sip_profile_name']['tr-tr'] = "Yeni, benzersiz bir SIP Profil Adı girin";
-$text['label-new_sip_profile_name']['zh-cn'] = "输入一个新的、唯一的 SIP 配置文件名称";
+$text['label-new_sip_profile_name']['zh-cn'] = "输入新的 SIP 配置名称，不能与已有名称重复。";
 $text['label-new_sip_profile_name']['ja-jp'] = "新しい一意の SIP プロファイル名を入力します";
 $text['label-new_sip_profile_name']['ko-kr'] = "새롭고 고유한 SIP 프로필 이름을 입력하세요.";
 
@@ -536,7 +536,7 @@ $text['header-sip_profiles']['ru-ru'] = "Профили SIP";
 $text['header-sip_profiles']['sv-se'] = "SIP Profiler";
 $text['header-sip_profiles']['uk-ua'] = "SIP профілі";
 $text['header-sip_profiles']['tr-tr'] = "SIP Profilleri";
-$text['header-sip_profiles']['zh-cn'] = "SIP 配置文件";
+$text['header-sip_profiles']['zh-cn'] = "SIP 配置";
 $text['header-sip_profiles']['ja-jp'] = "SIP プロファイル";
 $text['header-sip_profiles']['ko-kr'] = "SIP 프로필";
 
@@ -563,7 +563,7 @@ $text['header-sip_profile']['ru-ru'] = "Профиль SIP";
 $text['header-sip_profile']['sv-se'] = "SIP Profil";
 $text['header-sip_profile']['uk-ua'] = "SIP профіль";
 $text['header-sip_profile']['tr-tr'] = "SIP Profili";
-$text['header-sip_profile']['zh-cn'] = "SIP简介";
+$text['header-sip_profile']['zh-cn'] = "SIP 配置";
 $text['header-sip_profile']['ja-jp'] = "SIP プロファイル";
 $text['header-sip_profile']['ko-kr'] = "SIP 프로필";
 
@@ -590,7 +590,7 @@ $text['header-sip_profile_setting']['ru-ru'] = "Настройки профил�
 $text['header-sip_profile_setting']['sv-se'] = "Profilinställning";
 $text['header-sip_profile_setting']['uk-ua'] = "Налаштування профілю";
 $text['header-sip_profile_setting']['tr-tr'] = "Profil Ayarı";
-$text['header-sip_profile_setting']['zh-cn'] = "配置文件设置";
+$text['header-sip_profile_setting']['zh-cn'] = "配置项";
 $text['header-sip_profile_setting']['ja-jp'] = "プロファイル設定";
 $text['header-sip_profile_setting']['ko-kr'] = "프로필 설정";
 
@@ -644,7 +644,7 @@ $text['description-sip_profiles']['ru-ru'] = "Управление настро�
 $text['description-sip_profiles']['sv-se'] = "Hantera inställningar för SIP profiler.";
 $text['description-sip_profiles']['uk-ua'] = "Налаштування профілю";
 $text['description-sip_profiles']['tr-tr'] = "SIP profilleri için ayarları yönetin.";
-$text['description-sip_profiles']['zh-cn'] = "管理 SIP 配置文件的设置。";
+$text['description-sip_profiles']['zh-cn'] = "管理 SIP 配置项。";
 $text['description-sip_profiles']['ja-jp'] = "SIP プロファイルの設定を管理します。";
 $text['description-sip_profiles']['ko-kr'] = "SIP 프로필에 대한 설정을 관리합니다.";
 
@@ -671,7 +671,7 @@ $text['description-sip_profile']['ru-ru'] = "Управление настрой
 $text['description-sip_profile']['sv-se'] = "Hantera inställningar för SIP profil.";
 $text['description-sip_profile']['uk-ua'] = "Налаштування SIP профілю";
 $text['description-sip_profile']['tr-tr'] = "SIP profilinin ayarlarını yönetin.";
-$text['description-sip_profile']['zh-cn'] = "管理 SIP 配置文件的设置。";
+$text['description-sip_profile']['zh-cn'] = "管理此 SIP 配置的设置项。";
 $text['description-sip_profile']['ja-jp'] = "SIP プロファイルの設定を管理します。";
 $text['description-sip_profile']['ko-kr'] = "SIP 프로필에 대한 설정을 관리합니다.";
 
@@ -752,7 +752,7 @@ $text['description-sip_profile_setting_enabled']['ru-ru'] = "Выберите д
 $text['description-sip_profile_setting_enabled']['sv-se'] = "Välj att Aktivera eller Inaktivare detta.";
 $text['description-sip_profile_setting_enabled']['uk-ua'] = "Увімкніть або вимкніть це.";
 $text['description-sip_profile_setting_enabled']['tr-tr'] = "Bunu etkinleştirmeyi veya devre dışı bırakmayı seçin.";
-$text['description-sip_profile_setting_enabled']['zh-cn'] = "选择启用或禁用此功能。";
+$text['description-sip_profile_setting_enabled']['zh-cn'] = "选择是否启用此项。";
 $text['description-sip_profile_setting_enabled']['ja-jp'] = "これを有効にするか無効にするかを選択します。";
 $text['description-sip_profile_setting_enabled']['ko-kr'] = "활성화 또는 비활성화를 선택합니다.";
 
@@ -806,7 +806,7 @@ $text['description-sip_profile_name']['ru-ru'] = "Введите имя проф
 $text['description-sip_profile_name']['sv-se'] = "Skriv in namnet på SIP Profilen.";
 $text['description-sip_profile_name']['uk-ua'] = "Введіть назву профілю";
 $text['description-sip_profile_name']['tr-tr'] = "SIP Profili adını girin.";
-$text['description-sip_profile_name']['zh-cn'] = "输入 SIP 配置文件名称。";
+$text['description-sip_profile_name']['zh-cn'] = "输入 SIP 配置名称。";
 $text['description-sip_profile_name']['ja-jp'] = "SIP プロファイル名を入力します。";
 $text['description-sip_profile_name']['ko-kr'] = "SIP 프로필 이름을 입력합니다.";
 
@@ -833,7 +833,7 @@ $text['description-sip_profile_hostname']['ru-ru'] = "Введите имя хо
 $text['description-sip_profile_hostname']['sv-se'] = "Fyll i hostname / switchname.";
 $text['description-sip_profile_hostname']['uk-ua'] = "Введіть назву хоста / switchname.";
 $text['description-sip_profile_hostname']['tr-tr'] = "Ana bilgisayar adını / anahtar adını girin.";
-$text['description-sip_profile_hostname']['zh-cn'] = "输入主机名/交换机名。";
+$text['description-sip_profile_hostname']['zh-cn'] = "输入主机名或交换机名称。";
 $text['description-sip_profile_hostname']['ja-jp'] = "ホスト名/スイッチ名を入力します。";
 $text['description-sip_profile_hostname']['ko-kr'] = "호스트 이름/스위치 이름을 입력합니다.";
 
@@ -860,7 +860,7 @@ $text['description-sip_profile_enabled']['ru-ru'] = "Управление сос
 $text['description-sip_profile_enabled']['sv-se'] = "Styr tillståndet i profilen.";
 $text['description-sip_profile_enabled']['uk-ua'] = "Керування станом профілю";
 $text['description-sip_profile_enabled']['tr-tr'] = "Profilin durumunu kontrol edin.";
-$text['description-sip_profile_enabled']['zh-cn'] = "控制配置文件的状态。";
+$text['description-sip_profile_enabled']['zh-cn'] = "设置 SIP 配置的启用状态。";
 $text['description-sip_profile_enabled']['ja-jp'] = "プロファイルの状態を制御します。";
 $text['description-sip_profile_enabled']['ko-kr'] = "프로필의 상태를 제어합니다.";
 
@@ -887,7 +887,7 @@ $text['message-sip_profile_unique']['ru-ru'] = "Недопустимое имя 
 $text['message-sip_profile_unique']['sv-se'] = "Ogiltigt SIP-profilnamn – måste vara unikt";
 $text['message-sip_profile_unique']['uk-ua'] = "Недійсне ім’я профілю SIP – має бути унікальним";
 $text['message-sip_profile_unique']['tr-tr'] = "Geçersiz SIP Profil Adı - Benzersiz Olmalı";
-$text['message-sip_profile_unique']['zh-cn'] = "无效的 SIP 配置文件名称 - 必须是唯一的";
+$text['message-sip_profile_unique']['zh-cn'] = "SIP 配置名称无效，名称不能重复。";
 $text['message-sip_profile_unique']['ja-jp'] = "無効な SIP プロファイル名 - 一意である必要があります";
 $text['message-sip_profile_unique']['ko-kr'] = "잘못된 SIP 프로필 이름 - 고유해야 함";
 

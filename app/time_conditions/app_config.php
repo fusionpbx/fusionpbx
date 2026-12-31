@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Прямые вызовы на основании времени суток.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "根据时段选择呼叫路由。";
 
 	//destination details
 		$y=0;

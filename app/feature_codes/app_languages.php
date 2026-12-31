@@ -22,7 +22,7 @@ $text['title-feature_codes']['ru-ru'] = "Отчет о кодах функций
 $text['title-feature_codes']['sv-se'] = "Funktionskoder Rapport";
 $text['title-feature_codes']['uk-ua'] = "Звіт про коди функцій";
 $text['title-feature_codes']['tr-tr'] = "Özellik Kodları Raporu";
-$text['title-feature_codes']['zh-cn'] = "功能代码报告";
+$text['title-feature_codes']['zh-cn'] = "功能码";
 $text['title-feature_codes']['ja-jp'] = "機能コードレポート";
 $text['title-feature_codes']['ko-kr'] = "기능 코드 보고서";
 
@@ -48,7 +48,7 @@ $text['description-feature_codes']['ru-ru'] = "Список кодов функ�
 $text['description-feature_codes']['sv-se'] = "Lista över funktionskoder (stjärnkoder) tillgängliga för uppringning.";
 $text['description-feature_codes']['uk-ua'] = "Список кодів функцій (зіркові коди), доступних для набору.";
 $text['description-feature_codes']['tr-tr'] = "Arama için mevcut özellik kodlarının (yıldız kodları) listesi.";
-$text['description-feature_codes']['zh-cn'] = "可供拨打的功能代码（星号代码）列表。";
+$text['description-feature_codes']['zh-cn'] = "可拨打的功能码（星号代码）列表。";
 $text['description-feature_codes']['ja-jp'] = "ダイヤル可能な機能コード（スターコード）のリスト。";
 $text['description-feature_codes']['ko-kr'] = "전화 걸기에 사용할 수 있는 기능 코드(별표 코드) 목록.";
 
@@ -74,7 +74,7 @@ $text['label-feature_code']['ru-ru'] = "Код функции";
 $text['label-feature_code']['sv-se'] = "Funktionskod";
 $text['label-feature_code']['uk-ua'] = "Код функції";
 $text['label-feature_code']['tr-tr'] = "Özellik Kodu";
-$text['label-feature_code']['zh-cn'] = "功能代码";
+$text['label-feature_code']['zh-cn'] = "功能码";
 $text['label-feature_code']['ja-jp'] = "機能コード";
 $text['label-feature_code']['ko-kr'] = "기능 코드";
 
@@ -126,7 +126,7 @@ $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['uk-ua'] = "Опис";
 $text['label-description']['tr-tr'] = "Açıklama";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -230,7 +230,7 @@ $text['label-no_features']['ru-ru'] = "Коды функций не найден
 $text['label-no_features']['sv-se'] = "Inga funktionskoder hittades.";
 $text['label-no_features']['uk-ua'] = "Коди функцій не знайдено.";
 $text['label-no_features']['tr-tr'] = "Özellik kodu bulunamadı.";
-$text['label-no_features']['zh-cn'] = "未找到功能代码。";
+$text['label-no_features']['zh-cn'] = "未找到功能码。";
 $text['label-no_features']['ja-jp'] = "機能コードが見つかりません。";
 $text['label-no_features']['ko-kr'] = "기능 코드를 찾을 수 없습니다.";
 

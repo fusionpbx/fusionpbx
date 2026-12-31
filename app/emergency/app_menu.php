@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Журналы Aварийных Cитуаций";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Nödsamtalsloggar";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Журнали Aварійних Cитуацій";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "紧急日志";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "紧急呼叫日志";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "緊急ログ";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "긴급 상황 로그";
 	$apps[$x]['menu'][$y]['uuid'] = "4404d592-775b-11ee-bb5c-005056a27559";
