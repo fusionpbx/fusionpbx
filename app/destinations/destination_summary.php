@@ -208,7 +208,7 @@
 		echo "			".$text['label-start_date_time']."\n";
 		echo "		</div>\n";
 		echo "		<div class='field'>\n";
-		echo "			<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#start_stamp_begin' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='start_stamp_begin' id='start_stamp_begin' placeholder='".$text['label-from']."' value='".escape($start_stamp_begin ?? '')."' onchange=\"document.getElementById('quick_select').value = '';\">\n";
+		echo "			" . datepicker::create(['type'=>'datetime','range'=>'start','onchange'=>"document.getElementById('quick_select').value = '';",'name'=>'start_stamp_begin','id'=>'start_stamp_begin','value'=>($start_stamp_begin ?? ''),'placeholder'=>$text['label-from'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')]);
 		echo "		</div>\n";
 		echo "	</div>\n";
 
@@ -217,7 +217,7 @@
 		echo "			".$text['label-end_date_time']."\n";
 		echo "		</div>\n";
 		echo "		<div class='field'>\n";
-		echo "			<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#start_stamp_end' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='start_stamp_end' id='start_stamp_end' placeholder='".$text['label-to']."' value='".escape($start_stamp_end ?? '')."' onchange=\"document.getElementById('quick_select').value = '';\">\n";
+		echo "			" . datepicker::create(['type'=>'datetime','range'=>'end','onchange'=>"document.getElementById('quick_select').value = '';",'name'=>'start_stamp_end','id'=>'start_stamp_end','value'=>($start_stamp_end ?? ''),'placeholder'=>$text['label-to'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')]);
 		echo "		</div>\n";
 		echo "	</div>\n";
 
