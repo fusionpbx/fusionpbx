@@ -1194,6 +1194,7 @@ function normalize_date_time_value($value) {
 	}
 }
 </style>
+<?php echo datepicker::assets(); ?>
 <script type="text/javascript">
 
 	// Each condition row needs an id that is unique on the page: the element ids and the
@@ -1483,18 +1484,14 @@ function normalize_date_time_value($value) {
 		input_element.type = 'text';
 		input_element.name = obj.name;
 		input_element.id = obj.id;
-		var input_id = obj.id;
-		input_element.className = 'formfld datetimepicker';
+		input_element.className = 'formfld datepicker-field';
 		input_element.setAttribute('style', 'position: relative; width: 130px; min-width: 130px; max-width: 130px; text-align: center;');
-		input_element.setAttribute('data-toggle', 'datetimepicker');
-		input_element.setAttribute('data-target', '#' + input_id);
-		input_element.setAttribute('onblur', "$(this).datetimepicker('hide');");
 		obj.parentNode.insertBefore(input_element, obj);
 		obj.parentNode.removeChild(obj);
 
 		wrap_element(input_element, "<div style='position: relative; display: inline;'></div>"); //add parent div
-		// Keep the Jquery datetimepicker as requested exception
-		$('#'+input_id).datetimepicker({ format: 'YYYY-MM-DD <?php echo $time_format; ?>', });
+		//initialize the datepicker widget (replaces the jQuery datetimepicker)
+		datepicker.init(input_element, { type: 'datetime', time_format: '<?php echo ($time_format == 'HH:mm') ? '24h' : '12h'; ?>' });
 	}
 
 	function change_to_select(obj) {
