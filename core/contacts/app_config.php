@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "存储个人和组织的联系信息。";
 
 	//permission details
 		$y=0;

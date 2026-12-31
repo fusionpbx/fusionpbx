@@ -31,6 +31,7 @@
 		$apps[$x]['description']['sv-se'] = "Tillhandahåller ett autentiseringsramverk med plugins för att kontrollera om en användare är behörig att logga in.";
 		$apps[$x]['description']['uk-ua'] = "Надає структуру автентифікації з плагінами, щоб перевірити, чи користувач авторизований для входу.";
 		$apps[$x]['description']['tr-tr'] = "Bir kullanıcının oturum açmaya yetkili olup olmadığını kontrol etmek için eklentilerle bir kimlik doğrulama çerçevesi sağlar.";
+		$apps[$x]['description']['zh-cn'] = "提供身份验证框架，通过插件检查用户是否有权登录。";
 
 	//default settings
 		$y=0;

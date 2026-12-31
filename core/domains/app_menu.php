@@ -21,7 +21,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Домены";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Domäner";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Домени";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "域名";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "域";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "ドメイン";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "도메인";
 	$apps[$x]['menu'][$y]['uuid'] = "4fa7e90b-6d6c-12d4-712f-62857402b801";
@@ -52,7 +52,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Профиль домена";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Domänprofil";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Профіль домену";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "域名配置文件";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "域配置";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "ドメインプロフィール";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "도메인 프로필";
 	$apps[$x]['menu'][$y]['uuid'] = "84d72d69-0fc8-4414-a36a-a03b1255ff91";

@@ -30,6 +30,7 @@
 		$apps[$x]['description']['ru-ru'] = "Управление одним доменом или несколькими доменами для нескольких пользователей";
 		$apps[$x]['description']['sv-se'] = "Inställningar tilldelade en viss domän.";
 		$apps[$x]['description']['uk-ua'] = "Налаштування, призначені для певного домену.";
+		$apps[$x]['description']['zh-cn'] = "指定域的设置。";
 
 	//permission details
 		$y=0;

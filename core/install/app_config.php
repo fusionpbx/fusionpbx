@@ -28,6 +28,7 @@
 		$apps[$x]['description']['ru-ru'] = "Установка системы fuisionPBX или добавление новых коммутаторов";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "安装 FusionPBX 或添加交换机。";
 
 	//permission details
 		//$y=0;

@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Информация о подключении к базам данных";
 		$apps[$x]['description']['sv-se'] = "Lagrad databasanslutningsinformation.";
 		$apps[$x]['description']['uk-ua'] = "Збережена інформація про підключення до бази даних.";
+		$apps[$x]['description']['zh-cn'] = "存储数据库连接信息。";
 
 	//permission details
 		$y=0;

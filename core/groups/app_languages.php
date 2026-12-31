@@ -23,7 +23,7 @@ $text['title-groups']['ru-ru'] = "Менеджер группы";
 $text['title-groups']['sv-se'] = "Grupp Inställningar";
 $text['title-groups']['uk-ua'] = "Менеджер групи";
 $text['title-groups']['tr-tr'] = "Grup Müdürü";
-$text['title-groups']['zh-cn'] = "集团经理";
+$text['title-groups']['zh-cn'] = "用户组管理";
 $text['title-groups']['ja-jp'] = "グループマネージャー";
 $text['title-groups']['ko-kr'] = "그룹 관리자";
 
@@ -50,7 +50,7 @@ $text['title-group']['ru-ru'] = "Менеджер группы";
 $text['title-group']['sv-se'] = "Grupp Inställningar";
 $text['title-group']['uk-ua'] = "Менеджер групи";
 $text['title-group']['tr-tr'] = "Grup Müdürü";
-$text['title-group']['zh-cn'] = "集团经理";
+$text['title-group']['zh-cn'] = "用户组管理";
 $text['title-group']['ja-jp'] = "グループマネージャー";
 $text['title-group']['ko-kr'] = "그룹 관리자";
 
@@ -77,7 +77,7 @@ $text['description-groups']['ru-ru'] = "Группы — это логическ
 $text['description-groups']['sv-se'] = "Grupper är en logisk organisation av användare. Grupper tilldelas behörigheter. Användare ärver behörigheter från gruppen eller grupperna de tilldelas. Standardgrupperna är globala och används över alla domäner. En grupp som är relevant för en domän kan skapas och tilldelas en enda domän.";
 $text['description-groups']['uk-ua'] = "Групи — це логічна організація користувачів. Групам призначаються дозволи. Користувачі успадковують дозволи від групи або груп, яким вони призначені. Групи за замовчуванням є глобальними та використовуються в усіх доменах. Групу, що стосується одного домену, можна створити та призначити одному домену.";
 $text['description-groups']['tr-tr'] = "Gruplar kullanıcıların mantıksal bir organizasyonudur. Gruplara izinler atanır. Kullanıcılar, atandıkları grup veya gruplardan izinleri devralır. Varsayılan gruplar geneldir ve tüm etki alanlarında kullanılır. Bir alanla ilgili grup oluşturulup tek bir alana atanabilir.";
-$text['description-groups']['zh-cn'] = "组是用户的逻辑组织。 组被分配权限。 用户从分配给他们的一个或多个组继承权限。 默认组是全局的并在所有域中使用。 可以创建与一个域相关的组并将其分配给单个域。";
+$text['description-groups']['zh-cn'] = "用户组用于组织用户和分配权限。用户继承其所属各组的权限。默认用户组适用于所有域，也可以为指定域创建专用用户组。";
 $text['description-groups']['ja-jp'] = "グループはユーザーの論理的な組織です。 グループには権限が割り当てられます。 ユーザーは、割り当てられているグループから権限を継承します。 デフォルトのグループはグローバルであり、すべてのドメインにわたって使用されます。 1 つのドメインに関連するグループを作成し、1 つのドメインに割り当てることができます。";
 $text['description-groups']['ko-kr'] = "그룹은 사용자의 논리적 조직입니다. 그룹에는 권한이 할당됩니다. 사용자는 자신이 할당된 그룹에서 권한을 상속받습니다. 기본 그룹은 글로벌이며 모든 도메인에서 사용됩니다. 하나의 도메인과 관련된 그룹을 생성하여 단일 도메인에 할당할 수 있습니다.";
 
@@ -104,7 +104,7 @@ $text['title-user_setting-edit']['ru-ru'] = "Настройка пользова
 $text['title-user_setting-edit']['sv-se'] = "Användarinställningar";
 $text['title-user_setting-edit']['uk-ua'] = "Налаштування користувачів";
 $text['title-user_setting-edit']['tr-tr'] = "Kullanıcı ayarları";
-$text['title-user_setting-edit']['zh-cn'] = "用户设置";
+$text['title-user_setting-edit']['zh-cn'] = "用户设置项";
 $text['title-user_setting-edit']['ja-jp'] = "ユーザー設定";
 $text['title-user_setting-edit']['ko-kr'] = "사용자 설정";
 
@@ -131,7 +131,7 @@ $text['title-user_setting-add']['ru-ru'] = "Настройка пользова�
 $text['title-user_setting-add']['sv-se'] = "Lägg Till Användarinställningar";
 $text['title-user_setting-add']['uk-ua'] = "Налаштування користувача Дод";
 $text['title-user_setting-add']['tr-tr'] = "Kullanıcı Ayarı Ekle";
-$text['title-user_setting-add']['zh-cn'] = "用户设置添加";
+$text['title-user_setting-add']['zh-cn'] = "添加用户设置项";
 $text['title-user_setting-add']['ja-jp'] = "ユーザー設定の追加";
 $text['title-user_setting-add']['ko-kr'] = "사용자 설정 추가";
 
@@ -158,7 +158,7 @@ $text['title-user_manager']['ru-ru'] = "Менеджер пользовател�
 $text['title-user_manager']['sv-se'] = "Användare";
 $text['title-user_manager']['uk-ua'] = "Менеджер користувачів";
 $text['title-user_manager']['tr-tr'] = "Kullanıcı yönetici";
-$text['title-user_manager']['zh-cn'] = "用户经理";
+$text['title-user_manager']['zh-cn'] = "用户管理";
 $text['title-user_manager']['ja-jp'] = "ユーザーマネージャー";
 $text['title-user_manager']['ko-kr'] = "사용자 관리자";
 
@@ -239,7 +239,7 @@ $text['title-group_permissions']['ru-ru'] = "Групповые разрешен
 $text['title-group_permissions']['sv-se'] = "Grupp Rättigheter";
 $text['title-group_permissions']['uk-ua'] = "Дозволи групи";
 $text['title-group_permissions']['tr-tr'] = "Grup İzinleri";
-$text['title-group_permissions']['zh-cn'] = "群组权限";
+$text['title-group_permissions']['zh-cn'] = "用户组权限";
 $text['title-group_permissions']['ja-jp'] = "グループ権限";
 $text['title-group_permissions']['ko-kr'] = "그룹 권한";
 
@@ -266,7 +266,7 @@ $text['title-group_members']['ru-ru'] = "Участники группы";
 $text['title-group_members']['sv-se'] = "Grupp Medlemmar";
 $text['title-group_members']['uk-ua'] = "Члени групи";
 $text['title-group_members']['tr-tr'] = "Grup üyeleri";
-$text['title-group_members']['zh-cn'] = "小组成员";
+$text['title-group_members']['zh-cn'] = "用户组成员";
 $text['title-group_members']['ja-jp'] = "グループの人（仲間）たち";
 $text['title-group_members']['ko-kr'] = "그룹 구성원";
 
@@ -293,7 +293,7 @@ $text['title-group_edit']['ru-ru'] = "Редактировать группу";
 $text['title-group_edit']['sv-se'] = "Editera Grupp";
 $text['title-group_edit']['uk-ua'] = "Редагувати групу";
 $text['title-group_edit']['tr-tr'] = "Grubu Düzenle";
-$text['title-group_edit']['zh-cn'] = "编辑群组";
+$text['title-group_edit']['zh-cn'] = "编辑用户组";
 $text['title-group_edit']['ja-jp'] = "グループの編集";
 $text['title-group_edit']['ko-kr'] = "그룹 수정";
 
@@ -320,7 +320,7 @@ $text['title-group_add']['ru-ru'] = "Добавить группу";
 $text['title-group_add']['sv-se'] = "Lägg Till Grupp";
 $text['title-group_add']['uk-ua'] = "Додати групу";
 $text['title-group_add']['tr-tr'] = "Grup ekle";
-$text['title-group_add']['zh-cn'] = "添加群组";
+$text['title-group_add']['zh-cn'] = "添加用户组";
 $text['title-group_add']['ja-jp'] = "グループの追加";
 $text['title-group_add']['ko-kr'] = "그룹 추가";
 
@@ -347,7 +347,7 @@ $text['option-true']['ru-ru'] = "Истинный";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "правда";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -374,7 +374,7 @@ $text['option-on_break']['ru-ru'] = "В перерыве";
 $text['option-on_break']['sv-se'] = "På Rast";
 $text['option-on_break']['uk-ua'] = "На перерві";
 $text['option-on_break']['tr-tr'] = "Molada";
-$text['option-on_break']['zh-cn'] = "休息时";
+$text['option-on_break']['zh-cn'] = "小休";
 $text['option-on_break']['ja-jp'] = "休んで";
 $text['option-on_break']['ko-kr'] = "쉬는 중";
 
@@ -401,7 +401,7 @@ $text['option-logged_out']['ru-ru'] = "Вышли из";
 $text['option-logged_out']['sv-se'] = "Utloggad";
 $text['option-logged_out']['uk-ua'] = "Вийшов із системи";
 $text['option-logged_out']['tr-tr'] = "Déconnecté";
-$text['option-logged_out']['zh-cn'] = "登出";
+$text['option-logged_out']['zh-cn'] = "已签出";
 $text['option-logged_out']['ja-jp'] = "ログアウトしました";
 $text['option-logged_out']['ko-kr'] = "로그아웃됨";
 
@@ -428,7 +428,7 @@ $text['option-global']['ru-ru'] = "Глобальный";
 $text['option-global']['sv-se'] = "Global";
 $text['option-global']['uk-ua'] = "Глобальний";
 $text['option-global']['tr-tr'] = "Küresel";
-$text['option-global']['zh-cn'] = "全球的";
+$text['option-global']['zh-cn'] = "全局";
 $text['option-global']['ja-jp'] = "グローバル";
 $text['option-global']['ko-kr'] = "글로벌";
 
@@ -455,7 +455,7 @@ $text['option-false']['ru-ru'] = "ЛОЖЬ";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "помилковий";
 $text['option-false']['tr-tr'] = "YANLIŞ";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -482,7 +482,7 @@ $text['option-do_not_disturb']['ru-ru'] = "Просьба не беспокои�
 $text['option-do_not_disturb']['sv-se'] = "Stör ej";
 $text['option-do_not_disturb']['uk-ua'] = "Не турбувати";
 $text['option-do_not_disturb']['tr-tr'] = "Rahatsız etmeyin";
-$text['option-do_not_disturb']['zh-cn'] = "请勿打扰";
+$text['option-do_not_disturb']['zh-cn'] = "免打扰";
 $text['option-do_not_disturb']['ja-jp'] = "邪魔しないでください";
 $text['option-do_not_disturb']['ko-kr'] = "방해하지 마";
 
@@ -509,7 +509,7 @@ $text['option-available_on_demand']['ru-ru'] = "Доступно (по запр�
 $text['option-available_on_demand']['sv-se'] = "Tillgänglig (På Begäran)";
 $text['option-available_on_demand']['uk-ua'] = "Доступно (на вимогу)";
 $text['option-available_on_demand']['tr-tr'] = "Mevcut (Talep Üzerine)";
-$text['option-available_on_demand']['zh-cn'] = "可用（按需）";
+$text['option-available_on_demand']['zh-cn'] = "就绪（按需接听）";
 $text['option-available_on_demand']['ja-jp'] = "利用可能 (オンデマンド)";
 $text['option-available_on_demand']['ko-kr'] = "사용 가능(주문형)";
 
@@ -536,7 +536,7 @@ $text['option-available']['ru-ru'] = "Доступный";
 $text['option-available']['sv-se'] = "Tillgänglig";
 $text['option-available']['uk-ua'] = "в наявності";
 $text['option-available']['tr-tr'] = "Mevcut";
-$text['option-available']['zh-cn'] = "可用的";
+$text['option-available']['zh-cn'] = "就绪";
 $text['option-available']['ja-jp'] = "利用可能";
 $text['option-available']['ko-kr'] = "사용 가능";
 
@@ -563,7 +563,7 @@ $text['message-username_exists']['ru-ru'] = "Имя пользователя у�
 $text['message-username_exists']['sv-se'] = "Användarnamnet Existerar Redan";
 $text['message-username_exists']['uk-ua'] = "Ім'я користувача вже існує";
 $text['message-username_exists']['tr-tr'] = "Kullanıcı adı zaten var";
-$text['message-username_exists']['zh-cn'] = "此用户名已存在";
+$text['message-username_exists']['zh-cn'] = "用户名已存在";
 $text['message-username_exists']['ja-jp'] = "ユーザー名は既に存在します";
 $text['message-username_exists']['ko-kr'] = "사용자 이름이 이미 존재합니다";
 
@@ -590,7 +590,7 @@ $text['message-password_mismatch']['ru-ru'] = "Пароли не совпада�
 $text['message-password_mismatch']['sv-se'] = "Lösenordet Stämmer Inte";
 $text['message-password_mismatch']['uk-ua'] = "Невідповідність пароля";
 $text['message-password_mismatch']['tr-tr'] = "Şifre eşleşmiyor";
-$text['message-password_mismatch']['zh-cn'] = "密码不匹配";
+$text['message-password_mismatch']['zh-cn'] = "两次输入的密码不一致";
 $text['message-password_mismatch']['ja-jp'] = "パスワード";
 $text['message-password_mismatch']['ko-kr'] = "암호 불일치";
 
@@ -617,7 +617,7 @@ $text['message-password_blank']['ru-ru'] = "Неверный пароль";
 $text['message-password_blank']['sv-se'] = "Ogiltigt Lösenord";
 $text['message-password_blank']['uk-ua'] = "Невірний пароль";
 $text['message-password_blank']['tr-tr'] = "geçersiz şifre";
-$text['message-password_blank']['zh-cn'] = "无效的密码";
+$text['message-password_blank']['zh-cn'] = "密码无效";
 $text['message-password_blank']['ja-jp'] = "無効なパスワード";
 $text['message-password_blank']['ko-kr'] = "유효하지 않은 비밀번호";
 
@@ -671,7 +671,7 @@ $text['message-new_group_name']['ru-ru'] = "Введите имя для нов�
 $text['message-new_group_name']['sv-se'] = "Ange ett Namn för den nya Gruppen...";
 $text['message-new_group_name']['uk-ua'] = "Введіть назву для нової групи...";
 $text['message-new_group_name']['tr-tr'] = "Yeni Grup için bir Ad girin...";
-$text['message-new_group_name']['zh-cn'] = "输入新组的名称...";
+$text['message-new_group_name']['zh-cn'] = "输入新用户组的名称…";
 $text['message-new_group_name']['ja-jp'] = "新しいグループの名前を入力してください...";
 $text['message-new_group_name']['ko-kr'] = "새 그룹의 이름을 입력하십시오...";
 
@@ -698,7 +698,7 @@ $text['message-new_group_description']['ru-ru'] = "Введите описани
 $text['message-new_group_description']['sv-se'] = "Ange en Beskrivning för den nya Gruppen...";
 $text['message-new_group_description']['uk-ua'] = "Введіть опис для нової групи...";
 $text['message-new_group_description']['tr-tr'] = "Yeni Grup için bir Açıklama girin...";
-$text['message-new_group_description']['zh-cn'] = "输入新组的描述。";
+$text['message-new_group_description']['zh-cn'] = "输入新用户组的说明…";
 $text['message-new_group_description']['ja-jp'] = "新しいグループの説明を入力します。";
 $text['message-new_group_description']['ko-kr'] = "새 그룹에 대한 설명을 입력하십시오.";
 
@@ -725,7 +725,7 @@ $text['message-maximum_users']['ru-ru'] = "Максимальное количе
 $text['message-maximum_users']['sv-se'] = "Max Antal Användare:";
 $text['message-maximum_users']['uk-ua'] = "Максимальна кількість користувачів:";
 $text['message-maximum_users']['tr-tr'] = "Maksimum Kullanıcı Sayısı:";
-$text['message-maximum_users']['zh-cn'] = "最大用户:";
+$text['message-maximum_users']['zh-cn'] = "用户数上限：";
 $text['message-maximum_users']['ja-jp'] = "最大ユーザー数:";
 $text['message-maximum_users']['ko-kr'] = "최대 사용자:";
 
@@ -752,7 +752,7 @@ $text['message-group_exists']['ru-ru'] = "Группа уже существуе
 $text['message-group_exists']['sv-se'] = "Gruppen Existerar Redan";
 $text['message-group_exists']['uk-ua'] = "Група вже існує";
 $text['message-group_exists']['tr-tr'] = "Grup Zaten Var";
-$text['message-group_exists']['zh-cn'] = "群组已存在";
+$text['message-group_exists']['zh-cn'] = "用户组已存在";
 $text['message-group_exists']['ja-jp'] = "グループはすでに存在します";
 $text['message-group_exists']['ko-kr'] = "그룹이 이미 있음";
 
@@ -779,7 +779,7 @@ $text['message-default_system_group']['ru-ru'] = "Системные групп�
 $text['message-default_system_group']['sv-se'] = "Standard system grupper kan inte redigeras eller tas bort.";
 $text['message-default_system_group']['uk-ua'] = "Системні групи за замовчуванням не можна редагувати або видаляти.";
 $text['message-default_system_group']['tr-tr'] = "Varsayılan sistem grupları düzenlenemez veya silinemez.";
-$text['message-default_system_group']['zh-cn'] = "无法编辑或删除默认系统组。";
+$text['message-default_system_group']['zh-cn'] = "无法编辑或删除系统默认用户组。";
 $text['message-default_system_group']['ja-jp'] = "デフォルトのシステム グループは編集または削除できません。";
 $text['message-default_system_group']['ko-kr'] = "기본 시스템 그룹은 편집하거나 삭제할 수 없습니다.";
 
@@ -806,7 +806,7 @@ $text['message-copy']['ru-ru'] = "Копирование завершено";
 $text['message-copy']['sv-se'] = "Kopiering Slutförd";
 $text['message-copy']['uk-ua'] = "Копіювання завершено";
 $text['message-copy']['tr-tr'] = "Kopyalama Tamamlandı";
-$text['message-copy']['zh-cn'] = "复制完成";
+$text['message-copy']['zh-cn'] = "已复制";
 $text['message-copy']['ja-jp'] = "コピーが完了しました";
 $text['message-copy']['ko-kr'] = "복사 완료";
 
@@ -833,7 +833,7 @@ $text['message-cannot_delete_own_account']['ru-ru'] = "Вы не можете у
 $text['message-cannot_delete_own_account']['sv-se'] = "Du kan inte ta bort ditt egna användarkonto. Logg ain som en annan användare och försök igen.";
 $text['message-cannot_delete_own_account']['uk-ua'] = "Ви не можете видалити свій обліковий запис користувача. Увійдіть як інший користувач і повторіть спробу.";
 $text['message-cannot_delete_own_account']['tr-tr'] = "Kendi kullanıcı hesabınızı silemezsiniz. Lütfen farklı bir kullanıcı olarak giriş yapın ve tekrar deneyin.";
-$text['message-cannot_delete_own_account']['zh-cn'] = "您不能删除自己的用户帐户。 请以其他用户身份登录，然后重试。";
+$text['message-cannot_delete_own_account']['zh-cn'] = "无法删除当前登录的账户。请使用其他账户登录后重试。";
 $text['message-cannot_delete_own_account']['ja-jp'] = "自分のユーザー アカウントを削除することはできません。 別のユーザーとしてログインし、再試行してください。";
 $text['message-cannot_delete_own_account']['ko-kr'] = "자신의 사용자 계정은 삭제할 수 없습니다. 다른 사용자로 로그인한 후 다시 시도하십시오.";
 
@@ -860,7 +860,7 @@ $text['label-web_fonts']['ru-ru'] = "Веб-шрифты";
 $text['label-web_fonts']['sv-se'] = "web teckensnitt";
 $text['label-web_fonts']['uk-ua'] = "Веб-шрифти";
 $text['label-web_fonts']['tr-tr'] = "Web Yazı Tipleri";
-$text['label-web_fonts']['zh-cn'] = "网络字体";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
 $text['label-web_fonts']['ja-jp'] = "ウェブフォント";
 $text['label-web_fonts']['ko-kr'] = "웹폰트";
 
@@ -1076,7 +1076,7 @@ $text['label-status']['ru-ru'] = "Положение дел";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -1103,7 +1103,7 @@ $text['label-static']['ru-ru'] = "Статичный";
 $text['label-static']['sv-se'] = "Statisk";
 $text['label-static']['uk-ua'] = "статичний";
 $text['label-static']['tr-tr'] = "Statik";
-$text['label-static']['zh-cn'] = "静止的";
+$text['label-static']['zh-cn'] = "静态";
 $text['label-static']['ja-jp'] = "静的";
 $text['label-static']['ko-kr'] = "공전";
 
@@ -1157,7 +1157,7 @@ $text['label-right']['ru-ru'] = "Справа";
 $text['label-right']['sv-se'] = "Höger";
 $text['label-right']['uk-ua'] = "правий";
 $text['label-right']['tr-tr'] = "Sağ";
-$text['label-right']['zh-cn'] = "正确的";
+$text['label-right']['zh-cn'] = "右对齐";
 $text['label-right']['ja-jp'] = "右";
 $text['label-right']['ko-kr'] = "오른쪽";
 
@@ -1184,7 +1184,7 @@ $text['label-reference']['ru-ru'] = "Видеть";
 $text['label-reference']['sv-se'] = "Referens";
 $text['label-reference']['uk-ua'] = "Побачити";
 $text['label-reference']['tr-tr'] = "Görmek";
-$text['label-reference']['zh-cn'] = "看";
+$text['label-reference']['zh-cn'] = "参见";
 $text['label-reference']['ja-jp'] = "見る";
 $text['label-reference']['ko-kr'] = "보다";
 
@@ -1238,7 +1238,7 @@ $text['label-permission_description']['ru-ru'] = "Описание";
 $text['label-permission_description']['sv-se'] = "Beskrivning";
 $text['label-permission_description']['uk-ua'] = "Опис";
 $text['label-permission_description']['tr-tr'] = "Tanım";
-$text['label-permission_description']['zh-cn'] = "描述";
+$text['label-permission_description']['zh-cn'] = "说明";
 $text['label-permission_description']['ja-jp'] = "説明";
 $text['label-permission_description']['ko-kr'] = "설명";
 
@@ -1346,7 +1346,7 @@ $text['label-none']['ru-ru'] = "Никто";
 $text['label-none']['sv-se'] = "Ingen";
 $text['label-none']['uk-ua'] = "жоден";
 $text['label-none']['tr-tr'] = "Hiçbiri";
-$text['label-none']['zh-cn'] = "没有任何";
+$text['label-none']['zh-cn'] = "无";
 $text['label-none']['ja-jp'] = "なし";
 $text['label-none']['ko-kr'] = "없음";
 
@@ -1400,7 +1400,7 @@ $text['label-left']['ru-ru'] = "Слева";
 $text['label-left']['sv-se'] = "Vänster";
 $text['label-left']['uk-ua'] = "лівий";
 $text['label-left']['tr-tr'] = "Sol";
-$text['label-left']['zh-cn'] = "左边";
+$text['label-left']['zh-cn'] = "左对齐";
 $text['label-left']['ja-jp'] = "左";
 $text['label-left']['ko-kr'] = "왼쪽";
 
@@ -1454,7 +1454,7 @@ $text['label-inline']['ru-ru'] = "В соответствии";
 $text['label-inline']['sv-se'] = "I kö";
 $text['label-inline']['uk-ua'] = "В лінію";
 $text['label-inline']['tr-tr'] = "Çizgide";
-$text['label-inline']['zh-cn'] = "排队";
+$text['label-inline']['zh-cn'] = "行内";
 $text['label-inline']['ja-jp'] = "列をなして";
 $text['label-inline']['ko-kr'] = "인라인";
 
@@ -1481,7 +1481,7 @@ $text['label-image']['ru-ru'] = "Изображение";
 $text['label-image']['sv-se'] = "Bild";
 $text['label-image']['uk-ua'] = "зображення";
 $text['label-image']['tr-tr'] = "Resim";
-$text['label-image']['zh-cn'] = "图像";
+$text['label-image']['zh-cn'] = "图片";
 $text['label-image']['ja-jp'] = "画像";
 $text['label-image']['ko-kr'] = "영상";
 
@@ -1508,7 +1508,7 @@ $text['label-groups']['ru-ru'] = "Группы";
 $text['label-groups']['sv-se'] = "Grupper";
 $text['label-groups']['uk-ua'] = "Групи";
 $text['label-groups']['tr-tr'] = "Gruplar";
-$text['label-groups']['zh-cn'] = "团体";
+$text['label-groups']['zh-cn'] = "用户组";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "여러 떼";
 
@@ -1616,7 +1616,7 @@ $text['label-group_name']['ru-ru'] = "Название";
 $text['label-group_name']['sv-se'] = "Namn";
 $text['label-group_name']['uk-ua'] = "Назва";
 $text['label-group_name']['tr-tr'] = "İsim";
-$text['label-group_name']['zh-cn'] = "姓名";
+$text['label-group_name']['zh-cn'] = "名称";
 $text['label-group_name']['ja-jp'] = "名前";
 $text['label-group_name']['ko-kr'] = "이름";
 
@@ -1670,7 +1670,7 @@ $text['label-group_level']['ru-ru'] = "Уровень";
 $text['label-group_level']['sv-se'] = "Nivå";
 $text['label-group_level']['uk-ua'] = "Рівень";
 $text['label-group_level']['tr-tr'] = "Seviye";
-$text['label-group_level']['zh-cn'] = "等级";
+$text['label-group_level']['zh-cn'] = "级别";
 $text['label-group_level']['ja-jp'] = "レベル";
 $text['label-group_level']['ko-kr'] = "수준";
 
@@ -1697,7 +1697,7 @@ $text['description-group_level']['ru-ru'] = "Выберите групповой
 $text['description-group_level']['sv-se'] = "Välj gruppordningen.";
 $text['description-group_level']['uk-ua'] = "Виберіть груповий порядок.";
 $text['description-group_level']['tr-tr'] = "Grup sırasını seçin.";
-$text['description-group_level']['zh-cn'] = "选择团体订单。";
+$text['description-group_level']['zh-cn'] = "选择用户组的排列顺序。";
 $text['description-group_level']['ja-jp'] = "グループの順序を選択します。";
 $text['description-group_level']['ko-kr'] = "그룹 주문을 선택합니다.";
 
@@ -1724,7 +1724,7 @@ $text['label-group_description']['ru-ru'] = "Описание";
 $text['label-group_description']['sv-se'] = "Beskrivning";
 $text['label-group_description']['uk-ua'] = "Опис";
 $text['label-group_description']['tr-tr'] = "Tanım";
-$text['label-group_description']['zh-cn'] = "描述";
+$text['label-group_description']['zh-cn'] = "说明";
 $text['label-group_description']['ja-jp'] = "説明";
 $text['label-group_description']['ko-kr'] = "설명";
 
@@ -1751,7 +1751,7 @@ $text['label-group']['ru-ru'] = "Группа";
 $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
 $text['label-group']['tr-tr'] = "Grup";
-$text['label-group']['zh-cn'] = "团体";
+$text['label-group']['zh-cn'] = "用户组";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -1778,7 +1778,7 @@ $text['label-global']['ru-ru'] = "Глобальный";
 $text['label-global']['sv-se'] = "Global";
 $text['label-global']['uk-ua'] = "Глобально";
 $text['label-global']['tr-tr'] = "Küresel";
-$text['label-global']['zh-cn'] = "全球的";
+$text['label-global']['zh-cn'] = "全局";
 $text['label-global']['ja-jp'] = "グローバル";
 $text['label-global']['ko-kr'] = "글로벌";
 
@@ -1805,7 +1805,7 @@ $text['label-fixed']['ru-ru'] = "Зафиксированный";
 $text['label-fixed']['sv-se'] = "Fast";
 $text['label-fixed']['uk-ua'] = "Виправлено";
 $text['label-fixed']['tr-tr'] = "Sabit";
-$text['label-fixed']['zh-cn'] = "固定的";
+$text['label-fixed']['zh-cn'] = "固定";
 $text['label-fixed']['ja-jp'] = "修理済み";
 $text['label-fixed']['ko-kr'] = "결정된";
 
@@ -1886,7 +1886,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1913,7 +1913,7 @@ $text['label-contact']['ru-ru'] = "Контакт";
 $text['label-contact']['sv-se'] = "Kontakt";
 $text['label-contact']['uk-ua'] = "Контакт";
 $text['label-contact']['tr-tr'] = "Temas etmek";
-$text['label-contact']['zh-cn'] = "接触";
+$text['label-contact']['zh-cn'] = "联系人";
 $text['label-contact']['ja-jp'] = "コンタクト";
 $text['label-contact']['ko-kr'] = "연락하다";
 
@@ -1994,7 +1994,7 @@ $text['label-characters']['ru-ru'] = "символов";
 $text['label-characters']['sv-se'] = "tecken";
 $text['label-characters']['uk-ua'] = "персонажі";
 $text['label-characters']['tr-tr'] = "Karakterler";
-$text['label-characters']['zh-cn'] = "人物";
+$text['label-characters']['zh-cn'] = "字符";
 $text['label-characters']['ja-jp'] = "キャラクター";
 $text['label-characters']['ko-kr'] = "캐릭터";
 
@@ -2021,7 +2021,7 @@ $text['label-center']['ru-ru'] = "Центр";
 $text['label-center']['sv-se'] = "Centrum";
 $text['label-center']['uk-ua'] = "центр";
 $text['label-center']['tr-tr'] = "Merkez";
-$text['label-center']['zh-cn'] = "中心";
+$text['label-center']['zh-cn'] = "居中";
 $text['label-center']['ja-jp'] = "中心";
 $text['label-center']['ko-kr'] = "센터";
 
@@ -2075,7 +2075,7 @@ $text['label-api_key']['ru-ru'] = "Ключ API";
 $text['label-api_key']['sv-se'] = "API Nyckel";
 $text['label-api_key']['uk-ua'] = "Ключ API";
 $text['label-api_key']['tr-tr'] = "API Anahtarı";
-$text['label-api_key']['zh-cn'] = "API密钥";
+$text['label-api_key']['zh-cn'] = "API 密钥";
 $text['label-api_key']['ja-jp'] = "APIキー";
 $text['label-api_key']['ko-kr'] = "API 키";
 
@@ -2102,7 +2102,7 @@ $text['label-additional_info']['ru-ru'] = "Дополнительная инфо
 $text['label-additional_info']['sv-se'] = "Ytterligare Info";
 $text['label-additional_info']['uk-ua'] = "Додаткова інформація";
 $text['label-additional_info']['tr-tr'] = "İlave bilgi";
-$text['label-additional_info']['zh-cn'] = "附加信息";
+$text['label-additional_info']['zh-cn'] = "其他信息";
 $text['label-additional_info']['ja-jp'] = "追加情報";
 $text['label-additional_info']['ko-kr'] = "추가 정보";
 
@@ -2129,7 +2129,7 @@ $text['label-24-hour']['ru-ru'] = "24-часовой";
 $text['label-24-hour']['sv-se'] = "24-timmars";
 $text['label-24-hour']['uk-ua'] = "24-годинний";
 $text['label-24-hour']['tr-tr'] = "24 saat";
-$text['label-24-hour']['zh-cn'] = "24小时";
+$text['label-24-hour']['zh-cn'] = "24 小时制";
 $text['label-24-hour']['ja-jp'] = "24時間";
 $text['label-24-hour']['ko-kr'] = "24 시간";
 
@@ -2156,7 +2156,7 @@ $text['label-12-hour']['ru-ru'] = "12-часовой";
 $text['label-12-hour']['sv-se'] = "12-timmars";
 $text['label-12-hour']['uk-ua'] = "12-годинний";
 $text['label-12-hour']['tr-tr'] = "12 saat";
-$text['label-12-hour']['zh-cn'] = "12小时";
+$text['label-12-hour']['zh-cn'] = "12 小时制";
 $text['label-12-hour']['ja-jp'] = "12時間";
 $text['label-12-hour']['ko-kr'] = "12시간";
 
@@ -2237,7 +2237,7 @@ $text['header-user_setting-edit']['ru-ru'] = "Настройки пользов�
 $text['header-user_setting-edit']['sv-se'] = "Användarinställning";
 $text['header-user_setting-edit']['uk-ua'] = "Налаштування користувачів";
 $text['header-user_setting-edit']['tr-tr'] = "Kullanıcı ayarları";
-$text['header-user_setting-edit']['zh-cn'] = "用户设置";
+$text['header-user_setting-edit']['zh-cn'] = "用户设置项";
 $text['header-user_setting-edit']['ja-jp'] = "ユーザー設定";
 $text['header-user_setting-edit']['ko-kr'] = "사용자 설정";
 
@@ -2264,7 +2264,7 @@ $text['header-user_setting-add']['ru-ru'] = "Добавить настройки
 $text['header-user_setting-add']['sv-se'] = "Lägg till användarinställning";
 $text['header-user_setting-add']['uk-ua'] = "Налаштування користувача Додати";
 $text['header-user_setting-add']['tr-tr'] = "Kullanıcı Ayarı Ekle";
-$text['header-user_setting-add']['zh-cn'] = "用户设置添加";
+$text['header-user_setting-add']['zh-cn'] = "添加用户设置项";
 $text['header-user_setting-add']['ja-jp'] = "ユーザー設定の追加";
 $text['header-user_setting-add']['ko-kr'] = "사용자 설정 추가";
 
@@ -2372,7 +2372,7 @@ $text['header-group_members']['ru-ru'] = "Участники группы";
 $text['header-group_members']['sv-se'] = "Grupp Medlemmar";
 $text['header-group_members']['uk-ua'] = "Учасники групи";
 $text['header-group_members']['tr-tr'] = "Grup üyeleri";
-$text['header-group_members']['zh-cn'] = "小组成员";
+$text['header-group_members']['zh-cn'] = "用户组成员";
 $text['header-group_members']['ja-jp'] = "グループの人（仲間）たち";
 $text['header-group_members']['ko-kr'] = "그룹 구성원";
 
@@ -2399,7 +2399,7 @@ $text['header-group_manager']['ru-ru'] = "Управление группами"
 $text['header-group_manager']['sv-se'] = "Grupp Inställningar";
 $text['header-group_manager']['uk-ua'] = "Групи";
 $text['header-group_manager']['tr-tr'] = "Grup Müdürü";
-$text['header-group_manager']['zh-cn'] = "集团经理";
+$text['header-group_manager']['zh-cn'] = "用户组管理";
 $text['header-group_manager']['ja-jp'] = "グループマネージャー";
 $text['header-group_manager']['ko-kr'] = "그룹 관리자";
 
@@ -2426,7 +2426,7 @@ $text['header-group_edit']['ru-ru'] = "Изменить группу";
 $text['header-group_edit']['sv-se'] = "Editera Grupp";
 $text['header-group_edit']['uk-ua'] = "Редагувати групу";
 $text['header-group_edit']['tr-tr'] = "Grubu Düzenle";
-$text['header-group_edit']['zh-cn'] = "编辑群组";
+$text['header-group_edit']['zh-cn'] = "编辑用户组";
 $text['header-group_edit']['ja-jp'] = "グループの編集";
 $text['header-group_edit']['ko-kr'] = "그룹 수정";
 
@@ -2453,7 +2453,7 @@ $text['header-group_add']['ru-ru'] = "Добавить группу";
 $text['header-group_add']['sv-se'] = "Lägg Till Grupp";
 $text['header-group_add']['uk-ua'] = "Додати групу";
 $text['header-group_add']['tr-tr'] = "Grup ekle";
-$text['header-group_add']['zh-cn'] = "添加群组";
+$text['header-group_add']['zh-cn'] = "添加用户组";
 $text['header-group_add']['ja-jp'] = "グループの追加";
 $text['header-group_add']['ko-kr'] = "그룹 추가";
 
@@ -2480,7 +2480,7 @@ $text['description-user_setting-edit']['ru-ru'] = "Изменить настро
 $text['description-user_setting-edit']['sv-se'] = "Redigera en inställning för den här användaren.";
 $text['description-user_setting-edit']['uk-ua'] = "Редагувати налаштування для цього користувача.";
 $text['description-user_setting-edit']['tr-tr'] = "Bu kullanıcı için bir ayarı düzenleyin.";
-$text['description-user_setting-edit']['zh-cn'] = "为此用户编辑设置。";
+$text['description-user_setting-edit']['zh-cn'] = "编辑此用户的设置。";
 $text['description-user_setting-edit']['ja-jp'] = "このユーザーの設定を編集します。";
 $text['description-user_setting-edit']['ko-kr'] = "이 사용자에 대한 설정을 편집합니다.";
 
@@ -2588,7 +2588,7 @@ $text['description-user_edit']['ru-ru'] = "Изменение информаци
 $text['description-user_edit']['sv-se'] = "Meditera användarinformation och grupp medlemskap.";
 $text['description-user_edit']['uk-ua'] = "Змініть інформацію користувача і членство в групі.";
 $text['description-user_edit']['tr-tr'] = "Kullanıcı bilgilerini ve grup üyeliğini düzenleyin.";
-$text['description-user_edit']['zh-cn'] = "编辑用户信息和组成员身份。";
+$text['description-user_edit']['zh-cn'] = "编辑用户信息及所属用户组。";
 $text['description-user_edit']['ja-jp'] = "ユーザー情報とグループメンバーシップを編集します。";
 $text['description-user_edit']['ko-kr'] = "사용자 정보 및 그룹 구성원을 편집합니다.";
 
@@ -2615,7 +2615,7 @@ $text['description-user_add']['ru-ru'] = "Чтобы добавить польз
 $text['description-user_add']['sv-se'] = "För att lägga till en användare, fyll i hela detta formulär. Alla fält måste fyllas i.";
 $text['description-user_add']['uk-ua'] = "Щоб додати користувача, будь ласка, заповніть цю форму повністю. Всі поля обов'язкові для заповнення.";
 $text['description-user_add']['tr-tr'] = "Kullanıcı eklemek için lütfen bu formu eksiksiz doldurunuz. Tüm alanlar zorunludur.";
-$text['description-user_add']['zh-cn'] = "要添加用户，请完整填写此表格。 各个领域都需要。";
+$text['description-user_add']['zh-cn'] = "请完整填写此表单以添加用户，所有字段均为必填项。";
 $text['description-user_add']['ja-jp'] = "ユーザーを追加するには、このフォームにすべて記入してください。 全て必須項目です。";
 $text['description-user_add']['ko-kr'] = "사용자를 추가하려면 이 양식을 완전히 작성하십시오. 모든 분야가 요구됩니다.";
 
@@ -2669,7 +2669,7 @@ $text['description-status']['ru-ru'] = "Установить статус при
 $text['description-status']['sv-se'] = "Välj en användarstatus.";
 $text['description-status']['uk-ua'] = "Виберіть статус користувача";
 $text['description-status']['tr-tr'] = "Kullanıcının varlığını ayarlayın.";
-$text['description-status']['zh-cn'] = "设置用户的存在。";
+$text['description-status']['zh-cn'] = "设置用户的在线状态。";
 $text['description-status']['ja-jp'] = "ユーザーのプレゼンスを設定します。";
 $text['description-status']['ko-kr'] = "사용자의 프레즌스를 설정합니다.";
 
@@ -2696,7 +2696,7 @@ $text['description-group_permissions']['ru-ru'] = "Назначить права
 $text['description-group_permissions']['sv-se'] = "Tilldela rättigheter till denna grupp.";
 $text['description-group_permissions']['uk-ua'] = "Призначення привілеїв для цієї групи.";
 $text['description-group_permissions']['tr-tr'] = "Bu gruba izinler atayın.";
-$text['description-group_permissions']['zh-cn'] = "为此组分配权限。";
+$text['description-group_permissions']['zh-cn'] = "为此用户组分配权限。";
 $text['description-group_permissions']['ja-jp'] = "このグループに権限を割り当てます。";
 $text['description-group_permissions']['ko-kr'] = "이 그룹에 대한 권한을 할당합니다.";
 
@@ -2723,7 +2723,7 @@ $text['description-group_edit']['ru-ru'] = "Редактирование сво�
 $text['description-group_edit']['sv-se'] = "Editera inställningar för gruppen.";
 $text['description-group_edit']['uk-ua'] = "Зміна властивостей групи.";
 $text['description-group_edit']['tr-tr'] = "Grubun özelliklerini düzenleyin.";
-$text['description-group_edit']['zh-cn'] = "编辑组的属性。";
+$text['description-group_edit']['zh-cn'] = "编辑用户组属性。";
 $text['description-group_edit']['ja-jp'] = "グループのプロパティを編集します。";
 $text['description-group_edit']['ko-kr'] = "그룹의 속성을 편집합니다.";
 
@@ -2750,7 +2750,7 @@ $text['description-group_add']['ru-ru'] = "Создать новую групп�
 $text['description-group_add']['sv-se'] = "Skapa en ny användargrupp.";
 $text['description-group_add']['uk-ua'] = "Створити нову групу користувачів.";
 $text['description-group_add']['tr-tr'] = "Yeni bir kullanıcı grubu oluşturun.";
-$text['description-group_add']['zh-cn'] = "创建一个新的用户组。";
+$text['description-group_add']['zh-cn'] = "创建用户组。";
 $text['description-group_add']['ja-jp'] = "新しいユーザーグループを作成します。";
 $text['description-group_add']['ko-kr'] = "새 사용자 그룹을 만듭니다.";
 
@@ -2777,7 +2777,7 @@ $text['description-enabled']['ru-ru'] = "Установить статус уч�
 $text['description-enabled']['sv-se'] = "Välj status på denna standardinställning.";
 $text['description-enabled']['uk-ua'] = "Вкажіть стан цього облікового запису.";
 $text['description-enabled']['tr-tr'] = "Bu hesabın durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "设置此帐户的状态。";
+$text['description-enabled']['zh-cn'] = "设置此账户的启用状态。";
 $text['description-enabled']['ja-jp'] = "このアカウントのステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "이 계정의 상태를 설정합니다.";
 
@@ -2804,7 +2804,7 @@ $text['description-contact_view']['ru-ru'] = "Просмотр";
 $text['description-contact_view']['sv-se'] = "Granska";
 $text['description-contact_view']['uk-ua'] = "Перегляд";
 $text['description-contact_view']['tr-tr'] = "Görüş";
-$text['description-contact_view']['zh-cn'] = "看法";
+$text['description-contact_view']['zh-cn'] = "查看";
 $text['description-contact_view']['ja-jp'] = "意見";
 $text['description-contact_view']['ko-kr'] = "보다";
 
@@ -2831,7 +2831,7 @@ $text['description-contact']['ru-ru'] = "Назначить контакт дл�
 $text['description-contact']['sv-se'] = "Tilldela en kontakt till detta konto.";
 $text['description-contact']['uk-ua'] = "Призначити контакт в цей обліковий запис користувача.";
 $text['description-contact']['tr-tr'] = "Bu kullanıcı hesabına bir kişi atayın.";
-$text['description-contact']['zh-cn'] = "为该用户帐户分配一个联系人。";
+$text['description-contact']['zh-cn'] = "将联系人关联到此用户账户。";
 $text['description-contact']['ja-jp'] = "このユーザー アカウントに連絡先を割り当てます。";
 $text['description-contact']['ko-kr'] = "이 사용자 계정에 연락처를 할당합니다.";
 
@@ -2858,7 +2858,7 @@ $text['description-api_key']['ru-ru'] = "Введите ключ API (обычн
 $text['description-api_key']['sv-se'] = "Ange API nyckel (ofta UUID). API nyckeln borde vara 128 bit eller mer.";
 $text['description-api_key']['uk-ua'] = "Введіть ключ API, зазвичай UUID. Ключ API повинен бути 128 біт або більше.";
 $text['description-api_key']['tr-tr'] = "API anahtarını girin genellikle bir UUID'dir. API anahtarı 128 bit veya daha büyük olmalıdır.";
-$text['description-api_key']['zh-cn'] = "输入的 API 密钥通常是一个 UUID。 API 密钥应为 128 位或更高。";
+$text['description-api_key']['zh-cn'] = "输入 API 密钥。密钥通常采用 UUID，长度应至少为 128 位。";
 $text['description-api_key']['ja-jp'] = "API キーを入力するのは、多くの場合 UUID です。 API キーは 128 ビット以上である必要があります。";
 $text['description-api_key']['ko-kr'] = "API 키는 종종 UUID를 입력합니다. API 키는 128비트 이상이어야 합니다.";
 
@@ -2885,7 +2885,7 @@ $text['confirm-delete']['ru-ru'] = "Вы действительно хотите
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно бажаєте це видалити?";
 $text['confirm-delete']['tr-tr'] = "Bunu gerçekten silmek istiyor musun?";
-$text['confirm-delete']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "本当にこれを削除してもよろしいですか?";
 $text['confirm-delete']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -2912,7 +2912,7 @@ $text['button-show_all']['ru-ru'] = "Показать все";
 $text['button-show_all']['sv-se'] = "Visa Allt";
 $text['button-show_all']['uk-ua'] = "Показати всі";
 $text['button-show_all']['tr-tr'] = "Hepsini Göster";
-$text['button-show_all']['zh-cn'] = "显示所有";
+$text['button-show_all']['zh-cn'] = "全部显示";
 $text['button-show_all']['ja-jp'] = "すべて表示する";
 $text['button-show_all']['ko-kr'] = "모두 보이기";
 
@@ -2939,7 +2939,7 @@ $text['button-generate']['ru-ru'] = "Сгенерировать";
 $text['button-generate']['sv-se'] = "Generera";
 $text['button-generate']['uk-ua'] = "Згенерувати";
 $text['button-generate']['tr-tr'] = "Oluştur";
-$text['button-generate']['zh-cn'] = "产生";
+$text['button-generate']['zh-cn'] = "生成";
 $text['button-generate']['ja-jp'] = "生成";
 $text['button-generate']['ko-kr'] = "생성하다";
 
@@ -2993,7 +2993,7 @@ $text['button-add_member']['ru-ru'] = "Добавить участника";
 $text['button-add_member']['sv-se'] = "Lägg Till Medlem";
 $text['button-add_member']['uk-ua'] = "Додати учасника";
 $text['button-add_member']['tr-tr'] = "Üye ekle";
-$text['button-add_member']['zh-cn'] = "添加会员";
+$text['button-add_member']['zh-cn'] = "添加成员";
 $text['button-add_member']['ja-jp'] = "メンバーを追加";
 $text['button-add_member']['ko-kr'] = "회원 추가";
 
@@ -3101,7 +3101,7 @@ $text['button-restore_default']['ru-ru'] = "Восстановить значе�
 $text['button-restore_default']['sv-se'] = "Återställ Standard";
 $text['button-restore_default']['uk-ua'] = "Відновити значення за замовчуванням";
 $text['button-restore_default']['tr-tr'] = "Varsayılana döndür";
-$text['button-restore_default']['zh-cn'] = "恢复默认";
+$text['button-restore_default']['zh-cn'] = "恢复默认设置";
 $text['button-restore_default']['ja-jp'] = "デフォルトを復元";
 $text['button-restore_default']['ko-kr'] = "기본값 복원";
 
@@ -3128,7 +3128,7 @@ $text['message-permissions_reloaded']['ru-ru'] = "Разрешения пере�
 $text['message-permissions_reloaded']['sv-se'] = "Behörigheter laddas om";
 $text['message-permissions_reloaded']['uk-ua'] = "Дозволи перезавантажено";
 $text['message-permissions_reloaded']['tr-tr'] = "İzinler Yeniden Yüklendi";
-$text['message-permissions_reloaded']['zh-cn'] = "重新加载权限";
+$text['message-permissions_reloaded']['zh-cn'] = "权限已重新加载";
 $text['message-permissions_reloaded']['ja-jp'] = "権限がリロードされました";
 $text['message-permissions_reloaded']['ko-kr'] = "다시 로드된 권한";
 

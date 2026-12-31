@@ -50,7 +50,7 @@ $text['title-default_setting-edit']['ru-ru'] = "Настройки по умол
 $text['title-default_setting-edit']['sv-se'] = "Standard Inställning";
 $text['title-default_setting-edit']['uk-ua'] = "Налаштування за замовчуванням";
 $text['title-default_setting-edit']['tr-tr'] = "Varsayılan ayarlar";
-$text['title-default_setting-edit']['zh-cn'] = "默认设置";
+$text['title-default_setting-edit']['zh-cn'] = "默认设置项";
 $text['title-default_setting-edit']['ja-jp'] = "デフォルト設定";
 $text['title-default_setting-edit']['ko-kr'] = "기본 설정";
 
@@ -77,7 +77,7 @@ $text['title-default_setting-add']['ru-ru'] = "Добавить настройк
 $text['title-default_setting-add']['sv-se'] = "Lägg Till Standard Inställning";
 $text['title-default_setting-add']['uk-ua'] = "Налаштування за замовчуванням";
 $text['title-default_setting-add']['tr-tr'] = "Varsayılan Ayar Ekle";
-$text['title-default_setting-add']['zh-cn'] = "默认设置 添加";
+$text['title-default_setting-add']['zh-cn'] = "添加默认设置项";
 $text['title-default_setting-add']['ja-jp'] = "デフォルト設定の追加";
 $text['title-default_setting-add']['ko-kr'] = "기본 설정 추가";
 
@@ -104,7 +104,7 @@ $text['title-global_profile']['ru-ru'] = "Глобальный профиль";
 $text['title-global_profile']['sv-se'] = "Global profil";
 $text['title-global_profile']['uk-ua'] = "Глобальний профіль";
 $text['title-global_profile']['tr-tr'] = "Küresel Profil";
-$text['title-global_profile']['zh-cn'] = "全球资料";
+$text['title-global_profile']['zh-cn'] = "全局配置";
 $text['title-global_profile']['ja-jp'] = "グローバルプロフィール";
 $text['title-global_profile']['ko-kr'] = "글로벌 프로필";
 
@@ -131,7 +131,7 @@ $text['option-voicemail_file_listen']['ru-ru'] = "Ссылка на прослу
 $text['option-voicemail_file_listen']['sv-se'] = "Lyssna-länk (Måste Logga In)";
 $text['option-voicemail_file_listen']['uk-ua'] = "Посилання для прослуховування (потрібно ввійти)";
 $text['option-voicemail_file_listen']['tr-tr'] = "Link Dinle (Giriş Gerekli)";
-$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需要登录）";
+$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需登录）";
 $text['option-voicemail_file_listen']['ja-jp'] = "リッスンリンク (ログインが必要)";
 $text['option-voicemail_file_listen']['ko-kr'] = "듣기 링크(로그인 필요)";
 
@@ -212,7 +212,7 @@ $text['option-button_icons_auto']['ru-ru'] = "автоматический";
 $text['option-button_icons_auto']['sv-se'] = "Automatisk";
 $text['option-button_icons_auto']['uk-ua'] = "Автоматичний";
 $text['option-button_icons_auto']['tr-tr'] = "Otomatik";
-$text['option-button_icons_auto']['zh-cn'] = "自动的";
+$text['option-button_icons_auto']['zh-cn'] = "自动";
 $text['option-button_icons_auto']['ja-jp'] = "オートマチック";
 $text['option-button_icons_auto']['ko-kr'] = "자동적 인";
 
@@ -239,7 +239,7 @@ $text['option-button_icons_only']['ru-ru'] = "Только";
 $text['option-button_icons_only']['sv-se'] = "Endast";
 $text['option-button_icons_only']['uk-ua'] = "Тільки";
 $text['option-button_icons_only']['tr-tr'] = "Sadece";
-$text['option-button_icons_only']['zh-cn'] = "仅有的";
+$text['option-button_icons_only']['zh-cn'] = "仅显示图标";
 $text['option-button_icons_only']['ja-jp'] = "それだけ";
 $text['option-button_icons_only']['ko-kr'] = "오직";
 
@@ -266,7 +266,7 @@ $text['option-button_icons_always']['ru-ru'] = "Всегда";
 $text['option-button_icons_always']['sv-se'] = "Alltid";
 $text['option-button_icons_always']['uk-ua'] = "Завжди";
 $text['option-button_icons_always']['tr-tr'] = "Her zaman";
-$text['option-button_icons_always']['zh-cn'] = "总是";
+$text['option-button_icons_always']['zh-cn'] = "始终";
 $text['option-button_icons_always']['ja-jp'] = "いつも";
 $text['option-button_icons_always']['ko-kr'] = "언제나";
 
@@ -293,7 +293,7 @@ $text['option-button_icons_never']['ru-ru'] = "Никогда";
 $text['option-button_icons_never']['sv-se'] = "Aldrig";
 $text['option-button_icons_never']['uk-ua'] = "Ніколи";
 $text['option-button_icons_never']['tr-tr'] = "Asla";
-$text['option-button_icons_never']['zh-cn'] = "绝不";
+$text['option-button_icons_never']['zh-cn'] = "从不";
 $text['option-button_icons_never']['ja-jp'] = "一度もない";
 $text['option-button_icons_never']['ko-kr'] = "절대";
 
@@ -320,7 +320,7 @@ $text['option-select_box']['ru-ru'] = "Выбрать поле";
 $text['option-select_box']['sv-se'] = "Välj ruta";
 $text['option-select_box']['uk-ua'] = "Виберіть поле";
 $text['option-select_box']['tr-tr'] = "Seçim Kutusu";
-$text['option-select_box']['zh-cn'] = "选择框";
+$text['option-select_box']['zh-cn'] = "下拉列表";
 $text['option-select_box']['ja-jp'] = "選択ボックス";
 $text['option-select_box']['ko-kr'] = "선택 상자";
 
@@ -403,7 +403,7 @@ $text['message-toggled']['ru-ru'] = "Переключить выполнено";
 $text['message-toggled']['sv-se'] = "Växla Avslutade";
 $text['message-toggled']['uk-ua'] = "переключити Завершений";
 $text['message-toggled']['tr-tr'] = "Toggle tamamlandı";
-$text['message-toggled']['zh-cn'] = "切换完成";
+$text['message-toggled']['zh-cn'] = "已切换状态";
 $text['message-toggled']['ja-jp'] = "切り替えが完了しました";
 $text['message-toggled']['ko-kr'] = "토글 완료됨";
 
@@ -430,7 +430,7 @@ $text['message-settings_reloaded']['ru-ru'] = "Настройки перезаг
 $text['message-settings_reloaded']['sv-se'] = "Inställningar Reloaded";
 $text['message-settings_reloaded']['uk-ua'] = "налаштування Reloaded";
 $text['message-settings_reloaded']['tr-tr'] = "Ayarlar yeniden yüklendi";
-$text['message-settings_reloaded']['zh-cn'] = "重新加载设置";
+$text['message-settings_reloaded']['zh-cn'] = "设置已重新加载";
 $text['message-settings_reloaded']['ja-jp'] = "設定が再ロードされました";
 $text['message-settings_reloaded']['ko-kr'] = "설정이 새로고침됨";
 
@@ -457,7 +457,7 @@ $text['message-delete_failed']['ru-ru'] = "Нет выбраных настро�
 $text['message-delete_failed']['sv-se'] = "Borttagning Misslyckades";
 $text['message-delete_failed']['uk-ua'] = "Налаштування не вказано";
 $text['message-delete_failed']['tr-tr'] = "Ayar kontrol edilmedi";
-$text['message-delete_failed']['zh-cn'] = "未检查设置";
+$text['message-delete_failed']['zh-cn'] = "未选中任何设置项";
 $text['message-delete_failed']['ja-jp'] = "設定はチェックされていません";
 $text['message-delete_failed']['ko-kr'] = "선택한 설정 없음";
 
@@ -484,7 +484,7 @@ $text['message-copy_failed']['ru-ru'] = "Не выбрано или настро
 $text['message-copy_failed']['sv-se'] = "Ingen inställning markerad eller ogiltig domän.";
 $text['message-copy_failed']['uk-ua'] = "Немає Налаштування перевірених або ненадійних доменів";
 $text['message-copy_failed']['tr-tr'] = "Ayar kontrol edilmedi veya geçersiz etki alanı yok";
-$text['message-copy_failed']['zh-cn'] = "未检查设置或域无效";
+$text['message-copy_failed']['zh-cn'] = "未选中任何设置项或域无效";
 $text['message-copy_failed']['ja-jp'] = "設定がチェックされていない、またはドメインが無効です";
 $text['message-copy_failed']['ko-kr'] = "선택된 설정이 없거나 유효하지 않은 도메인";
 
@@ -538,7 +538,7 @@ $text['label-web_fonts']['ru-ru'] = "Веб-шрифты";
 $text['label-web_fonts']['sv-se'] = "web teckensnitt";
 $text['label-web_fonts']['uk-ua'] = "веб-шрифти";
 $text['label-web_fonts']['tr-tr'] = "Web yazı tipleri";
-$text['label-web_fonts']['zh-cn'] = "网络字体";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
 $text['label-web_fonts']['ja-jp'] = "ウェブフォント";
 $text['label-web_fonts']['ko-kr'] = "웹폰트";
 
@@ -619,7 +619,7 @@ $text['label-superfine']['ru-ru'] = "Первоклассный";
 $text['label-superfine']['sv-se'] = "Superfin";
 $text['label-superfine']['uk-ua'] = "Суперфін";
 $text['label-superfine']['tr-tr'] = "Süper İnce";
-$text['label-superfine']['zh-cn'] = "超细";
+$text['label-superfine']['zh-cn'] = "超精细";
 $text['label-superfine']['ja-jp'] = "スーパーファイン";
 $text['label-superfine']['ko-kr'] = "지나치게 섬세한";
 
@@ -646,7 +646,7 @@ $text['label-static']['ru-ru'] = "Статичный";
 $text['label-static']['sv-se'] = "Statisk";
 $text['label-static']['uk-ua'] = "статичний";
 $text['label-static']['tr-tr'] = "Statik";
-$text['label-static']['zh-cn'] = "静止的";
+$text['label-static']['zh-cn'] = "静态";
 $text['label-static']['ja-jp'] = "スタティック";
 $text['label-static']['ko-kr'] = "공전";
 
@@ -673,7 +673,7 @@ $text['label-reference']['ru-ru'] = "Вид";
 $text['label-reference']['sv-se'] = "Referens";
 $text['label-reference']['uk-ua'] = "посилання";
 $text['label-reference']['tr-tr'] = "Görmek";
-$text['label-reference']['zh-cn'] = "看";
+$text['label-reference']['zh-cn'] = "参见";
 $text['label-reference']['ja-jp'] = "見る";
 $text['label-reference']['ko-kr'] = "보다";
 
@@ -700,7 +700,7 @@ $text['label-right']['ru-ru'] = "Правый";
 $text['label-right']['sv-se'] = "Höger";
 $text['label-right']['uk-ua'] = "правий";
 $text['label-right']['tr-tr'] = "Sağ";
-$text['label-right']['zh-cn'] = "正确的";
+$text['label-right']['zh-cn'] = "右对齐";
 $text['label-right']['ja-jp'] = "右";
 $text['label-right']['ko-kr'] = "오른쪽";
 
@@ -754,7 +754,7 @@ $text['label-normal']['ru-ru'] = "Нормальный";
 $text['label-normal']['sv-se'] = "Normal";
 $text['label-normal']['uk-ua'] = "Нормально.";
 $text['label-normal']['tr-tr'] = "Normal";
-$text['label-normal']['zh-cn'] = "普通的";
+$text['label-normal']['zh-cn'] = "标准";
 $text['label-normal']['ja-jp'] = "普通";
 $text['label-normal']['ko-kr'] = "정상";
 
@@ -781,7 +781,7 @@ $text['label-none']['ru-ru'] = "Никто";
 $text['label-none']['sv-se'] = "Ingen";
 $text['label-none']['uk-ua'] = "жоден";
 $text['label-none']['tr-tr'] = "Hiçbiri";
-$text['label-none']['zh-cn'] = "没有任何";
+$text['label-none']['zh-cn'] = "无";
 $text['label-none']['ja-jp'] = "なし";
 $text['label-none']['ko-kr'] = "없음";
 
@@ -808,7 +808,7 @@ $text['label-left']['ru-ru'] = "Слева";
 $text['label-left']['sv-se'] = "Vänster";
 $text['label-left']['uk-ua'] = "лівий";
 $text['label-left']['tr-tr'] = "Sol";
-$text['label-left']['zh-cn'] = "左边";
+$text['label-left']['zh-cn'] = "左对齐";
 $text['label-left']['ja-jp'] = "左";
 $text['label-left']['ko-kr'] = "왼쪽";
 
@@ -835,7 +835,7 @@ $text['label-inline']['ru-ru'] = "В соответствии";
 $text['label-inline']['sv-se'] = "I kö";
 $text['label-inline']['uk-ua'] = "В лінію";
 $text['label-inline']['tr-tr'] = "Çizgide";
-$text['label-inline']['zh-cn'] = "排队";
+$text['label-inline']['zh-cn'] = "行内";
 $text['label-inline']['ja-jp'] = "列をなして";
 $text['label-inline']['ko-kr'] = "인라인";
 
@@ -862,7 +862,7 @@ $text['label-image']['ru-ru'] = "Изображение";
 $text['label-image']['sv-se'] = "Bild";
 $text['label-image']['uk-ua'] = "зображення";
 $text['label-image']['tr-tr'] = "İmaj";
-$text['label-image']['zh-cn'] = "图像";
+$text['label-image']['zh-cn'] = "图片";
 $text['label-image']['ja-jp'] = "画像";
 $text['label-image']['ko-kr'] = "영상";
 
@@ -889,7 +889,7 @@ $text['label-fixed']['ru-ru'] = "Зафиксированный";
 $text['label-fixed']['sv-se'] = "Fast";
 $text['label-fixed']['uk-ua'] = "Виправлено";
 $text['label-fixed']['tr-tr'] = "Sabit";
-$text['label-fixed']['zh-cn'] = "固定的";
+$text['label-fixed']['zh-cn'] = "固定";
 $text['label-fixed']['ja-jp'] = "修理済み";
 $text['label-fixed']['ko-kr'] = "결정된";
 
@@ -916,7 +916,7 @@ $text['label-side']['ru-ru'] = "Сторона";
 $text['label-side']['sv-se'] = "sida";
 $text['label-side']['uk-ua'] = "сторона";
 $text['label-side']['tr-tr'] = "Taraf";
-$text['label-side']['zh-cn'] = "边";
+$text['label-side']['zh-cn'] = "侧边";
 $text['label-side']['ja-jp'] = "側";
 $text['label-side']['ko-kr'] = "옆";
 
@@ -943,7 +943,7 @@ $text['label-fine']['ru-ru'] = "Отлично";
 $text['label-fine']['sv-se'] = "Fin";
 $text['label-fine']['uk-ua'] = "добре";
 $text['label-fine']['tr-tr'] = "İyi";
-$text['label-fine']['zh-cn'] = "美好的";
+$text['label-fine']['zh-cn'] = "精细";
 $text['label-fine']['ja-jp'] = "大丈夫";
 $text['label-fine']['ko-kr'] = "괜찮은";
 
@@ -970,7 +970,7 @@ $text['label-center']['ru-ru'] = "Центр";
 $text['label-center']['sv-se'] = "Centrum";
 $text['label-center']['uk-ua'] = "центр";
 $text['label-center']['tr-tr'] = "Merkez";
-$text['label-center']['zh-cn'] = "中心";
+$text['label-center']['zh-cn'] = "居中";
 $text['label-center']['ja-jp'] = "センター";
 $text['label-center']['ko-kr'] = "센터";
 
@@ -1024,7 +1024,7 @@ $text['label-24-hour']['ru-ru'] = "24-часовой";
 $text['label-24-hour']['sv-se'] = "24-timmars";
 $text['label-24-hour']['uk-ua'] = "24-годинний";
 $text['label-24-hour']['tr-tr'] = "24 saat";
-$text['label-24-hour']['zh-cn'] = "24小时";
+$text['label-24-hour']['zh-cn'] = "24 小时制";
 $text['label-24-hour']['ja-jp'] = "24時間";
 $text['label-24-hour']['ko-kr'] = "24시간";
 
@@ -1051,7 +1051,7 @@ $text['label-12-hour']['ru-ru'] = "12-часовой";
 $text['label-12-hour']['sv-se'] = "12-timmars";
 $text['label-12-hour']['uk-ua'] = "12-годинний";
 $text['label-12-hour']['tr-tr'] = "12 saat";
-$text['label-12-hour']['zh-cn'] = "12小时";
+$text['label-12-hour']['zh-cn'] = "12 小时制";
 $text['label-12-hour']['ja-jp'] = "12時間";
 $text['label-12-hour']['ko-kr'] = "12시간";
 
@@ -1105,7 +1105,7 @@ $text['label-days']['ru-ru'] = "День(ы)";
 $text['label-days']['sv-se'] = "Dag(er)";
 $text['label-days']['uk-ua'] = "День(и)";
 $text['label-days']['tr-tr'] = "günler";
-$text['label-days']['zh-cn'] = "日";
+$text['label-days']['zh-cn'] = "天";
 $text['label-days']['ja-jp'] = "日(日)";
 $text['label-days']['ko-kr'] = "일()";
 
@@ -1132,7 +1132,7 @@ $text['label-messages']['ru-ru'] = "Сообщение(и)";
 $text['label-messages']['sv-se'] = "Meddelande(s)";
 $text['label-messages']['uk-ua'] = "Повідомлення(и)";
 $text['label-messages']['tr-tr'] = "Mesaj";
-$text['label-messages']['zh-cn'] = "讯息";
+$text['label-messages']['zh-cn'] = "条消息";
 $text['label-messages']['ja-jp'] = "メッセージ";
 $text['label-messages']['ko-kr'] = "메시지";
 
@@ -1159,7 +1159,7 @@ $text['label-image_text']['ru-ru'] = "Изображение и текст";
 $text['label-image_text']['sv-se'] = "Bild och text";
 $text['label-image_text']['uk-ua'] = "Зображення та текст";
 $text['label-image_text']['tr-tr'] = "Resim ve Metin";
-$text['label-image_text']['zh-cn'] = "图片和文字";
+$text['label-image_text']['zh-cn'] = "图文";
 $text['label-image_text']['ja-jp'] = "画像とテキスト";
 $text['label-image_text']['ko-kr'] = "이미지 및 텍스트";
 
@@ -1213,7 +1213,7 @@ $text['label-base64']['ru-ru'] = "База 64";
 $text['label-base64']['sv-se'] = "Bas 64";
 $text['label-base64']['uk-ua'] = "Основа 64";
 $text['label-base64']['tr-tr'] = "Taban 64";
-$text['label-base64']['zh-cn'] = "64位";
+$text['label-base64']['zh-cn'] = "Base64";
 $text['label-base64']['ja-jp'] = "64 進数";
 $text['label-base64']['ko-kr'] = "기본 64";
 
@@ -1240,7 +1240,7 @@ $text['label-dynamic']['ru-ru'] = "Динамический";
 $text['label-dynamic']['sv-se'] = "Dynamisk";
 $text['label-dynamic']['uk-ua'] = "Динамічний";
 $text['label-dynamic']['tr-tr'] = "Dinamik";
-$text['label-dynamic']['zh-cn'] = "动态的";
+$text['label-dynamic']['zh-cn'] = "动态";
 $text['label-dynamic']['ja-jp'] = "ダイナミック";
 $text['label-dynamic']['ko-kr'] = "동적";
 
@@ -1267,7 +1267,7 @@ $text['label-single']['ru-ru'] = "Одинокий";
 $text['label-single']['sv-se'] = "Enda";
 $text['label-single']['uk-ua'] = "неодружений";
 $text['label-single']['tr-tr'] = "Bekar";
-$text['label-single']['zh-cn'] = "单身的";
+$text['label-single']['zh-cn'] = "单个";
 $text['label-single']['ja-jp'] = "シングル";
 $text['label-single']['ko-kr'] = "하나의";
 
@@ -1294,7 +1294,7 @@ $text['label-multiple']['ru-ru'] = "Несколько";
 $text['label-multiple']['sv-se'] = "Flera olika";
 $text['label-multiple']['uk-ua'] = "множинний";
 $text['label-multiple']['tr-tr'] = "Çoklu";
-$text['label-multiple']['zh-cn'] = "多种的";
+$text['label-multiple']['zh-cn'] = "多个";
 $text['label-multiple']['ja-jp'] = "多数";
 $text['label-multiple']['ko-kr'] = "다수의";
 
@@ -1348,7 +1348,7 @@ $text['header-default_setting-edit']['ru-ru'] = "Настройки по умо�
 $text['header-default_setting-edit']['sv-se'] = "Standard Inställning";
 $text['header-default_setting-edit']['uk-ua'] = "Налаштування за замовчуванням";
 $text['header-default_setting-edit']['tr-tr'] = "Varsayılan ayarlar";
-$text['header-default_setting-edit']['zh-cn'] = "默认设置";
+$text['header-default_setting-edit']['zh-cn'] = "默认设置项";
 $text['header-default_setting-edit']['ja-jp'] = "デフォルト設定";
 $text['header-default_setting-edit']['ko-kr'] = "기본 설정";
 
@@ -1375,7 +1375,7 @@ $text['header-default_setting-add']['ru-ru'] = "Добавить настрой�
 $text['header-default_setting-add']['sv-se'] = "Lägg Till Standard Inställning";
 $text['header-default_setting-add']['uk-ua'] = "Налаштування за замовчуванням";
 $text['header-default_setting-add']['tr-tr'] = "Varsayılan Ayar Ekle";
-$text['header-default_setting-add']['zh-cn'] = "默认设置 添加";
+$text['header-default_setting-add']['zh-cn'] = "添加默认设置项";
 $text['header-default_setting-add']['ja-jp'] = "デフォルト設定の追加";
 $text['header-default_setting-add']['ko-kr'] = "기본 설정 추가";
 
@@ -1429,7 +1429,7 @@ $text['description-enabled']['ru-ru'] = "Установите статус эт�
 $text['description-enabled']['sv-se'] = "Välj status på denna standardinställning.";
 $text['description-enabled']['uk-ua'] = "Встановити статус цього параметра за замовчуванням.";
 $text['description-enabled']['tr-tr'] = "Bu varsayılan ayarın durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "确定这一缺省情况。";
+$text['description-enabled']['zh-cn'] = "设置此默认项的启用状态。";
 $text['description-enabled']['ja-jp'] = "このデフォルト設定のステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "이 기본 설정의 상태를 설정합니다.";
 
@@ -1456,7 +1456,7 @@ $text['description-default_settings']['ru-ru'] = "Настройки, испол
 $text['description-default_settings']['sv-se'] = "Inställning används för alla domäner.";
 $text['description-default_settings']['uk-ua'] = "Налаштування, що використовуються для всіх доменів.";
 $text['description-default_settings']['tr-tr'] = "Tüm alanlar için kullanılan ayarlar.";
-$text['description-default_settings']['zh-cn'] = "用于所有域的设置。";
+$text['description-default_settings']['zh-cn'] = "适用于所有域的设置。";
 $text['description-default_settings']['ja-jp'] = "すべてのドメインに使用される設定。";
 $text['description-default_settings']['ko-kr'] = "모든 도메인에 사용되는 설정입니다.";
 
@@ -1483,7 +1483,7 @@ $text['description-default_setting-edit']['ru-ru'] = "Настройки, исп
 $text['description-default_setting-edit']['sv-se'] = "Inställning används för alla domäner.";
 $text['description-default_setting-edit']['uk-ua'] = "Налаштування, що використовуються для всіх доменів.";
 $text['description-default_setting-edit']['tr-tr'] = "Tüm alanlar için kullanılan ayarlar.";
-$text['description-default_setting-edit']['zh-cn'] = "用于所有域的设置。";
+$text['description-default_setting-edit']['zh-cn'] = "适用于所有域的设置。";
 $text['description-default_setting-edit']['ja-jp'] = "すべてのドメインに使用される設定。";
 $text['description-default_setting-edit']['ko-kr'] = "모든 도메인에 사용되는 설정입니다.";
 
@@ -1510,7 +1510,7 @@ $text['description-default_setting-add']['ru-ru'] = "Настройки, исп�
 $text['description-default_setting-add']['sv-se'] = "Inställning används för alla domäner.";
 $text['description-default_setting-add']['uk-ua'] = "Налаштування, що використовуються для всіх доменів.";
 $text['description-default_setting-add']['tr-tr'] = "Tüm alanlar için kullanılan ayarlar.";
-$text['description-default_setting-add']['zh-cn'] = "用于所有域的设置。";
+$text['description-default_setting-add']['zh-cn'] = "适用于所有域的设置。";
 $text['description-default_setting-add']['ja-jp'] = "すべてのドメインに使用される設定。";
 $text['description-default_setting-add']['ko-kr'] = "모든 도메인에 사용되는 설정입니다.";
 
@@ -1537,7 +1537,7 @@ $text['description-default_setting_profile']['ru-ru'] = "Управление ч
 $text['description-default_setting_profile']['sv-se'] = "Hantera tidszon, språk och andra globala inställningar.";
 $text['description-default_setting_profile']['uk-ua'] = "Керуйте часовим поясом, мовою та іншими глобальними налаштуваннями.";
 $text['description-default_setting_profile']['tr-tr'] = "Saat Dilimini, Dili ve diğer genel ayarları yönetin.";
-$text['description-default_setting_profile']['zh-cn'] = "管理时区、语言和其他全局设置。";
+$text['description-default_setting_profile']['zh-cn'] = "管理时区、语言等全局设置。";
 $text['description-default_setting_profile']['ja-jp'] = "タイムゾーン、言語、およびその他のグローバル設定を管理します。";
 $text['description-default_setting_profile']['ko-kr'] = "시간대, 언어 및 기타 글로벌 설정을 관리합니다.";
 
@@ -1618,7 +1618,7 @@ $text['description-time_format']['ru-ru'] = "Выберите формат вр�
 $text['description-time_format']['sv-se'] = "Välj tidsformat.";
 $text['description-time_format']['uk-ua'] = "Оберіть формат часу.";
 $text['description-time_format']['tr-tr'] = "Zaman formatını seçin.";
-$text['description-time_format']['zh-cn'] = "选择时间格式.";
+$text['description-time_format']['zh-cn'] = "选择时间格式。";
 $text['description-time_format']['ja-jp'] = "時間の形式を選択してください.";
 $text['description-time_format']['ko-kr'] = "시간 형식을 선택하세요.";
 
@@ -1699,7 +1699,7 @@ $text['button-toggle']['ru-ru'] = "Переключать";
 $text['button-toggle']['sv-se'] = "Växla";
 $text['button-toggle']['uk-ua'] = "Перемикач";
 $text['button-toggle']['tr-tr'] = "Geçiş yapmak";
-$text['button-toggle']['zh-cn'] = "切换";
+$text['button-toggle']['zh-cn'] = "切换状态";
 $text['button-toggle']['ja-jp'] = "トグル";
 $text['button-toggle']['ko-kr'] = "비녀장";
 
@@ -1725,7 +1725,7 @@ $text['label-custom']['ro-ro'] = "Personalizat";
 $text['label-custom']['ru-ru'] = "Пользователь";
 $text['label-custom']['sv-se'] = "Anpassad";
 $text['label-custom']['uk-ua'] = "Користування";
-$text['label-custom']['zh-cn'] = "风俗";
+$text['label-custom']['zh-cn'] = "自定义";
 $text['label-custom']['ja-jp'] = "カスタム";
 $text['label-custom']['ko-kr'] = "관습";
 
@@ -1855,6 +1855,6 @@ $text['description-theme']['ro-ro'] = "Selectați o temă.";
 $text['description-theme']['ru-ru'] = "Выберите тему.";
 $text['description-theme']['sv-se'] = "Välj ett tema.";
 $text['description-theme']['uk-ua'] = "Оберіть тему.";
-$text['description-theme']['zh-cn'] = "选择一个主题。";
+$text['description-theme']['zh-cn'] = "选择主题。";
 $text['description-theme']['ja-jp'] = "テーマを選択してください。";
 $text['description-theme']['ko-kr'] = "테마를 선택하세요.";

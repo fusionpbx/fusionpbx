@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Шаблоны электронной почты";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "E-postmallar";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Шаблони електронної пошти";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "电子邮件模板";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "邮件模板";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "メール テンプレート";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "이메일 템플릿";
 	$apps[$x]['menu'][$y]['uuid'] = "5e548de3-ff1a-44e4-a2e6-f3917dac85a3";

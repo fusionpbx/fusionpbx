@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Управление одним доменом или несколькими доменами для нескольких пользователей";
 		$apps[$x]['description']['sv-se'] = "Hantera en enda domän eller flera domäner för flera hyresgäster.";
 		$apps[$x]['description']['uk-ua'] = "Керуйте одним або декількома доменами для кількох орендарів.";
+		$apps[$x]['description']['zh-cn'] = "管理单个域或多租户环境下的多个域。";
 
 	//permission details
 		$y=0;

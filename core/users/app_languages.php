@@ -50,7 +50,7 @@ $text['title-user_edit']['ru-ru'] = "Редактирование пользов
 $text['title-user_edit']['sv-se'] = "Användarredigering";
 $text['title-user_edit']['uk-ua'] = "Редагування користувачів";
 $text['title-user_edit']['tr-tr'] = "Kullanıcı Düzenleme";
-$text['title-user_edit']['zh-cn'] = "用户编辑";
+$text['title-user_edit']['zh-cn'] = "编辑用户";
 $text['title-user_edit']['ja-jp'] = "ユーザー編集";
 $text['title-user_edit']['ko-kr'] = "사용자 편집";
 
@@ -78,7 +78,7 @@ $text['title-user_import']['ru-ru'] = "Импорт";
 $text['title-user_import']['sv-se'] = "Importera";
 $text['title-user_import']['uk-ua'] = "Імпорт користувача";
 $text['title-user_import']['tr-tr'] = "İçe Aktar";
-$text['title-user_import']['zh-cn'] = "用户导入";
+$text['title-user_import']['zh-cn'] = "导入用户";
 $text['title-user_import']['ja-jp'] = "ユーザーインポート";
 $text['title-user_import']['ko-kr'] = "사용자 가져 오기";
 
@@ -105,7 +105,7 @@ $text['description-users']['ru-ru'] = "Добавление, изменение,
 $text['description-users']['sv-se'] = "Lägg till, ändra, ta bort och sök användare.";
 $text['description-users']['uk-ua'] = "Додавання, редагування, видалення та пошук користувачів";
 $text['description-users']['tr-tr'] = "Kullanıcı ekleyin, düzenleyin, silin ve arayın.";
-$text['description-users']['zh-cn'] = "增加、编辑、删除和搜索用户。";
+$text['description-users']['zh-cn'] = "添加、编辑、删除和搜索用户。";
 $text['description-users']['ja-jp'] = "ユーザの追加、編集、削除、検索を行います。";
 $text['description-users']['ko-kr'] = "추가, 편집, 삭제 및 검색 사용자.";
 
@@ -132,7 +132,7 @@ $text['description-user_profile']['ru-ru'] = "Вы можете использо
 $text['description-user_profile']['sv-se'] = "Du kan använda ditt konto-profil för att uppdatera din e-postadress, lösenord eller andra profilinställningar.";
 $text['description-user_profile']['uk-ua'] = "Ви можете використовувати профіль облікового запису для оновлення адреси електронної пошти, пароля або інших налаштувань профілю.";
 $text['description-user_profile']['tr-tr'] = "Hesabınız profili kullanarak e-posta adresinizi, şifrenizi veya diğer profil ayarlarını güncelleyebilirsiniz.";
-$text['description-user_profile']['zh-cn'] = "您可以使用您的账户资料来更新您的电子邮件地址、密码或其他资料设置。";
+$text['description-user_profile']['zh-cn'] = "您可以在个人资料中修改电子邮箱地址、密码和其他账户设置。";
 $text['description-user_profile']['ja-jp'] = "アカウントプロフィールを使用して、メールアドレス、パスワード、またはプロフィールの他の設定を更新できます。";
 $text['description-user_profile']['ko-kr'] = "계정 프로필을 사용하여 이메일 주소, 비밀번호 또는 다른 프로필 설정을 업데이트할 수 있습니다.";
 
@@ -159,7 +159,7 @@ $text['title-user_manager']['ru-ru'] = "Управление пользоват�
 $text['title-user_manager']['sv-se'] = "Användare";
 $text['title-user_manager']['uk-ua'] = "Користувачі";
 $text['title-user_manager']['tr-tr'] = "Kullanıcı yönetici";
-$text['title-user_manager']['zh-cn'] = "用户管理人";
+$text['title-user_manager']['zh-cn'] = "用户管理";
 $text['title-user_manager']['ja-jp'] = "ユーザーマネージャー";
 $text['title-user_manager']['ko-kr'] = "사용자 관리자";
 
@@ -213,7 +213,7 @@ $text['option-true']['ru-ru'] = "Да";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "Так";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -240,7 +240,7 @@ $text['option-on_break']['ru-ru'] = "Отошел";
 $text['option-on_break']['sv-se'] = "På Rast";
 $text['option-on_break']['uk-ua'] = "На перерві";
 $text['option-on_break']['tr-tr'] = "Molada";
-$text['option-on_break']['zh-cn'] = "休息";
+$text['option-on_break']['zh-cn'] = "小休";
 $text['option-on_break']['ja-jp'] = "休んで";
 $text['option-on_break']['ko-kr'] = "쉬는 중";
 
@@ -267,7 +267,7 @@ $text['option-logged_out']['ru-ru'] = "Вышел";
 $text['option-logged_out']['sv-se'] = "Utloggad";
 $text['option-logged_out']['uk-ua'] = "Вийшов";
 $text['option-logged_out']['tr-tr'] = "Çıkış yapıldı";
-$text['option-logged_out']['zh-cn'] = "登出";
+$text['option-logged_out']['zh-cn'] = "已签出";
 $text['option-logged_out']['ja-jp'] = "ログアウト";
 $text['option-logged_out']['ko-kr'] = "로그아웃";
 
@@ -294,7 +294,7 @@ $text['option-global']['ru-ru'] = "Глобальный";
 $text['option-global']['sv-se'] = "Global";
 $text['option-global']['uk-ua'] = "Глобально";
 $text['option-global']['tr-tr'] = "Küresel";
-$text['option-global']['zh-cn'] = "全球";
+$text['option-global']['zh-cn'] = "全局";
 $text['option-global']['ja-jp'] = "グローバル";
 $text['option-global']['ko-kr'] = "글로벌";
 
@@ -321,7 +321,7 @@ $text['option-false']['ru-ru'] = "ЛОЖЬ";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "помилковий";
 $text['option-false']['tr-tr'] = "YANLIŞ";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -348,7 +348,7 @@ $text['option-do_not_disturb']['ru-ru'] = "Не беспокоить (DND)";
 $text['option-do_not_disturb']['sv-se'] = "Stör ej";
 $text['option-do_not_disturb']['uk-ua'] = "Не турбувати";
 $text['option-do_not_disturb']['tr-tr'] = "Rahatsız etmeyin";
-$text['option-do_not_disturb']['zh-cn'] = "请勿打扰";
+$text['option-do_not_disturb']['zh-cn'] = "免打扰";
 $text['option-do_not_disturb']['ja-jp'] = "邪魔しないでください";
 $text['option-do_not_disturb']['ko-kr'] = "방해하지 마";
 
@@ -375,7 +375,7 @@ $text['option-available_on_demand']['ru-ru'] = "Доступен (по треб�
 $text['option-available_on_demand']['sv-se'] = "Tillgänglig (På Begäran)";
 $text['option-available_on_demand']['uk-ua'] = "Доступний (на вимогу)";
 $text['option-available_on_demand']['tr-tr'] = "Mevcut (Talep Üzerine)";
-$text['option-available_on_demand']['zh-cn'] = "可用（按需）";
+$text['option-available_on_demand']['zh-cn'] = "就绪（按需接听）";
 $text['option-available_on_demand']['ja-jp'] = "利用可能な(オンデマンド)";
 $text['option-available_on_demand']['ko-kr'] = "사용 가능 (주문형)";
 
@@ -402,7 +402,7 @@ $text['option-available']['ru-ru'] = "Доступен";
 $text['option-available']['sv-se'] = "Tillgänglig";
 $text['option-available']['uk-ua'] = "Доступний";
 $text['option-available']['tr-tr'] = "Mevcut";
-$text['option-available']['zh-cn'] = "可用的";
+$text['option-available']['zh-cn'] = "就绪";
 $text['option-available']['ja-jp'] = "利用できる";
 $text['option-available']['ko-kr'] = "사용 가능";
 
@@ -486,7 +486,7 @@ $text['option-switch_square']['ru-ru'] = "Квадратный переключ�
 $text['option-switch_square']['sv-se'] = "Fyrkantig strömbrytare";
 $text['option-switch_square']['uk-ua'] = "Квадратний перемикач";
 $text['option-switch_square']['tr-tr'] = "Kare Anahtar";
-$text['option-switch_square']['zh-cn'] = "正方形开关";
+$text['option-switch_square']['zh-cn'] = "方形开关";
 $text['option-switch_square']['ja-jp'] = "正方形スイッチ";
 $text['option-switch_square']['ko-kr'] = "스퀘어 스위치";
 
@@ -513,7 +513,7 @@ $text['message-username_exists']['ru-ru'] = "Имя пользователя у�
 $text['message-username_exists']['sv-se'] = "Användarnamnet Existerar Redan";
 $text['message-username_exists']['uk-ua'] = "Користувач вже існує";
 $text['message-username_exists']['tr-tr'] = "Kullanıcı adı zaten var";
-$text['message-username_exists']['zh-cn'] = "此用户名已存在";
+$text['message-username_exists']['zh-cn'] = "用户名已存在";
 $text['message-username_exists']['ja-jp'] = "ユーザー名 既に存在している";
 $text['message-username_exists']['ko-kr'] = "사용자 이름이 이미 존재합니다";
 
@@ -540,7 +540,7 @@ $text['message-password_mismatch']['ru-ru'] = "Пароли не совпада�
 $text['message-password_mismatch']['sv-se'] = "Lösenordet Stämmer Inte";
 $text['message-password_mismatch']['uk-ua'] = "Паролі не співпадають";
 $text['message-password_mismatch']['tr-tr'] = "Şifre eşleşmiyor";
-$text['message-password_mismatch']['zh-cn'] = "密码不匹配";
+$text['message-password_mismatch']['zh-cn'] = "两次输入的密码不一致";
 $text['message-password_mismatch']['ja-jp'] = "パスワード";
 $text['message-password_mismatch']['ko-kr'] = "암호 불일치";
 
@@ -567,7 +567,7 @@ $text['message-password_blank']['ru-ru'] = "Неверный пароль";
 $text['message-password_blank']['sv-se'] = "Ogiltigt Lösenord";
 $text['message-password_blank']['uk-ua'] = "Неправильний пароль";
 $text['message-password_blank']['tr-tr'] = "geçersiz şifre";
-$text['message-password_blank']['zh-cn'] = "无效密码";
+$text['message-password_blank']['zh-cn'] = "密码无效";
 $text['message-password_blank']['ja-jp'] = "無効なパスワード";
 $text['message-password_blank']['ko-kr'] = "유효하지 않은 비밀번호";
 
@@ -621,7 +621,7 @@ $text['message-maximum_users']['ru-ru'] = "Максимальное количе
 $text['message-maximum_users']['sv-se'] = "Max Antal Användare:";
 $text['message-maximum_users']['uk-ua'] = "Максимальна кількість користувачів";
 $text['message-maximum_users']['tr-tr'] = "Maksimum Kullanıcı Sayısı:";
-$text['message-maximum_users']['zh-cn'] = "最大用户：:";
+$text['message-maximum_users']['zh-cn'] = "用户数上限：";
 $text['message-maximum_users']['ja-jp'] = "最大ユーザー：:";
 $text['message-maximum_users']['ko-kr'] = "최대 사용자:";
 
@@ -648,7 +648,7 @@ $text['message-copy']['ru-ru'] = "Копирование выполнено";
 $text['message-copy']['sv-se'] = "Kopiering Slutförd";
 $text['message-copy']['uk-ua'] = "Скопійовано";
 $text['message-copy']['tr-tr'] = "Kopyalama Tamamlandı";
-$text['message-copy']['zh-cn'] = "副本完成";
+$text['message-copy']['zh-cn'] = "已复制";
 $text['message-copy']['ja-jp'] = "コピー完了";
 $text['message-copy']['ko-kr'] = "복사 완료";
 
@@ -675,7 +675,7 @@ $text['message-cannot_delete_own_account']['ru-ru'] = "Вы не можете у
 $text['message-cannot_delete_own_account']['sv-se'] = "Du kan inte ta bort ditt egna användarkonto. Logga in som en annan användare och försök igen.";
 $text['message-cannot_delete_own_account']['uk-ua'] = "Ви не можете видалити власний обліковий запис. Будь ласка, увійдіть під іншим користувачем, потім повторіть спробу.";
 $text['message-cannot_delete_own_account']['tr-tr'] = "Kendi kullanıcı hesabınızı silemezsiniz. Lütfen farklı bir kullanıcı olarak giriş yapın ve tekrar deneyin.";
-$text['message-cannot_delete_own_account']['zh-cn'] = "您不能删除自己的用户账户。 请登录为一个不同的用户,然后再次尝试。";
+$text['message-cannot_delete_own_account']['zh-cn'] = "无法删除当前登录的账户。请使用其他账户登录后重试。";
 $text['message-cannot_delete_own_account']['ja-jp'] = "ユーザーアカウントを削除することはできません。 別のユーザーとしてログインし、再度お試しください。";
 $text['message-cannot_delete_own_account']['ko-kr'] = "사용자 계정을 삭제할 수 없습니다. 다른 사용자로 로그인 한 다음 다시 시도하십시오.";
 
@@ -702,7 +702,7 @@ $text['message-invalid_user']['ru-ru'] = "Недействительный по�
 $text['message-invalid_user']['sv-se'] = "Ogiltig användare";
 $text['message-invalid_user']['uk-ua'] = "Недійсний користувач";
 $text['message-invalid_user']['tr-tr'] = "Geçersiz kullanıcı";
-$text['message-invalid_user']['zh-cn'] = "无效用户";
+$text['message-invalid_user']['zh-cn'] = "用户无效";
 $text['message-invalid_user']['ja-jp'] = "無効なユーザー";
 $text['message-invalid_user']['ko-kr'] = "잘못된 사용자";
 
@@ -729,7 +729,7 @@ $text['message-unsaved_changes']['ru-ru'] = "Несохраненные изме
 $text['message-unsaved_changes']['sv-se'] = "Osparade ändringar";
 $text['message-unsaved_changes']['uk-ua'] = "Незбережені зміни";
 $text['message-unsaved_changes']['tr-tr'] = "Kaydedilmemiş Değişiklikler";
-$text['message-unsaved_changes']['zh-cn'] = "未保存的更改";
+$text['message-unsaved_changes']['zh-cn'] = "更改尚未保存";
 $text['message-unsaved_changes']['ja-jp'] = "未保存の変更";
 $text['message-unsaved_changes']['ko-kr'] = "구원받지 않은 변화";
 
@@ -756,7 +756,7 @@ $text['message-green_border_passwords_match']['ru-ru'] = "Зеленые гра�
 $text['message-green_border_passwords_match']['sv-se'] = "Gröna fältkanter indikerar att skrivna lösenord matchar.";
 $text['message-green_border_passwords_match']['uk-ua'] = "Зелені межі поля вказують на збіг введених паролів.";
 $text['message-green_border_passwords_match']['tr-tr'] = "Yeşil alan sınırları, girilen şifrelerin eşleştiğini gösterir.";
-$text['message-green_border_passwords_match']['zh-cn'] = "绿色场边框表示键入密码匹配。";
+$text['message-green_border_passwords_match']['zh-cn'] = "密码输入框边框为绿色时，表示两次输入的密码一致。";
 $text['message-green_border_passwords_match']['ja-jp'] = "グリーンフィールドの境界線は、入力されたパスワードの一致を示しています。";
 $text['message-green_border_passwords_match']['ko-kr'] = "녹색 필드 테두리는 타이핑 된 암호 일치를 나타냅니다.";
 
@@ -783,7 +783,7 @@ $text['label-web_fonts']['ru-ru'] = "Шрифты Web";
 $text['label-web_fonts']['sv-se'] = "Webbtypsnitt";
 $text['label-web_fonts']['uk-ua'] = "веб-шрифти";
 $text['label-web_fonts']['tr-tr'] = "Web Yazı Tipleri";
-$text['label-web_fonts']['zh-cn'] = "网络字体";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
 $text['label-web_fonts']['ja-jp'] = "Webフォント";
 $text['label-web_fonts']['ko-kr'] = "웹 글꼴";
 
@@ -945,7 +945,7 @@ $text['label-time_zone']['ru-ru'] = "Часовой пояс";
 $text['label-time_zone']['sv-se'] = "Tidszon";
 $text['label-time_zone']['uk-ua'] = "Часовий пояс";
 $text['label-time_zone']['tr-tr'] = "Saat dilimi";
-$text['label-time_zone']['zh-cn'] = "时间区";
+$text['label-time_zone']['zh-cn'] = "时区";
 $text['label-time_zone']['ja-jp'] = "タイムゾーン";
 $text['label-time_zone']['ko-kr'] = "시간대";
 
@@ -972,7 +972,7 @@ $text['label-text']['ru-ru'] = "Текст";
 $text['label-text']['sv-se'] = "Text";
 $text['label-text']['uk-ua'] = "текст";
 $text['label-text']['tr-tr'] = "Metin";
-$text['label-text']['zh-cn'] = "案文";
+$text['label-text']['zh-cn'] = "文本";
 $text['label-text']['ja-jp'] = "テキスト";
 $text['label-text']['ko-kr'] = "텍스트";
 
@@ -999,7 +999,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "ステータス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -1026,7 +1026,7 @@ $text['label-static']['ru-ru'] = "Статичный";
 $text['label-static']['sv-se'] = "Statisk";
 $text['label-static']['uk-ua'] = "статичний";
 $text['label-static']['tr-tr'] = "Statik";
-$text['label-static']['zh-cn'] = "静止的";
+$text['label-static']['zh-cn'] = "静态";
 $text['label-static']['ja-jp'] = "スタティック";
 $text['label-static']['ko-kr'] = "공전";
 
@@ -1080,7 +1080,7 @@ $text['label-right']['ru-ru'] = "Справа";
 $text['label-right']['sv-se'] = "Höger";
 $text['label-right']['uk-ua'] = "правий";
 $text['label-right']['tr-tr'] = "Sağ";
-$text['label-right']['zh-cn'] = "权利";
+$text['label-right']['zh-cn'] = "右对齐";
 $text['label-right']['ja-jp'] = "右";
 $text['label-right']['ko-kr'] = "오른쪽";
 
@@ -1107,7 +1107,7 @@ $text['label-reference']['ru-ru'] = "Вид";
 $text['label-reference']['sv-se'] = "Referens";
 $text['label-reference']['uk-ua'] = "посилання";
 $text['label-reference']['tr-tr'] = "Görmek";
-$text['label-reference']['zh-cn'] = "看";
+$text['label-reference']['zh-cn'] = "参见";
 $text['label-reference']['ja-jp'] = "見る";
 $text['label-reference']['ko-kr'] = "보다";
 
@@ -1161,7 +1161,7 @@ $text['label-permission_description']['ru-ru'] = "Описание";
 $text['label-permission_description']['sv-se'] = "Beskrivning";
 $text['label-permission_description']['uk-ua'] = "Опис";
 $text['label-permission_description']['tr-tr'] = "Tanım";
-$text['label-permission_description']['zh-cn'] = "描述";
+$text['label-permission_description']['zh-cn'] = "说明";
 $text['label-permission_description']['ja-jp'] = "説明";
 $text['label-permission_description']['ko-kr'] = "설명";
 
@@ -1323,7 +1323,7 @@ $text['label-left']['ru-ru'] = "Слева";
 $text['label-left']['sv-se'] = "Vänster";
 $text['label-left']['uk-ua'] = "лівий";
 $text['label-left']['tr-tr'] = "Sol";
-$text['label-left']['zh-cn'] = "左边";
+$text['label-left']['zh-cn'] = "左对齐";
 $text['label-left']['ja-jp'] = "左";
 $text['label-left']['ko-kr'] = "왼쪽";
 
@@ -1377,7 +1377,7 @@ $text['label-inline']['ru-ru'] = "В соответствии";
 $text['label-inline']['sv-se'] = "Inline";
 $text['label-inline']['uk-ua'] = "В лінію";
 $text['label-inline']['tr-tr'] = "Çizgide";
-$text['label-inline']['zh-cn'] = "排队";
+$text['label-inline']['zh-cn'] = "行内";
 $text['label-inline']['ja-jp'] = "インライン";
 $text['label-inline']['ko-kr'] = "인라인";
 
@@ -1404,7 +1404,7 @@ $text['label-image']['ru-ru'] = "Изображение";
 $text['label-image']['sv-se'] = "Bild";
 $text['label-image']['uk-ua'] = "зображення";
 $text['label-image']['tr-tr'] = "Resim";
-$text['label-image']['zh-cn'] = "图像";
+$text['label-image']['zh-cn'] = "图片";
 $text['label-image']['ja-jp'] = "画像";
 $text['label-image']['ko-kr'] = "영상";
 
@@ -1431,7 +1431,7 @@ $text['label-groups']['ru-ru'] = "Группы";
 $text['label-groups']['sv-se'] = "Grupper";
 $text['label-groups']['uk-ua'] = "Групи";
 $text['label-groups']['tr-tr'] = "Gruplar";
-$text['label-groups']['zh-cn'] = "团体";
+$text['label-groups']['zh-cn'] = "用户组";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "여러 떼";
 
@@ -1458,7 +1458,7 @@ $text['label-group']['ru-ru'] = "Группа";
 $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
 $text['label-group']['tr-tr'] = "Grup";
-$text['label-group']['zh-cn'] = "그룹";
+$text['label-group']['zh-cn'] = "用户组";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -1512,7 +1512,7 @@ $text['label-global']['ru-ru'] = "Глобальный";
 $text['label-global']['sv-se'] = "Global";
 $text['label-global']['uk-ua'] = "Глобально";
 $text['label-global']['tr-tr'] = "Küresel";
-$text['label-global']['zh-cn'] = "全球";
+$text['label-global']['zh-cn'] = "全局";
 $text['label-global']['ja-jp'] = "グローバル";
 $text['label-global']['ko-kr'] = "글로벌";
 
@@ -1620,7 +1620,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1647,7 +1647,7 @@ $text['label-contact']['ru-ru'] = "Контакт";
 $text['label-contact']['sv-se'] = "Kontakt";
 $text['label-contact']['uk-ua'] = "Контакт";
 $text['label-contact']['tr-tr'] = "Temas etmek";
-$text['label-contact']['zh-cn'] = "联系";
+$text['label-contact']['zh-cn'] = "联系人";
 $text['label-contact']['ja-jp'] = "コンタクト";
 $text['label-contact']['ko-kr'] = "연락하다";
 
@@ -1755,7 +1755,7 @@ $text['label-characters']['ru-ru'] = "символов";
 $text['label-characters']['sv-se'] = "Tecken";
 $text['label-characters']['uk-ua'] = "персонажі";
 $text['label-characters']['tr-tr'] = "Geçersiz Şifre Uzunluğu";
-$text['label-characters']['zh-cn'] = "密码长度无效";
+$text['label-characters']['zh-cn'] = "字符";
 $text['label-characters']['ja-jp'] = "無効なパスワードの長さ";
 $text['label-characters']['ko-kr'] = "잘못된 비밀번호 길이";
 
@@ -1782,7 +1782,7 @@ $text['label-required']['ru-ru'] = "Необходимый";
 $text['label-required']['sv-se'] = "Krav";
 $text['label-required']['uk-ua'] = "вимагається";
 $text['label-required']['tr-tr'] = "Gerekli";
-$text['label-required']['zh-cn'] = "必需的";
+$text['label-required']['zh-cn'] = "密码要求";
 $text['label-required']['ja-jp'] = "必要";
 $text['label-required']['ko-kr'] = "필수의";
 
@@ -1836,7 +1836,7 @@ $text['label-lowercase']['ru-ru'] = "Нижний регистр";
 $text['label-lowercase']['sv-se'] = "Gemener";
 $text['label-lowercase']['uk-ua'] = "Малі літери";
 $text['label-lowercase']['tr-tr'] = "Küçük harf";
-$text['label-lowercase']['zh-cn'] = "小写";
+$text['label-lowercase']['zh-cn'] = "小写字母";
 $text['label-lowercase']['ja-jp'] = "小文字";
 $text['label-lowercase']['ko-kr'] = "소문자";
 
@@ -1863,7 +1863,7 @@ $text['label-uppercase']['ru-ru'] = "Верхний регистр";
 $text['label-uppercase']['sv-se'] = "Versaler";
 $text['label-uppercase']['uk-ua'] = "Великі літери";
 $text['label-uppercase']['tr-tr'] = "Büyük harf";
-$text['label-uppercase']['zh-cn'] = "大写";
+$text['label-uppercase']['zh-cn'] = "大写字母";
 $text['label-uppercase']['ja-jp'] = "大文字";
 $text['label-uppercase']['ko-kr'] = "대문자";
 
@@ -1890,7 +1890,7 @@ $text['label-special']['ru-ru'] = "Особенный";
 $text['label-special']['sv-se'] = "Särskild";
 $text['label-special']['uk-ua'] = "Особливий";
 $text['label-special']['tr-tr'] = "Özel";
-$text['label-special']['zh-cn'] = "特别的";
+$text['label-special']['zh-cn'] = "特殊字符";
 $text['label-special']['ja-jp'] = "特別";
 $text['label-special']['ko-kr'] = "특별한";
 
@@ -1917,7 +1917,7 @@ $text['label-center']['ru-ru'] = "Центр";
 $text['label-center']['sv-se'] = "Centrum";
 $text['label-center']['uk-ua'] = "центр";
 $text['label-center']['tr-tr'] = "Merkez";
-$text['label-center']['zh-cn'] = "中心";
+$text['label-center']['zh-cn'] = "居中";
 $text['label-center']['ja-jp'] = "中心";
 $text['label-center']['ko-kr'] = "센터";
 
@@ -1971,7 +1971,7 @@ $text['label-api_key']['ru-ru'] = "Ключ API";
 $text['label-api_key']['sv-se'] = "API Nyckel";
 $text['label-api_key']['uk-ua'] = "Ключ API";
 $text['label-api_key']['tr-tr'] = "API Anahtarı";
-$text['label-api_key']['zh-cn'] = "API密钥";
+$text['label-api_key']['zh-cn'] = "API 密钥";
 $text['label-api_key']['ja-jp'] = "API キー";
 $text['label-api_key']['ko-kr'] = "API 키";
 
@@ -1998,7 +1998,7 @@ $text['label-message_key']['ru-ru'] = "Ключ Message";
 $text['label-message_key']['sv-se'] = "Message Nyckel";
 $text['label-message_key']['uk-ua'] = "Ключ Message";
 $text['label-message_key']['tr-tr'] = "Mesaj Anahtarı";
-$text['label-message_key']['zh-cn'] = "消息键";
+$text['label-message_key']['zh-cn'] = "消息密钥";
 $text['label-message_key']['ja-jp'] = "メッセージキー";
 $text['label-message_key']['ko-kr'] = "메시지 키";
 
@@ -2025,7 +2025,7 @@ $text['label-user_enabled']['ru-ru'] = "Включено";
 $text['label-user_enabled']['sv-se'] = "Aktiverad";
 $text['label-user_enabled']['uk-ua'] = "Включено";
 $text['label-user_enabled']['tr-tr'] = "Etkinleştirildi";
-$text['label-user_enabled']['zh-cn'] = "启用";
+$text['label-user_enabled']['zh-cn'] = "已启用";
 $text['label-user_enabled']['ja-jp'] = "有効";
 $text['label-user_enabled']['ko-kr'] = "사용";
 
@@ -2051,7 +2051,7 @@ $text['label-contact_note']['ro-ro'] = "Notă";
 $text['label-contact_note']['ru-ru'] = "Примечание";
 $text['label-contact_note']['sv-se'] = "Notering";
 $text['label-contact_note']['uk-ua'] = "Нотатка";
-$text['label-contact_note']['zh-cn'] = "笔记";
+$text['label-contact_note']['zh-cn'] = "备注";
 $text['label-contact_note']['ja-jp'] = "ノート";
 $text['label-contact_note']['ko-kr'] = "메모";
 
@@ -2105,7 +2105,7 @@ $text['label-24-hour']['ru-ru'] = "24-часовой";
 $text['label-24-hour']['sv-se'] = "24-Timmars";
 $text['label-24-hour']['uk-ua'] = "24-годинний";
 $text['label-24-hour']['tr-tr'] = "24 saat";
-$text['label-24-hour']['zh-cn'] = "24小时";
+$text['label-24-hour']['zh-cn'] = "24 小时制";
 $text['label-24-hour']['ja-jp'] = "24時間";
 $text['label-24-hour']['ko-kr'] = "24시간";
 
@@ -2132,7 +2132,7 @@ $text['label-12-hour']['ru-ru'] = "12-часовой";
 $text['label-12-hour']['sv-se'] = "12-Timmars";
 $text['label-12-hour']['uk-ua'] = "12-годинний";
 $text['label-12-hour']['tr-tr'] = "12 saat";
-$text['label-12-hour']['zh-cn'] = "12小时";
+$text['label-12-hour']['zh-cn'] = "12 小时制";
 $text['label-12-hour']['ja-jp'] = "12時間";
 $text['label-12-hour']['ko-kr'] = "12시간";
 
@@ -2159,7 +2159,7 @@ $text['label-dynamic']['ru-ru'] = "Динамический";
 $text['label-dynamic']['sv-se'] = "Dynamisk";
 $text['label-dynamic']['uk-ua'] = "Динамічний";
 $text['label-dynamic']['tr-tr'] = "Dinamik";
-$text['label-dynamic']['zh-cn'] = "动态的";
+$text['label-dynamic']['zh-cn'] = "动态";
 $text['label-dynamic']['ja-jp'] = "ダイナミック";
 $text['label-dynamic']['ko-kr'] = "다이나믹";
 
@@ -2186,7 +2186,7 @@ $text['label-single']['ru-ru'] = "Одинокий";
 $text['label-single']['sv-se'] = "Enda";
 $text['label-single']['uk-ua'] = "неодружений";
 $text['label-single']['tr-tr'] = "";
-$text['label-single']['zh-cn'] = "单身的";
+$text['label-single']['zh-cn'] = "单个";
 $text['label-single']['ja-jp'] = "シングル";
 $text['label-single']['ko-kr'] = "미혼";
 
@@ -2213,7 +2213,7 @@ $text['label-multiple']['ru-ru'] = "Несколько";
 $text['label-multiple']['sv-se'] = "Flera olika";
 $text['label-multiple']['uk-ua'] = "множинний";
 $text['label-multiple']['tr-tr'] = "Çoklu";
-$text['label-multiple']['zh-cn'] = "多重";
+$text['label-multiple']['zh-cn'] = "多个";
 $text['label-multiple']['ja-jp'] = "多重";
 $text['label-multiple']['ko-kr'] = "다수의";
 
@@ -2322,7 +2322,7 @@ $text['header-user_import']['ru-ru'] = "Импорт";
 $text['header-user_import']['sv-se'] = "Importera";
 $text['header-user_import']['uk-ua'] = "Імпорт користувача";
 $text['header-user_import']['tr-tr'] = "İçe Aktar";
-$text['header-user_import']['zh-cn'] = "用户导入";
+$text['header-user_import']['zh-cn'] = "导入用户";
 $text['header-user_import']['ja-jp'] = "ユーザーのインポート";
 $text['header-user_import']['ko-kr'] = "사용자 가져오기";
 
@@ -2349,7 +2349,7 @@ $text['description-user_manager']['ru-ru'] = "Добавление, измене
 $text['description-user_manager']['sv-se'] = "Lägg Till, editera, ta bort och sök användare.";
 $text['description-user_manager']['uk-ua'] = "Додавання, редагування, видалення та пошук користувачів";
 $text['description-user_manager']['tr-tr'] = "Kullanıcı ekleyin, düzenleyin, silin ve arayın.";
-$text['description-user_manager']['zh-cn'] = "增加、编辑、删除和搜索用户。";
+$text['description-user_manager']['zh-cn'] = "添加、编辑、删除和搜索用户。";
 $text['description-user_manager']['ja-jp'] = "ユーザの追加、編集、削除、検索を行います。";
 $text['description-user_manager']['ko-kr'] = "추가, 편집, 삭제 및 검색 사용자.";
 
@@ -2403,7 +2403,7 @@ $text['description-user_edit']['ru-ru'] = "Изменение информаци
 $text['description-user_edit']['sv-se'] = "Ändra användarinformation och grupp medlemskap.";
 $text['description-user_edit']['uk-ua'] = "Змініть інформацію користувача і членство в групі.";
 $text['description-user_edit']['tr-tr'] = "Kullanıcı bilgilerini ve grup üyeliğini düzenleyin.";
-$text['description-user_edit']['zh-cn'] = "编辑用户信息和组成员身份。";
+$text['description-user_edit']['zh-cn'] = "编辑用户信息及所属用户组。";
 $text['description-user_edit']['ja-jp'] = "ユーザー情報とグループ メンバーシップを編集します。";
 $text['description-user_edit']['ko-kr'] = "사용자 정보 및 그룹 회원 편집.";
 
@@ -2430,7 +2430,7 @@ $text['description-user_add']['ru-ru'] = "Чтобы добавить польз
 $text['description-user_add']['sv-se'] = "För att lägga till en användare, fyll i hela detta formulär. Alla fält måste fyllas i.";
 $text['description-user_add']['uk-ua'] = "Щоб додати користувача, будь ласка, заповніть цю форму повністю. Всі поля обов'язкові для заповнення.";
 $text['description-user_add']['tr-tr'] = "Kullanıcı eklemek için lütfen bu formu eksiksiz doldurunuz. Tüm alanlar zorunludur.";
-$text['description-user_add']['zh-cn'] = "添加用户,请填写这一表格。 需要所有领域。";
+$text['description-user_add']['zh-cn'] = "请完整填写此表单以添加用户，所有字段均为必填项。";
 $text['description-user_add']['ja-jp'] = "ユーザを追加するには、このフォームを完全に記入してください。 すべてのフィールドが必要です。";
 $text['description-user_add']['ko-kr'] = "사용자를 추가하려면 이 양식을 완전히 작성하십시오. 모든 분야가 요구됩니다.";
 
@@ -2484,7 +2484,7 @@ $text['description-status']['ru-ru'] = "Установить статус при
 $text['description-status']['sv-se'] = "Ange användarens status..";
 $text['description-status']['uk-ua'] = "Виберіть статус користувача";
 $text['description-status']['tr-tr'] = "Kullanıcının varlığını ayarlayın.";
-$text['description-status']['zh-cn'] = "设置用户的存在。";
+$text['description-status']['zh-cn'] = "设置用户的在线状态。";
 $text['description-status']['ja-jp'] = "ユーザーのプレゼンスを設定します。";
 $text['description-status']['ko-kr'] = "사용자의 프레즌스를 설정합니다.";
 
@@ -2511,7 +2511,7 @@ $text['description-enabled']['ru-ru'] = "Установить статус уч�
 $text['description-enabled']['sv-se'] = "Ange statusen på detta konto..";
 $text['description-enabled']['uk-ua'] = "Вкажіть стан цього облікового запису.";
 $text['description-enabled']['tr-tr'] = "Bu hesabın durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "确立该账户的地位。";
+$text['description-enabled']['zh-cn'] = "设置此账户的启用状态。";
 $text['description-enabled']['ja-jp'] = "このアカウントのステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "이 계정의 상태를 설정합니다.";
 
@@ -2538,7 +2538,7 @@ $text['description-contact_view']['ru-ru'] = "Посмотреть";
 $text['description-contact_view']['sv-se'] = "Visa";
 $text['description-contact_view']['uk-ua'] = "Перегляд";
 $text['description-contact_view']['tr-tr'] = "Görüş";
-$text['description-contact_view']['zh-cn'] = "观点";
+$text['description-contact_view']['zh-cn'] = "查看";
 $text['description-contact_view']['ja-jp'] = "ニュース";
 $text['description-contact_view']['ko-kr'] = "보다";
 
@@ -2565,7 +2565,7 @@ $text['description-contact']['ru-ru'] = "Назначить контакт дл�
 $text['description-contact']['sv-se'] = "Tilldela en kontakt till detta konto.";
 $text['description-contact']['uk-ua'] = "Призначити контакт в цей обліковий запис користувача.";
 $text['description-contact']['tr-tr'] = "Bu kullanıcı hesabına bir kişi atayın.";
-$text['description-contact']['zh-cn'] = "为该用户帐户分配一个联系人。";
+$text['description-contact']['zh-cn'] = "将联系人关联到此用户账户。";
 $text['description-contact']['ja-jp'] = "このユーザーアカウントに連絡先を割り当てます。";
 $text['description-contact']['ko-kr'] = "이 사용자 계정의 연락처를 할당합니다.";
 
@@ -2592,7 +2592,7 @@ $text['description-api_key']['ru-ru'] = "Введите ключ API (обычн
 $text['description-api_key']['sv-se'] = "Ange API nyckel (ofta UUID). API nyckeln borde vara 128 bit eller mer.";
 $text['description-api_key']['uk-ua'] = "Введіть ключ API, зазвичай UUID. Ключ API повинен бути 128 біт або більше.";
 $text['description-api_key']['tr-tr'] = "Bir anahtar oluşturmak için oluştur düğmesini kullanın.";
-$text['description-api_key']['zh-cn'] = "使用生成按钮创建密钥。";
+$text['description-api_key']['zh-cn'] = "单击“生成”创建密钥。";
 $text['description-api_key']['ja-jp'] = "生成ボタンを使用してキーを作成します。";
 $text['description-api_key']['ko-kr'] = "생성 버튼을 사용하여 키를 만듭니다.";
 
@@ -2619,7 +2619,7 @@ $text['description-message_key']['ru-ru'] = "Введите ключ API (обы
 $text['description-message_key']['sv-se'] = "Ange API nyckel (ofta UUID). API nyckeln borde vara 128 bit eller mer.";
 $text['description-message_key']['uk-ua'] = "Введіть ключ API, зазвичай UUID. Ключ API повинен бути 128 біт або більше.";
 $text['description-message_key']['tr-tr'] = "Bir anahtar oluşturmak için oluştur düğmesini kullanın.";
-$text['description-message_key']['zh-cn'] = "使用生成按钮创建密钥。";
+$text['description-message_key']['zh-cn'] = "单击“生成”创建密钥。";
 $text['description-message_key']['ja-jp'] = "生成ボタンを使用してキーを作成します。";
 $text['description-message_key']['ko-kr'] = "생성 버튼을 사용하여 키를 만듭니다.";
 
@@ -2672,7 +2672,7 @@ $text['description-user_type']['ru-ru'] = "Выберите «По умолча�
 $text['description-user_type']['sv-se'] = "Välj Standard för att aktivera inloggning eller för att inaktivera inloggning välj Virtuell.";
 $text['description-user_type']['uk-ua'] = "Виберіть «За замовчуванням», щоб увімкнути вхід, або щоб вимкнути вхід, виберіть «Віртуальний».";
 $text['description-user_type']['tr-tr'] = "Oturum açmayı etkinleştirmek için Varsayılan'ı seçin veya oturum açmayı devre dışı bırakmak için Sanal'ı seçin.";
-$text['description-user_type']['zh-cn'] = "选择“默认”以启用登录，或选择“虚拟”以禁用登录。";
+$text['description-user_type']['zh-cn'] = "选择“默认”可允许登录，选择“虚拟”可禁止登录。";
 $text['description-user_type']['ja-jp'] = "ログインを有効にする場合は「デフォルト」を選択し、ログインを無効にする場合は「仮想」を選択します。";
 $text['description-user_type']['ko-kr'] = "로그인을 활성화하려면 기본값을 선택하고 로그인을 비활성화하려면 가상을 선택합니다.";
 
@@ -2699,7 +2699,7 @@ $text['label-user_totp_secret']['ru-ru'] = "totp";
 $text['label-user_totp_secret']['sv-se'] = "Totp";
 $text['label-user_totp_secret']['uk-ua'] = "Твитнуть";
 $text['label-user_totp_secret']['tr-tr'] = "TOTP";
-$text['label-user_totp_secret']['zh-cn'] = "TOTP";
+$text['label-user_totp_secret']['zh-cn'] = "基于时间的一次性密码（TOTP）";
 $text['label-user_totp_secret']['ja-jp'] = "TOTP";
 $text['label-user_totp_secret']['ko-kr'] = "TOTP";
 
@@ -2726,7 +2726,7 @@ $text['description-user_totp_secret']['ru-ru'] = "Нажмите кнопку Н
 $text['description-user_totp_secret']['sv-se'] = "Tryck på Setup-knappen för att generera Time Base One Time-lösenordet.";
 $text['description-user_totp_secret']['uk-ua'] = "Натисніть кнопку Налаштування, щоб генерувати час на основі одного пароля часу.";
 $text['description-user_totp_secret']['tr-tr'] = "Zamana dayalı Tek Kullanımlık şifreyi oluşturmak için Kurulum düğmesine basın.";
-$text['description-user_totp_secret']['zh-cn'] = "按设置按钮生成基于时间的一次性密码。";
+$text['description-user_totp_secret']['zh-cn'] = "单击“设置”生成基于时间的一次性密码（TOTP）密钥。";
 $text['description-user_totp_secret']['ja-jp'] = "セットアップ ボタンを押して、時間ベースのワンタイム パスワードを生成します。";
 $text['description-user_totp_secret']['ko-kr'] = "시간 기반 일회용 암호를 생성하려면 설정 버튼을 누르십시오.";
 
@@ -2753,7 +2753,7 @@ $text['description-user_totp_qr_code']['ru-ru'] = "Сканируйте QR-ко�
 $text['description-user_totp_qr_code']['sv-se'] = "Skanna QR-koden med en Authenticator-app.";
 $text['description-user_totp_qr_code']['uk-ua'] = "Сканування QR-коду за допомогою програми Authenticator.";
 $text['description-user_totp_qr_code']['tr-tr'] = "QR kodunu bir Authenticator Uygulaması ile tarayın.";
-$text['description-user_totp_qr_code']['zh-cn'] = "使用验证器应用程序扫描二维码。";
+$text['description-user_totp_qr_code']['zh-cn'] = "使用身份验证应用扫描二维码。";
 $text['description-user_totp_qr_code']['ja-jp'] = "認証アプリで QR コードをスキャンします。";
 $text['description-user_totp_qr_code']['ko-kr'] = "OTP 앱으로 QR 코드를 스캔하세요.";
 
@@ -2780,7 +2780,7 @@ $text['description-user_totp_view']['ru-ru'] = "Показать, скрыть �
 $text['description-user_totp_view']['sv-se'] = "Visa, dölja eller inaktivera QR-koden.";
 $text['description-user_totp_view']['uk-ua'] = "Показати, приховати або вимкнути QR-код.";
 $text['description-user_totp_view']['tr-tr'] = "QR kodunu gösterin, gizleyin veya devre dışı bırakın.";
-$text['description-user_totp_view']['zh-cn'] = "显示、隐藏或禁用二维码。";
+$text['description-user_totp_view']['zh-cn'] = "可显示或隐藏二维码。单击“禁用”会清除密钥并停用 TOTP 验证。";
 $text['description-user_totp_view']['ja-jp'] = "QRコードを表示、非表示、または無効にします。";
 $text['description-user_totp_view']['ko-kr'] = "QR 코드를 표시하거나 숨기거나 비활성화합니다.";
 
@@ -2807,7 +2807,7 @@ $text['confirm-delete']['ru-ru'] = "Вы действительно хотите
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно бажаєте це видалити?";
 $text['confirm-delete']['tr-tr'] = "Bunu gerçekten silmek istiyor musun?";
-$text['confirm-delete']['zh-cn'] = "你们真的想要删除吗?";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "これを削除したいですか?";
 $text['confirm-delete']['ko-kr'] = "당신은 정말로 이것을 삭제하고 싶습니까?";
 
@@ -2834,7 +2834,7 @@ $text['button-show_all']['ru-ru'] = "Показать все";
 $text['button-show_all']['sv-se'] = "Visa Allt";
 $text['button-show_all']['uk-ua'] = "Показати всі";
 $text['button-show_all']['tr-tr'] = "Hepsini Göster ↓";
-$text['button-show_all']['zh-cn'] = "显示所有";
+$text['button-show_all']['zh-cn'] = "全部显示";
 $text['button-show_all']['ja-jp'] = "すべて表示";
 $text['button-show_all']['ko-kr'] = "모두보기";
 
@@ -2861,7 +2861,7 @@ $text['button-generate']['ru-ru'] = "Сгенерировать";
 $text['button-generate']['sv-se'] = "Generera";
 $text['button-generate']['uk-ua'] = "Згенерувати";
 $text['button-generate']['tr-tr'] = "Oluştur";
-$text['button-generate']['zh-cn'] = "产生";
+$text['button-generate']['zh-cn'] = "生成";
 $text['button-generate']['ja-jp'] = "生成する";
 $text['button-generate']['ko-kr'] = "생성하다";
 
@@ -2888,7 +2888,7 @@ $text['button-create_account']['ru-ru'] = "Создание учетных за�
 $text['button-create_account']['sv-se'] = "Skapa Konto";
 $text['button-create_account']['uk-ua'] = "Створити обліковий запис";
 $text['button-create_account']['tr-tr'] = "Hesap oluşturmak";
-$text['button-create_account']['zh-cn'] = "设立账户";
+$text['button-create_account']['zh-cn'] = "创建账户";
 $text['button-create_account']['ja-jp'] = "アカウントの作成";
 $text['button-create_account']['ko-kr'] = "계정 만들기";
 
@@ -2915,7 +2915,7 @@ $text['button-add_member']['ru-ru'] = "Добавить участника";
 $text['button-add_member']['sv-se'] = "Lägg Till Medlem";
 $text['button-add_member']['uk-ua'] = "Додати учасника";
 $text['button-add_member']['tr-tr'] = "Üye ekle";
-$text['button-add_member']['zh-cn'] = "增加成员";
+$text['button-add_member']['zh-cn'] = "添加成员";
 $text['button-add_member']['ja-jp'] = "会員登録";
 $text['button-add_member']['ko-kr'] = "회원 추가";
 
@@ -2969,7 +2969,7 @@ $text['label-phone']['ru-ru'] = "Номер";
 $text['label-phone']['sv-se'] = "Nummer";
 $text['label-phone']['uk-ua'] = "Номер";
 $text['label-phone']['tr-tr'] = "Telefon Numarası";
-$text['label-phone']['zh-cn'] = "电话号码";
+$text['label-phone']['zh-cn'] = "电话";
 $text['label-phone']['ja-jp'] = "電話番号";
 $text['label-phone']['ko-kr'] = "전화 번호";
 
@@ -3023,7 +3023,7 @@ $text['label-region']['ru-ru'] = "Область";
 $text['label-region']['sv-se'] = "Område";
 $text['label-region']['tr-tr'] = "Bölge";
 $text['label-region']['uk-ua'] = "Регіон";
-$text['label-region']['zh-cn'] = "地區";
+$text['label-region']['zh-cn'] = "地区";
 $text['label-region']['ja-jp'] = "領域";
 $text['label-region']['ko-kr'] = "지역";
 
@@ -3050,7 +3050,7 @@ $text['label-address_country']['ru-ru'] = "Страна";
 $text['label-address_country']['sv-se'] = "Land";
 $text['label-address_country']['uk-ua'] = "Країна";
 $text['label-address_country']['tr-tr'] = "Ülke";
-$text['label-address_country']['zh-cn'] = "国家";
+$text['label-address_country']['zh-cn'] = "国家或地区";
 $text['label-address_country']['ja-jp'] = "国";
 $text['label-address_country']['ko-kr'] = "국가";
 
@@ -3129,7 +3129,7 @@ $text['description-theme']['ro-ro'] = "Selectați o temă.";
 $text['description-theme']['ru-ru'] = "Выберите тему.";
 $text['description-theme']['sv-se'] = "Välj ett tema.";
 $text['description-theme']['uk-ua'] = "Оберіть тему.";
-$text['description-theme']['zh-cn'] = "选择一个主题。";
+$text['description-theme']['zh-cn'] = "选择主题。";
 $text['description-theme']['ja-jp'] = "テーマを選択してください。";
 $text['description-theme']['ko-kr'] = "테마를 선택하세요.";
 
@@ -3183,7 +3183,7 @@ $text['description-user_passkey']['ru-ru'] = "Passkeys позволяют вам
 $text['description-user_passkey']['sv-se'] = "Passkeys låter dig logga in med en säkerhetsnyckel, fingeravtryck, ansikte eller din enhet (iPhone, iPad, Android).";
 $text['description-user_passkey']['uk-ua'] = "Passkeys дають вам можливість входу за допомогою ключа безпеки, відбитка пальця, обличчя або вашого пристрою (iPhone, iPad, Android).";
 $text['description-user_passkey']['tr-tr'] = "Passkeys, bir güvenlik anahtarı, parmak izi, yüz veya cihazınızla (iPhone, iPad, Android) giriş yapmanızı sağlar.";
-$text['description-user_passkey']['zh-cn'] = "通行密钥可让您通过安全密钥、指纹、面容或设备（iPhone、iPad、Android）登录。";
+$text['description-user_passkey']['zh-cn'] = "使用通行密钥，您可以通过安全密钥、指纹、人脸识别或设备（iPhone、iPad、Android）登录。";
 $text['description-user_passkey']['ja-jp'] = "Passkeysを使用すると、セキュリティキー、指紋、顔、またはデバイス（iPhone、iPad、Android）でサインインできます。";
 $text['description-user_passkey']['ko-kr'] = "패스키를 사용하면 보안 키, 지문, 얼굴 또는 기기(iPhone, iPad, Android)로 로그인할 수 있습니다.";
 
@@ -3210,7 +3210,7 @@ $text['description-user_passkey_none']['ru-ru'] = "Для этого польз�
 $text['description-user_passkey_none']['sv-se'] = "Inga passkeys registrerade för denna användare.";
 $text['description-user_passkey_none']['uk-ua'] = "Немає passkey, зареєстрованих для цього користувача.";
 $text['description-user_passkey_none']['tr-tr'] = "Bu kullanıcı için kayıtlı hiçbir passkey yok.";
-$text['description-user_passkey_none']['zh-cn'] = "该用户没有注册任何通行密钥。";
+$text['description-user_passkey_none']['zh-cn'] = "此用户尚未注册通行密钥。";
 $text['description-user_passkey_none']['ja-jp'] = "このユーザーには登録されたパスキーがありません。";
 $text['description-user_passkey_none']['ko-kr'] = "이 사용자에게 등록되어 있는 패스키가 없습니다.";
 
@@ -3291,7 +3291,7 @@ $text['button-passkey_edit']['ru-ru'] = "";
 $text['button-passkey_edit']['sv-se'] = "";
 $text['button-passkey_edit']['uk-ua'] = "";
 $text['button-passkey_edit']['tr-tr'] = "";
-$text['button-passkey_edit']['zh-cn'] = "";
+$text['button-passkey_edit']['zh-cn'] = "编辑";
 $text['button-passkey_edit']['ja-jp'] = "";
 $text['button-passkey_edit']['ko-kr'] = "";
 
@@ -3318,7 +3318,7 @@ $text['button-passkey_save']['ru-ru'] = "";
 $text['button-passkey_save']['sv-se'] = "";
 $text['button-passkey_save']['uk-ua'] = "";
 $text['button-passkey_save']['tr-tr'] = "";
-$text['button-passkey_save']['zh-cn'] = "";
+$text['button-passkey_save']['zh-cn'] = "保存";
 $text['button-passkey_save']['ja-jp'] = "";
 $text['button-passkey_save']['ko-kr'] = "";
 
@@ -3345,7 +3345,7 @@ $text['button-passkey_cancel']['ru-ru'] = "";
 $text['button-passkey_cancel']['sv-se'] = "";
 $text['button-passkey_cancel']['uk-ua'] = "";
 $text['button-passkey_cancel']['tr-tr'] = "";
-$text['button-passkey_cancel']['zh-cn'] = "";
+$text['button-passkey_cancel']['zh-cn'] = "取消";
 $text['button-passkey_cancel']['ja-jp'] = "";
 $text['button-passkey_cancel']['ko-kr'] = "";
 
@@ -3372,7 +3372,7 @@ $text['message-passkey_renamed']['ru-ru'] = "";
 $text['message-passkey_renamed']['sv-se'] = "";
 $text['message-passkey_renamed']['uk-ua'] = "";
 $text['message-passkey_renamed']['tr-tr'] = "";
-$text['message-passkey_renamed']['zh-cn'] = "";
+$text['message-passkey_renamed']['zh-cn'] = "通行密钥已重命名。";
 $text['message-passkey_renamed']['ja-jp'] = "";
 $text['message-passkey_renamed']['ko-kr'] = "";
 
@@ -3399,7 +3399,7 @@ $text['message-passkey_rename_failed']['ru-ru'] = "";
 $text['message-passkey_rename_failed']['sv-se'] = "";
 $text['message-passkey_rename_failed']['uk-ua'] = "";
 $text['message-passkey_rename_failed']['tr-tr'] = "";
-$text['message-passkey_rename_failed']['zh-cn'] = "";
+$text['message-passkey_rename_failed']['zh-cn'] = "通行密钥重命名失败，请重试。";
 $text['message-passkey_rename_failed']['ja-jp'] = "";
 $text['message-passkey_rename_failed']['ko-kr'] = "";
 
@@ -3480,7 +3480,7 @@ $text['message-passkey_registration_failed']['ru-ru'] = "Не удалось з�
 $text['message-passkey_registration_failed']['sv-se'] = "Registreringen av Passkey misslyckades, försök igen.";
 $text['message-passkey_registration_failed']['uk-ua'] = "Реєстрацію Passkey не вдалося завершити, спробуйте ще раз.";
 $text['message-passkey_registration_failed']['tr-tr'] = "Passkey kaydı başarısız oldu, lütfen tekrar deneyin.";
-$text['message-passkey_registration_failed']['zh-cn'] = "Passkey 注册失败，请重试。";
+$text['message-passkey_registration_failed']['zh-cn'] = "通行密钥注册失败，请重试。";
 $text['message-passkey_registration_failed']['ja-jp'] = "Passkey の登録に失敗しました。もう一度お試しください。";
 $text['message-passkey_registration_failed']['ko-kr'] = "Passkey 등록에 실패했습니다. 다시 시도해 주세요.";
 
@@ -3534,7 +3534,7 @@ $text['message-passkey_delete_failed']['ru-ru'] = "Ошибка удаления
 $text['message-passkey_delete_failed']['sv-se'] = "Raderingen av passkey misslyckades. Försök igen.";
 $text['message-passkey_delete_failed']['uk-ua'] = "Видалення passkey не вдалося. Спробуйте ще раз.";
 $text['message-passkey_delete_failed']['tr-tr'] = "Geçit anahtarı silinemedi, lütfen tekrar deneyin.";
-$text['message-passkey_delete_failed']['zh-cn'] = "通行密钥删除失败，请重试。";
+$text['message-passkey_delete_failed']['zh-cn'] = "删除通行密钥失败，请重试。";
 $text['message-passkey_delete_failed']['ja-jp'] = "パスキーの削除に失敗しました。もう一度お試しください。";
 $text['message-passkey_delete_failed']['ko-kr'] = "패스키 삭제에 실패했습니다. 다시 시도해 주세요.";
 
@@ -3561,7 +3561,7 @@ $text['message-passkey_delete_confirm']['ru-ru'] = "Удалить этот кл
 $text['message-passkey_delete_confirm']['sv-se'] = "Vill du ta bort denna passkey?";
 $text['message-passkey_delete_confirm']['uk-ua'] = "Видалити цей ключ доступу?";
 $text['message-passkey_delete_confirm']['tr-tr'] = "Bu geçiş anahtarını silinsin mi?";
-$text['message-passkey_delete_confirm']['zh-cn'] = "删除此通行密钥？";
+$text['message-passkey_delete_confirm']['zh-cn'] = "确定要删除此通行密钥吗？";
 $text['message-passkey_delete_confirm']['ja-jp'] = "このパスキーを削除しますか？";
 $text['message-passkey_delete_confirm']['ko-kr'] = "이 패스키를 삭제하시겠습니까?";
 
@@ -3615,7 +3615,7 @@ $text['message-passkey_reset_confirm']['ru-ru'] = "Удалить все клю�
 $text['message-passkey_reset_confirm']['sv-se'] = "Ta bort alla passkeys för denna användare?";
 $text['message-passkey_reset_confirm']['uk-ua'] = "Видалити всі ключі доступу для цього користувача?";
 $text['message-passkey_reset_confirm']['tr-tr'] = "Bu kullanıcı için tüm geçiş anahtarları silinsin mi?";
-$text['message-passkey_reset_confirm']['zh-cn'] = "是否删除此用户的所有通行密钥？";
+$text['message-passkey_reset_confirm']['zh-cn'] = "确定要删除此用户的所有通行密钥吗？";
 $text['message-passkey_reset_confirm']['ja-jp'] = "このユーザーのすべてのパスキーを削除しますか？";
 $text['message-passkey_reset_confirm']['ko-kr'] = "이 사용자의 모든 패스키를 삭제하시겠습니까?";
 
@@ -3725,7 +3725,7 @@ $text['template-password_changed_intro']['ru-ru'] = 'Пароль только �
 $text['template-password_changed_intro']['sv-se'] = 'Ett lösenord har nyss ändrats på <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> för ett användarkonto kopplat till den här e-postadressen.';
 $text['template-password_changed_intro']['uk-ua'] = 'Пароль щойно змінено на <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> для облікового запису користувача, пов’язаного з цією адресою електронної пошти.';
 $text['template-password_changed_intro']['tr-tr'] = 'Bu e-posta adresiyle ilişkili bir kullanıcı hesabı için <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> üzerinde az önce bir parola değiştirildi.';
-$text['template-password_changed_intro']['zh-cn'] = '刚刚在 <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> 上为与此电子邮件地址关联的用户账户更改了密码。';
+$text['template-password_changed_intro']['zh-cn'] = '您在 <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> 上与此邮箱关联的账户密码已更改。';
 $text['template-password_changed_intro']['ja-jp'] = '<a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a> 上で、このメールアドレスに関連付けられたユーザーアカウントのパスワードが変更されました。';
 $text['template-password_changed_intro']['ko-kr'] = '이 이메일 주소와 연결된 사용자 계정의 <a href="https://${domain}" style="color: #2e82d0; text-decoration: none;">${domain}</a>에서 비밀번호가 변경되었습니다.';
 
@@ -3752,7 +3752,7 @@ $text['template-password_changed_note']['ru-ru'] = 'Если вы изменил
 $text['template-password_changed_note']['sv-se'] = 'Om du har gjort denna ändring kan du ignorera detta meddelande. Om du inte startade denna åtgärd, kontakta din systemadministratör.';
 $text['template-password_changed_note']['uk-ua'] = 'Якщо ви змінили пароль, можете проігнорувати це повідомлення. Якщо ви не ініціювали цю дію, зверніться до системного адміністратора.';
 $text['template-password_changed_note']['tr-tr'] = 'Bu değişikliği siz yaptıysanız bu mesajı yok sayabilirsiniz. Bu işlemi başlatmadıysanız, lütfen sistem yöneticinizle iletişime geçin.';
-$text['template-password_changed_note']['zh-cn'] = '如果您进行了此更改，可以忽略此消息。如果您未发起此操作，请联系您的系统管理员。';
+$text['template-password_changed_note']['zh-cn'] = '如果是您本人更改的，请忽略此邮件。如果您未更改密码，请立即联系系统管理员。';
 $text['template-password_changed_note']['ja-jp'] = '変更を行った場合は、このメッセージを無視してください。この操作を行っていない場合は、システム管理者にお問い合わせください。';
 $text['template-password_changed_note']['ko-kr'] = '본인이 변경한 경우 이 메시지를 무시하셔도 됩니다. 해당 작업을 요청하지 않았다면 시스템 관리자에게 문의하세요.';
 
@@ -3806,7 +3806,7 @@ $text['template-password_reset_intro']['ru-ru'] = 'Только что запр�
 $text['template-password_reset_intro']['sv-se'] = 'En återställning av lösenord har nyss begärts för FusionPBX-användarkontot som är kopplat till den här e-postadressen.';
 $text['template-password_reset_intro']['uk-ua'] = 'Щойно було запрошено скидання пароля для облікового запису FusionPBX, пов’язаного з цією адресою електронної пошти.';
 $text['template-password_reset_intro']['tr-tr'] = 'Bu e-posta adresiyle ilişkili FusionPBX kullanıcı hesabı için az önce bir parola sıfırlama talebinde bulunuldu.';
-$text['template-password_reset_intro']['zh-cn'] = '刚刚为与此电子邮件地址关联的 FusionPBX 用户账户请求了密码重置。';
+$text['template-password_reset_intro']['zh-cn'] = '我们收到了与此邮箱关联的 FusionPBX 账户的密码重置请求。';
 $text['template-password_reset_intro']['ja-jp'] = 'このメールアドレスに関連付けられた FusionPBX ユーザーアカウントに対して、パスワードリセットが要求されました。';
 $text['template-password_reset_intro']['ko-kr'] = '이 이메일 주소와 연결된 FusionPBX 사용자 계정에 대해 비밀번호 재설정이 요청되었습니다.';
 
@@ -3833,7 +3833,7 @@ $text['template-password_reset_note']['ru-ru'] = 'Если вы отправил
 $text['template-password_reset_note']['sv-se'] = 'Om du har skickat denna begäran, klicka på knappen nedan för att börja återställningsprocessen av lösenordet för ditt användarkonto. Den här länken upphör om 60 minuter.';
 $text['template-password_reset_note']['uk-ua'] = 'Якщо ви надіслали цей запит, натисніть кнопку нижче, щоб розпочати процес скидання пароля вашого облікового запису. Термін дії посилання мине через 60 хвилин.';
 $text['template-password_reset_note']['tr-tr'] = 'Bu talebi gönderdiyseniz, kullanıcı hesabınız için parola sıfırlama sürecini başlatmak amacıyla aşağıdaki düğmeyi tıklayın. Bu bağlantının geçerliliği 60 dakika sonra sona erer.';
-$text['template-password_reset_note']['zh-cn'] = '如果您提交了此请求，请点击下面的按钮开始重置您的用户账户密码。此链接将在 60 分钟后过期。';
+$text['template-password_reset_note']['zh-cn'] = '如果是您本人提出的申请，请单击下方按钮重置密码。链接有效期为 60 分钟。';
 $text['template-password_reset_note']['ja-jp'] = 'この要求を送信した場合は、下のボタンをクリックしてユーザーアカウントのパスワードリセット手続きを開始してください。このリンクの有効期間は60分です。';
 $text['template-password_reset_note']['ko-kr'] = '이 요청을 제출하셨다면 아래 버튼을 클릭하여 사용자 계정의 비밀번호 재설정 절차를 시작하세요. 이 링크는 60분 후 만료됩니다.';
 
@@ -3860,7 +3860,7 @@ $text['template-password_reset_ignore']['ru-ru'] = 'Если вы не запр�
 $text['template-password_reset_ignore']['sv-se'] = 'Om du inte har startat denna åtgärd, ignorera då detta meddelande och ditt lösenord förblir oförändrat. Om du har frågor eller farhågor angående detta e-postmeddelande, kontakta din systemadministratör.';
 $text['template-password_reset_ignore']['uk-ua'] = 'Якщо ви не ініціювали цю дію, проігноруйте це повідомлення і ваш пароль залишиться без змін. Якщо у вас є запитання чи сумніви щодо цього листа, зверніться до системного адміністратора.';
 $text['template-password_reset_ignore']['tr-tr'] = 'Bu işlemi başlatmadıysanız, lütfen bu mesajı yok sayın ve parolanız değişmeden kalır. Bu e-posta hakkında sorularınız veya endişeleriniz varsa lütfen sistem yöneticinizle iletişime geçin.';
-$text['template-password_reset_ignore']['zh-cn'] = '如果您未发起此操作，请忽略此消息，您的密码将保持不变。如果您对此电子邮件有任何疑问或问题，请联系您的系统管理员。';
+$text['template-password_reset_ignore']['zh-cn'] = '如果您没有提出申请，请忽略此邮件，您的密码将保持不变。如有疑问，请联系系统管理员。';
 $text['template-password_reset_ignore']['ja-jp'] = 'この操作を行っていない場合は、このメッセージを無視してください。パスワードは変更されません。このメールに関する質問や懸念がある場合は、システム管理者にお問い合わせください。';
 $text['template-password_reset_ignore']['ko-kr'] = '해당 작업을 요청하지 않으셨다면 이 메시지를 무시하시며 비밀번호는 변경되지 않습니다. 이 이메일에 대한 질문이나 우려가 있으시면 시스템 관리자에게 문의하세요.';
 
@@ -3887,6 +3887,6 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';

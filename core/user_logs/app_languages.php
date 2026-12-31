@@ -77,7 +77,7 @@ $text['title_description-user_logs']['ru-ru'] = "Показывает попыт
 $text['title_description-user_logs']['sv-se'] = "Visar autentiseringsförsök med resultat, tidsstämpel, fjärradress och användardetaljer.";
 $text['title_description-user_logs']['uk-ua'] = "Показує спроби автентифікації з результатом, міткою часу, віддаленою адресою та деталями користувача.";
 $text['title_description-user_logs']['tr-tr'] = "Kimlik doğrulama girişimlerini sonuç, zaman damgası, uzak adres ve kullanıcı ayrıntılarıyla birlikte gösterir.";
-$text['title_description-user_logs']['zh-cn'] = "显示结果的身份验证尝试，时间戳，远程地址和用户详细信息。";
+$text['title_description-user_logs']['zh-cn'] = "显示身份验证记录，包括验证结果、时间、远端地址和用户信息。";
 $text['title_description-user_logs']['ja-jp'] = "結果、タイムスタンプ、リモートアドレス、ユーザーの詳細を使用した認証試行を表示します。";
 $text['title_description-user_logs']['ko-kr'] = "결과, 타임 스탬프, 원격 주소 및 사용자 세부 사항에 대한 인증 시도를 보여줍니다.";
 
@@ -131,7 +131,7 @@ $text['description-timestamp']['ru-ru'] = "Установите дату и вр
 $text['description-timestamp']['sv-se'] = "Ställ in datum och tid.";
 $text['description-timestamp']['uk-ua'] = "Встановіть дату і час.";
 $text['description-timestamp']['tr-tr'] = "Tarihsaati ayarlayın.";
-$text['description-timestamp']['zh-cn'] = "设置日期/时间。";
+$text['description-timestamp']['zh-cn'] = "设置日期和时间。";
 $text['description-timestamp']['ja-jp'] = "日付時刻を設定します。";
 $text['description-timestamp']['ko-kr'] = "날짜/시간을 설정하십시오.";
 
@@ -239,7 +239,7 @@ $text['description-username']['ru-ru'] = "Введите имя пользова
 $text['description-username']['sv-se'] = "Ange användarnamnet.";
 $text['description-username']['uk-ua'] = "Введіть ім'я користувача.";
 $text['description-username']['tr-tr'] = "Kullanıcı adını girin.";
-$text['description-username']['zh-cn'] = "进入用户名。";
+$text['description-username']['zh-cn'] = "输入用户名。";
 $text['description-username']['ja-jp'] = "ユーザー名を入力します。";
 $text['description-username']['ko-kr'] = "사용자 이름을 입력하세요.";
 
@@ -347,7 +347,7 @@ $text['description-result']['ru-ru'] = "Введите результат.";
 $text['description-result']['sv-se'] = "Ange resultatet.";
 $text['description-result']['uk-ua'] = "Введіть результат.";
 $text['description-result']['tr-tr'] = "Sonucu girin.";
-$text['description-result']['zh-cn'] = "得出结果。";
+$text['description-result']['zh-cn'] = "输入结果。";
 $text['description-result']['ja-jp'] = "結果を入力してください。";
 $text['description-result']['ko-kr'] = "결과를 입력하십시오.";
 
@@ -426,7 +426,7 @@ $text['label-remote_address']['ru-ru'] = "Удаленный адрес";
 $text['label-remote_address']['sv-se'] = "Fjärradress";
 $text['label-remote_address']['uk-ua'] = "Віддалена адреса";
 $text['label-remote_address']['tr-tr'] = "Uzak Adres";
-$text['label-remote_address']['zh-cn'] = "远程地址";
+$text['label-remote_address']['zh-cn'] = "远端地址";
 $text['label-remote_address']['ja-jp'] = "リモートアドレス";
 $text['label-remote_address']['ko-kr'] = "원격 주소";
 
@@ -453,7 +453,7 @@ $text['description-remote_address']['ru-ru'] = "Введите IP-адрес.";
 $text['description-remote_address']['sv-se'] = "Ange IP-adressen.";
 $text['description-remote_address']['uk-ua'] = "Введіть IP-адресу.";
 $text['description-remote_address']['tr-tr'] = "IP adresini girin.";
-$text['description-remote_address']['zh-cn'] = "进入IP地址。";
+$text['description-remote_address']['zh-cn'] = "输入 IP 地址。";
 $text['description-remote_address']['ja-jp'] = "IPアドレスを入力してください。";
 $text['description-remote_address']['ko-kr'] = "IP 주소를 입력하십시오.";
 
@@ -507,7 +507,7 @@ $text['description-user_agent']['ru-ru'] = "Введите пользовате�
 $text['description-user_agent']['sv-se'] = "Ange användaragenten.";
 $text['description-user_agent']['uk-ua'] = "Введіть агента користувача.";
 $text['description-user_agent']['tr-tr'] = "Kullanıcı aracısını girin.";
-$text['description-user_agent']['zh-cn'] = "进入用户代理人。";
+$text['description-user_agent']['zh-cn'] = "输入用户代理。";
 $text['description-user_agent']['ja-jp'] = "ユーザエージェントを入力してください。";
 $text['description-user_agent']['ko-kr'] = "사용자 에이전트를 입력하십시오.";
 
@@ -534,7 +534,7 @@ $text['label-location']['ru-ru'] = "Место";
 $text['label-location']['sv-se'] = "Plats";
 $text['label-location']['uk-ua'] = "Місцезнаходження";
 $text['label-location']['tr-tr'] = "Konum";
-$text['label-location']['zh-cn'] = "地点";
+$text['label-location']['zh-cn'] = "位置";
 $text['label-location']['ja-jp'] = "位置";
 $text['label-location']['ko-kr'] = "위치";
 
@@ -561,7 +561,7 @@ $text['label-detail']['ru-ru'] = "Деталь";
 $text['label-detail']['sv-se'] = "Detalj";
 $text['label-detail']['uk-ua'] = "Деталь";
 $text['label-detail']['tr-tr'] = "Detay";
-$text['label-detail']['zh-cn'] = "细节";
+$text['label-detail']['zh-cn'] = "详情";
 $text['label-detail']['ja-jp'] = "詳細";
 $text['label-detail']['ko-kr'] = "세부";
 
@@ -588,7 +588,7 @@ $text['description-location']['ru-ru'] = "Введите местоположе�
 $text['description-location']['sv-se'] = "Ange platsen.";
 $text['description-location']['uk-ua'] = "Введіть місцезнаходження.";
 $text['description-location']['tr-tr'] = "Konumu girin.";
-$text['description-location']['zh-cn'] = "进入地点。";
+$text['description-location']['zh-cn'] = "输入位置。";
 $text['description-location']['ja-jp'] = "所在地を入力してください。";
 $text['description-location']['ko-kr'] = "위치를 입력하십시오.";
 

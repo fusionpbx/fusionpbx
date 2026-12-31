@@ -22,7 +22,7 @@ $text['title-contacts_import_google']['ro-ro'] = "Importați Agenda Google";
 $text['title-contacts_import_google']['ru-ru'] = "Импортировать контакты Google";
 $text['title-contacts_import_google']['sv-se'] = "Importera Google Kontakter";
 $text['title-contacts_import_google']['uk-ua'] = "Імпортувати контакти Google";
-$text['title-contacts_import_google']['zh-cn'] = "导入谷歌通讯录";
+$text['title-contacts_import_google']['zh-cn'] = "导入 Google 联系人";
 $text['title-contacts_import_google']['ja-jp'] = "Google コンタクトのインポート";
 $text['title-contacts_import_google']['ko-kr'] = "Google 주소록 가져오기";
 
@@ -100,7 +100,7 @@ $text['title-contact_properties']['ro-ro'] = "Contactați Proprietăți";
 $text['title-contact_properties']['ru-ru'] = "Свойства контакта";
 $text['title-contact_properties']['sv-se'] = "Kontakta Fastigheter";
 $text['title-contact_properties']['uk-ua'] = "Контактні властивості";
-$text['title-contact_properties']['zh-cn'] = "联系属性";
+$text['title-contact_properties']['zh-cn'] = "联系人属性";
 $text['title-contact_properties']['ja-jp'] = "連絡先のプロパティ";
 $text['title-contact_properties']['ko-kr'] = "연락처 속성";
 
@@ -126,7 +126,7 @@ $text['title-contact_email-edit']['ro-ro'] = "Editare e-mail de contact";
 $text['title-contact_email-edit']['ru-ru'] = "Редактировать контактный адрес электронной почты";
 $text['title-contact_email-edit']['sv-se'] = "Ändra Kontakt E-post";
 $text['title-contact_email-edit']['uk-ua'] = "Контактна адреса електронної пошти Редагувати";
-$text['title-contact_email-edit']['zh-cn'] = "联系人电子邮件编辑";
+$text['title-contact_email-edit']['zh-cn'] = "编辑联系人邮箱";
 $text['title-contact_email-edit']['ja-jp'] = "連絡先メール編集";
 $text['title-contact_email-edit']['ko-kr'] = "연락처 이메일 편집";
 
@@ -152,7 +152,7 @@ $text['title-contact_email-add']['ro-ro'] = "Contact Email Adaugă";
 $text['title-contact_email-add']['ru-ru'] = "Добавить контактный адрес электронной почты";
 $text['title-contact_email-add']['sv-se'] = "Lägg Till Kontakt E-post";
 $text['title-contact_email-add']['uk-ua'] = "Контактна адреса електронної пошти Додати";
-$text['title-contact_email-add']['zh-cn'] = "联系邮箱 添加";
+$text['title-contact_email-add']['zh-cn'] = "添加联系人邮箱";
 $text['title-contact_email-add']['ja-jp'] = "連絡先メールアドレス追加";
 $text['title-contact_email-add']['ko-kr'] = "연락처 이메일 추가";
 
@@ -178,7 +178,7 @@ $text['title-contact_url-edit']['ro-ro'] = "Modificare URL de contact";
 $text['title-contact_url-edit']['ru-ru'] = "Адрес для связи (URL): Изменить";
 $text['title-contact_url-edit']['sv-se'] = "Ändra Kontakt URL";
 $text['title-contact_url-edit']['uk-ua'] = "Змінити URL-адресу контакту";
-$text['title-contact_url-edit']['zh-cn'] = "联系网址编辑";
+$text['title-contact_url-edit']['zh-cn'] = "编辑联系人网址";
 $text['title-contact_url-edit']['ja-jp'] = "連絡先 URL 編集";
 $text['title-contact_url-edit']['ko-kr'] = "연락처 URL 편집";
 
@@ -204,7 +204,7 @@ $text['title-contact_url-add']['ro-ro'] = "Adresa URL de contact Adăugați";
 $text['title-contact_url-add']['ru-ru'] = "Адрес для связи (URL): Добавить";
 $text['title-contact_url-add']['sv-se'] = "Lägg Till Kontakt URL";
 $text['title-contact_url-add']['uk-ua'] = "Контакт URL Додати";
-$text['title-contact_url-add']['zh-cn'] = "联系网址 添加";
+$text['title-contact_url-add']['zh-cn'] = "添加联系人网址";
 $text['title-contact_url-add']['ja-jp'] = "連絡先 URL 追加";
 $text['title-contact_url-add']['ko-kr'] = "연락처 URL 추가";
 
@@ -230,7 +230,7 @@ $text['title-contact_time_edit']['ro-ro'] = "Time Edit";
 $text['title-contact_time_edit']['ru-ru'] = "Редактировать время";
 $text['title-contact_time_edit']['sv-se'] = "Redigera Tid";
 $text['title-contact_time_edit']['uk-ua'] = "час Редагувати";
-$text['title-contact_time_edit']['zh-cn'] = "时间编辑";
+$text['title-contact_time_edit']['zh-cn'] = "编辑计时记录";
 $text['title-contact_time_edit']['ja-jp'] = "時間編集";
 $text['title-contact_time_edit']['ko-kr'] = "시간 편집";
 
@@ -256,7 +256,7 @@ $text['title-contact_time_add']['ro-ro'] = "Time Edit";
 $text['title-contact_time_add']['ru-ru'] = "Добавить Время";
 $text['title-contact_time_add']['sv-se'] = "Lägg Till Tid";
 $text['title-contact_time_add']['uk-ua'] = "час додавання";
-$text['title-contact_time_add']['zh-cn'] = "时间添加";
+$text['title-contact_time_add']['zh-cn'] = "添加计时记录";
 $text['title-contact_time_add']['ja-jp'] = "時間追加";
 $text['title-contact_time_add']['ko-kr'] = "시간 추가";
 
@@ -282,7 +282,7 @@ $text['title-contact_setting_edit']['ro-ro'] = "Editare setări de contact";
 $text['title-contact_setting_edit']['ru-ru'] = "Редактировать Параметры Контакта";
 $text['title-contact_setting_edit']['sv-se'] = "Ändra Kontakt Inställning";
 $text['title-contact_setting_edit']['uk-ua'] = "Редагування налаштувань контакту";
-$text['title-contact_setting_edit']['zh-cn'] = "联系人设置编辑";
+$text['title-contact_setting_edit']['zh-cn'] = "编辑联系人设置";
 $text['title-contact_setting_edit']['ja-jp'] = "連絡先設定編集";
 $text['title-contact_setting_edit']['ko-kr'] = "연락처 설정 편집";
 
@@ -308,7 +308,7 @@ $text['title-contact_setting_add']['ro-ro'] = "Contact Setări Adăugare";
 $text['title-contact_setting_add']['ru-ru'] = "Добавить Параметры Контакта";
 $text['title-contact_setting_add']['sv-se'] = "Lägg Till Kontakt Inställning";
 $text['title-contact_setting_add']['uk-ua'] = "Налаштування контакту Додати";
-$text['title-contact_setting_add']['zh-cn'] = "联系人设置添加";
+$text['title-contact_setting_add']['zh-cn'] = "添加联系人设置";
 $text['title-contact_setting_add']['ja-jp'] = "連絡先設定追加";
 $text['title-contact_setting_add']['ko-kr'] = "연락처 설정 추가";
 
@@ -334,7 +334,7 @@ $text['title-contact_relation']['ro-ro'] = "Relația de contact";
 $text['title-contact_relation']['ru-ru'] = "Контактное лицо";
 $text['title-contact_relation']['sv-se'] = "Kontakt Relation";
 $text['title-contact_relation']['uk-ua'] = "Контактні відносини";
-$text['title-contact_relation']['zh-cn'] = "联系关系";
+$text['title-contact_relation']['zh-cn'] = "联系人关系";
 $text['title-contact_relation']['ja-jp'] = "連絡先";
 $text['title-contact_relation']['ko-kr'] = "연락처 관계";
 
@@ -360,7 +360,7 @@ $text['title-contact_phones-edit']['ro-ro'] = "Editare număr de contact";
 $text['title-contact_phones-edit']['ru-ru'] = "Редактирование контактного номера";
 $text['title-contact_phones-edit']['sv-se'] = "Ändra Kontakt Nummer";
 $text['title-contact_phones-edit']['uk-ua'] = "Редагувати контактний номер";
-$text['title-contact_phones-edit']['zh-cn'] = "联系电话 编辑";
+$text['title-contact_phones-edit']['zh-cn'] = "编辑联系人号码";
 $text['title-contact_phones-edit']['ja-jp'] = "連絡先番号の編集";
 $text['title-contact_phones-edit']['ko-kr'] = "연락처 편집";
 
@@ -386,7 +386,7 @@ $text['title-contact_phones-add']['ro-ro'] = "Adăugați numărul de contact";
 $text['title-contact_phones-add']['ru-ru'] = "Контактный номер Добавить";
 $text['title-contact_phones-add']['sv-se'] = "Lägg Till Kontakt Nummer";
 $text['title-contact_phones-add']['uk-ua'] = "Контактний номер Додати";
-$text['title-contact_phones-add']['zh-cn'] = "联系电话 添加";
+$text['title-contact_phones-add']['zh-cn'] = "添加联系人号码";
 $text['title-contact_phones-add']['ja-jp'] = "連絡先番号の追加";
 $text['title-contact_phones-add']['ko-kr'] = "연락처 추가";
 
@@ -412,7 +412,7 @@ $text['title-contact_notes-edit']['ro-ro'] = "Editare notă de contact";
 $text['title-contact_notes-edit']['ru-ru'] = "Редактировать контактную информацию";
 $text['title-contact_notes-edit']['sv-se'] = "Ändra Kontakt Notering";
 $text['title-contact_notes-edit']['uk-ua'] = "Примітка до контакту Редагувати";
-$text['title-contact_notes-edit']['zh-cn'] = "联系人备注编辑";
+$text['title-contact_notes-edit']['zh-cn'] = "编辑联系人备注";
 $text['title-contact_notes-edit']['ja-jp'] = "連絡先メモの編集";
 $text['title-contact_notes-edit']['ko-kr'] = "연락처 메모 편집";
 
@@ -438,7 +438,7 @@ $text['title-contact_notes-add']['ro-ro'] = "Notă de contact Adăugați";
 $text['title-contact_notes-add']['ru-ru'] = "Контакт Добавить Примечание";
 $text['title-contact_notes-add']['sv-se'] = "Lägg Till Kontakts Notering";
 $text['title-contact_notes-add']['uk-ua'] = "Контактна інформація Дод";
-$text['title-contact_notes-add']['zh-cn'] = "联系人备注添加";
+$text['title-contact_notes-add']['zh-cn'] = "添加联系人备注";
 $text['title-contact_notes-add']['ja-jp'] = "連絡先メモの追加";
 $text['title-contact_notes-add']['ko-kr'] = "연락처 메모 추가";
 
@@ -464,7 +464,7 @@ $text['title-contact_addresses-edit']['ro-ro'] = "Editare adresa de contact";
 $text['title-contact_addresses-edit']['ru-ru'] = "Редактировать контактный адрес";
 $text['title-contact_addresses-edit']['sv-se'] = "Ändra Kontakt Adress";
 $text['title-contact_addresses-edit']['uk-ua'] = "Змінити контактну адресу";
-$text['title-contact_addresses-edit']['zh-cn'] = "联络地址编辑";
+$text['title-contact_addresses-edit']['zh-cn'] = "编辑联系人地址";
 $text['title-contact_addresses-edit']['ja-jp'] = "連絡先住所編集";
 $text['title-contact_addresses-edit']['ko-kr'] = "연락처 주소 편집";
 
@@ -490,7 +490,7 @@ $text['title-contact_addresses-add']['ro-ro'] = "Adresa de contact Adaugă";
 $text['title-contact_addresses-add']['ru-ru'] = "Добавить Адрес для связи: ";
 $text['title-contact_addresses-add']['sv-se'] = "Lägg Till Kontakt Adress";
 $text['title-contact_addresses-add']['uk-ua'] = "Контактна адреса Додати";
-$text['title-contact_addresses-add']['zh-cn'] = "联系地址 添加";
+$text['title-contact_addresses-add']['zh-cn'] = "添加联系人地址";
 $text['title-contact_addresses-add']['ja-jp'] = "連絡先追加";
 $text['title-contact_addresses-add']['ko-kr'] = "연락처 주소 추가";
 
@@ -516,7 +516,7 @@ $text['title-contact_attachment-edit']['ro-ro'] = "Editare atașament de contact
 $text['title-contact_attachment-edit']['ru-ru'] = "Контактное приложение Править";
 $text['title-contact_attachment-edit']['sv-se'] = "Kontakta Bilaga Redigera";
 $text['title-contact_attachment-edit']['uk-ua'] = "Редагування вкладення контакту";
-$text['title-contact_attachment-edit']['zh-cn'] = "联系人附件编辑";
+$text['title-contact_attachment-edit']['zh-cn'] = "编辑联系人附件";
 $text['title-contact_attachment-edit']['ja-jp'] = "連絡先の添付ファイルの編集";
 $text['title-contact_attachment-edit']['ko-kr'] = "연락처 편집";
 
@@ -542,7 +542,7 @@ $text['title-contact_attachment-add']['ro-ro'] = "Atașament de contact Adaugă"
 $text['title-contact_attachment-add']['ru-ru'] = "Добавить вложение в контакт";
 $text['title-contact_attachment-add']['sv-se'] = "Kontaktbilaga Lägg till";
 $text['title-contact_attachment-add']['uk-ua'] = "Вкладення контакту Дод";
-$text['title-contact_attachment-add']['zh-cn'] = "联系人附件添加";
+$text['title-contact_attachment-add']['zh-cn'] = "添加联系人附件";
 $text['title-contact_attachment-add']['ja-jp'] = "連絡先添付追加";
 $text['title-contact_attachment-add']['ko-kr'] = "연락처 첨부 추가";
 
@@ -568,7 +568,7 @@ $text['title-contact-edit']['ro-ro'] = "a lua legatura";
 $text['title-contact-edit']['ru-ru'] = "Контакт";
 $text['title-contact-edit']['sv-se'] = "Kontakt";
 $text['title-contact-edit']['uk-ua'] = "Контакт";
-$text['title-contact-edit']['zh-cn'] = "接触";
+$text['title-contact-edit']['zh-cn'] = "联系人";
 $text['title-contact-edit']['ja-jp'] = "コンタクト";
 $text['title-contact-edit']['ko-kr'] = "연락하다";
 
@@ -594,7 +594,7 @@ $text['title-contact-add']['ro-ro'] = "Contact Adaugă";
 $text['title-contact-add']['ru-ru'] = "Контакты Добавить";
 $text['title-contact-add']['sv-se'] = "Lägg Till Kontakt";
 $text['title-contact-add']['uk-ua'] = "Додавання контакта";
-$text['title-contact-add']['zh-cn'] = "联系人添加";
+$text['title-contact-add']['zh-cn'] = "添加联系人";
 $text['title-contact-add']['ja-jp'] = "連絡先の追加";
 $text['title-contact-add']['ko-kr'] = "연락처 추가";
 
@@ -646,7 +646,7 @@ $text['option-voicemail']['ro-ro'] = "Mesageria vocală";
 $text['option-voicemail']['ru-ru'] = "Голосовая почта";
 $text['option-voicemail']['sv-se'] = "Röstbrevlåda";
 $text['option-voicemail']['uk-ua'] = "Голосова пошта";
-$text['option-voicemail']['zh-cn'] = "语音信箱";
+$text['option-voicemail']['zh-cn'] = "话音信箱";
 $text['option-voicemail']['ja-jp'] = "ボイスメール";
 $text['option-voicemail']['ko-kr'] = "음성사서함";
 
@@ -672,7 +672,7 @@ $text['option-true']['ro-ro'] = "Adevărat";
 $text['option-true']['ru-ru'] = "Да";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "Так";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -698,7 +698,7 @@ $text['option-text']['ro-ro'] = "Text";
 $text['option-text']['ru-ru'] = "Текст";
 $text['option-text']['sv-se'] = "Text";
 $text['option-text']['uk-ua'] = "Текст";
-$text['option-text']['zh-cn'] = "文本";
+$text['option-text']['zh-cn'] = "短信";
 $text['option-text']['ja-jp'] = "文章";
 $text['option-text']['ko-kr'] = "텍스트";
 
@@ -724,7 +724,7 @@ $text['option-shipping']['ro-ro'] = "Transport";
 $text['option-shipping']['ru-ru'] = "Доставка";
 $text['option-shipping']['sv-se'] = "Leverans";
 $text['option-shipping']['uk-ua'] = "Доставка";
-$text['option-shipping']['zh-cn'] = "船运";
+$text['option-shipping']['zh-cn'] = "收货";
 $text['option-shipping']['ja-jp'] = "運送";
 $text['option-shipping']['ko-kr'] = "배송";
 
@@ -802,7 +802,7 @@ $text['option-physical']['ro-ro'] = "Fizic";
 $text['option-physical']['ru-ru'] = "Физический";
 $text['option-physical']['sv-se'] = "Fysisk";
 $text['option-physical']['uk-ua'] = "фізичний";
-$text['option-physical']['zh-cn'] = "身体的";
+$text['option-physical']['zh-cn'] = "实际地址";
 $text['option-physical']['ja-jp'] = "物理的";
 $text['option-physical']['ko-kr'] = "물리적";
 
@@ -828,7 +828,7 @@ $text['option-personal']['ro-ro'] = "Personal";
 $text['option-personal']['ru-ru'] = "Персональный";
 $text['option-personal']['sv-se'] = "Personlig";
 $text['option-personal']['uk-ua'] = "Особистий";
-$text['option-personal']['zh-cn'] = "个人的";
+$text['option-personal']['zh-cn'] = "个人";
 $text['option-personal']['ja-jp'] = "個人的";
 $text['option-personal']['ko-kr'] = "개인의";
 
@@ -958,7 +958,7 @@ $text['option-main']['ro-ro'] = "Principal";
 $text['option-main']['ru-ru'] = "Главный";
 $text['option-main']['sv-se'] = "Huvud";
 $text['option-main']['uk-ua'] = "Основний";
-$text['option-main']['zh-cn'] = "主要的";
+$text['option-main']['zh-cn'] = "主要";
 $text['option-main']['ja-jp'] = "主要";
 $text['option-main']['ko-kr'] = "기본";
 
@@ -984,7 +984,7 @@ $text['option-mailing']['ro-ro'] = "Poștă";
 $text['option-mailing']['ru-ru'] = "Почтовый";
 $text['option-mailing']['sv-se'] = "Utskick";
 $text['option-mailing']['uk-ua'] = "Пошта";
-$text['option-mailing']['zh-cn'] = "邮寄";
+$text['option-mailing']['zh-cn'] = "通信地址";
 $text['option-mailing']['ja-jp'] = "郵送";
 $text['option-mailing']['ko-kr'] = "메일링";
 
@@ -1010,7 +1010,7 @@ $text['option-intl']['ro-ro'] = "Internaţional";
 $text['option-intl']['ru-ru'] = "Международный";
 $text['option-intl']['sv-se'] = "Internationell";
 $text['option-intl']['uk-ua'] = "Міжнародний";
-$text['option-intl']['zh-cn'] = "国际的";
+$text['option-intl']['zh-cn'] = "国际";
 $text['option-intl']['ja-jp'] = "国際的";
 $text['option-intl']['ko-kr'] = "국제적인";
 
@@ -1062,7 +1062,7 @@ $text['option-import_duplicates_replace']['ro-ro'] = "A inlocui";
 $text['option-import_duplicates_replace']['ru-ru'] = "Заменить";
 $text['option-import_duplicates_replace']['sv-se'] = "Byt Ut";
 $text['option-import_duplicates_replace']['uk-ua'] = "Замінити";
-$text['option-import_duplicates_replace']['zh-cn'] = "代替";
+$text['option-import_duplicates_replace']['zh-cn'] = "替换";
 $text['option-import_duplicates_replace']['ja-jp'] = "交換";
 $text['option-import_duplicates_replace']['ko-kr'] = "바꾸다";
 
@@ -1140,7 +1140,7 @@ $text['option-false']['ro-ro'] = "Fals";
 $text['option-false']['ru-ru'] = "Нет";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "Ні";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -1166,7 +1166,7 @@ $text['option-dom']['ro-ro'] = "Intern";
 $text['option-dom']['ru-ru'] = "Внутренние";
 $text['option-dom']['sv-se'] = "Inhemsk";
 $text['option-dom']['uk-ua'] = "Домашній";
-$text['option-dom']['zh-cn'] = "国内的";
+$text['option-dom']['zh-cn'] = "国内";
 $text['option-dom']['ja-jp'] = "国内";
 $text['option-dom']['ko-kr'] = "국내의";
 
@@ -1296,7 +1296,7 @@ $text['option-contact_type_provider']['ro-ro'] = "Furnizor";
 $text['option-contact_type_provider']['ru-ru'] = "Провайдер";
 $text['option-contact_type_provider']['sv-se'] = "Leverantör";
 $text['option-contact_type_provider']['uk-ua'] = "Провайдер";
-$text['option-contact_type_provider']['zh-cn'] = "供应商";
+$text['option-contact_type_provider']['zh-cn'] = "服务提供商";
 $text['option-contact_type_provider']['ja-jp'] = "プロバイダー";
 $text['option-contact_type_provider']['ko-kr'] = "공급자";
 
@@ -1348,7 +1348,7 @@ $text['option-contact_type_lead']['ro-ro'] = "Conduce";
 $text['option-contact_type_lead']['ru-ru'] = "Руководитель";
 $text['option-contact_type_lead']['sv-se'] = "'Lead'";
 $text['option-contact_type_lead']['uk-ua'] = "Вести";
-$text['option-contact_type_lead']['zh-cn'] = "带领";
+$text['option-contact_type_lead']['zh-cn'] = "潜在客户";
 $text['option-contact_type_lead']['ja-jp'] = "鉛";
 $text['option-contact_type_lead']['ko-kr'] = "선두";
 
@@ -1400,7 +1400,7 @@ $text['option-contact_type_family']['ro-ro'] = "Familie";
 $text['option-contact_type_family']['ru-ru'] = "Семейный";
 $text['option-contact_type_family']['sv-se'] = "Familj";
 $text['option-contact_type_family']['uk-ua'] = "Сім'я";
-$text['option-contact_type_family']['zh-cn'] = "家庭";
+$text['option-contact_type_family']['zh-cn'] = "家人";
 $text['option-contact_type_family']['ja-jp'] = "家族";
 $text['option-contact_type_family']['ko-kr'] = "가족";
 
@@ -1426,7 +1426,7 @@ $text['option-contact_type_customer']['ro-ro'] = "Client";
 $text['option-contact_type_customer']['ru-ru'] = "Клиент";
 $text['option-contact_type_customer']['sv-se'] = "Kund";
 $text['option-contact_type_customer']['uk-ua'] = "Замовник";
-$text['option-contact_type_customer']['zh-cn'] = "顾客";
+$text['option-contact_type_customer']['zh-cn'] = "客户";
 $text['option-contact_type_customer']['ja-jp'] = "お客様";
 $text['option-contact_type_customer']['ko-kr'] = "고객";
 
@@ -1478,7 +1478,7 @@ $text['option-billing']['ro-ro'] = "Facturare";
 $text['option-billing']['ru-ru'] = "Биллинг";
 $text['option-billing']['sv-se'] = "Fakturering";
 $text['option-billing']['uk-ua'] = "Білінг";
-$text['option-billing']['zh-cn'] = "计费";
+$text['option-billing']['zh-cn'] = "账单";
 $text['option-billing']['ja-jp'] = "請求する";
 $text['option-billing']['ko-kr'] = "결제";
 
@@ -1504,7 +1504,7 @@ $text['message_contacts_imported_skipped']['ro-ro'] = "Omis:";
 $text['message_contacts_imported_skipped']['ru-ru'] = "Пропущено:";
 $text['message_contacts_imported_skipped']['sv-se'] = "Skippad:";
 $text['message_contacts_imported_skipped']['uk-ua'] = "Пропущено:";
-$text['message_contacts_imported_skipped']['zh-cn'] = "跳过：";
+$text['message_contacts_imported_skipped']['zh-cn'] = "已跳过：";
 $text['message_contacts_imported_skipped']['ja-jp'] = "スキップ:";
 $text['message_contacts_imported_skipped']['ko-kr'] = "건너뛴:";
 
@@ -1530,7 +1530,7 @@ $text['message_contacts_imported_replaced']['ro-ro'] = "Înlocuit:";
 $text['message_contacts_imported_replaced']['ru-ru'] = "Заменено:";
 $text['message_contacts_imported_replaced']['sv-se'] = "Utbytt:";
 $text['message_contacts_imported_replaced']['uk-ua'] = "Замінено:";
-$text['message_contacts_imported_replaced']['zh-cn'] = "更换：";
+$text['message_contacts_imported_replaced']['zh-cn'] = "已替换：";
 $text['message_contacts_imported_replaced']['ja-jp'] = "置換:";
 $text['message_contacts_imported_replaced']['ko-kr'] = "교체됨:";
 
@@ -1556,7 +1556,7 @@ $text['message-update']['ro-ro'] = "Actualizare finalizată";
 $text['message-update']['ru-ru'] = "Обновление завершено";
 $text['message-update']['sv-se'] = "Uppdatering Klar";
 $text['message-update']['uk-ua'] = "Оновлення завершено";
-$text['message-update']['zh-cn'] = "更新完成";
+$text['message-update']['zh-cn'] = "已更新";
 $text['message-update']['ja-jp'] = "アップデート完了";
 $text['message-update']['ko-kr'] = "업데이트 완료";
 
@@ -1608,7 +1608,7 @@ $text['message-required']['ro-ro'] = "Vă rugăm să oferiți: ";
 $text['message-required']['ru-ru'] = "Пожалуйста укажите: ";
 $text['message-required']['sv-se'] = "Var god uppge:";
 $text['message-required']['uk-ua'] = "Будь ласка, вкажіть:";
-$text['message-required']['zh-cn'] = "请提供：";
+$text['message-required']['zh-cn'] = "请填写：";
 $text['message-required']['ja-jp'] = "どうか提供してください：";
 $text['message-required']['ko-kr'] = "제공 부탁드립니다:";
 
@@ -1634,7 +1634,7 @@ $text['message-invalid_credentials']['ro-ro'] = "Acreditări nevalide";
 $text['message-invalid_credentials']['ru-ru'] = "Недействительные учетные данные";
 $text['message-invalid_credentials']['sv-se'] = "Ogiltig Inloggning";
 $text['message-invalid_credentials']['uk-ua'] = "Недійсні облікові дані";
-$text['message-invalid_credentials']['zh-cn'] = "无效证件";
+$text['message-invalid_credentials']['zh-cn'] = "登录凭据无效";
 $text['message-invalid_credentials']['ja-jp'] = "無効な資格情報";
 $text['message-invalid_credentials']['ko-kr'] = "잘못된 자격 증명";
 
@@ -1660,7 +1660,7 @@ $text['message-google_signed_out']['ro-ro'] = "Cont Google: Deconectat";
 $text['message-google_signed_out']['ru-ru'] = "Учетная Запись Google: выдана";
 $text['message-google_signed_out']['sv-se'] = "Google Konto: 'Signed Out'";
 $text['message-google_signed_out']['uk-ua'] = "Обліковий запис Google: Ви вийшли";
-$text['message-google_signed_out']['zh-cn'] = "Google 帐户：已退出";
+$text['message-google_signed_out']['zh-cn'] = "Google 账户已退出登录";
 $text['message-google_signed_out']['ja-jp'] = "Google アカウント: ログアウトしました";
 $text['message-google_signed_out']['ko-kr'] = "Google 계정: 로그아웃됨";
 
@@ -1686,7 +1686,7 @@ $text['message-delete']['ro-ro'] = "Ștergere finalizată";
 $text['message-delete']['ru-ru'] = "Удаление выполненно";
 $text['message-delete']['sv-se'] = "Borttagning Klar";
 $text['message-delete']['uk-ua'] = "Видалено";
-$text['message-delete']['zh-cn'] = "删除完成";
+$text['message-delete']['zh-cn'] = "已删除";
 $text['message-delete']['ja-jp'] = "削除完了";
 $text['message-delete']['ko-kr'] = "삭제 완료";
 
@@ -1712,7 +1712,7 @@ $text['message-contacts_imported']['ro-ro'] = "Contacte importate:";
 $text['message-contacts_imported']['ru-ru'] = "Контакты Импортированы:";
 $text['message-contacts_imported']['sv-se'] = "Kontakter Importerade";
 $text['message-contacts_imported']['uk-ua'] = "Імпортовані контакти :";
-$text['message-contacts_imported']['zh-cn'] = "联系人导入：";
+$text['message-contacts_imported']['zh-cn'] = "已导入的联系人：";
 $text['message-contacts_imported']['ja-jp'] = "インポートされた連絡先:";
 $text['message-contacts_imported']['ko-kr'] = "가져온 연락처:";
 
@@ -1738,7 +1738,7 @@ $text['message-add']['ro-ro'] = "Adăugați finalizat";
 $text['message-add']['ru-ru'] = "Добавление выполненно";
 $text['message-add']['sv-se'] = "Tillagd";
 $text['message-add']['uk-ua'] = "Додано";
-$text['message-add']['zh-cn'] = "添加完成";
+$text['message-add']['zh-cn'] = "已添加";
 $text['message-add']['ja-jp'] = "追加完了";
 $text['message-add']['ko-kr'] = "추가완료";
 
@@ -1814,7 +1814,7 @@ $text['message-speed_dial_exists']['ro-ro'] = "Numărul de apelare rapidă exist
 $text['message-speed_dial_exists']['ru-ru'] = "Номер быстрого набора уже существует";
 $text['message-speed_dial_exists']['sv-se'] = "Snabbuppringningsnummer finns redan";
 $text['message-speed_dial_exists']['uk-ua'] = "Номер швидкого набору вже існує";
-$text['message-speed_dial_exists']['zh-cn'] = "快速拨号号码已存在";
+$text['message-speed_dial_exists']['zh-cn'] = "此快速拨号号码已存在";
 $text['message-speed_dial_exists']['ja-jp'] = "短縮ダイヤル番号は既に存在します";
 $text['message-speed_dial_exists']['ko-kr'] = "단축번호가 이미 존재합니다";
 
@@ -1840,7 +1840,7 @@ $text['label-voice']['ro-ro'] = "Voce";
 $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "话音";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -1892,7 +1892,7 @@ $text['label-urls']['ro-ro'] = "URL-uri";
 $text['label-urls']['ru-ru'] = "URL адреса";
 $text['label-urls']['sv-se'] = "URLros";
 $text['label-urls']['uk-ua'] = "URL адреси";
-$text['label-urls']['zh-cn'] = "URLs";
+$text['label-urls']['zh-cn'] = "网址";
 $text['label-urls']['ja-jp'] = "URLs";
 $text['label-urls']['ko-kr'] = "URLs";
 
@@ -1944,7 +1944,7 @@ $text['label-url_description']['ro-ro'] = "Descriere";
 $text['label-url_description']['ru-ru'] = "Описание";
 $text['label-url_description']['sv-se'] = "Beskrivning";
 $text['label-url_description']['uk-ua'] = "Опис";
-$text['label-url_description']['zh-cn'] = "描述";
+$text['label-url_description']['zh-cn'] = "说明";
 $text['label-url_description']['ja-jp'] = "説明";
 $text['label-url_description']['ko-kr'] = "설명";
 
@@ -1970,7 +1970,7 @@ $text['label-url_address']['ro-ro'] = "Abordare";
 $text['label-url_address']['ru-ru'] = "Адреса";
 $text['label-url_address']['sv-se'] = "Adress";
 $text['label-url_address']['uk-ua'] = "Адреси";
-$text['label-url_address']['zh-cn'] = "地址";
+$text['label-url_address']['zh-cn'] = "网址";
 $text['label-url_address']['ja-jp'] = "住所";
 $text['label-url_address']['ko-kr'] = "주소";
 
@@ -1996,7 +1996,7 @@ $text['label-true']['ro-ro'] = "Adevărat";
 $text['label-true']['ru-ru'] = "Да";
 $text['label-true']['sv-se'] = "Ja";
 $text['label-true']['uk-ua'] = "Так";
-$text['label-true']['zh-cn'] = "真的";
+$text['label-true']['zh-cn'] = "是";
 $text['label-true']['ja-jp'] = "真実";
 $text['label-true']['ko-kr'] = "진실";
 
@@ -2048,7 +2048,7 @@ $text['label-time_timer']['ro-ro'] = "Temporizator";
 $text['label-time_timer']['ru-ru'] = "таймер";
 $text['label-time_timer']['sv-se'] = "Timer";
 $text['label-time_timer']['uk-ua'] = "таймер";
-$text['label-time_timer']['zh-cn'] = "定时器";
+$text['label-time_timer']['zh-cn'] = "计时器";
 $text['label-time_timer']['ja-jp'] = "タイマー";
 $text['label-time_timer']['ko-kr'] = "시간제 노동자";
 
@@ -2100,7 +2100,7 @@ $text['label-time_stop']['ro-ro'] = "Stop";
 $text['label-time_stop']['ru-ru'] = "Стоп";
 $text['label-time_stop']['sv-se'] = "Stanna";
 $text['label-time_stop']['uk-ua'] = "стоп";
-$text['label-time_stop']['zh-cn'] = "停止";
+$text['label-time_stop']['zh-cn'] = "结束时间";
 $text['label-time_stop']['ja-jp'] = "ストップ";
 $text['label-time_stop']['ko-kr'] = "멈추다";
 
@@ -2126,7 +2126,7 @@ $text['label-time_start']['ro-ro'] = "start";
 $text['label-time_start']['ru-ru'] = "Старт";
 $text['label-time_start']['sv-se'] = "Start";
 $text['label-time_start']['uk-ua'] = "початок";
-$text['label-time_start']['zh-cn'] = "开始";
+$text['label-time_start']['zh-cn'] = "开始时间";
 $text['label-time_start']['ja-jp'] = "始める";
 $text['label-time_start']['ko-kr'] = "시작";
 
@@ -2152,7 +2152,7 @@ $text['label-time_duration']['ro-ro'] = "Durată";
 $text['label-time_duration']['ru-ru'] = "Продолжительность";
 $text['label-time_duration']['sv-se'] = "Varaktighet";
 $text['label-time_duration']['uk-ua'] = "тривалість";
-$text['label-time_duration']['zh-cn'] = "期间";
+$text['label-time_duration']['zh-cn'] = "时长";
 $text['label-time_duration']['ja-jp'] = "間隔";
 $text['label-time_duration']['ko-kr'] = "지속";
 
@@ -2178,7 +2178,7 @@ $text['label-time_description']['ro-ro'] = "Descriere";
 $text['label-time_description']['ru-ru'] = "Описание";
 $text['label-time_description']['sv-se'] = "Beskrivning";
 $text['label-time_description']['uk-ua'] = "Опис";
-$text['label-time_description']['zh-cn'] = "描述";
+$text['label-time_description']['zh-cn'] = "说明";
 $text['label-time_description']['ja-jp'] = "説明";
 $text['label-time_description']['ko-kr'] = "설명";
 
@@ -2204,7 +2204,7 @@ $text['label-text']['ro-ro'] = "Text";
 $text['label-text']['ru-ru'] = "Текст";
 $text['label-text']['sv-se'] = "Text";
 $text['label-text']['uk-ua'] = "Текст";
-$text['label-text']['zh-cn'] = "文本";
+$text['label-text']['zh-cn'] = "短信";
 $text['label-text']['ja-jp'] = "文章";
 $text['label-text']['ko-kr'] = "텍스트";
 
@@ -2360,7 +2360,7 @@ $text['label-phone_country_code']['ro-ro'] = "Codul tarii";
 $text['label-phone_country_code']['ru-ru'] = "Код страны";
 $text['label-phone_country_code']['sv-se'] = "Landskod";
 $text['label-phone_country_code']['uk-ua'] = "Код країни";
-$text['label-phone_country_code']['zh-cn'] = "国家代码";
+$text['label-phone_country_code']['zh-cn'] = "国际电话区号";
 $text['label-phone_country_code']['ja-jp'] = "国コード";
 $text['label-phone_country_code']['ko-kr'] = "국가 코드";
 
@@ -2386,7 +2386,7 @@ $text['label-phone_numbers']['ro-ro'] = "Numerele";
 $text['label-phone_numbers']['ru-ru'] = "Номера";
 $text['label-phone_numbers']['sv-se'] = "Nummer";
 $text['label-phone_numbers']['uk-ua'] = "Номери";
-$text['label-phone_numbers']['zh-cn'] = "数字";
+$text['label-phone_numbers']['zh-cn'] = "电话号码";
 $text['label-phone_numbers']['ja-jp'] = "数字";
 $text['label-phone_numbers']['ko-kr'] = "숫자";
 
@@ -2412,7 +2412,7 @@ $text['label-phone_number']['ro-ro'] = "Număr";
 $text['label-phone_number']['ru-ru'] = "Номер";
 $text['label-phone_number']['sv-se'] = "Nummer";
 $text['label-phone_number']['uk-ua'] = "Номер";
-$text['label-phone_number']['zh-cn'] = "数字";
+$text['label-phone_number']['zh-cn'] = "号码";
 $text['label-phone_number']['ja-jp'] = "番号";
 $text['label-phone_number']['ko-kr'] = "숫자";
 
@@ -2438,7 +2438,7 @@ $text['label-phone_extension']['ro-ro'] = "Extensie";
 $text['label-phone_extension']['ru-ru'] = "Внутренний Номер";
 $text['label-phone_extension']['sv-se'] = "Anknytning";
 $text['label-phone_extension']['uk-ua'] = "Розширення";
-$text['label-phone_extension']['zh-cn'] = "扩大";
+$text['label-phone_extension']['zh-cn'] = "分机";
 $text['label-phone_extension']['ja-jp'] = "拡大";
 $text['label-phone_extension']['ko-kr'] = "확대";
 
@@ -2464,7 +2464,7 @@ $text['label-primary']['ro-ro'] = "Primar";
 $text['label-primary']['ru-ru'] = "Основной";
 $text['label-primary']['sv-se'] = "Primär";
 $text['label-primary']['uk-ua'] = "Первинний";
-$text['label-primary']['zh-cn'] = "基本的";
+$text['label-primary']['zh-cn'] = "首选";
 $text['label-primary']['ja-jp'] = "主要な";
 $text['label-primary']['ko-kr'] = "주요한";
 
@@ -2490,7 +2490,7 @@ $text['label-phone_description']['ro-ro'] = "Descriere";
 $text['label-phone_description']['ru-ru'] = "Описание";
 $text['label-phone_description']['sv-se'] = "Beskrivning";
 $text['label-phone_description']['uk-ua'] = "Опис";
-$text['label-phone_description']['zh-cn'] = "描述";
+$text['label-phone_description']['zh-cn'] = "说明";
 $text['label-phone_description']['ja-jp'] = "説明";
 $text['label-phone_description']['ko-kr'] = "설명";
 
@@ -2516,7 +2516,7 @@ $text['label-phone_call']['ro-ro'] = "Apel";
 $text['label-phone_call']['ru-ru'] = "Вызов";
 $text['label-phone_call']['sv-se'] = "Samtal";
 $text['label-phone_call']['uk-ua'] = "Дзвонити";
-$text['label-phone_call']['zh-cn'] = "称呼";
+$text['label-phone_call']['zh-cn'] = "呼叫";
 $text['label-phone_call']['ja-jp'] = "電話";
 $text['label-phone_call']['ko-kr'] = "부르다";
 
@@ -2542,7 +2542,7 @@ $text['label-order']['ro-ro'] = "Ordin";
 $text['label-order']['ru-ru'] = "Приоритет";
 $text['label-order']['sv-se'] = "Ordning";
 $text['label-order']['uk-ua'] = "Порядок";
-$text['label-order']['zh-cn'] = "命令";
+$text['label-order']['zh-cn'] = "顺序";
 $text['label-order']['ja-jp'] = "注文";
 $text['label-order']['ko-kr'] = "주문하다";
 
@@ -2620,7 +2620,7 @@ $text['label-import_file_upload']['ro-ro'] = "Fișier de încărcat";
 $text['label-import_file_upload']['ru-ru'] = "Файл для загрузки";
 $text['label-import_file_upload']['sv-se'] = "Fil att ladda upp";
 $text['label-import_file_upload']['uk-ua'] = "Файл для завантаження";
-$text['label-import_file_upload']['zh-cn'] = "要上传的文件";
+$text['label-import_file_upload']['zh-cn'] = "待上传文件";
 $text['label-import_file_upload']['ja-jp'] = "アップロードするファイル";
 $text['label-import_file_upload']['ko-kr'] = "업로드할 파일";
 
@@ -2646,7 +2646,7 @@ $text['label-import_fields']['ro-ro'] = "Câmpuri";
 $text['label-import_fields']['ru-ru'] = "Поля";
 $text['label-import_fields']['sv-se'] = "Fält";
 $text['label-import_fields']['uk-ua'] = "Поля";
-$text['label-import_fields']['zh-cn'] = "필드";
+$text['label-import_fields']['zh-cn'] = "字段";
 $text['label-import_fields']['ja-jp'] = "田畑";
 $text['label-import_fields']['ko-kr'] = "字段";
 
@@ -2672,7 +2672,7 @@ $text['label-import_enclosure']['ro-ro'] = "Incinta";
 $text['label-import_enclosure']['ru-ru'] = "Разделитель текста";
 $text['label-import_enclosure']['sv-se'] = "Inkapsling";
 $text['label-import_enclosure']['uk-ua'] = "Закриття";
-$text['label-import_enclosure']['zh-cn'] = "外壳";
+$text['label-import_enclosure']['zh-cn'] = "文本限定符";
 $text['label-import_enclosure']['ja-jp'] = "囲い";
 $text['label-import_enclosure']['ko-kr'] = "울로 둘러싼 땅";
 
@@ -2698,7 +2698,7 @@ $text['label-import_duplicates']['ro-ro'] = "Duplicate";
 $text['label-import_duplicates']['ru-ru'] = "Дубликаты";
 $text['label-import_duplicates']['sv-se'] = "Dubbletter";
 $text['label-import_duplicates']['uk-ua'] = "Дублі";
-$text['label-import_duplicates']['zh-cn'] = "重复";
+$text['label-import_duplicates']['zh-cn'] = "重复项";
 $text['label-import_duplicates']['ja-jp'] = "重複";
 $text['label-import_duplicates']['ko-kr'] = "중복";
 
@@ -2750,7 +2750,7 @@ $text['label-import_delimiter']['ro-ro'] = "Delimitator";
 $text['label-import_delimiter']['ru-ru'] = "Разделитель";
 $text['label-import_delimiter']['sv-se'] = "Avgränsare";
 $text['label-import_delimiter']['uk-ua'] = "роздільник";
-$text['label-import_delimiter']['zh-cn'] = "定界符";
+$text['label-import_delimiter']['zh-cn'] = "分隔符";
 $text['label-import_delimiter']['ja-jp'] = "デリミタ";
 $text['label-import_delimiter']['ko-kr'] = "구분자";
 
@@ -2802,7 +2802,7 @@ $text['label-groups']['ro-ro'] = "Grupuri";
 $text['label-groups']['ru-ru'] = "Группы";
 $text['label-groups']['sv-se'] = "Grupper";
 $text['label-groups']['uk-ua'] = "Групи";
-$text['label-groups']['zh-cn'] = "团体";
+$text['label-groups']['zh-cn'] = "用户组";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "여러 떼";
 
@@ -2828,7 +2828,7 @@ $text['label-group']['ro-ro'] = "grup";
 $text['label-group']['ru-ru'] = "Группа";
 $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
-$text['label-group']['zh-cn'] = "团体";
+$text['label-group']['zh-cn'] = "用户组";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -2854,7 +2854,7 @@ $text['label-google_map']['ro-ro'] = "Deschideți cu Google Maps";
 $text['label-google_map']['ru-ru'] = "Открыть в Google Maps";
 $text['label-google_map']['sv-se'] = "Öppna med Google Maps";
 $text['label-google_map']['uk-ua'] = "Відкрити на картах Google";
-$text['label-google_map']['zh-cn'] = "用谷歌地图打开";
+$text['label-google_map']['zh-cn'] = "在 Google 地图中打开";
 $text['label-google_map']['ja-jp'] = "Google マップで開く";
 $text['label-google_map']['ko-kr'] = "Google 지도로 열기";
 
@@ -2906,7 +2906,7 @@ $text['label-false']['ro-ro'] = "Fals";
 $text['label-false']['ru-ru'] = "Нет";
 $text['label-false']['sv-se'] = "Nej";
 $text['label-false']['uk-ua'] = "Ні";
-$text['label-false']['zh-cn'] = "错误的";
+$text['label-false']['zh-cn'] = "否";
 $text['label-false']['ja-jp'] = "間違い";
 $text['label-false']['ko-kr'] = "거짓";
 
@@ -2932,7 +2932,7 @@ $text['label-extension']['ro-ro'] = "Extensie";
 $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -2958,7 +2958,7 @@ $text['label-enabled']['ro-ro'] = "Activat";
 $text['label-enabled']['ru-ru'] = "Включено";
 $text['label-enabled']['sv-se'] = "Aktiverad";
 $text['label-enabled']['uk-ua'] = "Включено";
-$text['label-enabled']['zh-cn'] = "启用";
+$text['label-enabled']['zh-cn'] = "已启用";
 $text['label-enabled']['ja-jp'] = "有効";
 $text['label-enabled']['ko-kr'] = "사용";
 
@@ -2984,7 +2984,7 @@ $text['label-emails']['ro-ro'] = "E-mailuri";
 $text['label-emails']['ru-ru'] = "Адреса электронной почты";
 $text['label-emails']['sv-se'] = "E-postmeddelanden";
 $text['label-emails']['uk-ua'] = "Адреси електронної пошти";
-$text['label-emails']['zh-cn'] = "电子邮件";
+$text['label-emails']['zh-cn'] = "电子邮箱";
 $text['label-emails']['ja-jp'] = "メール";
 $text['label-emails']['ko-kr'] = "이메일";
 
@@ -3036,7 +3036,7 @@ $text['label-email_description']['ro-ro'] = "Descriere";
 $text['label-email_description']['ru-ru'] = "Описание";
 $text['label-email_description']['sv-se'] = "Beskrivning";
 $text['label-email_description']['uk-ua'] = "Опис";
-$text['label-email_description']['zh-cn'] = "描述";
+$text['label-email_description']['zh-cn'] = "说明";
 $text['label-email_description']['ja-jp'] = "説明";
 $text['label-email_description']['ko-kr'] = "설명";
 
@@ -3062,7 +3062,7 @@ $text['label-email_address']['ro-ro'] = "Abordare";
 $text['label-email_address']['ru-ru'] = "Адреса Электронной Почты";
 $text['label-email_address']['sv-se'] = "Adress";
 $text['label-email_address']['uk-ua'] = "Адреси E-Mail";
-$text['label-email_address']['zh-cn'] = "地址";
+$text['label-email_address']['zh-cn'] = "电子邮箱地址";
 $text['label-email_address']['ja-jp'] = "住所";
 $text['label-email_address']['ko-kr'] = "주소";
 
@@ -3088,7 +3088,7 @@ $text['label-description']['ro-ro'] = "Descriere";
 $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['uk-ua'] = "Опис";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -3114,7 +3114,7 @@ $text['label-contacts_import_google_account']['ro-ro'] = "Cont";
 $text['label-contacts_import_google_account']['ru-ru'] = "Учетная Запись";
 $text['label-contacts_import_google_account']['sv-se'] = "Konto";
 $text['label-contacts_import_google_account']['uk-ua'] = "Обліковий запис";
-$text['label-contacts_import_google_account']['zh-cn'] = "帐户";
+$text['label-contacts_import_google_account']['zh-cn'] = "账户";
 $text['label-contacts_import_google_account']['ja-jp'] = "アカウント";
 $text['label-contacts_import_google_account']['ko-kr'] = "계정";
 
@@ -3192,7 +3192,7 @@ $text['label-contact_title']['ro-ro'] = "Titlu";
 $text['label-contact_title']['ru-ru'] = "Заголовок";
 $text['label-contact_title']['sv-se'] = "Titel";
 $text['label-contact_title']['uk-ua'] = "Заголовок";
-$text['label-contact_title']['zh-cn'] = "标题";
+$text['label-contact_title']['zh-cn'] = "职务";
 $text['label-contact_title']['ja-jp'] = "タイトル";
 $text['label-contact_title']['ko-kr'] = "제목";
 
@@ -3270,7 +3270,7 @@ $text['label-contact_setting_value']['ro-ro'] = "Valoare";
 $text['label-contact_setting_value']['ru-ru'] = "Параметр";
 $text['label-contact_setting_value']['sv-se'] = "Värde";
 $text['label-contact_setting_value']['uk-ua'] = "Значення";
-$text['label-contact_setting_value']['zh-cn'] = "价值";
+$text['label-contact_setting_value']['zh-cn'] = "值";
 $text['label-contact_setting_value']['ja-jp'] = "価値";
 $text['label-contact_setting_value']['ko-kr'] = "값";
 
@@ -3400,7 +3400,7 @@ $text['label-contact_relation_reciprocal_label']['ro-ro'] = "Relație reciprocă
 $text['label-contact_relation_reciprocal_label']['ru-ru'] = "Взаимное отношение";
 $text['label-contact_relation_reciprocal_label']['sv-se'] = "Ömsesidig Relation";
 $text['label-contact_relation_reciprocal_label']['uk-ua'] = "Взаємне відношення";
-$text['label-contact_relation_reciprocal_label']['zh-cn'] = "互惠关系";
+$text['label-contact_relation_reciprocal_label']['zh-cn'] = "反向关系";
 $text['label-contact_relation_reciprocal_label']['ja-jp'] = "相互関係";
 $text['label-contact_relation_reciprocal_label']['ko-kr'] = "상호 관계";
 
@@ -3426,7 +3426,7 @@ $text['label-contact_relation_reciprocal']['ro-ro'] = "Reciproc";
 $text['label-contact_relation_reciprocal']['ru-ru'] = "Взаимное";
 $text['label-contact_relation_reciprocal']['sv-se'] = "Ömsesidig";
 $text['label-contact_relation_reciprocal']['uk-ua'] = "Взаємний";
-$text['label-contact_relation_reciprocal']['zh-cn'] = "互惠的";
+$text['label-contact_relation_reciprocal']['zh-cn'] = "双向关联";
 $text['label-contact_relation_reciprocal']['ja-jp'] = "相互";
 $text['label-contact_relation_reciprocal']['ko-kr'] = "역수";
 
@@ -3478,7 +3478,7 @@ $text['label-contact_relation_option_parent']['ro-ro'] = "Mamă";
 $text['label-contact_relation_option_parent']['ru-ru'] = "Родитель";
 $text['label-contact_relation_option_parent']['sv-se'] = "Förälder";
 $text['label-contact_relation_option_parent']['uk-ua'] = "Батько";
-$text['label-contact_relation_option_parent']['zh-cn'] = "家长";
+$text['label-contact_relation_option_parent']['zh-cn'] = "父母";
 $text['label-contact_relation_option_parent']['ja-jp'] = "親";
 $text['label-contact_relation_option_parent']['ko-kr'] = "부모의";
 
@@ -3582,7 +3582,7 @@ $text['label-contact_relation_option_child']['ro-ro'] = "Copil";
 $text['label-contact_relation_option_child']['ru-ru'] = "Ребенок";
 $text['label-contact_relation_option_child']['sv-se'] = "Barn";
 $text['label-contact_relation_option_child']['uk-ua'] = "дитина";
-$text['label-contact_relation_option_child']['zh-cn'] = "孩子";
+$text['label-contact_relation_option_child']['zh-cn'] = "子女";
 $text['label-contact_relation_option_child']['ja-jp'] = "子供";
 $text['label-contact_relation_option_child']['ko-kr'] = "어린이";
 
@@ -3608,7 +3608,7 @@ $text['label-contact_relation_option_associate']['ro-ro'] = "Asociat";
 $text['label-contact_relation_option_associate']['ru-ru'] = "Коллега";
 $text['label-contact_relation_option_associate']['sv-se'] = "Associate";
 $text['label-contact_relation_option_associate']['uk-ua'] = "асоційований";
-$text['label-contact_relation_option_associate']['zh-cn'] = "联系";
+$text['label-contact_relation_option_associate']['zh-cn'] = "同事";
 $text['label-contact_relation_option_associate']['ja-jp'] = "仲間";
 $text['label-contact_relation_option_associate']['ko-kr'] = "연관짓다";
 
@@ -3686,7 +3686,7 @@ $text['label-contact_relation_contact']['ro-ro'] = "a lua legatura";
 $text['label-contact_relation_contact']['ru-ru'] = "Контакт";
 $text['label-contact_relation_contact']['sv-se'] = "Kontakt";
 $text['label-contact_relation_contact']['uk-ua'] = "Контакт";
-$text['label-contact_relation_contact']['zh-cn'] = "接触";
+$text['label-contact_relation_contact']['zh-cn'] = "联系人";
 $text['label-contact_relation_contact']['ja-jp'] = "コンタクト";
 $text['label-contact_relation_contact']['ko-kr'] = "연락하다";
 
@@ -3738,7 +3738,7 @@ $text['label-contact_notes']['ro-ro'] = "Note";
 $text['label-contact_notes']['ru-ru'] = "Примечания";
 $text['label-contact_notes']['sv-se'] = "Noteringar";
 $text['label-contact_notes']['uk-ua'] = "Нотатки";
-$text['label-contact_notes']['zh-cn'] = "笔记";
+$text['label-contact_notes']['zh-cn'] = "备注";
 $text['label-contact_notes']['ja-jp'] = "ノート";
 $text['label-contact_notes']['ko-kr'] = "노트";
 
@@ -3764,7 +3764,7 @@ $text['label-contact_note']['ro-ro'] = "Notă";
 $text['label-contact_note']['ru-ru'] = "Примечание";
 $text['label-contact_note']['sv-se'] = "Notering";
 $text['label-contact_note']['uk-ua'] = "Нотатка";
-$text['label-contact_note']['zh-cn'] = "笔记";
+$text['label-contact_note']['zh-cn'] = "备注";
 $text['label-contact_note']['ja-jp'] = "ノート";
 $text['label-contact_note']['ko-kr'] = "메모";
 
@@ -3816,7 +3816,7 @@ $text['label-contact_name_suffix']['ro-ro'] = "Sufix";
 $text['label-contact_name_suffix']['ru-ru'] = "Суфикс";
 $text['label-contact_name_suffix']['sv-se'] = "Ändelse";
 $text['label-contact_name_suffix']['uk-ua'] = "Суфікс";
-$text['label-contact_name_suffix']['zh-cn'] = "后缀";
+$text['label-contact_name_suffix']['zh-cn'] = "姓名后缀";
 $text['label-contact_name_suffix']['ja-jp'] = "サフィックス";
 $text['label-contact_name_suffix']['ko-kr'] = "접미사";
 
@@ -3842,7 +3842,7 @@ $text['label-contact_name_prefix']['ro-ro'] = "Prefix";
 $text['label-contact_name_prefix']['ru-ru'] = "Префикс";
 $text['label-contact_name_prefix']['sv-se'] = "Prefix";
 $text['label-contact_name_prefix']['uk-ua'] = "Префікс";
-$text['label-contact_name_prefix']['zh-cn'] = "字首";
+$text['label-contact_name_prefix']['zh-cn'] = "姓名前缀";
 $text['label-contact_name_prefix']['ja-jp'] = "プレフィックス";
 $text['label-contact_name_prefix']['ko-kr'] = "접두사";
 
@@ -3868,7 +3868,7 @@ $text['label-contact_name_middle']['ro-ro'] = "Mijloc";
 $text['label-contact_name_middle']['ru-ru'] = "Отчество";
 $text['label-contact_name_middle']['sv-se'] = "Mellan";
 $text['label-contact_name_middle']['uk-ua'] = "По-батькові";
-$text['label-contact_name_middle']['zh-cn'] = "中间";
+$text['label-contact_name_middle']['zh-cn'] = "中间名";
 $text['label-contact_name_middle']['ja-jp'] = "真ん中";
 $text['label-contact_name_middle']['ko-kr'] = "가운데";
 
@@ -3972,7 +3972,7 @@ $text['label-contact_google']['ro-ro'] = "Contact Google";
 $text['label-contact_google']['ru-ru'] = "Контакт Google";
 $text['label-contact_google']['sv-se'] = "Google Kontakt";
 $text['label-contact_google']['uk-ua'] = "Контакт Google";
-$text['label-contact_google']['zh-cn'] = "谷歌联系人";
+$text['label-contact_google']['zh-cn'] = "Google 联系人";
 $text['label-contact_google']['ja-jp'] = "Google コンタクト";
 $text['label-contact_google']['ko-kr'] = "구글 연락처";
 
@@ -3998,7 +3998,7 @@ $text['label-contact_extensions']['ro-ro'] = "Extensii";
 $text['label-contact_extensions']['ru-ru'] = "Внутренний Номер";
 $text['label-contact_extensions']['sv-se'] = "Anknytningar";
 $text['label-contact_extensions']['uk-ua'] = "Розширення";
-$text['label-contact_extensions']['zh-cn'] = "扩展";
+$text['label-contact_extensions']['zh-cn'] = "分机";
 $text['label-contact_extensions']['ja-jp'] = "拡張機能";
 $text['label-contact_extensions']['ko-kr'] = "확장 프로그램";
 
@@ -4232,7 +4232,7 @@ $text['label-address_locality']['ro-ro'] = "Oraș";
 $text['label-address_locality']['ru-ru'] = "Город";
 $text['label-address_locality']['sv-se'] = "Stad";
 $text['label-address_locality']['uk-ua'] = "Місто";
-$text['label-address_locality']['zh-cn'] = "经度";
+$text['label-address_locality']['zh-cn'] = "城市";
 $text['label-address_locality']['ja-jp'] = "街";
 $text['label-address_locality']['ko-kr'] = "도시";
 
@@ -4310,7 +4310,7 @@ $text['label-address_description']['ro-ro'] = "Descriere";
 $text['label-address_description']['ru-ru'] = "Описание";
 $text['label-address_description']['sv-se'] = "Beskrivning";
 $text['label-address_description']['uk-ua'] = "Опис";
-$text['label-address_description']['zh-cn'] = "描述";
+$text['label-address_description']['zh-cn'] = "说明";
 $text['label-address_description']['ja-jp'] = "説明";
 $text['label-address_description']['ko-kr'] = "설명";
 
@@ -4336,7 +4336,7 @@ $text['label-address_country']['ro-ro'] = "Țară";
 $text['label-address_country']['ru-ru'] = "Страна";
 $text['label-address_country']['sv-se'] = "Land";
 $text['label-address_country']['uk-ua'] = "Країна";
-$text['label-address_country']['zh-cn'] = "国家";
+$text['label-address_country']['zh-cn'] = "国家或地区";
 $text['label-address_country']['ja-jp'] = "国";
 $text['label-address_country']['ko-kr'] = "국가";
 
@@ -4466,7 +4466,7 @@ $text['label-attachment']['ro-ro'] = "Atașament";
 $text['label-attachment']['ru-ru'] = "Вложение";
 $text['label-attachment']['sv-se'] = "Anknytning";
 $text['label-attachment']['uk-ua'] = "вкладення";
-$text['label-attachment']['zh-cn'] = "依恋";
+$text['label-attachment']['zh-cn'] = "附件";
 $text['label-attachment']['ja-jp'] = "付属品";
 $text['label-attachment']['ko-kr'] = "부착";
 
@@ -4492,7 +4492,7 @@ $text['label-attachment_size']['ro-ro'] = "mărimea";
 $text['label-attachment_size']['ru-ru'] = "Размер";
 $text['label-attachment_size']['sv-se'] = "Storlek";
 $text['label-attachment_size']['uk-ua'] = "Розмір";
-$text['label-attachment_size']['zh-cn'] = "尺寸";
+$text['label-attachment_size']['zh-cn'] = "大小";
 $text['label-attachment_size']['ja-jp'] = "サイズ";
 $text['label-attachment_size']['ko-kr'] = "크기";
 
@@ -4518,7 +4518,7 @@ $text['label-attachment_description']['ro-ro'] = "Descriere";
 $text['label-attachment_description']['ru-ru'] = "Описание";
 $text['label-attachment_description']['sv-se'] = "Beskrivning";
 $text['label-attachment_description']['uk-ua'] = "опис";
-$text['label-attachment_description']['zh-cn'] = "描述";
+$text['label-attachment_description']['zh-cn'] = "说明";
 $text['label-attachment_description']['ja-jp'] = "説明";
 $text['label-attachment_description']['ko-kr'] = "설명";
 
@@ -4544,7 +4544,7 @@ $text['header_contact_times']['ro-ro'] = "Times";
 $text['header_contact_times']['ru-ru'] = "Времена";
 $text['header_contact_times']['sv-se'] = "Gånger";
 $text['header_contact_times']['uk-ua'] = "раз";
-$text['header_contact_times']['zh-cn'] = "次";
+$text['header_contact_times']['zh-cn'] = "计时记录";
 $text['header_contact_times']['ja-jp'] = "タイムズ";
 $text['header_contact_times']['ko-kr'] = "타임스";
 
@@ -4570,7 +4570,7 @@ $text['header-contacts_import_google']['ro-ro'] = "Importați Agenda Google";
 $text['header-contacts_import_google']['ru-ru'] = "Импорт Контактов Google";
 $text['header-contacts_import_google']['sv-se'] = "Importera Google Kontakter";
 $text['header-contacts_import_google']['uk-ua'] = "Імпортувати Контакти Google";
-$text['header-contacts_import_google']['zh-cn'] = "导入谷歌通讯录";
+$text['header-contacts_import_google']['zh-cn'] = "导入 Google 联系人";
 $text['header-contacts_import_google']['ja-jp'] = "Google コンタクトのインポート";
 $text['header-contacts_import_google']['ko-kr'] = "Google 주소록 가져오기";
 
@@ -4648,7 +4648,7 @@ $text['header-contact_url-edit']['ro-ro'] = "Modificare URL de contact";
 $text['header-contact_url-edit']['ru-ru'] = "Адрес для связи (URL): Изменить";
 $text['header-contact_url-edit']['sv-se'] = "Ändra Kontakt URL";
 $text['header-contact_url-edit']['uk-ua'] = "Змінити URL-адресу контакту";
-$text['header-contact_url-edit']['zh-cn'] = "联系网址编辑";
+$text['header-contact_url-edit']['zh-cn'] = "编辑联系人网址";
 $text['header-contact_url-edit']['ja-jp'] = "連絡先 URL 編集";
 $text['header-contact_url-edit']['ko-kr'] = "연락처 URL 편집";
 
@@ -4674,7 +4674,7 @@ $text['header-contact_url-add']['ro-ro'] = "Adresa URL de contact Adăugați";
 $text['header-contact_url-add']['ru-ru'] = "Адрес для связи (URL): Добавить";
 $text['header-contact_url-add']['sv-se'] = "Lägg Till Kontakt URL";
 $text['header-contact_url-add']['uk-ua'] = "Контакт URL Додати";
-$text['header-contact_url-add']['zh-cn'] = "联系网址 添加";
+$text['header-contact_url-add']['zh-cn'] = "添加联系人网址";
 $text['header-contact_url-add']['ja-jp'] = "連絡先 URL 追加";
 $text['header-contact_url-add']['ko-kr'] = "연락처 URL 추가";
 
@@ -4700,7 +4700,7 @@ $text['header-contact_time_edit']['ro-ro'] = "تحرير الوقت";
 $text['header-contact_time_edit']['ru-ru'] = "Редактировать Время";
 $text['header-contact_time_edit']['sv-se'] = "Redigera Tid";
 $text['header-contact_time_edit']['uk-ua'] = "час Редагувати";
-$text['header-contact_time_edit']['zh-cn'] = "时间编辑";
+$text['header-contact_time_edit']['zh-cn'] = "编辑计时记录";
 $text['header-contact_time_edit']['ja-jp'] = "時間編集";
 $text['header-contact_time_edit']['ko-kr'] = "시간 편집";
 
@@ -4726,7 +4726,7 @@ $text['header-contact_time_add']['ro-ro'] = "Time Add";
 $text['header-contact_time_add']['ru-ru'] = "Добавить Время";
 $text['header-contact_time_add']['sv-se'] = "Time Lägg";
 $text['header-contact_time_add']['uk-ua'] = "час додавання";
-$text['header-contact_time_add']['zh-cn'] = "时间添加";
+$text['header-contact_time_add']['zh-cn'] = "添加计时记录";
 $text['header-contact_time_add']['ja-jp'] = "時間追加";
 $text['header-contact_time_add']['ko-kr'] = "시간 추가";
 
@@ -4752,7 +4752,7 @@ $text['header-contact_setting_edit']['ro-ro'] = "Editare setări de contact";
 $text['header-contact_setting_edit']['ru-ru'] = "Редактировать Параметры Контакта";
 $text['header-contact_setting_edit']['sv-se'] = "Ändra Kontakt Inställning";
 $text['header-contact_setting_edit']['uk-ua'] = "Редагування налаштувань контакту";
-$text['header-contact_setting_edit']['zh-cn'] = "联系人设置编辑";
+$text['header-contact_setting_edit']['zh-cn'] = "编辑联系人设置";
 $text['header-contact_setting_edit']['ja-jp'] = "連絡先設定編集";
 $text['header-contact_setting_edit']['ko-kr'] = "연락처 설정 편집";
 
@@ -4778,7 +4778,7 @@ $text['header-contact_setting_add']['ro-ro'] = "Contact Setări Adăugare";
 $text['header-contact_setting_add']['ru-ru'] = "Добавить Параметры Контакта";
 $text['header-contact_setting_add']['sv-se'] = "Lägg Till Kontakt Inställning";
 $text['header-contact_setting_add']['uk-ua'] = "Налаштування контакту Додати";
-$text['header-contact_setting_add']['zh-cn'] = "联系人设置添加";
+$text['header-contact_setting_add']['zh-cn'] = "添加联系人设置";
 $text['header-contact_setting_add']['ja-jp'] = "連絡先設定追加";
 $text['header-contact_setting_add']['ko-kr'] = "연락처 설정 추가";
 
@@ -4804,7 +4804,7 @@ $text['header-contact_relations']['ro-ro'] = "Relaţii";
 $text['header-contact_relations']['ru-ru'] = "Связи";
 $text['header-contact_relations']['sv-se'] = "Relationer";
 $text['header-contact_relations']['uk-ua'] = "Відносини";
-$text['header-contact_relations']['zh-cn'] = "关系";
+$text['header-contact_relations']['zh-cn'] = "联系人关系";
 $text['header-contact_relations']['ja-jp'] = "関係";
 $text['header-contact_relations']['ko-kr'] = "처지";
 
@@ -4830,7 +4830,7 @@ $text['header-contact_relation']['ro-ro'] = "Relația de contact";
 $text['header-contact_relation']['ru-ru'] = "Контактное лицо";
 $text['header-contact_relation']['sv-se'] = "Kontakt Relation";
 $text['header-contact_relation']['uk-ua'] = "Контактні відносини";
-$text['header-contact_relation']['zh-cn'] = "联系关系";
+$text['header-contact_relation']['zh-cn'] = "联系人关系";
 $text['header-contact_relation']['ja-jp'] = "連絡先";
 $text['header-contact_relation']['ko-kr'] = "연락처 관계";
 
@@ -4856,7 +4856,7 @@ $text['header-contact_phones-edit']['ro-ro'] = "Editare număr de contact";
 $text['header-contact_phones-edit']['ru-ru'] = "Редактировать Номер Контакта";
 $text['header-contact_phones-edit']['sv-se'] = "Ändra Kontakt Nummer";
 $text['header-contact_phones-edit']['uk-ua'] = "Редагувати контактний номер";
-$text['header-contact_phones-edit']['zh-cn'] = "联系电话 编辑";
+$text['header-contact_phones-edit']['zh-cn'] = "编辑联系人号码";
 $text['header-contact_phones-edit']['ja-jp'] = "連絡先番号の編集";
 $text['header-contact_phones-edit']['ko-kr'] = "연락처 편집";
 
@@ -4882,7 +4882,7 @@ $text['header-contact_phones-add']['ro-ro'] = "Adăugați numărul de contact";
 $text['header-contact_phones-add']['ru-ru'] = "Добавить Номер Контакта";
 $text['header-contact_phones-add']['sv-se'] = "Lägg Till Kontakt Nummer";
 $text['header-contact_phones-add']['uk-ua'] = "Контактний номер Додати";
-$text['header-contact_phones-add']['zh-cn'] = "联系电话 添加";
+$text['header-contact_phones-add']['zh-cn'] = "添加联系人号码";
 $text['header-contact_phones-add']['ja-jp'] = "連絡先番号の追加";
 $text['header-contact_phones-add']['ko-kr'] = "연락처 추가";
 
@@ -4908,7 +4908,7 @@ $text['header-contact_notes-edit']['ro-ro'] = "Editare notă de contact";
 $text['header-contact_notes-edit']['ru-ru'] = "Редактировать контактную информацию";
 $text['header-contact_notes-edit']['sv-se'] = "Ändra Kontakt Notering";
 $text['header-contact_notes-edit']['uk-ua'] = "Примітка до контакту Редагувати";
-$text['header-contact_notes-edit']['zh-cn'] = "联系人备注编辑";
+$text['header-contact_notes-edit']['zh-cn'] = "编辑联系人备注";
 $text['header-contact_notes-edit']['ja-jp'] = "連絡先メモの編集";
 $text['header-contact_notes-edit']['ko-kr'] = "연락처 메모 편집";
 
@@ -4934,7 +4934,7 @@ $text['header-contact_notes-add']['ro-ro'] = "Notă de contact Adăugați";
 $text['header-contact_notes-add']['ru-ru'] = "Добавить контактную информацию";
 $text['header-contact_notes-add']['sv-se'] = "Lägg Till Kontakt Notering";
 $text['header-contact_notes-add']['uk-ua'] = "Контактна інформація Дод";
-$text['header-contact_notes-add']['zh-cn'] = "联系人备注添加";
+$text['header-contact_notes-add']['zh-cn'] = "添加联系人备注";
 $text['header-contact_notes-add']['ja-jp'] = "連絡先メモの追加";
 $text['header-contact_notes-add']['ko-kr'] = "연락처 메모 추가";
 
@@ -4960,7 +4960,7 @@ $text['header-contact_email-edit']['ro-ro'] = "Editare e-mail de contact";
 $text['header-contact_email-edit']['ru-ru'] = "Редактировать контактный адрес электронной почты";
 $text['header-contact_email-edit']['sv-se'] = "Ändra Kontakt E-post";
 $text['header-contact_email-edit']['uk-ua'] = "Контактна адреса електронної пошти Редагувати";
-$text['header-contact_email-edit']['zh-cn'] = "联系人电子邮件编辑";
+$text['header-contact_email-edit']['zh-cn'] = "编辑联系人邮箱";
 $text['header-contact_email-edit']['ja-jp'] = "連絡先メール編集";
 $text['header-contact_email-edit']['ko-kr'] = "연락처 이메일 편집";
 
@@ -4986,7 +4986,7 @@ $text['header-contact_email-add']['ro-ro'] = "Contact Email Adaugă";
 $text['header-contact_email-add']['ru-ru'] = "Добавить контактный адрес электронной почты";
 $text['header-contact_email-add']['sv-se'] = "Lägg Till Kontakt E-post";
 $text['header-contact_email-add']['uk-ua'] = "Контактна адреса електронної пошти Додати";
-$text['header-contact_email-add']['zh-cn'] = "联系邮箱 添加";
+$text['header-contact_email-add']['zh-cn'] = "添加联系人邮箱";
 $text['header-contact_email-add']['ja-jp'] = "連絡先メールアドレス追加";
 $text['header-contact_email-add']['ko-kr'] = "연락처 이메일 추가";
 
@@ -5012,7 +5012,7 @@ $text['header-contact_addresses-edit']['ro-ro'] = "Editare adresa de contact";
 $text['header-contact_addresses-edit']['ru-ru'] = "Редактировать контактный адрес";
 $text['header-contact_addresses-edit']['sv-se'] = "Ändra Kontakt Adress";
 $text['header-contact_addresses-edit']['uk-ua'] = "Змінити контактну адресу";
-$text['header-contact_addresses-edit']['zh-cn'] = "联络地址编辑";
+$text['header-contact_addresses-edit']['zh-cn'] = "编辑联系人地址";
 $text['header-contact_addresses-edit']['ja-jp'] = "連絡先住所編集";
 $text['header-contact_addresses-edit']['ko-kr'] = "연락처 주소 편집";
 
@@ -5038,7 +5038,7 @@ $text['header-contact_addresses-add']['ro-ro'] = "Adresa de contact Adaugă";
 $text['header-contact_addresses-add']['ru-ru'] = "Добавить контактный адрес";
 $text['header-contact_addresses-add']['sv-se'] = "Lägg Till Kontakt Adress";
 $text['header-contact_addresses-add']['uk-ua'] = "Контактна адреса Додати";
-$text['header-contact_addresses-add']['zh-cn'] = "联系地址 添加";
+$text['header-contact_addresses-add']['zh-cn'] = "添加联系人地址";
 $text['header-contact_addresses-add']['ja-jp'] = "連絡先追加";
 $text['header-contact_addresses-add']['ko-kr'] = "연락처 주소 추가";
 
@@ -5064,7 +5064,7 @@ $text['header-contact_attachment-edit']['ro-ro'] = "Editare atașament de contac
 $text['header-contact_attachment-edit']['ru-ru'] = "Контактное приложение Править";
 $text['header-contact_attachment-edit']['sv-se'] = "Kontakta Bilaga Redigera";
 $text['header-contact_attachment-edit']['uk-ua'] = "Редагування вкладення контакту";
-$text['header-contact_attachment-edit']['zh-cn'] = "联系人附件编辑";
+$text['header-contact_attachment-edit']['zh-cn'] = "编辑联系人附件";
 $text['header-contact_attachment-edit']['ja-jp'] = "連絡先の添付ファイルの編集";
 $text['header-contact_attachment-edit']['ko-kr'] = "연락처 편집";
 
@@ -5090,7 +5090,7 @@ $text['header-contact_attachment-add']['ro-ro'] = "Atașament de contact Adaugă
 $text['header-contact_attachment-add']['ru-ru'] = "Добавить вложение в контакт";
 $text['header-contact_attachment-add']['sv-se'] = "Kontaktbilaga Lägg till";
 $text['header-contact_attachment-add']['uk-ua'] = "Вкладення контакту Дод";
-$text['header-contact_attachment-add']['zh-cn'] = "联系人附件添加";
+$text['header-contact_attachment-add']['zh-cn'] = "添加联系人附件";
 $text['header-contact_attachment-add']['ja-jp'] = "連絡先添付追加";
 $text['header-contact_attachment-add']['ko-kr'] = "연락처 첨부 추가";
 
@@ -5116,7 +5116,7 @@ $text['header-contact-edit']['ro-ro'] = "a lua legatura";
 $text['header-contact-edit']['ru-ru'] = "Контакт";
 $text['header-contact-edit']['sv-se'] = "Kontakt";
 $text['header-contact-edit']['uk-ua'] = "Контакт";
-$text['header-contact-edit']['zh-cn'] = "接触";
+$text['header-contact-edit']['zh-cn'] = "联系人";
 $text['header-contact-edit']['ja-jp'] = "コンタクト";
 $text['header-contact-edit']['ko-kr'] = "연락하다";
 
@@ -5142,7 +5142,7 @@ $text['header-contact-add']['ro-ro'] = "Contact Adaugă";
 $text['header-contact-add']['ru-ru'] = "Добавить Контакт";
 $text['header-contact-add']['sv-se'] = "Lägg Till Kontakt";
 $text['header-contact-add']['uk-ua'] = "Додавання контакта";
-$text['header-contact-add']['zh-cn'] = "联系人添加";
+$text['header-contact-add']['zh-cn'] = "添加联系人";
 $text['header-contact-add']['ja-jp'] = "連絡先の追加";
 $text['header-contact-add']['ko-kr'] = "연락처 추가";
 
@@ -5168,7 +5168,7 @@ $text['description_timer']['ro-ro'] = "Opriți cronometrul înainte de a închid
 $text['description_timer']['ru-ru'] = "Остановите таймер перед закрытием окна, если это необходимо.";
 $text['description_timer']['sv-se'] = "Stoppa timer innan du stänger fönstret, om så önskas.";
 $text['description_timer']['uk-ua'] = "Зупинити таймер перед закриттям вікна, якщо це необхідно.";
-$text['description_timer']['zh-cn'] = "如果需要，在关闭窗口之前停止计时器。";
+$text['description_timer']['zh-cn'] = "如有需要，可在关闭窗口前停止计时。";
 $text['description_timer']['ja-jp'] = "必要に応じて、ウィンドウを閉じる前にタイマーを停止します。";
 $text['description_timer']['ko-kr'] = "원하는 경우 창을 닫기 전에 타이머를 중지하십시오.";
 
@@ -5194,7 +5194,7 @@ $text['description-url_primary']['ro-ro'] = "Setați ca adresă URL principală 
 $text['description-url_primary']['ru-ru'] = "Укажите в качестве основного URL-адрес для этого контакта.";
 $text['description-url_primary']['sv-se'] = "Ställ in som primär URL för denna kontakt.";
 $text['description-url_primary']['uk-ua'] = "Установити як основну URL-адресу для цього контакту.";
-$text['description-url_primary']['zh-cn'] = "设置为此联系人的主要 URL。";
+$text['description-url_primary']['zh-cn'] = "将此网址设为联系人的首选网址。";
 $text['description-url_primary']['ja-jp'] = "この連絡先のプライマリ URL として設定します。";
 $text['description-url_primary']['ko-kr'] = "이 연락처의 기본 URL로 설정합니다.";
 
@@ -5220,7 +5220,7 @@ $text['description-shared_import']['ro-ro'] = "Partajați contacte cu alți util
 $text['description-shared_import']['ru-ru'] = "Обменивайтесь контактами с другими пользователями домена.";
 $text['description-shared_import']['sv-se'] = "Dela kontakter med andra användare i domänen.";
 $text['description-shared_import']['uk-ua'] = "Поділіться контактами з іншими користувачами в домені.";
-$text['description-shared_import']['zh-cn'] = "与域中的其他用户共享联系人。";
+$text['description-shared_import']['zh-cn'] = "与本域的其他用户共享联系人。";
 $text['description-shared_import']['ja-jp'] = "ドメイン上の他のユーザーと連絡先を共有します。";
 $text['description-shared_import']['ko-kr'] = "도메인의 다른 사용자와 연락처를 공유합니다.";
 
@@ -5246,7 +5246,7 @@ $text['description-shared']['ro-ro'] = "Partajați acest contact cu alți utiliz
 $text['description-shared']['ru-ru'] = "Разделите этот контакт с другими пользователями домена.";
 $text['description-shared']['sv-se'] = "Dela denna kontakt med andra användare i domänen.";
 $text['description-shared']['uk-ua'] = "Поділіться цим контактом з іншими користувачами домену.";
-$text['description-shared']['zh-cn'] = "与域中的其他用户共享此联系人。";
+$text['description-shared']['zh-cn'] = "与本域的其他用户共享此联系人。";
 $text['description-shared']['ja-jp'] = "この連絡先をドメインの他のユーザーと共有します。";
 $text['description-shared']['ko-kr'] = "이 연락처를 도메인의 다른 사용자와 공유하세요.";
 
@@ -5272,7 +5272,7 @@ $text['description-phone_label']['ro-ro'] = "Selectați sau introduceți o etich
 $text['description-phone_label']['ru-ru'] = "Выберите или введите настраиваемую метку.";
 $text['description-phone_label']['sv-se'] = "Välj eller ange anpassad etikett.";
 $text['description-phone_label']['uk-ua'] = "Виберіть або введіть спеціальну мітку.";
-$text['description-phone_label']['zh-cn'] = "选择或输入自定义标签。";
+$text['description-phone_label']['zh-cn'] = "选择标签或输入自定义标签。";
 $text['description-phone_label']['ja-jp'] = "カスタム ラベルを選択または入力します。";
 $text['description-phone_label']['ko-kr'] = "사용자 지정 레이블을 선택하거나 입력합니다.";
 
@@ -5298,7 +5298,7 @@ $text['description-phone_type']['ro-ro'] = "Definiți tipul sau scopul numărulu
 $text['description-phone_type']['ru-ru'] = "Определите тип или назначение номера.";
 $text['description-phone_type']['sv-se'] = "Definiera nummertypen eller nummerändamålet.";
 $text['description-phone_type']['uk-ua'] = "Визначте тип чи призначення номера.";
-$text['description-phone_type']['zh-cn'] = "定义号码类型或用途。";
+$text['description-phone_type']['zh-cn'] = "指定号码类型或用途。";
 $text['description-phone_type']['ja-jp'] = "番号のタイプまたは目的を定義します。";
 $text['description-phone_type']['ko-kr'] = "번호 유형 또는 목적을 정의합니다.";
 
@@ -5324,7 +5324,7 @@ $text['description-phone_speed_dial']['ro-ro'] = "Introduceți numărul de apela
 $text['description-phone_speed_dial']['ru-ru'] = "Введите номер быстрого набора.";
 $text['description-phone_speed_dial']['sv-se'] = "Ange snabbknappens nummer.";
 $text['description-phone_speed_dial']['uk-ua'] = "Введіть номер швидкого набору.";
-$text['description-phone_speed_dial']['zh-cn'] = "输入速拨号码。";
+$text['description-phone_speed_dial']['zh-cn'] = "输入快速拨号号码。";
 $text['description-phone_speed_dial']['ja-jp'] = "短縮ダイヤル番号を入力します。";
 $text['description-phone_speed_dial']['ko-kr'] = "단축번호를 입력하세요.";
 
@@ -5350,7 +5350,7 @@ $text['description-phone_country_code']['ro-ro'] = "Introduceți codul țării."
 $text['description-phone_country_code']['ru-ru'] = "Введите код страны.";
 $text['description-phone_country_code']['sv-se'] = "Ange landskoden.";
 $text['description-phone_country_code']['uk-ua'] = "Введіть код країни.";
-$text['description-phone_country_code']['zh-cn'] = "输入国家代码。";
+$text['description-phone_country_code']['zh-cn'] = "输入国际电话区号。";
 $text['description-phone_country_code']['ja-jp'] = "国コードを入力します。";
 $text['description-phone_country_code']['ko-kr'] = "국가 코드를 입력합니다.";
 
@@ -5402,7 +5402,7 @@ $text['description-phone_extension']['ro-ro'] = "Introduceți extensia.";
 $text['description-phone_extension']['ru-ru'] = "Введите Внутренний Номер.";
 $text['description-phone_extension']['sv-se'] = "Ange anknytningen.";
 $text['description-phone_extension']['uk-ua'] = "Введіть розширення.";
-$text['description-phone_extension']['zh-cn'] = "输入扩展名。";
+$text['description-phone_extension']['zh-cn'] = "输入分机号。";
 $text['description-phone_extension']['ja-jp'] = "拡張子を入力します。";
 $text['description-phone_extension']['ko-kr'] = "확장자를 입력합니다.";
 
@@ -5428,7 +5428,7 @@ $text['description-phone_primary']['ro-ro'] = "Setați ca număr principal pentr
 $text['description-phone_primary']['ru-ru'] = "Укажите в качестве основного номера для этого контакта.";
 $text['description-phone_primary']['sv-se'] = "Sätt som primärt Nummer för denna kontakt.";
 $text['description-phone_primary']['uk-ua'] = "Установити як основний номер для цього контакту.";
-$text['description-phone_primary']['zh-cn'] = "设置为此联系人的主要号码。";
+$text['description-phone_primary']['zh-cn'] = "将此号码设为联系人的首选号码。";
 $text['description-phone_primary']['ja-jp'] = "この連絡先のプライマリ番号として設定します。";
 $text['description-phone_primary']['ko-kr'] = "이 연락처의 기본 번호로 설정합니다.";
 
@@ -5506,7 +5506,7 @@ $text['description-import_fields']['ro-ro'] = "Selectați câmpurile de date de 
 $text['description-import_fields']['ru-ru'] = "Выберите поля данных контакта для импорта.";
 $text['description-import_fields']['sv-se'] = "Välj kontakt data fält som skall importeras.";
 $text['description-import_fields']['uk-ua'] = "Виберіть поля контактних даних для імпорту.";
-$text['description-import_fields']['zh-cn'] = "选择要导入的联系人数据字段。";
+$text['description-import_fields']['zh-cn'] = "选择要导入的联系人字段。";
 $text['description-import_fields']['ja-jp'] = "インポートする連絡先データ フィールドを選択します。";
 $text['description-import_fields']['ko-kr'] = "가져올 연락처 데이터 필드를 선택하십시오.";
 
@@ -5532,7 +5532,7 @@ $text['description-import_enclosure']['ro-ro'] = "Selectați incinta textului (g
 $text['description-import_enclosure']['ru-ru'] = "Выберите оболочку текста (двойные кавычки или ничего).";
 $text['description-import_enclosure']['sv-se'] = "Välj inkapsling av text (dubbla citattecken eller ingenting).";
 $text['description-import_enclosure']['uk-ua'] = "Виберіть вкладення тексту (подвійні лапки або нічого).";
-$text['description-import_enclosure']['zh-cn'] = "选择文本的包围（双引号或无）。";
+$text['description-import_enclosure']['zh-cn'] = "选择文本限定符（双引号或无）。";
 $text['description-import_enclosure']['ja-jp'] = "テキストの囲みを選択します (二重引用符で囲むか、何もしないでください)。";
 $text['description-import_enclosure']['ko-kr'] = "텍스트 둘러싸기를 선택합니다(큰따옴표 또는 없음).";
 
@@ -5558,7 +5558,7 @@ $text['description-import_duplicates']['ro-ro'] = "Selectați cum să tratați c
 $text['description-import_duplicates']['ru-ru'] = "Выберите способ обработки контактов, ранее импортированных.";
 $text['description-import_duplicates']['sv-se'] = "Välj hur kontakter som importerats tidigare skall hanteras.";
 $text['description-import_duplicates']['uk-ua'] = "Виберіть спосіб обробки раніше імпортованих контактів.";
-$text['description-import_duplicates']['zh-cn'] = "选择如何处理以前导入的联系人。";
+$text['description-import_duplicates']['zh-cn'] = "选择如何处理以前导入过的联系人。";
 $text['description-import_duplicates']['ja-jp'] = "以前にインポートした連絡先の処理方法を選択します。";
 $text['description-import_duplicates']['ko-kr'] = "이전에 가져온 연락처를 처리하는 방법을 선택합니다.";
 
@@ -5584,7 +5584,7 @@ $text['description-import_data']['ro-ro'] = "Copiați și inserați datele delim
 $text['description-import_data']['ru-ru'] = "Скопируйте и вставьте данные с разделителями-запятыми в текстовую область, чтобы начать импорт.";
 $text['description-import_data']['sv-se'] = "Kopiera och klistra in din kommaseparerade data i textområdet för att börja importera.";
 $text['description-import_data']['uk-ua'] = "Скопіюйте та вставте дані, розділені комами, у текстову область, щоб почати імпорт.";
-$text['description-import_data']['zh-cn'] = "将逗号分隔的数据复制并粘贴到文本区域以开始导入。";
+$text['description-import_data']['zh-cn'] = "将以逗号分隔的数据粘贴到文本框中，即可开始导入。";
 $text['description-import_data']['ja-jp'] = "カンマ区切りのデータをコピーしてテキスト領域に貼り付け、インポートを開始します。";
 $text['description-import_data']['ko-kr'] = "쉼표로 구분된 데이터를 복사하여 텍스트 영역에 붙여넣어 가져오기를 시작합니다.";
 
@@ -5636,7 +5636,7 @@ $text['description-users']['ro-ro'] = "Utilizatorii au permisiunea de a vizualiz
 $text['description-users']['ru-ru'] = "Выберите пользователей, которым разрешено просматривать этот контакт.";
 $text['description-users']['sv-se'] = "Lägg till ytterligare användare som administratörer för detta konferensrum.";
 $text['description-users']['uk-ua'] = "Зв'язати додаткових користувачів як адміністраторів цього конференц-залу.";
-$text['description-users']['zh-cn'] = "允许用户查看此联系人。";
+$text['description-users']['zh-cn'] = "可查看此联系人的用户。";
 $text['description-users']['ja-jp'] = "ユーザーはこの連絡先を表示できます。";
 $text['description-users']['ko-kr'] = "이 연락처를 볼 수 있는 사용자입니다.";
 
@@ -5662,7 +5662,7 @@ $text['description-groups']['ro-ro'] = "Grupurile au permisiunea de a vizualiza 
 $text['description-groups']['ru-ru'] = "Выберите группы, которым разрешено просматривать этот контакт.";
 $text['description-groups']['sv-se'] = "Kontakter tilldelade till en grupp är endast synbara för användare i guppen. Kontakter som inte är tilldelade till någon grupp syns för alla användare i hela domänen.";
 $text['description-groups']['uk-ua'] = "Групи можуть переглядати цей контакт.";
-$text['description-groups']['zh-cn'] = "允许查看此联系人的组。";
+$text['description-groups']['zh-cn'] = "可查看此联系人的用户组。";
 $text['description-groups']['ja-jp'] = "この連絡先を表示できるグループ。";
 $text['description-groups']['ko-kr'] = "이 연락처를 볼 수 있는 그룹입니다.";
 
@@ -5688,7 +5688,7 @@ $text['description-email_primary']['ro-ro'] = "Setați ca e-mail principal pentr
 $text['description-email_primary']['ru-ru'] = "Укажите основной адрес электронной почты для этого контакта.";
 $text['description-email_primary']['sv-se'] = "Ställ in som primär E-post för denna kontakt.";
 $text['description-email_primary']['uk-ua'] = "Установити як основну електронну адресу для цього контакту.";
-$text['description-email_primary']['zh-cn'] = "设置为此联系人的主要电子邮件。";
+$text['description-email_primary']['zh-cn'] = "将此邮箱设为联系人的首选邮箱。";
 $text['description-email_primary']['ja-jp'] = "この連絡先のプライマリ メールとして設定します。";
 $text['description-email_primary']['ko-kr'] = "이 연락처의 기본 이메일로 설정합니다.";
 
@@ -5740,7 +5740,7 @@ $text['description-contacts_import']['ro-ro'] = "Trimiteți sau încărcați dat
 $text['description-contacts_import']['ru-ru'] = "Экспортируйте контакты из внешнего вида в файл csv с разделителями-запятыми. Затем используйте этот инструмент для загрузки и добавления контактов из этого файла.";
 $text['description-contacts_import']['sv-se'] = "Exportera dina kontakter från Outlook till en kommaseparerad CSV fil. Använd sedan detta verktyg för att ladda upp kontakterna.";
 $text['description-contacts_import']['uk-ua'] = "Надішліть або завантажте дані з роздільниками, щоб додати кілька записів.";
-$text['description-contacts_import']['zh-cn'] = "提交或上传带分隔符的数据以添加多条记录。";
+$text['description-contacts_import']['zh-cn'] = "提交或上传以分隔符分隔的数据，批量添加记录。";
 $text['description-contacts_import']['ja-jp'] = "区切りデータを送信またはアップロードして、複数のレコードを追加します。";
 $text['description-contacts_import']['ko-kr'] = "구분된 데이터를 제출하거나 업로드하여 여러 레코드를 추가합니다.";
 
@@ -5766,7 +5766,7 @@ $text['description-contacts']['ro-ro'] = "Contactul este o listă de persoane ș
 $text['description-contacts']['ru-ru'] = "Контакт - это список лиц и организаций.";
 $text['description-contacts']['sv-se'] = "Kontakterna är en lista på individer och organisattioner.";
 $text['description-contacts']['uk-ua'] = "Контакт – це список осіб та організацій.";
-$text['description-contacts']['zh-cn'] = "联系人是个人和组织的列表。";
+$text['description-contacts']['zh-cn'] = "联系人列表包含个人和组织。";
 $text['description-contacts']['ja-jp'] = "連絡先は個人および組織のリストです。";
 $text['description-contacts']['ko-kr'] = "연락처는 개인 및 조직의 목록입니다.";
 
@@ -5792,7 +5792,7 @@ $text['description-contact_url-edit']['ro-ro'] = "Informații despre adresa URL 
 $text['description-contact_url-edit']['ru-ru'] = "Контактные URL-адреса.";
 $text['description-contact_url-edit']['sv-se'] = "Kontakt url adress information.";
 $text['description-contact_url-edit']['uk-ua'] = "Адреса контактної URL-адреси.";
-$text['description-contact_url-edit']['zh-cn'] = "联系 url 地址信息。";
+$text['description-contact_url-edit']['zh-cn'] = "联系人的网址信息。";
 $text['description-contact_url-edit']['ja-jp'] = "連絡先URLアドレス情報。";
 $text['description-contact_url-edit']['ko-kr'] = "URL 주소 정보에 문의하십시오.";
 
@@ -5818,7 +5818,7 @@ $text['description-contact_url-add']['ro-ro'] = "Informații despre adresa URL d
 $text['description-contact_url-add']['ru-ru'] = "Контактные URL-адреса.";
 $text['description-contact_url-add']['sv-se'] = "Kontakt url adress information.";
 $text['description-contact_url-add']['uk-ua'] = "Адреса контактної URL-адреси.";
-$text['description-contact_url-add']['zh-cn'] = "联系 url 地址信息。";
+$text['description-contact_url-add']['zh-cn'] = "联系人的网址信息。";
 $text['description-contact_url-add']['ja-jp'] = "連絡先URLアドレス情報。";
 $text['description-contact_url-add']['ko-kr'] = "URL 주소 정보에 문의하십시오.";
 
@@ -5870,7 +5870,7 @@ $text['description-contact_type_import']['ro-ro'] = "Setați un tip pentru conta
 $text['description-contact_type_import']['ru-ru'] = "Задайте тип контактов.";
 $text['description-contact_type_import']['sv-se'] = "Ställ in en typ för kontakter.";
 $text['description-contact_type_import']['uk-ua'] = "Встановіть тип для контактів.";
-$text['description-contact_type_import']['zh-cn'] = "为联系人设置类型。";
+$text['description-contact_type_import']['zh-cn'] = "设置联系人类型。";
 $text['description-contact_type_import']['ja-jp'] = "連絡先のタイプを設定します。";
 $text['description-contact_type_import']['ko-kr'] = "연락처 유형을 설정합니다.";
 
@@ -5922,7 +5922,7 @@ $text['description-contact_title']['ro-ro'] = "Introduceți titlul.";
 $text['description-contact_title']['ru-ru'] = "Введите название.";
 $text['description-contact_title']['sv-se'] = "Ange Titel.";
 $text['description-contact_title']['uk-ua'] = "Введіть назву.";
-$text['description-contact_title']['zh-cn'] = "输入标题。";
+$text['description-contact_title']['zh-cn'] = "输入职务。";
 $text['description-contact_title']['ja-jp'] = "タイトルを入力します。";
 $text['description-contact_title']['ko-kr'] = "제목을 입력하세요.";
 
@@ -5974,7 +5974,7 @@ $text['description-contact_setting_value']['ro-ro'] = "Introduceți valoarea ace
 $text['description-contact_setting_value']['ru-ru'] = "Введите значение этого параметра.";
 $text['description-contact_setting_value']['sv-se'] = "Ange värdet på denna inställning.";
 $text['description-contact_setting_value']['uk-ua'] = "Введіть значення цього параметра.";
-$text['description-contact_setting_value']['zh-cn'] = "输入此设置的值。";
+$text['description-contact_setting_value']['zh-cn'] = "输入此设置项的值。";
 $text['description-contact_setting_value']['ja-jp'] = "この設定の値を入力します。";
 $text['description-contact_setting_value']['ko-kr'] = "이 설정의 값을 입력하십시오.";
 
@@ -6156,7 +6156,7 @@ $text['description-contact_relation_reciprocal_label']['ro-ro'] = "Definiți rel
 $text['description-contact_relation_reciprocal_label']['ru-ru'] = "Определите связь этого контакта с контактом, выбранным выше.";
 $text['description-contact_relation_reciprocal_label']['sv-se'] = "Definiera relationen mellan denna kontakt och de valda kontakterna ovan.";
 $text['description-contact_relation_reciprocal_label']['uk-ua'] = "Визначте відношення цього контакту до вибраного вище контакту.";
-$text['description-contact_relation_reciprocal_label']['zh-cn'] = "定义此联系人与上面选择的联系人的关系。";
+$text['description-contact_relation_reciprocal_label']['zh-cn'] = "指定此联系人与上方所选联系人的关系。";
 $text['description-contact_relation_reciprocal_label']['ja-jp'] = "この連絡先と上で選択した連絡先との関係を定義します。";
 $text['description-contact_relation_reciprocal_label']['ko-kr'] = "위에서 선택한 연락처에 대한 이 연락처의 관계를 정의합니다.";
 
@@ -6182,7 +6182,7 @@ $text['description-contact_relation_reciprocal']['ro-ro'] = "Selectați dacă do
 $text['description-contact_relation_reciprocal']['ru-ru'] = "Выберите, следует ли также создать взаимные отношения для контакта, выбранного выше.";
 $text['description-contact_relation_reciprocal']['sv-se'] = "Välj om du vill också skapa ett ömsesidigt förhållande för kontakten som valts ovan.";
 $text['description-contact_relation_reciprocal']['uk-ua'] = "Виберіть, чи створювати взаємні стосунки для вибраного вище контакту.";
-$text['description-contact_relation_reciprocal']['zh-cn'] = "选择是否也为上面选择的联系人创建互惠关系。";
+$text['description-contact_relation_reciprocal']['zh-cn'] = "选择是否同时为上方所选联系人建立反向关系。";
 $text['description-contact_relation_reciprocal']['ja-jp'] = "上記で選択した連絡先に対しても相互関係を作成するかどうかを選択します。";
 $text['description-contact_relation_reciprocal']['ko-kr'] = "위에서 선택한 연락처에 대한 상호 관계도 생성할지 여부를 선택합니다.";
 
@@ -6208,7 +6208,7 @@ $text['description-contact_organization']['ro-ro'] = "Intră în organizație.";
 $text['description-contact_organization']['ru-ru'] = "Войдите в организацию.";
 $text['description-contact_organization']['sv-se'] = "Ange organisationen.";
 $text['description-contact_organization']['uk-ua'] = "Введіть організацію.";
-$text['description-contact_organization']['zh-cn'] = "进入组织。";
+$text['description-contact_organization']['zh-cn'] = "输入组织名称。";
 $text['description-contact_organization']['ja-jp'] = "組織を入力します。";
 $text['description-contact_organization']['ko-kr'] = "조직을 입력합니다.";
 
@@ -6234,7 +6234,7 @@ $text['description-contact_notes-edit']['ro-ro'] = "Introduceți nota dorită ma
 $text['description-contact_notes-edit']['ru-ru'] = "Введите нужное примечание ниже.";
 $text['description-contact_notes-edit']['sv-se'] = "Ange önskad notering nedan.";
 $text['description-contact_notes-edit']['uk-ua'] = "Введіть потрібну примітку нижче.";
-$text['description-contact_notes-edit']['zh-cn'] = "在下面输入所需的注释。";
+$text['description-contact_notes-edit']['zh-cn'] = "在下方输入备注。";
 $text['description-contact_notes-edit']['ja-jp'] = "以下にご希望のメモを入力してください。";
 $text['description-contact_notes-edit']['ko-kr'] = "在下面输入所需的注释。";
 
@@ -6260,7 +6260,7 @@ $text['description-contact_notes-add']['ro-ro'] = "Introduceți nota dorită mai
 $text['description-contact_notes-add']['ru-ru'] = "Введите нужное примечание ниже.";
 $text['description-contact_notes-add']['sv-se'] = "Ange önskad notering nedan.";
 $text['description-contact_notes-add']['uk-ua'] = "Введіть потрібну примітку нижче.";
-$text['description-contact_notes-add']['zh-cn'] = "在下面输入所需的注释。";
+$text['description-contact_notes-add']['zh-cn'] = "在下方输入备注。";
 $text['description-contact_notes-add']['ja-jp'] = "以下にご希望のメモを入力してください。";
 $text['description-contact_notes-add']['ko-kr'] = "아래에 원하는 메모를 입력하십시오.";
 
@@ -6286,7 +6286,7 @@ $text['description-contact_note']['ro-ro'] = "Introduceți o notă pentru acest 
 $text['description-contact_note']['ru-ru'] = "Введите заметку для этого контакта.";
 $text['description-contact_note']['sv-se'] = "Ange en notering för denna kontakt.";
 $text['description-contact_note']['uk-ua'] = "Введіть примітку для цього контакту.";
-$text['description-contact_note']['zh-cn'] = "输入此联系人的注释。";
+$text['description-contact_note']['zh-cn'] = "输入此联系人的备注。";
 $text['description-contact_note']['ja-jp'] = "この連絡先のメモを入力します。";
 $text['description-contact_note']['ko-kr'] = "이 연락처에 대한 메모를 입력하십시오.";
 
@@ -6312,7 +6312,7 @@ $text['description-contact_name_suffix']['ro-ro'] = "Introduceți sufixul numelu
 $text['description-contact_name_suffix']['ru-ru'] = "Введите суффикс имени.";
 $text['description-contact_name_suffix']['sv-se'] = "Ange Namn suffix.";
 $text['description-contact_name_suffix']['uk-ua'] = "Введіть суфікс імені.";
-$text['description-contact_name_suffix']['zh-cn'] = "输入名称后缀。";
+$text['description-contact_name_suffix']['zh-cn'] = "输入姓名后缀。";
 $text['description-contact_name_suffix']['ja-jp'] = "名前のサフィックスを入力します。";
 $text['description-contact_name_suffix']['ko-kr'] = "이름 접미사를 입력합니다.";
 
@@ -6338,7 +6338,7 @@ $text['description-contact_name_prefix']['ro-ro'] = "Introduceți prefixul numel
 $text['description-contact_name_prefix']['ru-ru'] = "Введите префикс имени.";
 $text['description-contact_name_prefix']['sv-se'] = "Ange Namn prefix.";
 $text['description-contact_name_prefix']['uk-ua'] = "Введіть префікс імені.";
-$text['description-contact_name_prefix']['zh-cn'] = "输入名称前缀。";
+$text['description-contact_name_prefix']['zh-cn'] = "输入姓名前缀。";
 $text['description-contact_name_prefix']['ja-jp'] = "名前のプレフィックスを入力します。";
 $text['description-contact_name_prefix']['ko-kr'] = "이름 접두사를 입력합니다.";
 
@@ -6390,7 +6390,7 @@ $text['description-contact_name_given']['ro-ro'] = "Introduceți numele dat.";
 $text['description-contact_name_given']['ru-ru'] = "Введите имя.";
 $text['description-contact_name_given']['sv-se'] = "Ange Tilltalsnamn.";
 $text['description-contact_name_given']['uk-ua'] = "Введіть дане ім'я.";
-$text['description-contact_name_given']['zh-cn'] = "输入给定的名称。";
+$text['description-contact_name_given']['zh-cn'] = "输入名字。";
 $text['description-contact_name_given']['ja-jp'] = "名を入力します。";
 $text['description-contact_name_given']['ko-kr'] = "주어진 이름을 입력하십시오.";
 
@@ -6442,7 +6442,7 @@ $text['description-contact_email-edit']['ro-ro'] = "Informații despre adresa de
 $text['description-contact_email-edit']['ru-ru'] = "Контактный адрес электронной почты.";
 $text['description-contact_email-edit']['sv-se'] = "Kontaktens E-post adress information.";
 $text['description-contact_email-edit']['uk-ua'] = "Інформація про контактну електронну адресу.";
-$text['description-contact_email-edit']['zh-cn'] = "联系电子邮件地址信息。";
+$text['description-contact_email-edit']['zh-cn'] = "联系人的电子邮箱信息。";
 $text['description-contact_email-edit']['ja-jp'] = "連絡先メールアドレス情報。";
 $text['description-contact_email-edit']['ko-kr'] = "연락처 이메일 주소 정보.";
 
@@ -6468,7 +6468,7 @@ $text['description-contact_email-add']['ro-ro'] = "Informații despre adresa de 
 $text['description-contact_email-add']['ru-ru'] = "Контактный адрес электронной почты.";
 $text['description-contact_email-add']['sv-se'] = "Kontaktens E-post adress information.";
 $text['description-contact_email-add']['uk-ua'] = "Інформація про контактну електронну адресу.";
-$text['description-contact_email-add']['zh-cn'] = "联系电子邮件地址信息。";
+$text['description-contact_email-add']['zh-cn'] = "联系人的电子邮箱信息。";
 $text['description-contact_email-add']['ja-jp'] = "連絡先メールアドレス情報。";
 $text['description-contact_email-add']['ko-kr'] = "연락처 이메일 주소 정보.";
 
@@ -6494,7 +6494,7 @@ $text['description-contact_email']['ro-ro'] = "Introdu adresa de e-mail.";
 $text['description-contact_email']['ru-ru'] = "Введите адрес электронной почты.";
 $text['description-contact_email']['sv-se'] = "Ange E-postadressen";
 $text['description-contact_email']['uk-ua'] = "Введіть адресу електронної пошти.";
-$text['description-contact_email']['zh-cn'] = "输入电子邮件地址。";
+$text['description-contact_email']['zh-cn'] = "输入电子邮箱地址。";
 $text['description-contact_email']['ja-jp'] = "メールアドレスを入力してください。";
 $text['description-contact_email']['ko-kr'] = "이메일 주소를 입력하세요.";
 
@@ -6520,7 +6520,7 @@ $text['description-contact_category_import']['ro-ro'] = "Setați o categorie pen
 $text['description-contact_category_import']['ru-ru'] = "Укажите категорию контактов.";
 $text['description-contact_category_import']['sv-se'] = "Ange en kategori för kontakterna.";
 $text['description-contact_category_import']['uk-ua'] = "Встановіть категорію для контактів.";
-$text['description-contact_category_import']['zh-cn'] = "为联系人设置类别。";
+$text['description-contact_category_import']['zh-cn'] = "设置联系人类别。";
 $text['description-contact_category_import']['ja-jp'] = "連絡先のカテゴリを設定します。";
 $text['description-contact_category_import']['ko-kr'] = "연락처에 대한 범주를 설정합니다.";
 
@@ -6572,7 +6572,7 @@ $text['description-contact_addresses-edit']['ro-ro'] = "Informații despre adres
 $text['description-contact_addresses-edit']['ru-ru'] = "Контактный адрес.";
 $text['description-contact_addresses-edit']['sv-se'] = "Kontaktens adress information.";
 $text['description-contact_addresses-edit']['uk-ua'] = "Інформація про контактну адресу.";
-$text['description-contact_addresses-edit']['zh-cn'] = "联系地址信息。";
+$text['description-contact_addresses-edit']['zh-cn'] = "联系人的地址信息。";
 $text['description-contact_addresses-edit']['ja-jp'] = "連絡先情報。";
 $text['description-contact_addresses-edit']['ko-kr'] = "연락처 정보.";
 
@@ -6598,7 +6598,7 @@ $text['description-contact_addresses-add']['ro-ro'] = "Informații despre adresa
 $text['description-contact_addresses-add']['ru-ru'] = "Контактный адрес.";
 $text['description-contact_addresses-add']['sv-se'] = "Kontaktens adress information.";
 $text['description-contact_addresses-add']['uk-ua'] = "Інформація про контактну адресу.";
-$text['description-contact_addresses-add']['zh-cn'] = "联系地址信息。";
+$text['description-contact_addresses-add']['zh-cn'] = "联系人的地址信息。";
 $text['description-contact_addresses-add']['ja-jp'] = "連絡先情報。";
 $text['description-contact_addresses-add']['ko-kr'] = "연락처 정보.";
 
@@ -6624,7 +6624,7 @@ $text['description-contact-edit']['ro-ro'] = "Contactul este o listă de persoan
 $text['description-contact-edit']['ru-ru'] = "Контакт - это список лиц и организаций.";
 $text['description-contact-edit']['sv-se'] = "Kontakten är en lista på individer och organisationer.";
 $text['description-contact-edit']['uk-ua'] = "Контакт – це список осіб та організацій.";
-$text['description-contact-edit']['zh-cn'] = "联系人是个人和组织的列表。";
+$text['description-contact-edit']['zh-cn'] = "联系人列表包含个人和组织。";
 $text['description-contact-edit']['ja-jp'] = "連絡先は個人および組織のリストです。";
 $text['description-contact-edit']['ko-kr'] = "연락처는 개인 및 조직의 목록입니다.";
 
@@ -6650,7 +6650,7 @@ $text['description-contact-add']['ro-ro'] = "Contactul este o listă de persoane
 $text['description-contact-add']['ru-ru'] = "Контакт - это список лиц и организаций.";
 $text['description-contact-add']['sv-se'] = "Kontakten är en lista på individer och organisationer.";
 $text['description-contact-add']['uk-ua'] = "Контакт – це список осіб та організацій.";
-$text['description-contact-add']['zh-cn'] = "联系人是个人和组织的列表。";
+$text['description-contact-add']['zh-cn'] = "联系人列表包含个人和组织。";
 $text['description-contact-add']['ja-jp'] = "連絡先は個人および組織のリストです。";
 $text['description-contact-add']['ko-kr'] = "연락처는 개인 및 조직의 목록입니다.";
 
@@ -6676,7 +6676,7 @@ $text['description-address_type']['ro-ro'] = "Definiți tipul de adresă (utiliz
 $text['description-address_type']['ru-ru'] = "Определите тип адреса (используется для генерации vCard).";
 $text['description-address_type']['sv-se'] = "Definiera adresstypen (används för vCard generering).";
 $text['description-address_type']['uk-ua'] = "Визначте тип адреси (використовується для генерації vCard).";
-$text['description-address_type']['zh-cn'] = "定义地址类型（用于 vCard 生成）。";
+$text['description-address_type']['zh-cn'] = "指定地址类型，用于生成 vCard。";
 $text['description-address_type']['ja-jp'] = "アドレス タイプを定義します (vCard 生成に使用)。";
 $text['description-address_type']['ko-kr'] = "주소 유형을 정의합니다(vCard 생성에 사용됨).";
 
@@ -6702,7 +6702,7 @@ $text['description-address_region']['ro-ro'] = "Introduceți statul sau provinci
 $text['description-address_region']['ru-ru'] = "Введите штат или область.";
 $text['description-address_region']['sv-se'] = "Ange stat eller provins.";
 $text['description-address_region']['uk-ua'] = "Введіть назву спільноти";
-$text['description-address_region']['zh-cn'] = "输入州或省。";
+$text['description-address_region']['zh-cn'] = "输入省、自治区、直辖市或州。";
 $text['description-address_region']['ja-jp'] = "都道府県を入力します。";
 $text['description-address_region']['ko-kr'] = "시/도를 입력합니다.";
 
@@ -6728,7 +6728,7 @@ $text['description-address_primary']['ro-ro'] = "Setați ca adresă principală 
 $text['description-address_primary']['ru-ru'] = "Укажите в качестве основного адреса для этого контакта.";
 $text['description-address_primary']['sv-se'] = "Ange som primär adress för denna kontakt.";
 $text['description-address_primary']['uk-ua'] = "Встановити як основну адресу для цього контакту.";
-$text['description-address_primary']['zh-cn'] = "设置为此联系人的主要地址。";
+$text['description-address_primary']['zh-cn'] = "将此地址设为联系人的首选地址。";
 $text['description-address_primary']['ja-jp'] = "この連絡先のプライマリ アドレスとして設定します。";
 $text['description-address_primary']['ko-kr'] = "이 연락처의 기본 주소로 설정합니다.";
 
@@ -6806,7 +6806,7 @@ $text['description-address_locality']['ro-ro'] = "Intră în oraș.";
 $text['description-address_locality']['ru-ru'] = "Введите город.";
 $text['description-address_locality']['sv-se'] = "Ange Stad.";
 $text['description-address_locality']['uk-ua'] = "Введіть назву міста";
-$text['description-address_locality']['zh-cn'] = "进入城市。";
+$text['description-address_locality']['zh-cn'] = "输入城市。";
 $text['description-address_locality']['ja-jp'] = "街に入ります。";
 $text['description-address_locality']['ko-kr'] = "도시를 입력하십시오.";
 
@@ -6858,7 +6858,7 @@ $text['description-address_label']['ro-ro'] = "Selectați sau introduceți o eti
 $text['description-address_label']['ru-ru'] = "Выберите или введите настраиваемую метку.";
 $text['description-address_label']['sv-se'] = "Ange eller välj en egen etikett.";
 $text['description-address_label']['uk-ua'] = "Виберіть або введіть спеціальну мітку.";
-$text['description-address_label']['zh-cn'] = "选择或输入自定义标签。";
+$text['description-address_label']['zh-cn'] = "选择标签或输入自定义标签。";
 $text['description-address_label']['ja-jp'] = "カスタム ラベルを選択または入力します。";
 $text['description-address_label']['ko-kr'] = "사용자 지정 레이블을 선택하거나 입력합니다.";
 
@@ -6910,7 +6910,7 @@ $text['description-address_country']['ro-ro'] = "Intră în țară.";
 $text['description-address_country']['ru-ru'] = "Введите страну.";
 $text['description-address_country']['sv-se'] = "Ange Land.";
 $text['description-address_country']['uk-ua'] = "Введіть назву країни";
-$text['description-address_country']['zh-cn'] = "进入国家。";
+$text['description-address_country']['zh-cn'] = "输入国家或地区。";
 $text['description-address_country']['ja-jp'] = "国に入ります。";
 $text['description-address_country']['ko-kr'] = "국가를 입력하십시오.";
 
@@ -6936,7 +6936,7 @@ $text['description-address_community']['ro-ro'] = "Intră în comunitate.";
 $text['description-address_community']['ru-ru'] = "Войдите в сообщество.";
 $text['description-address_community']['sv-se'] = "Ange samhälle.";
 $text['description-address_community']['uk-ua'] = "Введіть назву спільноти";
-$text['description-address_community']['zh-cn'] = "进入社区。";
+$text['description-address_community']['zh-cn'] = "输入社区名称。";
 $text['description-address_community']['ja-jp'] = "コミュニティに入ります。";
 $text['description-address_community']['ko-kr'] = "커뮤니티에 들어가십시오.";
 
@@ -6988,7 +6988,7 @@ $text['confirm-delete']['ro-ro'] = "Chiar vrei să ștergi asta?";
 $text['confirm-delete']['ru-ru'] = "Вы действительно хотите удалить это?";
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно бажаєте це видалити?";
-$text['confirm-delete']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "本当にこれを削除しますか?";
 $text['confirm-delete']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -7066,7 +7066,7 @@ $text['button-timer']['ro-ro'] = "Temporizator";
 $text['button-timer']['ru-ru'] = "Таймер";
 $text['button-timer']['sv-se'] = "Timer";
 $text['button-timer']['uk-ua'] = "таймер";
-$text['button-timer']['zh-cn'] = "定时器";
+$text['button-timer']['zh-cn'] = "计时器";
 $text['button-timer']['ja-jp'] = "タイマー";
 $text['button-timer']['ko-kr'] = "시간제 노동자";
 
@@ -7118,7 +7118,7 @@ $text['button-stop']['ro-ro'] = "Stop";
 $text['button-stop']['ru-ru'] = "Стоп";
 $text['button-stop']['sv-se'] = "Stanna";
 $text['button-stop']['uk-ua'] = "стоп";
-$text['button-stop']['zh-cn'] = "停止";
+$text['button-stop']['zh-cn'] = "停止计时";
 $text['button-stop']['ja-jp'] = "ストップ";
 $text['button-stop']['ko-kr'] = "멈추다";
 
@@ -7144,7 +7144,7 @@ $text['button-start']['ro-ro'] = "start";
 $text['button-start']['ru-ru'] = "Старт";
 $text['button-start']['sv-se'] = "Start";
 $text['button-start']['uk-ua'] = "початок";
-$text['button-start']['zh-cn'] = "开始";
+$text['button-start']['zh-cn'] = "开始计时";
 $text['button-start']['ja-jp'] = "スタート";
 $text['button-start']['ko-kr'] = "시작";
 
@@ -7170,7 +7170,7 @@ $text['button-sign_out']['ro-ro'] = "Sign out";
 $text['button-sign_out']['ru-ru'] = "Выход";
 $text['button-sign_out']['sv-se'] = "Logga Ut";
 $text['button-sign_out']['uk-ua'] = "Вийти";
-$text['button-sign_out']['zh-cn'] = "登出";
+$text['button-sign_out']['zh-cn'] = "退出登录";
 $text['button-sign_out']['ja-jp'] = "サインアウト";
 $text['button-sign_out']['ko-kr'] = "로그아웃";
 
@@ -7222,7 +7222,7 @@ $text['button-save']['ro-ro'] = "Salvați";
 $text['button-save']['ru-ru'] = "Сохранить";
 $text['button-save']['sv-se'] = "Spara";
 $text['button-save']['uk-ua'] = "Зберегти";
-$text['button-save']['zh-cn'] = "节省";
+$text['button-save']['zh-cn'] = "保存";
 $text['button-save']['ja-jp'] = "保存";
 $text['button-save']['ko-kr'] = "구하다";
 
@@ -7326,7 +7326,7 @@ $text['button-import']['ro-ro'] = "Import";
 $text['button-import']['ru-ru'] = "Импорт";
 $text['button-import']['sv-se'] = "Importera";
 $text['button-import']['uk-ua'] = "Імпорт";
-$text['button-import']['zh-cn'] = "进口";
+$text['button-import']['zh-cn'] = "导入";
 $text['button-import']['ja-jp'] = "輸入";
 $text['button-import']['ko-kr'] = "수입";
 
@@ -7430,7 +7430,7 @@ $text['button-back']['ro-ro'] = "Înapoi";
 $text['button-back']['ru-ru'] = "Назад";
 $text['button-back']['sv-se'] = "Tillbaka";
 $text['button-back']['uk-ua'] = "Назад";
-$text['button-back']['zh-cn'] = "后退";
+$text['button-back']['zh-cn'] = "返回";
 $text['button-back']['ja-jp'] = "戻る";
 $text['button-back']['ko-kr'] = "뒤쪽에";
 
@@ -7507,7 +7507,7 @@ $text['label-click_to_call']['ro-ro'] = "Fă clic pentru a apela";
 $text['label-click_to_call']['ru-ru'] = "Вызов по клику";
 $text['label-click_to_call']['sv-se'] = "Klicka för att ringa";
 $text['label-click_to_call']['uk-ua'] = "Натисніть, щоб подзвонити";
-$text['label-click_to_call']['zh-cn'] = "点击通话";
+$text['label-click_to_call']['zh-cn'] = "点击拨号";
 $text['label-click_to_call']['ja-jp'] = "電話するにはクリック";
 $text['label-click_to_call']['ko-kr'] = "클릭 투 콜";
 
@@ -7533,7 +7533,7 @@ $text['label-search']['ro-ro'] = "Căutare...";
 $text['label-search']['ru-ru'] = "Поиск...";
 $text['label-search']['sv-se'] = "Sök...";
 $text['label-search']['uk-ua'] = "Пошук...";
-$text['label-search']['zh-cn'] = "搜索";
+$text['label-search']['zh-cn'] = "搜索…";
 $text['label-search']['ja-jp'] = "検索";
 $text['label-search']['ko-kr'] = "찾다";
 
@@ -7558,7 +7558,7 @@ $text['label-setting']['ro-ro'] = "Setare";
 $text['label-setting']['ru-ru'] = "Настройки";
 $text['label-setting']['sv-se'] = "Inställningar";
 $text['label-setting']['uk-ua'] = "Налаштування";
-$text['label-setting']['zh-cn'] = "环境";
+$text['label-setting']['zh-cn'] = "设置项";
 $text['label-setting']['ja-jp'] = "設定";
 $text['label-setting']['ko-kr'] = "환경";
 
@@ -7633,7 +7633,7 @@ $text['label-image']['ro-ro'] = "Imagine";
 $text['label-image']['ru-ru'] = "Изображение";
 $text['label-image']['sv-se'] = "Bild";
 $text['label-image']['uk-ua'] = "зображення";
-$text['label-image']['zh-cn'] = "图像";
+$text['label-image']['zh-cn'] = "图片";
 $text['label-image']['ja-jp'] = "画像";
 $text['label-image']['ko-kr'] = "영상";
 
@@ -7680,7 +7680,7 @@ $text['label-properties']['ro-ro'] = "Proprietăți";
 $text['label-properties']['ru-ru'] = "Характеристики";
 $text['label-properties']['sv-se'] = "Egenskaper";
 $text['label-properties']['uk-ua'] = "Властивості";
-$text['label-properties']['zh-cn'] = "特性";
+$text['label-properties']['zh-cn'] = "属性";
 $text['label-properties']['ja-jp'] = "プロパティ";
 $text['label-properties']['ko-kr'] = "속성";
 
@@ -7706,7 +7706,7 @@ $text['label-contact']['ro-ro'] = "Contact";
 $text['label-contact']['ru-ru'] = "Контакт";
 $text['label-contact']['sv-se'] = "Kontakt";
 $text['label-contact']['uk-ua'] = "Контакт";
-$text['label-contact']['zh-cn'] = "接触";
+$text['label-contact']['zh-cn'] = "联系人";
 $text['label-contact']['ja-jp'] = "コンタクト";
 $text['label-contact']['ko-kr'] = "연락하다";
 

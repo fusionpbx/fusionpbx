@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Добавление, редактирование, удаление и поиск пользователей";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "添加、编辑、删除和搜索用户。";
 
 	//permission details
 		$y=0;

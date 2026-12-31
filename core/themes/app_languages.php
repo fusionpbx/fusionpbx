@@ -74,7 +74,7 @@ $text['title_description-themes']['ru-ru'] = 'Группирует настро�
 $text['title_description-themes']['sv-se'] = 'Grupperar tematillstånd i ett valbart profil. Dessa inställningar styr färgschemat och andra temaföredraganden.';
 $text['title_description-themes']['uk-ua'] = 'Групує налаштування теми в обраному профілі. Ці налаштування керують схемою кольорів та іншими параметрами теми.';
 $text['title_description-themes']['tr-tr'] = 'Tema ayarlarını seçilebilir bir profilde gruplandırır. Bu ayarlar renk şemasını ve diğer tema tercihlerini kontrol eder.';
-$text['title_description-themes']['zh-cn'] = '将主题设置分组为可选择配置文件。这些设置控制颜色方案和其他主题偏好。';
+$text['title_description-themes']['zh-cn'] = '将主题设置保存为可选的配置方案，用于控制配色和其他外观选项。';
 $text['title_description-themes']['ja-jp'] = 'テーマ設定を選択可能なプロファイルにグループ化します。これらの設定はカラーリング方式やその他のテーマ設定を制御します。';
 $text['title_description-themes']['ko-kr'] = '테마 설정을 선택할 수 있는 프로필로 그룹화합니다. 이 설정은 색상 체계와 기타 테마 설정을 제어합니다.';
 
@@ -100,7 +100,7 @@ $text['title-theme_settings']['ru-ru'] = 'Настройки темы';
 $text['title-theme_settings']['sv-se'] = 'Temainställningar';
 $text['title-theme_settings']['uk-ua'] = 'Налаштування тем';
 $text['title-theme_settings']['tr-tr'] = 'Tema Ayarları';
-$text['title-theme_settings']['zh-cn'] = '主题设置选项';
+$text['title-theme_settings']['zh-cn'] = '主题设置';
 $text['title-theme_settings']['ja-jp'] = 'テーマ設定項目';
 $text['title-theme_settings']['ko-kr'] = '테마 설정 항목';
 
@@ -152,7 +152,7 @@ $text['title_description-theme_settings']['ru-ru'] = 'Группирует на�
 $text['title_description-theme_settings']['sv-se'] = 'Grupperar tematillstånd i ett valbart profil. Dessa inställningar styr färgschemat och andra temaföredraganden.';
 $text['title_description-theme_settings']['uk-ua'] = 'Групує налаштування теми в обраному профілі. Ці налаштування керують схемою кольорів та іншими параметрами теми.';
 $text['title_description-theme_settings']['tr-tr'] = 'Tema ayarlarını seçilebilir bir profilde gruplandırır. Bu ayarlar renk şemasını ve diğer tema tercihlerini kontrol eder.';
-$text['title_description-theme_settings']['zh-cn'] = '将主题设置分组为可选择配置文件。这些设置控制颜色方案和其他主题偏好。';
+$text['title_description-theme_settings']['zh-cn'] = '将主题设置保存为可选的配置方案，用于控制配色和其他外观选项。';
 $text['title_description-theme_settings']['ja-jp'] = 'テーマ設定を選択可能なプロファイルにグループ化します。これらの設定はカラーリング方式やその他のテーマ設定を制御します。';
 $text['title_description-theme_settings']['ko-kr'] = '테마 설정을 선택할 수 있는 프로필로 그룹화합니다. 이 설정은 색상 체계와 기타 테마 설정을 제어합니다.';
 
@@ -204,7 +204,7 @@ $text['description-theme_name']['ru-ru'] = 'Введите название те
 $text['description-theme_name']['sv-se'] = 'Ange temat namn.';
 $text['description-theme_name']['uk-ua'] = 'Введіть назву теми.';
 $text['description-theme_name']['tr-tr'] = 'Tema adını girin.';
-$text['description-theme_name']['zh-cn'] = '请输入主题名称。';
+$text['description-theme_name']['zh-cn'] = '输入主题名称。';
 $text['description-theme_name']['ja-jp'] = 'テーマ名を入力してください。';
 $text['description-theme_name']['ko-kr'] = '테마 이름을 입력하세요.';
 
@@ -282,7 +282,7 @@ $text['label-theme_description']['ru-ru'] = 'Описание';
 $text['label-theme_description']['sv-se'] = 'Beskrivning';
 $text['label-theme_description']['uk-ua'] = 'Опис';
 $text['label-theme_description']['tr-tr'] = 'Açıklama';
-$text['label-theme_description']['zh-cn'] = '描述';
+$text['label-theme_description']['zh-cn'] = '说明';
 $text['label-theme_description']['ja-jp'] = '説明';
 $text['label-theme_description']['ko-kr'] = '설명';
 
@@ -308,7 +308,7 @@ $text['description-theme_description']['ru-ru'] = 'Введите описани
 $text['description-theme_description']['sv-se'] = 'Ange tematbeskrivningen.';
 $text['description-theme_description']['uk-ua'] = 'Введіть опис теми.';
 $text['description-theme_description']['tr-tr'] = 'Tema açıklamasını girin.';
-$text['description-theme_description']['zh-cn'] = '请输入主题描述。';
+$text['description-theme_description']['zh-cn'] = '输入主题说明。';
 $text['description-theme_description']['ja-jp'] = 'テーマの説明を入力してください。';
 $text['description-theme_description']['ko-kr'] = '테마 설명을 입력하세요.';
 
@@ -465,7 +465,7 @@ $text['label-theme_setting_description']['ru-ru'] = 'Описание';
 $text['label-theme_setting_description']['sv-se'] = 'Beskrivning';
 $text['label-theme_setting_description']['uk-ua'] = 'Опис';
 $text['label-theme_setting_description']['tr-tr'] = 'Açıklama';
-$text['label-theme_setting_description']['zh-cn'] = '描述';
+$text['label-theme_setting_description']['zh-cn'] = '说明';
 $text['label-theme_setting_description']['ja-jp'] = '説明';
 $text['label-theme_setting_description']['ko-kr'] = '설명';
 
@@ -518,7 +518,7 @@ $text['label-required']['ru-ru'] = "Необходимый";
 $text['label-required']['sv-se'] = "Krav";
 $text['label-required']['uk-ua'] = "вимагається";
 $text['label-required']['tr-tr'] = "Gerekli";
-$text['label-required']['zh-cn'] = "必需的";
+$text['label-required']['zh-cn'] = "必填";
 $text['label-required']['ja-jp'] = "必要";
 $text['label-required']['ko-kr'] = "필수의";
 
@@ -572,7 +572,7 @@ $text['title-theme_export']['ru-ru'] = "Экспорт темы";
 $text['title-theme_export']['sv-se'] = "Exportera tema";
 $text['title-theme_export']['uk-ua'] = "Експорт теми";
 $text['title-theme_export']['tr-tr'] = "Tema Dışa Aktar";
-$text['title-theme_export']['zh-cn'] = "主题导出";
+$text['title-theme_export']['zh-cn'] = "导出主题";
 $text['title-theme_export']['ja-jp'] = "テーマの書き出し";
 $text['title-theme_export']['ko-kr'] = "테마 내보내기";
 
@@ -600,6 +600,6 @@ $text['description-theme_export']['ru-ru'] = "Выберите поля, кот�
 $text['description-theme_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-theme_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-theme_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-theme_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-theme_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-theme_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-theme_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";

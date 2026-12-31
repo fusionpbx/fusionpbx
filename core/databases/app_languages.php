@@ -50,7 +50,7 @@ $text['title-database-edit']['ru-ru'] = "База данных Править";
 $text['title-database-edit']['sv-se'] = "Ändra Databas";
 $text['title-database-edit']['uk-ua'] = "Редагування бази даних";
 $text['title-database-edit']['tr-tr'] = "Veritabanı Düzenleme";
-$text['title-database-edit']['zh-cn'] = "数据库编辑";
+$text['title-database-edit']['zh-cn'] = "编辑数据库";
 $text['title-database-edit']['ja-jp'] = "データベース編集";
 $text['title-database-edit']['ko-kr'] = "데이터베이스 편집";
 
@@ -77,7 +77,7 @@ $text['title-database-add']['ru-ru'] = "Добавить базу данных";
 $text['title-database-add']['sv-se'] = "Lägg Till Databas";
 $text['title-database-add']['uk-ua'] = "Додавання бази даних";
 $text['title-database-add']['tr-tr'] = "Veritabanı Ekle";
-$text['title-database-add']['zh-cn'] = "数据库添加";
+$text['title-database-add']['zh-cn'] = "添加数据库";
 $text['title-database-add']['ja-jp'] = "データベースの追加";
 $text['title-database-add']['ko-kr'] = "데이터베이스 추가";
 
@@ -131,7 +131,7 @@ $text['label-port']['ru-ru'] = "Порт";
 $text['label-port']['sv-se'] = "Hamn";
 $text['label-port']['uk-ua'] = "Порт";
 $text['label-port']['tr-tr'] = "Liman";
-$text['label-port']['zh-cn'] = "港口";
+$text['label-port']['zh-cn'] = "端口";
 $text['label-port']['ja-jp'] = "ポート";
 $text['label-port']['ko-kr'] = "포트";
 
@@ -158,7 +158,7 @@ $text['label-path']['ru-ru'] = "Путь";
 $text['label-path']['sv-se'] = "Sökväg";
 $text['label-path']['uk-ua'] = "Шлях";
 $text['label-path']['tr-tr'] = "Yol";
-$text['label-path']['zh-cn'] = "小路";
+$text['label-path']['zh-cn'] = "路径";
 $text['label-path']['ja-jp'] = "道";
 $text['label-path']['ko-kr'] = "길";
 
@@ -185,7 +185,7 @@ $text['label-host']['ru-ru'] = "Хост";
 $text['label-host']['sv-se'] = "Värd";
 $text['label-host']['uk-ua'] = "Хост";
 $text['label-host']['tr-tr'] = "Ev sahibi";
-$text['label-host']['zh-cn'] = "主持人";
+$text['label-host']['zh-cn'] = "主机";
 $text['label-host']['ja-jp'] = "ホスト";
 $text['label-host']['ko-kr'] = "주인";
 
@@ -212,7 +212,7 @@ $text['label-driver']['ru-ru'] = "Драйвер";
 $text['label-driver']['sv-se'] = "Drivrutin";
 $text['label-driver']['uk-ua'] = "Драйвер";
 $text['label-driver']['tr-tr'] = "Sürücü";
-$text['label-driver']['zh-cn'] = "司机";
+$text['label-driver']['zh-cn'] = "驱动程序";
 $text['label-driver']['ja-jp'] = "運転者";
 $text['label-driver']['ko-kr'] = "운전사";
 
@@ -266,7 +266,7 @@ $text['header-database-edit']['ru-ru'] = "Изменение базы данны
 $text['header-database-edit']['sv-se'] = "Ändra Databas";
 $text['header-database-edit']['uk-ua'] = "Редагування бази даних";
 $text['header-database-edit']['tr-tr'] = "Veritabanı Düzenleme";
-$text['header-database-edit']['zh-cn'] = "数据库编辑";
+$text['header-database-edit']['zh-cn'] = "编辑数据库";
 $text['header-database-edit']['ja-jp'] = "データベース編集";
 $text['header-database-edit']['ko-kr'] = "데이터베이스 편집";
 
@@ -293,7 +293,7 @@ $text['header-database-add']['ru-ru'] = "Добавить базу данных"
 $text['header-database-add']['sv-se'] = "Lägg Till Databas";
 $text['header-database-add']['uk-ua'] = "Додавання бази даних";
 $text['header-database-add']['tr-tr'] = "Veritabanı Ekle";
-$text['header-database-add']['zh-cn'] = "数据库添加";
+$text['header-database-add']['zh-cn'] = "添加数据库";
 $text['header-database-add']['ja-jp'] = "データベースの追加";
 $text['header-database-add']['ko-kr'] = "데이터베이스 추가";
 
@@ -401,7 +401,7 @@ $text['description-path']['ru-ru'] = "Введите путь к файлу ба
 $text['description-path']['sv-se'] = "Ange databasens sökväg (gäller endast SQLite).";
 $text['description-path']['uk-ua'] = "Вкажіть шлях до файлу бази даних (тільки SQLite).";
 $text['description-path']['tr-tr'] = "Veritabanı dosyası yolunu girin (yalnızca SQLite).";
-$text['description-path']['zh-cn'] = "输入数据库文件路径（仅限 SQLite）。";
+$text['description-path']['zh-cn'] = "输入数据库文件路径（仅适用于 SQLite）。";
 $text['description-path']['ja-jp'] = "データベース ファイル パスを入力します (SQLite のみ)。";
 $text['description-path']['ko-kr'] = "데이터베이스 파일 경로를 입력합니다(SQLite만 해당).";
 
@@ -590,7 +590,7 @@ $text['description-database-add']['ru-ru'] = "Информация о подкл
 $text['description-database-add']['sv-se'] = "Information om Databasanslutning";
 $text['description-database-add']['uk-ua'] = "інформація про підключення до бази даних.";
 $text['description-database-add']['tr-tr'] = "Veritabanı bağlantı bilgileri.";
-$text['description-database-add']['zh-cn'] = "数据库链接信息。";
+$text['description-database-add']['zh-cn'] = "数据库连接信息。";
 $text['description-database-add']['ja-jp'] = "データベース接続情報。";
 $text['description-database-add']['ko-kr'] = "데이터베이스 연결 정보.";
 
