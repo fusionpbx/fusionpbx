@@ -2696,14 +2696,14 @@ if (permission_exists('contact_time_view')) {
 		echo "		".$text['label-time_start']."\n";
 		echo "	</div>\n";
 		echo "	<div class='field no-wrap'>\n";
-		echo "		<input class='formfld datetimesecpicker' data-toggle='datetimepicker' data-target='#time_start_$x' type='text' name='contact_times[$x][time_start]' id='time_start_$x' style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 125px; width: 125px;' : 'min-width: 145px; width: 145px;')."' value='".escape($row["time_start"])."'>\n";
+		echo "		" . datepicker::create(['type'=>'datetime_sec','name'=>'contact_times['.$x.'][time_start]','id'=>'time_start_'.$x,'value'=>$row['time_start'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 125px; width: 125px;' : 'min-width: 145px; width: 145px;')]);
 		echo "	</div>\n";
 
 		echo "	<div class='label'>\n";
 		echo "		".$text['label-time_stop']."\n";
 		echo "	</div>\n";
 		echo "	<div class='field no-wrap'>\n";
-		echo "		<input class='formfld datetimesecpicker' data-toggle='datetimepicker' data-target='#time_stop_$x' type='text' name='contact_times[$x][time_stop]' id='time_stop_$x' style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 125px; width: 125px;' : 'min-width: 145px; width: 145px;')."' value='".escape($row["time_stop"])."'>\n";
+		echo "		" . datepicker::create(['type'=>'datetime_sec','name'=>'contact_times['.$x.'][time_stop]','id'=>'time_stop_'.$x,'value'=>$row['time_stop'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 125px; width: 125px;' : 'min-width: 145px; width: 145px;')]);
 		echo "	</div>\n";
 
 		echo "	<div class='label'>\n";

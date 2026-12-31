@@ -229,7 +229,7 @@
 	echo "	".$text['label-time_start']."\n";
 	echo "</td>\n";
 	echo "<td width='70%' class='vtable' style='position: relative;' align='left'>\n";
-	echo "	<input class='formfld datetimesecpicker' data-toggle='datetimepicker' data-target='#time_start' type='text' name='time_start' id='time_start' style='min-width: 135px; width: 135px;' value='".escape($time_start)."'>\n";
+	echo "	" . datepicker::create(['type'=>'datetime_sec','name'=>'time_start','id'=>'time_start','value'=>($time_start),'style'=>'min-width: 135px; width: 135px;']);
 	echo "</td>\n";
 	echo "</tr>\n";
 
@@ -238,7 +238,7 @@
 	echo "	".$text['label-time_stop']."\n";
 	echo "</td>\n";
 	echo "<td class='vtable' style='position: relative;' align='left'>\n";
-	echo "	<input class='formfld datetimesecpicker' data-toggle='datetimepicker' data-target='#time_stop' type='text' name='time_stop' id='time_stop' style='min-width: 135px; width: 135px;' value='".escape($time_stop)."'>\n";
+	echo "	" . datepicker::create(['type'=>'datetime_sec','name'=>'time_stop','id'=>'time_stop','value'=>($time_stop),'style'=>'min-width: 135px; width: 135px;']);
 	echo "</td>\n";
 	echo "</tr>\n";
 
