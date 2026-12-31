@@ -216,8 +216,8 @@
 		echo "		<td class='vtable'>";
 		echo "			<div class='row'>\n";
 		echo "				<div class='col-sm-12'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#start_stamp_begin' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='start_stamp_begin' id='start_stamp_begin' placeholder='".$text['label-from']."' value='".escape($start_stamp_begin)."'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#start_stamp_end' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='start_stamp_end' id='start_stamp_end' placeholder='".$text['label-to']."' value='".escape($start_stamp_end)."'>";
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'start','name'=>'start_stamp_begin','id'=>'start_stamp_begin','value'=>($start_stamp_begin),'placeholder'=>$text['label-from'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'end','name'=>'start_stamp_end','id'=>'start_stamp_end','value'=>($start_stamp_end),'placeholder'=>$text['label-to'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
 		echo "				</div>\n";
 		echo "			</div>\n";
 		echo "		</td>";
@@ -227,8 +227,8 @@
 		echo "		<td class='vtable'>";
 		echo "			<div class='row'>\n";
 		echo "				<div class='col-sm-12'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#answer_stamp_begin' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='answer_stamp_begin' id='answer_stamp_begin' placeholder='".$text['label-from']."' value='".escape($answer_stamp_begin)."'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#answer_stamp_end' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='answer_stamp_end' id='answer_stamp_end' placeholder='".$text['label-to']."' value='".escape($answer_stamp_end)."'>";
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'start','name'=>'answer_stamp_begin','id'=>'answer_stamp_begin','value'=>($answer_stamp_begin),'placeholder'=>$text['label-from'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'end','name'=>'answer_stamp_end','id'=>'answer_stamp_end','value'=>($answer_stamp_end),'placeholder'=>$text['label-to'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
 		echo "				</div>\n";
 		echo "			</div>\n";
 		echo "		</td>";
@@ -238,8 +238,8 @@
 		echo "		<td class='vtable'>";
 		echo "			<div class='row'>\n";
 		echo "				<div class='col-sm-12'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#end_stamp_begin' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='end_stamp_begin' id='end_stamp_begin' placeholder='".$text['label-from']."' value='".escape($end_stamp_begin)."'>";
-		echo "					<input type='text' class='formfld datetimepicker' data-toggle='datetimepicker' data-target='#end_stamp_end' onblur=\"$(this).datetimepicker('hide');\" style='".($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;')."' name='end_stamp_end' id='end_stamp_end' placeholder='".$text['label-to']."' value='".escape($end_stamp_end)."'>";
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'start','name'=>'end_stamp_begin','id'=>'end_stamp_begin','value'=>($end_stamp_begin),'placeholder'=>$text['label-from'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
+		echo "					" . datepicker::create(['type'=>'datetime','range'=>'end','name'=>'end_stamp_end','id'=>'end_stamp_end','value'=>($end_stamp_end),'placeholder'=>$text['label-to'],'style'=>($settings->get('domain', 'time_format') == '24h' ? 'min-width: 115px; width: 115px;' : 'min-width: 130px; width: 130px;'),'labels'=>['today'=>$text['option-today'] ?? 'Today']]);
 		echo "				</div>\n";
 		echo "			</div>\n";
 		echo "		</td>";
