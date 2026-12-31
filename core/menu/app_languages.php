@@ -594,7 +594,7 @@ $text['label-groups']['zh-cn'] = "团体";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "그룹";
 
-$text['label-category']['en-us'] = "Target";
+$text['label-category']['en-us'] = "Link Type";
 $text['label-category']['en-gb'] = "Target";
 $text['label-category']['ar-eg'] = "هدف";
 $text['label-category']['de-at'] = "Ziel";

@@ -807,7 +807,7 @@ $text['label-active']['zh-cn'] = "积极的";
 $text['label-active']['ja-jp'] = "アクティブ";
 $text['label-active']['ko-kr'] = "활동적인";
 
-$text['description-on-busy']['en-us'] = "If enabled, it overrides the value of voicemail enabling in extension.";
+$text['description-on-busy']['en-us'] = "When enabled, this setting overrides the voicemail setting for the extension.";
 $text['description-on-busy']['en-gb'] = "If enabled, it overrides the value of voicemail enabling in extension.";
 $text['description-on-busy']['ar-eg'] = "إذا تم تمكينه ، فإنه يتجاوز قيمة تمكين البريد الصوتي في التمديد.";
 $text['description-on-busy']['de-at'] = "Falls aktiviert, wird die aktive Mailbox der Nebenstelle überschrieben.";
@@ -833,7 +833,7 @@ $text['description-on-busy']['zh-cn'] = "如果启用，它会覆盖分机中启
 $text['description-on-busy']['ja-jp'] = "有効にすると、内線番号で有効になっているボイスメールの値が上書きされます。";
 $text['description-on-busy']['ko-kr'] = "활성화된 경우 내선에서 활성화된 음성 메일 값을 재정의합니다.";
 
-$text['description-no_answer']['en-us'] = "If enabled, it overrides the value of voicemail enabling in extension.";
+$text['description-no_answer']['en-us'] = "When enabled, this setting overrides the voicemail setting for the extension.";
 $text['description-no_answer']['en-gb'] = "If enabled, it overrides the value of voicemail enabling in extension.";
 $text['description-no_answer']['ar-eg'] = "إذا تم تمكينه ، فإنه يتجاوز قيمة تمكين البريد الصوتي في التمديد.";
 $text['description-no_answer']['de-at'] = "Falls aktiviert, wird die aktive Mailbox der Nebenstelle überschrieben.";
@@ -885,7 +885,7 @@ $text['description-not_registered']['zh-cn'] = "如果无法访问端点，请�
 $text['description-not_registered']['ja-jp'] = "エンドポイントに到達できない場合は、ボイスメールに移動する前にこの宛先に転送します。";
 $text['description-not_registered']['ko-kr'] = "끝점에 도달할 수 없는 경우 음성 메일로 이동하기 전에 이 대상으로 전달하십시오.";
 
-$text['description-ignore_busy']['en-us'] = "Interrupt the call if a destination is busy.";
+$text['description-ignore_busy']['en-us'] = "Specify whether to interrupt the call when a destination is busy.";
 $text['description-ignore_busy']['en-gb'] = "Interrupt the call if a destination is busy.";
 $text['description-ignore_busy']['ar-eg'] = "مقاطعة المكالمة إذا كانت الوجهة مشغولة.";
 $text['description-ignore_busy']['de-at'] = "Anruf unterbrechen wenn ein Ziel besetzt ist.";

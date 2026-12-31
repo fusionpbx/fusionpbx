@@ -675,7 +675,7 @@ $text['button-single_profile']['zh-cn'] = "单一配置文件";
 $text['button-single_profile']['ja-jp'] = "単一プロファイル";
 $text['button-single_profile']['ko-kr'] = "단일 프로필";
 
-$text['message-registrations_unregistered']['en-us'] = "Unregistered";
+$text['message-registrations_unregistered']['en-us'] = "Unregistration requested";
 $text['message-registrations_unregistered']['en-gb'] = "Unregistered";
 $text['message-registrations_unregistered']['ar-eg'] = "غير مسجل";
 $text['message-registrations_unregistered']['de-at'] = "Abgemeldet";
@@ -700,7 +700,7 @@ $text['message-registrations_unregistered']['zh-cn'] = "已注销";
 $text['message-registrations_unregistered']['ja-jp'] = "登録解除されました";
 $text['message-registrations_unregistered']['ko-kr'] = "등록 해제됨";
 
-$text['message-registrations_provisioned']['en-us'] = "Provisioned";
+$text['message-registrations_provisioned']['en-us'] = "Configuration sync requested";
 $text['message-registrations_provisioned']['en-gb'] = "Provisioned";
 $text['message-registrations_provisioned']['ar-eg'] = "مُعد";
 $text['message-registrations_provisioned']['de-at'] = "Bereitgestellt";
@@ -725,7 +725,7 @@ $text['message-registrations_provisioned']['zh-cn'] = "已配置";
 $text['message-registrations_provisioned']['ja-jp'] = "プロビジョニング完了";
 $text['message-registrations_provisioned']['ko-kr'] = "프로비저닝됨";
 
-$text['message-registrations_rebooted']['en-us'] = "Rebooted";
+$text['message-registrations_rebooted']['en-us'] = "Reboot requested";
 $text['message-registrations_rebooted']['en-gb'] = "Rebooted";
 $text['message-registrations_rebooted']['ar-eg'] = "تم إعادة تشغيله";
 $text['message-registrations_rebooted']['de-at'] = "Neugestartet";

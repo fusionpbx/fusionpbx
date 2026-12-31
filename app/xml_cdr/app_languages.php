@@ -2672,7 +2672,7 @@ $text['label-caller_destination']['zh-cn'] = "来电目的地";
 $text['label-caller_destination']['ja-jp'] = "発信者の宛先";
 $text['label-caller_destination']['ko-kr'] = "발신자 대상";
 
-$text['label-call-statistics-description']['en-us'] = "Call Detail Records Statics summarize the call information.";
+$text['label-call-statistics-description']['en-us'] = "Call detail record statistics summarize call information.";
 $text['label-call-statistics-description']['en-gb'] = "Call Detail Records Statics summarize the call information.";
 $text['label-call-statistics-description']['ar-eg'] = "سجلات تفاصيل المكالمة الإحصائية تلخص معلومات المكالمة.";
 $text['label-call-statistics-description']['de-at'] = "Anruf Statistiken fassen alle Anrufinformationen zusammen.";
@@ -3697,7 +3697,7 @@ $text['label-call_center_queue']['zh-cn'] = "呼叫中心队列";
 $text['label-call_center_queue']['ja-jp'] = "コールセンターのキュー";
 $text['label-call_center_queue']['ko-kr'] = "콜센터 대기열";
 
-$text['description_search']['en-us'] = "Destination and Caller ID (CID) Name fields support the use of an <i>asterisk</i> ('*') as a wildcard character.";
+$text['description_search']['en-us'] = "The caller ID name, caller ID number, original called number, and destination fields support an <i>asterisk</i> ('*') as a wildcard.";
 $text['description_search']['en-gb'] = "Destination and Caller ID (CID) Name fields support the use of an <i>asterisk</i> ('*') as a wildcard character.";
 $text['description_search']['ar-eg'] = "يدعم حقلا الوجهة واسم تعريف المتصل استخدام علامة النجمة كحرف بدل.";
 $text['description_search']['de-at'] = "Info: Ziel und Anruferkennung (CID) Namesfelder unterstützen die Verwendung von Stern ('*') als Wildcard Zeichen.";
@@ -3885,7 +3885,7 @@ $text['description-volume']['zh-cn'] = "入站，出站和本地";
 $text['description-volume']['ja-jp'] = "着信、発信およびローカル";
 $text['description-volume']['ko-kr'] = "들어오는 것, 나가는 것 및 로컬";
 
-$text['description-calls-per-minute']['en-us'] = "Average minutes / Calls per minute answered";
+$text['description-calls-per-minute']['en-us'] = "Calls per minute / Answered calls per minute";
 $text['description-calls-per-minute']['en-gb'] = "Average minutes / Calls per minute answered";
 $text['description-calls-per-minute']['ar-eg'] = "الدقائق المتوسطة / المكالمات المنقولة في الدقيقة";
 $text['description-calls-per-minute']['de-at'] = "Durchschnittliche Minuten / Anrufe pro Minute beantwortet";

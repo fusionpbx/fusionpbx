@@ -8,7 +8,7 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "List all the queues that are currently active with one or more callers.";
+		$apps[$x]['description']['en-us'] = "List queues and show how many callers are waiting.";
 		$apps[$x]['description']['en-gb'] = "List all the queues that are currently active with one or more callers.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Führt alle Warteschlangen mit einem oder mehrere aktive Anrufer auf.";

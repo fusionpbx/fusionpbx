@@ -514,7 +514,7 @@ $text['label-voicemail_password']['zh-cn'] = "密码";
 $text['label-voicemail_password']['ja-jp'] = "パスワード";
 $text['label-voicemail_password']['ko-kr'] = "비밀번호";
 
-$text['label-voicemail_alternate_greet_id']['en-us'] = "Alternate Greeting ID";
+$text['label-voicemail_alternate_greet_id']['en-us'] = "Alternate Announcement Number";
 $text['label-voicemail_alternate_greet_id']['en-gb'] = "Alternate Greeting ID";
 $text['label-voicemail_alternate_greet_id']['ar-eg'] = "معرف الترحيب البديل";
 $text['label-voicemail_alternate_greet_id']['de-at'] = "ID der alternativen Begrüßung";
@@ -1737,7 +1737,7 @@ $text['description-voicemail_message']['zh-cn'] = "录制的语音消息列表�
 $text['description-voicemail_message']['ja-jp'] = "録音された音声メッセージのリストには、メッセージの作成日、発信者 ID 情報、長さ、ファイル サイズ、メッセージのダウンロードまたは削除が表示されます。";
 $text['description-voicemail_message']['ko-kr'] = "메시지가 생성된 시간, 발신자 ID 정보, 길이, 파일 크기 및 메시지 다운로드 또는 삭제를 보여주는 녹음된 음성 메시지 목록입니다.";
 
-$text['description-voicemail_alternate_greet_id']['en-us'] = "An alternative greeting ID used in the default greeting.";
+$text['description-voicemail_alternate_greet_id']['en-us'] = "Enter the number to announce in place of the mailbox ID in the default greeting.";
 $text['description-voicemail_alternate_greet_id']['en-gb'] = "An alternative greeting ID used in the default greeting.";
 $text['description-voicemail_alternate_greet_id']['ar-eg'] = "معرف ترحيب بديل مستخدم في الترحيب الافتراضي.";
 $text['description-voicemail_alternate_greet_id']['de-at'] = "Eine alternative begrüßungs ID, welche in der standard Begrüßung verwendet wird.";

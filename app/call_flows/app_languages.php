@@ -810,7 +810,7 @@ $text['description-call_flow_alternate_destination']['zh-cn'] = "选择备用目
 $text['description-call_flow_alternate_destination']['ja-jp'] = "代替宛先を選択します。";
 $text['description-call_flow_alternate_destination']['ko-kr'] = "대체 대상을 선택합니다.";
 
-$text['description-call_flow_sound']['en-us'] = "Select the sound to play when the status is set to the destinations.";
+$text['description-call_flow_sound']['en-us'] = "Select the sound to play when the primary destination is selected.";
 $text['description-call_flow_sound']['en-gb'] = "Select the sound to play when the status is set to the destinations.";
 $text['description-call_flow_sound']['ar-eg'] = "حدد الصوت المراد تشغيله عند تعيين الحالة على الوجهات.";
 $text['description-call_flow_sound']['de-at'] = "Wählen Sie den zu spielenden Rufton aus, wenn das primäre Ziel ausgewählt ist.";
@@ -837,7 +837,7 @@ $text['description-call_flow_sound']['zh-cn'] = "当状态设置为目的地时�
 $text['description-call_flow_sound']['ja-jp'] = "ステータスが目的地に設定されたときに再生するサウンドを選択します。";
 $text['description-call_flow_sound']['ko-kr'] = "상태가 목적지로 설정되었을 때 재생할 사운드를 선택합니다.";
 
-$text['description-call_flow_alternate_sound']['en-us'] = "Select the sound to play when status is set to the alternate destination.";
+$text['description-call_flow_alternate_sound']['en-us'] = "Select the sound to play when the alternate destination is selected.";
 $text['description-call_flow_alternate_sound']['en-gb'] = "Select the sound to play when status is set to the alternate destination.";
 $text['description-call_flow_alternate_sound']['ar-eg'] = "حدد الصوت المراد تشغيله عند ضبط الحالة على الوجهة البديلة.";
 $text['description-call_flow_alternate_sound']['de-at'] = "Wählen Sie den zu spielenden Rufton aus, wenn das alternative Ziel ausgewählt ist.";

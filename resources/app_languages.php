@@ -2835,7 +2835,7 @@ $text['label-go_to_line']['ja-jp'] = "行に移動";
 $text['label-go_to_line']['ko-kr'] = "라인으로 이동";
 
 
-$text['description-import_data']['en-us'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
+$text['description-import_data']['en-us'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ka-ge'] = "იმპორტის დასაწყებად დააკოპირეთ და ჩასვით მძიმით გამოყოფილი მონაცემები ტექსტურ ალაგში.";
 $text['description-import_data']['en-gb'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
 $text['description-import_data']['ar-eg'] = "انسخ والصق البيانات المحددة بفاصلة في منطقة النص لبدء الاستيراد.";

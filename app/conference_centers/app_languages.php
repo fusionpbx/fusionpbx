@@ -52,7 +52,7 @@ $text['title-conference_center']['zh-cn'] = "会议中心";
 $text['title-conference_center']['ja-jp'] = "会議センター";
 $text['title-conference_center']['ko-kr'] = "컨퍼런스 센터";
 
-$text['title_description-conference_centers']['en-us'] = "Conference Centers are a group of conference rooms. They can be organized by cost center, geographically, or other criteria.";
+$text['title_description-conference_centers']['en-us'] = "A conference center is a group of conference rooms. Rooms can be organized by cost center, location, or other criteria.";
 $text['title_description-conference_centers']['en-gb'] = "Conference Centers are a group of conference rooms. They can be organized by cost center, geographically, or other criteria.";
 $text['title_description-conference_centers']['ar-eg'] = "مراكز المؤتمرات هي مجموعة من غرف المؤتمرات. يمكن تنظيمها حسب مركز التكلفة أو جغرافيًا أو معايير أخرى.";
 $text['title_description-conference_centers']['de-at'] = "Konferenz-Zentralen sind Gruppen mehrerer Konferenzräume. Diese können anhand diverser Kriterien organisiert werden.";
@@ -728,7 +728,7 @@ $text['message-conference_center_required']['zh-cn'] = "需要会议中心";
 $text['message-conference_center_required']['ja-jp'] = "会議センターが必要です";
 $text['message-conference_center_required']['ko-kr'] = "회의 센터가 필요합니다";
 
-$text['label-wait_moderator']['en-us'] = "Secure";
+$text['label-wait_moderator']['en-us'] = "Wait for Moderator";
 $text['label-wait_moderator']['en-gb'] = "Secure";
 $text['label-wait_moderator']['ar-eg'] = "يؤمن";
 $text['label-wait_moderator']['de-at'] = "Geschützt";
@@ -1924,7 +1924,7 @@ $text['description-room-name']['zh-cn'] = "进入会议室名称。";
 $text['description-room-name']['ja-jp'] = "会議室名を入力してください。";
 $text['description-room-name']['ko-kr'] = "회의실의 이름을 입력하십시오.";
 
-$text['description-profile']['en-us'] = "Conference Profile is a collection of settings for the conference center.";
+$text['description-profile']['en-us'] = "A conference profile is a collection of settings for the conference center.";
 $text['description-profile']['en-gb'] = "Conference Profile is a collection of settings for the conference center.";
 $text['description-profile']['ar-eg'] = "ملف تعريف المؤتمر عبارة عن مجموعة من الإعدادات الخاصة بمركز المؤتمرات.";
 $text['description-profile']['de-at'] = "Das Konferenz-Profil ist eine Zusammenfassung von Einstellungen für die Konferenz Zentrale.";
@@ -2028,7 +2028,7 @@ $text['description-conference_sessions']['zh-cn'] = "会议详细记录会议情
 $text['description-conference_sessions']['ja-jp'] = "会議セッションは、会議に関するログ情報です。";
 $text['description-conference_sessions']['ko-kr'] = "회의 세션은 회의에 대한 정보를 기록합니다.";
 
-$text['description-conference_session_details']['en-us'] = "Conference Sessions are log details of the conferences calls.";
+$text['description-conference_session_details']['en-us'] = "Conference sessions contain detailed logs of conference calls.";
 $text['description-conference_session_details']['en-gb'] = "Conference Sessions are log details of the conferences calls.";
 $text['description-conference_session_details']['ar-eg'] = "جلسات المؤتمر هي تفاصيل سجل مكالمات المؤتمرات.";
 $text['description-conference_session_details']['de-at'] = "Konferenz Sitzungen sind Protokolle der letzten Konferenzenschaltungen.";
@@ -2054,7 +2054,7 @@ $text['description-conference_session_details']['zh-cn'] = "会议是会议呼�
 $text['description-conference_session_details']['ja-jp'] = "会議セッションは、会議の呼び出しのログ詳細です。";
 $text['description-conference_session_details']['ko-kr'] = "회의 회의는 회의 통화의 로그 세부 사항입니다.";
 
-$text['description-conference_centers']['en-us'] = "Conference Centers are a group of conference rooms. They can be organized by cost center, geographically, or other criteria.";
+$text['description-conference_centers']['en-us'] = "A conference center is a group of conference rooms. Rooms can be organized by cost center, location, or other criteria.";
 $text['description-conference_centers']['en-gb'] = "Conference Centers are a group of conference rooms. They can be organized by cost center, geographically, or other criteria.";
 $text['description-conference_centers']['ar-eg'] = "مراكز المؤتمرات هي مجموعة من غرف المؤتمرات. يمكن تنظيمها حسب مركز التكلفة أو جغرافيًا أو معايير أخرى.";
 $text['description-conference_centers']['de-at'] = "Konferenz-Zentralen sind Gruppen mehrere Konferenzräume. Diese können anhand diverse Kriterien wie Kostenstelle, geographisher Ort oder sonstiges organisiert werden.";
@@ -2080,7 +2080,7 @@ $text['description-conference_centers']['zh-cn'] = "会议中心是一组会议�
 $text['description-conference_centers']['ja-jp'] = "カンファレンスセンターは会議室のグループです。 コストセンター、地理的に、または他の条件で編成できます。";
 $text['description-conference_centers']['ko-kr'] = "컨퍼런스 센터는 회의실의 그룹입니다. 해당 이용 후기에 달린 코멘트가 없습니다.";
 
-$text['description-conference_center']['en-us'] = "Conference Center is used to setup one or more conference rooms with a name, extension number, a required pin number length, and a description.";
+$text['description-conference_center']['en-us'] = "Use a conference center to set up one or more conference rooms. Specify the name, extension number, minimum PIN length, and description.";
 $text['description-conference_center']['en-gb'] = "Conference Center is used to setup one or more conference rooms with a name, extension number, a required pin number length, and a description.";
 $text['description-conference_center']['ar-eg'] = "يُستخدم مركز المؤتمرات لإعداد غرفة اجتماعات واحدة أو أكثر باستخدام اسم ورقم داخلي وطول رقم التعريف الشخصي المطلوب ووصف.";
 $text['description-conference_center']['de-at'] = "Konferenz Zentralen ermöglichen die Erstellung von einem oder mehrere Konferenzräume mit Namen, Nebenstelle, benötigte PIN Mindestlänge und eine Beschreibung.";

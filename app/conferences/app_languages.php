@@ -52,7 +52,7 @@ $text['title-conference']['zh-cn'] = "会议";
 $text['title-conference']['ja-jp'] = "会議";
 $text['title-conference']['ko-kr'] = "회의";
 
-$text['description']['en-us'] = "Conference is used to setup conference rooms with a name, description, and optional pin number.";
+$text['description']['en-us'] = "Set up conference rooms with a name, a description, and an optional PIN.";
 $text['description']['en-gb'] = "Conference is used to setup conference rooms with a name, description, and optional pin number.";
 $text['description']['ar-eg'] = "يُستخدم المؤتمر لإعداد غرف المؤتمرات بالاسم والوصف ورقم التعريف الشخصي الاختياري.";
 $text['description']['de-at'] = "Konferenzen wird verwendet, um Konferenzräume mit einem Namen, Beschreibung und optionaler PIN zu erstellen.";
@@ -884,7 +884,7 @@ $text['description-user-add']['zh-cn'] = "分配可以管理此会议分机的�
 $text['description-user-add']['ja-jp'] = "この会議の内線番号を管理できるユーザーを割り当てます。";
 $text['description-user-add']['ko-kr'] = "이 회의 확장을 관리할 수 있는 사용자를 할당합니다.";
 
-$text['description-profile']['en-us'] = "Conference Profile is a collection of settings for the conference.";
+$text['description-profile']['en-us'] = "A conference profile is a collection of settings for a conference.";
 $text['description-profile']['en-gb'] = "Conference Profile is a collection of settings for the conference.";
 $text['description-profile']['ar-eg'] = "ملف تعريف المؤتمر عبارة عن مجموعة من الإعدادات الخاصة بالمؤتمر.";
 $text['description-profile']['de-at'] = "Ein Profil ist eine Zusammenfassung von Parametern für die Konferenz.";

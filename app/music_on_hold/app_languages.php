@@ -729,7 +729,7 @@ $text['label-interval']['zh-cn'] = "间隔";
 $text['label-interval']['ja-jp'] = "間隔";
 $text['label-interval']['ko-kr'] = "간격";
 
-$text['description-music_on_hold_interval']['en-us'] = "Set the interval to the number milliseconds between the sound files.";
+$text['description-music_on_hold_interval']['en-us'] = "Set the playback interval in milliseconds.";
 $text['description-music_on_hold_interval']['en-gb'] = "Set the interval to the number milliseconds between the sound files.";
 $text['description-music_on_hold_interval']['ar-eg'] = "حدد الفاصل الزمني بالعدد من ملي ثواني بين ملفات الصوت.";
 $text['description-music_on_hold_interval']['de-at'] = "Setze den Intervallwert auf die Anzahl Millisekunden zwischen den Audiodateien.";
@@ -1080,7 +1080,7 @@ $text['label-chime_maximum']['zh-cn'] = "最大钟声";
 $text['label-chime_maximum']['ja-jp'] = "チャイム最大値";
 $text['label-chime_maximum']['ko-kr'] = "차임 최대";
 
-$text['description-music_on_hold_chime_max']['en-us'] = "Enter the maximum number of time to play time chime.";
+$text['description-music_on_hold_chime_max']['en-us'] = "Enter the maximum chime playback duration in seconds.";
 $text['description-music_on_hold_chime_max']['en-gb'] = "Enter the maximum number of time to play time chime.";
 $text['description-music_on_hold_chime_max']['ar-eg'] = "أدخل العدد الأقصى للمرة التي يتم تشغيل فيها الصوت.";
 $text['description-music_on_hold_chime_max']['de-at'] = "Geben Sie den maximalen Wert an, um wie oft die Zeitton abgespielt werden soll.";
@@ -1403,7 +1403,7 @@ $text['title-music_on_hold_map']['zh-cn'] = '音乐保持地图';
 $text['title-music_on_hold_map']['ja-jp'] = '保留音楽マップ';
 $text['title-music_on_hold_map']['ko-kr'] = '보류 음악 맵';
 
-$text['title_description-music_on_hold_map']['en-us'] = 'The music on hold map is searchable directory of all locations where hold music is being used. It simplifies maintenance by offering a centralized view of these locations to update them as needed.';
+$text['title_description-music_on_hold_map']['en-us'] = 'The music on hold map is a searchable directory of locations where music on hold is used. You can review and update those locations in one place.';
 $text['title_description-music_on_hold_map']['en-gb'] = 'The music on hold map is a searchable directory of all locations where hold music is being used. It simplifies maintenance by providing a centralised view of these locations to update them as needed.';
 $text['title_description-music_on_hold_map']['ar-eg'] = 'خريطة الموسيقى أثناء الانتظار هي دليل قابل للبحث يحتوي على جميع المواقع التي تستخدم الموسيقى أثناء الانتظار. تبسط الصيانة من خلال توفير رؤية مركزية لهذه المواقع لتحديثها حسب الحاجة.';
 $text['title_description-music_on_hold_map']['de-at'] = 'Die Musik-auf-Warteliste-Karte ist ein durchsuchbares Verzeichnis aller Standorte, an denen Wartemusik verwendet wird. Sie vereinfacht die Wartung, indem sie eine zentrale Übersicht dieser Standorte bietet, um sie bei Bedarf zu aktualisieren.';

@@ -1755,7 +1755,7 @@ $text['label-main_software']['zh-cn'] = "主软件";
 $text['label-main_software']['ja-jp'] = "メインソフトウェア";
 $text['label-main_software']['ko-kr'] = "주요 소프트웨어";
 
-$text['description-main_software']['en-us'] = "Updates all external repositories.";
+$text['description-main_software']['en-us'] = "Updates the FusionPBX source code from the main repository.";
 $text['description-main_software']['en-gb'] = "Updates all external repositories.";
 $text['description-main_software']['ar-eg'] = "يقوم بتحديث جميع مستودعات خارجية.";
 $text['description-main_software']['de-at'] = "Aktualisiert alle externen Repositorys.";

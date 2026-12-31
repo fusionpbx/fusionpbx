@@ -351,7 +351,7 @@ $text['header-hostname']['zh-cn'] = "主机名";
 $text['header-hostname']['ja-jp'] = "ホスト名";
 $text['header-hostname']['ko-kr'] = "호스트 이름";
 
-$text['description-variables_advanced']['en-us'] = "Define preprocessor variables here. Can be accessed in the xml configuration with \$.";
+$text['description-variables_advanced']['en-us'] = "Define preprocessor variables here. In the XML configuration, use two dollar signs (\$\$) followed by the variable name in braces.";
 $text['description-variables_advanced']['en-gb'] = "Define preprocessor variables here. Can be accessed in the xml configuration with \$.";
 $text['description-variables_advanced']['ar-eg'] = "حدد متغيرات المعالج المسبق هنا. يمكن الوصول إليه في تكوين xml باستخدام \$.";
 $text['description-variables_advanced']['de-at'] = "Definieren Sie Preprozessor Variablen. Auf diese kann in der XML Konfiguration mittels \$ zugegriffen werden.";

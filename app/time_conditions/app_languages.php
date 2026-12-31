@@ -513,7 +513,7 @@ $text['label-calendar']['zh-cn'] = "日历";
 $text['label-calendar']['ja-jp'] = "カレンダー";
 $text['label-calendar']['ko-kr'] = "달력";
 
-$text['label-preset_veterans_day']['en-us'] = "Veteran's Day";
+$text['label-preset_veterans_day']['en-us'] = "Veterans Day";
 $text['label-preset_veterans_day']['en-gb'] = "Veteran's Day";
 $text['label-preset_veterans_day']['ar-eg'] = "يوم المحاربين القدامى";
 $text['label-preset_veterans_day']['de-at'] = "Veteran's Day";
@@ -1350,7 +1350,7 @@ $text['description-time_conditions']['zh-cn'] = "根据时间条件将呼叫动�
 $text['description-time_conditions']['ja-jp'] = "時間条件に基づいて、コールを IVR メニュー、外線番号、スクリプト、またはその他の宛先に動的にルーティングします。";
 $text['description-time_conditions']['ko-kr'] = "시간 조건에 따라 IVR 메뉴, 외부 번호, 스크립트 또는 기타 대상으로 통화를 동적으로 라우팅합니다.";
 
-$text['description-template']['en-us'] = "The templates provides a list of preset time conditions.";
+$text['description-template']['en-us'] = "The templates provide a list of preset time conditions.";
 $text['description-template']['en-gb'] = "The templates provides a list of preset time conditions.";
 $text['description-template']['ar-eg'] = "توفر القوالب قائمة بشروط الوقت المحددة مسبقًا.";
 $text['description-template']['de-at'] = "Die Vorlagen bieten eine Liste von Voreingestellten Zeitschaltungen.";

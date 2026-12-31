@@ -216,7 +216,7 @@ $text['label-global_setting_enabled']['zh-cn'] = "启用";
 $text['label-global_setting_enabled']['ja-jp'] = "有効";
 $text['label-global_setting_enabled']['ko-kr'] = "사용";
 
-$text['description-global_setting_enabled']['en-us'] = "Enter the global setting enabled.";
+$text['description-global_setting_enabled']['en-us'] = "Choose whether to enable this global setting.";
 $text['description-global_setting_enabled']['en-gb'] = "Enter the global setting enabled.";
 $text['description-global_setting_enabled']['ar-eg'] = "وتمكنت من دخول الإطار العالمي.";
 $text['description-global_setting_enabled']['de-at'] = "Geben Sie die globale Einstellung ein.";

@@ -8,7 +8,7 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Manager voicemail greetings for extensions.";
+		$apps[$x]['description']['en-us'] = "Manage voicemail greetings for extensions.";
 		$apps[$x]['description']['en-gb'] = "Manager voicemail greetings for extensions.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Verwalte Voicemail-Begrüßungen für Nebenstellen.";

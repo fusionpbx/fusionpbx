@@ -2730,7 +2730,7 @@ $text['description-tiers']['zh-cn'] = "层将代理分配给队列。";
 $text['description-tiers']['ja-jp'] = "ティアは、エージェントをキューに割り当てます。";
 $text['description-tiers']['ko-kr'] = "계층은 상담원을 대기열에 할당합니다.";
 
-$text['description-tier_rules_apply']['en-us'] = "Set the tier rule rules apply to true or false.";
+$text['description-tier_rules_apply']['en-us'] = "Select whether to apply tier rules.";
 $text['description-tier_rules_apply']['en-gb'] = "Set the tier rule rules apply to true or false.";
 $text['description-tier_rules_apply']['ar-eg'] = "قم بتعيين قواعد الطبقة التي تنطبق على صواب أو خطأ.";
 $text['description-tier_rules_apply']['de-at'] = "Setzen Sie die Ebenen-Regel. Regeln sind Ein oder Aus";
@@ -2808,7 +2808,7 @@ $text['description-tier_rule_wait_multiply_level']['zh-cn'] = "将层规则等�
 $text['description-tier_rule_wait_multiply_level']['ja-jp'] = "層ルールの待機乗算レベルを true または false に設定します。";
 $text['description-tier_rule_wait_multiply_level']['ko-kr'] = "계층 규칙 대기 배수 수준을 true 또는 false로 설정합니다.";
 
-$text['description-tier_rule_no_agent_no_wait']['en-us'] = "Enter the tier rule no agent no wait.";
+$text['description-tier_rule_no_agent_no_wait']['en-us'] = "Select whether to skip the wait when no agents are available in the current tier.";
 $text['description-tier_rule_no_agent_no_wait']['en-gb'] = "Enter the tier rule no agent no wait.";
 $text['description-tier_rule_no_agent_no_wait']['ar-eg'] = "أدخل قاعدة الطبقة لا يوجد وكيل لا ينتظر.";
 $text['description-tier_rule_no_agent_no_wait']['de-at'] = "Geben Sie die Ebenen Regel kein Agent keine Wartezeit ein.";
@@ -3640,7 +3640,7 @@ $text['description-agent_password']['zh-cn'] = "输入代理密码。";
 $text['description-agent_password']['ja-jp'] = "エージェントのパスワードを入力します。";
 $text['description-agent_password']['ko-kr'] = "에이전트 비밀번호를 입력합니다.";
 
-$text['description-agent_name']['en-us'] = "Select the agent name.";
+$text['description-agent_name']['en-us'] = "Enter the agent name.";
 $text['description-agent_name']['en-gb'] = "Select the agent name.";
 $text['description-agent_name']['ar-eg'] = "حدد اسم الوكيل.";
 $text['description-agent_name']['de-at'] = "Wählen Sie einen Agentennamen.";

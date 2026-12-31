@@ -54,7 +54,7 @@ $text['title-database_transaction']['zh-cn'] = "数据库事务";
 $text['title-database_transaction']['ja-jp'] = "データベース トランザクション";
 $text['title-database_transaction']['ko-kr'] = "데이터베이스 트랜잭션";
 
-$text['description-database_transactions']['en-us'] = "Track changes to the database. Track when the changes were made, the user and address of the user that made the changes. Provide an option to undo delete and update transactions.";
+$text['description-database_transactions']['en-us'] = "Track database changes, including when they were made and the username and IP address of the user who made them. You can undo delete and update transactions.";
 $text['description-database_transactions']['en-gb'] = "Track changes to the database. Track when the changes were made, the user and address of the user that made the changes. Provide an option to undo delete and update transactions.";
 $text['description-database_transactions']['ar-eg'] = "تغيير المسار إلى قاعدة البيانات. تعقّب عند إجراء التغييرات، مستخدم وعنوان المستخدم الذي أدخل التغييرات. Provide an option to undo delete and update transactions.";
 $text['description-database_transactions']['de-at'] = "Verfolgen Sie Änderungen an der Datenbank. Verfolgen Sie, wann die Änderungen vorgenommen wurden, den Benutzer und die Adresse des Benutzers, der die Änderungen vorgenommen hat. Stellen Sie eine Option bereit, um das Löschen und Aktualisieren von Transaktionen rückgängig zu machen.";
@@ -243,7 +243,7 @@ $text['label-app_uuid']['zh-cn'] = "申请编号";
 $text['label-app_uuid']['ja-jp'] = "アプリケーションID";
 $text['label-app_uuid']['ko-kr'] = "애플리케이션 ID";
 
-$text['description-app_uuid']['en-us'] = "Application name.";
+$text['description-app_uuid']['en-us'] = "Application UUID.";
 $text['description-app_uuid']['en-gb'] = "Application name.";
 $text['description-app_uuid']['ar-eg'] = "اسم التطبيق.";
 $text['description-app_uuid']['de-at'] = "Anwendungs-Name.";

@@ -52,7 +52,7 @@ $text['title-conference_control']['zh-cn'] = "会议控制";
 $text['title-conference_control']['ja-jp'] = "会議制御";
 $text['title-conference_control']['ko-kr'] = "회의 제어";
 
-$text['description-conference_controls']['en-us'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
+$text['description-conference_controls']['en-us'] = "Conference controls let you assign actions to digits. During a conference call, press the assigned keys to mute, unmute, or perform other actions.";
 $text['description-conference_controls']['en-gb'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
 $text['description-conference_controls']['ar-eg'] = "تتيح عناصر التحكم في المكالمات القدرة على تعيين أرقام للإجراءات. يمكن استخدامها لكتم الصوت أو إلغاء كتمه أو غير ذلك من الإجراءات أثناء المكالمة الجماعية.";
 $text['description-conference_controls']['de-at'] = "Funktionen zur Anrufsteuerung können Ziffern zugeordnet werden. Diese können verschiedene Aktionen wie Stummschaltung, usw. während einer Konferenz auslösen.";
@@ -312,7 +312,7 @@ $text['title-conference_control_detail']['zh-cn'] = "控制";
 $text['title-conference_control_detail']['ja-jp'] = "コントロール";
 $text['title-conference_control_detail']['ko-kr'] = "제어";
 
-$text['title_description-conference_control_detail']['en-us'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
+$text['title_description-conference_control_detail']['en-us'] = "Conference controls let you assign actions to digits. During a conference call, press the assigned keys to mute, unmute, or perform other actions.";
 $text['title_description-conference_control_detail']['en-gb'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
 $text['title_description-conference_control_detail']['ar-eg'] = "تتيح عناصر التحكم في المكالمات القدرة على تعيين أرقام للإجراءات. يمكن استخدامها لكتم الصوت أو إلغاء كتمه أو غير ذلك من الإجراءات أثناء المكالمة الجماعية.";
 $text['title_description-conference_control_detail']['de-at'] = "Anrufsteuerung anhand von zugeordneten Ziffern. Diese können verschiedene Aktionen wie Stummschaltung, usw. während einer Konferenz auslösen.";

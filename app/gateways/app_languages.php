@@ -297,7 +297,7 @@ $text['label-username']['zh-cn'] = "用户名";
 $text['label-username']['ja-jp'] = "ユーザー名";
 $text['label-username']['ko-kr'] = "사용자 이름";
 
-$text['label-supress_cng']['en-us'] = "Supress CNG";
+$text['label-supress_cng']['en-us'] = "Suppress CNG";
 $text['label-supress_cng']['en-gb'] = "Supress CNG";
 $text['label-supress_cng']['ar-eg'] = "قمع CNG";
 $text['label-supress_cng']['de-at'] = "CNG unterdrücken";
@@ -1350,7 +1350,7 @@ $text['description-username']['zh-cn'] = "在此处输入用户名。";
 $text['description-username']['ja-jp'] = "ここにユーザー名を入力します。";
 $text['description-username']['ko-kr'] = "여기에 사용자 이름을 입력합니다.";
 
-$text['description-supress_cng']['en-us'] = "Enter the supress-cng";
+$text['description-supress_cng']['en-us'] = "Choose whether to suppress comfort noise generation (CNG).";
 $text['description-supress_cng']['en-gb'] = "Enter the supress-cng";
 $text['description-supress_cng']['ar-eg'] = "ادخلي الاكتئاب";
 $text['description-supress_cng']['de-at'] = "Geben Sie suppress-cng ein";
@@ -1377,7 +1377,7 @@ $text['description-supress_cng']['zh-cn'] = "输入抑制cng";
 $text['description-supress_cng']['ja-jp'] = "「supress-cng」と入力します。";
 $text['description-supress_cng']['ko-kr'] = "억제 cng를 입력하십시오";
 
-$text['description-sip_cid_type']['en-us'] = "Enter the sip cid type: none, pid, and rpid.";
+$text['description-sip_cid_type']['en-us'] = "Enter the SIP caller ID type (none, pid, or rpid).";
 $text['description-sip_cid_type']['en-gb'] = "Enter the sip cid type: none, pid, and rpid.";
 $text['description-sip_cid_type']['ar-eg'] = "أدخلي من النوع السيبي: لا شيء، رطبة، رطبة.";
 $text['description-sip_cid_type']['de-at'] = "eben Sie den Wert für die SIP Anruferkennung (CID) an: none, pid, rpid.";
@@ -1431,7 +1431,7 @@ $text['description-retry_seconds']['zh-cn'] = "在此处输入重试秒数。";
 $text['description-retry_seconds']['ja-jp'] = "ここに再試行秒数を入力します。";
 $text['description-retry_seconds']['ko-kr'] = "여기에 재시도 시간을 입력하십시오.";
 
-$text['description-register_transport']['en-us'] = "Choose whether to register-transport.";
+$text['description-register_transport']['en-us'] = "Select the transport protocol for SIP registration.";
 $text['description-register_transport']['en-gb'] = "Choose whether to register-transport.";
 $text['description-register_transport']['ar-eg'] = "اختر ما إذا كان سيسجل النقل";
 $text['description-register_transport']['de-at'] = "Wählen Sie, ob der Transport registriert werden soll.";
@@ -1782,7 +1782,7 @@ $text['description-gateway-name']['zh-cn'] = "在此处输入网关名称。";
 $text['description-gateway-name']['ja-jp'] = "ここにゲートウェイ名を入力します。";
 $text['description-gateway-name']['ko-kr'] = "여기에 게이트웨이 이름을 입력합니다.";
 
-$text['description-gateway-edit']['en-us'] = "Defines a connections to a SIP Provider or another SIP server.";
+$text['description-gateway-edit']['en-us'] = "Configure a connection to a SIP provider or another SIP server.";
 $text['description-gateway-edit']['en-gb'] = "Defines a connections to a SIP Provider or another SIP server.";
 $text['description-gateway-edit']['ar-eg'] = "يُحدّدُ a وصلات إلى a مُقدّمِ SIP أَو خادم آخر SIP.";
 $text['description-gateway-edit']['de-at'] = "Definiert Verbindungen zu einem SIP-Provider oder einem anderen SIP-Server.";
@@ -1890,7 +1890,7 @@ $text['description-from_domain']['zh-cn'] = "在此处输入发件人域。";
 $text['description-from_domain']['ja-jp'] = "ここに from ドメインを入力します。";
 $text['description-from_domain']['ko-kr'] = "여기에 발신 도메인을 입력하세요.";
 
-$text['description-extension_in_contact']['en-us'] = "Enter the Extension In Contact";
+$text['description-extension_in_contact']['en-us'] = "Choose whether to include the extension in the Contact header.";
 $text['description-extension_in_contact']['en-gb'] = "Enter the Extension In Contact";
 $text['description-extension_in_contact']['ar-eg'] = "أدخل الامتداد في الاتصال";
 $text['description-extension_in_contact']['de-at'] = "Geben Sie die Durchwahl unter „Kontakt“ ein";
@@ -2025,7 +2025,7 @@ $text['description-enabled']['zh-cn'] = "启用或禁用网关";
 $text['description-enabled']['ja-jp'] = "ゲートウェイを有効または無効にする";
 $text['description-enabled']['ko-kr'] = "게이트웨이 활성화 또는 비활성화";
 
-$text['description-distinct_to']['en-us'] = "Enter the distinct_to here.";
+$text['description-distinct_to']['en-us'] = "Choose whether to enable distinct_to.";
 $text['description-distinct_to']['en-gb'] = "Enter the distinct_to here.";
 $text['description-distinct_to']['ar-eg'] = "أدخل المميز إلى هنا";
 $text['description-distinct_to']['de-at'] = "Geben Sie hier das „distinct_to“ ein.";
@@ -2160,7 +2160,7 @@ $text['description-channels']['zh-cn'] = "网关中可用的最大并发通道�
 $text['description-channels']['ja-jp'] = "ゲートウェイで使用できる同時チャネルの最大数。";
 $text['description-channels']['ko-kr'] = "게이트웨이에서 사용 가능한 최대 동시 채널 수입니다.";
 
-$text['description-caller_id_in_from']['en-us'] = "Enter the caller-id-in-from.";
+$text['description-caller_id_in_from']['en-us'] = "Choose whether to include the caller ID in the From header.";
 $text['description-caller_id_in_from']['en-gb'] = "Enter the caller-id-in-from.";
 $text['description-caller_id_in_from']['ar-eg'] = "أدخلي جهاز الاتصال";
 $text['description-caller_id_in_from']['de-at'] = "Geben Sie den Wert für 'Caller ID in From' an.";

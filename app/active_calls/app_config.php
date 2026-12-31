@@ -8,7 +8,7 @@
 	$apps[$x]['version'] = "1.1";
 	$apps[$x]['license'] = "Mozilla Public License 1.1";
 	$apps[$x]['url'] = "http://www.fusionpbx.com";
-	$apps[$x]['description']['en-us'] = "Show realtime view of active calls.";
+	$apps[$x]['description']['en-us'] = "Show a real-time view of active calls.";
 	$apps[$x]['description']['en-gb'] = "Show realtime view of active calls.";
 	$apps[$x]['description']['ar-eg'] = "";
 	$apps[$x]['description']['de-at'] = "";

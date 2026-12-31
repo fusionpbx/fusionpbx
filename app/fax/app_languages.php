@@ -2079,7 +2079,7 @@ $text['label-fax-cover-sheet']['zh-cn'] = "封面";
 $text['label-fax-cover-sheet']['ja-jp'] = "表紙";
 $text['label-fax-cover-sheet']['ko-kr'] = "표지";
 
-$text['label-fax-attached']['en-us'] = "Attached";
+$text['label-fax-attached']['en-us'] = "Total Pages";
 $text['label-fax-attached']['en-gb'] = "Attached";
 $text['label-fax-attached']['ar-eg'] = "مرفق";
 $text['label-fax-attached']['de-at'] = "im Anhang";
@@ -4671,7 +4671,7 @@ $text['notice-sending-disabled']['zh-cn'] = "<strong>注意</strong>：发送禁
 $text['notice-sending-disabled']['ja-jp'] = "<strong>通知</strong>: Disabledntcode を送信しています。";
 $text['notice-sending-disabled']['ko-kr'] = "<strong>공지</strong>: Disabledntcode 전송.";
 
-$text['description']['en-us'] = "To receive a FAX setup a fax extension and then direct the incoming to it.";
+$text['description']['en-us'] = "To receive faxes, set up a fax extension and route incoming fax calls to it.";
 $text['description']['en-gb'] = "To receive a FAX setup a fax extension and then direct the incoming to it.";
 $text['description']['ar-eg'] = "لتلقي إعداد الفاكس ، يمكنك الحصول على ملحق فاكس ثم توجيه الوارد إليه.";
 $text['description']['de-at'] = "Um ein Fax zu empfangen konfigurieren Sie eine Fax Nebenstelle und leiten eingehende Gespräche auf diese Nebenstelle um.";
@@ -5943,7 +5943,7 @@ $text['template-subject_relay']['zh-cn'] = '已接收传真：${fax_subject_tag}
 $text['template-subject_relay']['ja-jp'] = 'ファックス受信：${fax_subject_tag} ${fax_file_name}';
 $text['template-subject_relay']['ko-kr'] = '팩스 수신: ${fax_subject_tag} ${fax_file_name}';
 
-$text['template-subject_success_default']['en-us'] = 'Subject, Fax to: ${number_dialed} SENT';
+$text['template-subject_success_default']['en-us'] = 'Fax sent to ${number_dialed}';
 $text['template-subject_success_default']['en-gb'] = 'Fax to: ${number_dialed} SENT';
 $text['template-subject_success_default']['ar-eg'] = 'الموضوع، فاكس إلى: ${number_dialed} مُرسل';
 $text['template-subject_success_default']['de-at'] = 'Betreff, Fax an: ${number_dialed} GESENDET';

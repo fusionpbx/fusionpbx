@@ -540,7 +540,7 @@ $text['description-queue']['zh-cn'] = "使用此页面监视队列活动。";
 $text['description-queue']['ja-jp'] = "このページを使用して、キューのアクティビティを監視します。";
 $text['description-queue']['ko-kr'] = "이 페이지를 사용하여 대기열 활동을 모니터링합니다.";
 
-$text['description-active_queues']['en-us'] = "List all the queues that are currently active with one or more callers.";
+$text['description-active_queues']['en-us'] = "List queues and show how many callers are waiting.";
 $text['description-active_queues']['en-gb'] = "List all the queues that are currently active with one or more callers.";
 $text['description-active_queues']['ar-eg'] = "إدراج جميع الاستفسارات التي تعمل حاليا مع واحد أو أكثر من المتصلين.";
 $text['description-active_queues']['de-at'] = "Auflistung aller derzeit aktiven Warteschlangen mit einem oder mehreren Anrufern.";

@@ -1430,7 +1430,7 @@ $text['description-options']['zh-cn'] = "为 IVR 菜单定义呼叫者选项。"
 $text['description-options']['ja-jp'] = "IVR メニューの発信者オプションを定義します。";
 $text['description-options']['ko-kr'] = "IVR 메뉴에 대한 발신자 옵션을 정의합니다.";
 
-$text['description-option_list']['en-us'] = "The recording presents options to the caller. Options match key presses (DTMF digits) from the caller which directs the call to the destinations.";
+$text['description-option_list']['en-us'] = "A recording presents the options to the caller. The system routes the call to the destination that matches the caller's key presses (DTMF digits).";
 $text['description-option_list']['en-gb'] = "The recording presents options to the caller. Options match key presses (DTMF digits) from the caller which directs the call to the destinations.";
 $text['description-option_list']['ar-eg'] = "التسجيل يقدم خيارات للمتصل وتتطابق الخيارات مع الصحافة الرئيسية (أرقام الصندوق) من جهاز الاتصال الذي يوجه النداء إلى الوجهات.";
 $text['description-option_list']['de-at'] = "Die Aufnahme bietet dem Anrufer optionen an. Diese Optionen müssen den Tastendrücken entsprechen die den Anrufer an das entsprechende Ziel führen.";
@@ -1457,7 +1457,7 @@ $text['description-option_list']['zh-cn'] = "录音为呼叫者提供了选项�
 $text['description-option_list']['ja-jp'] = "録音により、発信者にオプションが表示されます。 オプションは、発信者からのキー押下 (DTMF 数字) を照合して、通話を宛先に転送します。";
 $text['description-option_list']['ko-kr'] = "녹음은 발신자에게 옵션을 제공합니다. 옵션은 통화를 대상으로 보내는 발신자의 키 누름(DTMF 숫자)과 일치합니다.";
 
-$text['description-option_add_edit']['en-us'] = "The recording presents options to the caller. Options match key presses (DTMF digits) from the caller which directs the call to the destinations. ";
+$text['description-option_add_edit']['en-us'] = "A recording presents the options to the caller. The system routes the call to the destination that matches the caller's key presses (DTMF digits).";
 $text['description-option_add_edit']['en-gb'] = "The recording presents options to the caller. Options match key presses (DTMF digits) from the caller which directs the call to the destinations. ";
 $text['description-option_add_edit']['ar-eg'] = "التسجيل يقدم خيارات للمتصل وتتطابق الخيارات مع الصحافة الرئيسية (أرقام الصندوق) من جهاز الاتصال الذي يوجه النداء إلى الوجهات.";
 $text['description-option_add_edit']['de-at'] = "Die Aufnahme bietet dem Anrufer optionen an. Diese Optionen müssen den Tastendrücken entsprechen die den Anrufer an das entsprechende Ziel führen.";
@@ -1484,7 +1484,7 @@ $text['description-option_add_edit']['zh-cn'] = "录音为呼叫者提供了选�
 $text['description-option_add_edit']['ja-jp'] = "録音により、発信者にオプションが表示されます。 オプションは、発信者からのキー押下 (DTMF 数字) を照合して、通話を宛先に転送します。";
 $text['description-option_add_edit']['ko-kr'] = "녹음은 발신자에게 옵션을 제공합니다. 옵션은 통화를 대상으로 보내는 발신자의 키 누름(DTMF 숫자)과 일치합니다.";
 
-$text['description-option']['en-us'] = "Any number between 1-5 digits or regular expressions.";
+$text['description-option']['en-us'] = "Enter a digit sequence or a regular expression. The default maximum length is 5 digits.";
 $text['description-option']['en-gb'] = "Any number between 1-5 digits or regular expressions.";
 $text['description-option']['ar-eg'] = "أي رقم يتراوح بين 1-5 رقم أو تعبيرات منتظمة.";
 $text['description-option']['de-at'] = "Eine beliebige Nummer von 1 und 5 Ziffern Länge oder ein Regulärer Ausdruck.";
@@ -1646,7 +1646,7 @@ $text['description-ivr_menu']['zh-cn'] = "IVR 菜单播放录音或预定义的�
 $text['description-ivr_menu']['ja-jp'] = "IVR メニューでは、録音または事前定義されたフレーズが再生され、発信者に選択できるオプションが表示されます。 各オプションには対応する宛先があります。 宛先には、内線、ボイスメール、他の IVR メニュー、通話グループ、FAX 内線などが含まれます。";
 $text['description-ivr_menu']['ko-kr'] = "IVR 메뉴는 발신자에게 선택할 수 있는 옵션을 제공하는 녹음 또는 미리 정의된 문구를 재생합니다. 각 옵션에는 해당 대상이 있습니다. 대상은 내선 번호, 음성 메일, 기타 IVR 메뉴, 통화 그룹, FAX 내선 번호 등이 될 수 있습니다.";
 
-$text['description-invalid_sound']['en-us'] = "Played when and invalid option is chosen.";
+$text['description-invalid_sound']['en-us'] = "Played when an invalid option is selected.";
 $text['description-invalid_sound']['en-gb'] = "Played when and invalid option is chosen.";
 $text['description-invalid_sound']['ar-eg'] = "يعزف متى ويختار خيار غير صحيح";
 $text['description-invalid_sound']['de-at'] = "Wird abgespielt, falls eine ungültige Option gewählt wird.";

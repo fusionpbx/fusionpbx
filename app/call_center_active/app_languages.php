@@ -459,7 +459,7 @@ $text['label-strategy']['zh-cn'] = "战略";
 $text['label-strategy']['ja-jp'] = "ストラテジー";
 $text['label-strategy']['ko-kr'] = "전략";
 
-$text['label-last_bridge_end']['en-us'] = "Last Call";
+$text['label-last_bridge_end']['en-us'] = "Time Since Last Call Ended";
 $text['label-last_bridge_end']['en-gb'] = "Last Call";
 $text['label-last_bridge_end']['ar-eg'] = "آخر مكالمة";
 $text['label-last_bridge_end']['de-at'] = "Letzter Aufruf";
@@ -486,7 +486,7 @@ $text['label-last_bridge_end']['zh-cn'] = "最后一次通话";
 $text['label-last_bridge_end']['ja-jp'] = "ラスト・オーダー";
 $text['label-last_bridge_end']['ko-kr'] = "마지막 호출";
 
-$text['label-status_change']['en-us'] = "Status Change";
+$text['label-status_change']['en-us'] = "Time in Current Status";
 $text['label-status_change']['en-gb'] = "Status Change";
 $text['label-status_change']['ar-eg'] = "تغيير الوضع";
 $text['label-status_change']['de-at'] = "Status Änderung";

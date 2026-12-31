@@ -567,7 +567,7 @@ $text['label-sample_file']['zh-cn'] = "示例 CSV 文件";
 $text['label-sample_file']['ja-jp'] = "サンプル CSV ファイル";
 $text['label-sample_file']['ko-kr'] = "샘플 CSV 파일";
 
-$text['label-list_example']['en-us'] = "Number|First,LastNumber|First,Last...";
+$text['label-list_example']['en-us'] = "Number|First,Last\nNumber|First,Last...";
 $text['label-list_example']['en-gb'] = "Number|First,LastNumber|First,Last...";
 $text['label-list_example']['ar-eg'] = "الرقم|الأول،الرقم الأخير|الأول،الأخير...";
 $text['label-list_example']['de-at'] = "Nummer|Erste,ZuletztNummer|Erste,Zuletzt...";
@@ -810,7 +810,7 @@ $text['description-concurrent-limit']['zh-cn'] = "限制并发调用的大致数
 $text['description-concurrent-limit']['ja-jp'] = "同時呼び出しのおおよその数を制限します。 無制限にするには、これを空のままにします。";
 $text['description-concurrent-limit']['ko-kr'] = "대략적인 동시 호출 수를 제한합니다. 제한 없이 비워 둡니다.";
 
-$text['description-caller-id-number']['en-us'] = "Applicable if the provider that allow the Caller ID number to be sent. default: 0000000000";
+$text['description-caller-id-number']['en-us'] = "Applies if your provider allows you to send a caller ID number. The default is 0000000000.";
 $text['description-caller-id-number']['en-gb'] = "Applicable if the provider that allow the Caller ID number to be sent. default: 0000000000";
 $text['description-caller-id-number']['ar-eg'] = "ينطبق إذا كان الموفر الذي يسمح بإرسال رقم معرف المتصل. الافتراضي: 0000000000";
 $text['description-caller-id-number']['de-at'] = "Gilt, wenn der Anbieter das Senden der Anrufer-ID-Nummer zulässt. Standard: 0000000000";
@@ -837,7 +837,7 @@ $text['description-caller-id-number']['zh-cn'] = "适用于允许发送来电显
 $text['description-caller-id-number']['ja-jp'] = "発信者 ID 番号の送信を許可するプロバイダーの場合に適用されます。 デフォルト: 0000000000";
 $text['description-caller-id-number']['ko-kr'] = "발신자 ID 번호 전송을 허용하는 공급자인 경우에 해당합니다. 기본값: 0000000000";
 
-$text['description-caller-id-name']['en-us'] = "Applicable if the provider allow the Caller ID Name to be set. default: anonymous";
+$text['description-caller-id-name']['en-us'] = "Applies if your provider allows you to set the caller ID name. The default is anonymous.";
 $text['description-caller-id-name']['en-gb'] = "Applicable if the provider allow the Caller ID Name to be set. default: anonymous";
 $text['description-caller-id-name']['ar-eg'] = "قابل للتطبيق إذا سمح الموفر بتعيين اسم معرف المتصل. الافتراضي: مجهول";
 $text['description-caller-id-name']['de-at'] = "Geben Sie die Anruferkennung (Name) hier ein, sofern der Provider dieses unterstützt. Default: anonym.";

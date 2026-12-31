@@ -1080,7 +1080,7 @@ $text['label-rewrite_contact_ip_and_port']['zh-cn'] = "重写联系人 IP 和端
 $text['label-rewrite_contact_ip_and_port']['ja-jp'] = "連絡先のIPとポートを書き換える";
 $text['label-rewrite_contact_ip_and_port']['ko-kr'] = "연락처 IP 및 포트 재작성";
 
-$text['label-range']['en-us'] = "Range";
+$text['label-range']['en-us'] = "Number of Extensions";
 $text['label-range']['en-gb'] = "Range";
 $text['label-range']['ar-eg'] = "النطاق";
 $text['label-range']['de-at'] = "Bereich";
@@ -1863,7 +1863,7 @@ $text['label-directory_full_name']['zh-cn'] = "目录全名";
 $text['label-directory_full_name']['ja-jp'] = "ディレクトリのフルネーム";
 $text['label-directory_full_name']['ko-kr'] = "디렉터리 전체 이름";
 
-$text['label-directory_exten_visible']['en-us'] = "Directory Extension Visible";
+$text['label-directory_exten_visible']['en-us'] = "Announce Extension Number";
 $text['label-directory_exten_visible']['en-gb'] = "Directory Extension Visible";
 $text['label-directory_exten_visible']['ar-eg'] = "ملحق الدليل مرئي";
 $text['label-directory_exten_visible']['de-at'] = "Nebenstelle im Verzeichnis sichtbar";
@@ -2214,7 +2214,7 @@ $text['label-bypass_media']['zh-cn'] = "旁路媒体";
 $text['label-bypass_media']['ja-jp'] = "メディアをバイパスする";
 $text['label-bypass_media']['ko-kr'] = "미디어 우회";
 
-$text['label-billing_warning']['en-us'] = "Billing is installed, please take note you need to have enough balance to create extensions.";
+$text['label-billing_warning']['en-us'] = "The billing application is installed. Make sure you have sufficient funds to create extensions.";
 $text['label-billing_warning']['en-gb'] = "Billing is installed, please take note you need to have enough balance to create extensions.";
 $text['label-billing_warning']['ar-eg'] = "تم تركيب المصاريف، رجاءً أحيط علماً بأنّه يجب أن يكون لديك توازن كاف لخلق التمديدات.";
 $text['label-billing_warning']['de-at'] = "Das Rechnungsmodul ist installiert. Bitte beachten Sie, dass Sie genug Guthaben benötigen um Nebenstellen anlegen zu können.";
@@ -2563,7 +2563,7 @@ $text['label-extension_type']['zh-cn'] = "类型";
 $text['label-extension_type']['ja-jp'] = "タイプ";
 $text['label-extension_type']['ko-kr'] = "유형";
 
-$text['description-extension_type']['en-us'] = "Select Default to enable registration or to disable registration select Virtual.";
+$text['description-extension_type']['en-us'] = "Select Default to allow registration or Virtual to prevent registration.";
 $text['description-extension_type']['en-gb'] = "Select Default to enable registration or to disable registration select Virtual.";
 $text['description-extension_type']['ar-eg'] = "حدد افتراضي لتمكين التسجيل أو لتعطيل التسجيل حدد افتراضي.";
 $text['description-extension_type']['de-at'] = "Wählen Sie „Standard“, um die Registrierung zu aktivieren, oder wählen Sie „Virtuell“, um die Registrierung zu deaktivieren.";
@@ -3157,7 +3157,7 @@ $text['description-voicemail_enabled']['zh-cn'] = "为此分机启用/禁用语�
 $text['description-voicemail_enabled']['ja-jp'] = "この内線番号のボイスメールを有効/無効にします。";
 $text['description-voicemail_enabled']['ko-kr'] = "이 내선에 대한 음성 메일을 활성화/비활성화합니다.";
 
-$text['description-user_record']['en-us'] = "Choose whether to record local, inbound, outbound, or all.";
+$text['description-user_record']['en-us'] = "Choose whether to record local calls, inbound calls, outbound calls, or all calls.";
 $text['description-user_record']['en-gb'] = "Choose whether to record local, inbound, outbound, or all.";
 $text['description-user_record']['ar-eg'] = "اختر ما إذا كان سيسجل على الصعيد المحلي أو الداخلي أو الخارج أو كل شيء";
 $text['description-user_record']['de-at'] = "Wählen Sie ob lokale (local), ausgehende (outbound) oder alle (all) Gespräche aufgezeichnet werden sollen.";
@@ -3265,7 +3265,7 @@ $text['description-toll_allow']['zh-cn'] = "在此处输入通行费允许值。
 $text['description-toll_allow']['ja-jp'] = "ここに通行許可値を入力します。 （例：国内、国際線、国内）";
 $text['description-toll_allow']['ko-kr'] = "여기에 통행료 허용 값을 입력합니다. (예: 국내, 국제, 지역)";
 
-$text['description-sip_force_expires']['en-us'] = "To prevent stale registrations SIP Force expires can override the client expire.";
+$text['description-sip_force_expires']['en-us'] = "To prevent stale registrations, use SIP Force Expires to override the registration interval requested by the client.";
 $text['description-sip_force_expires']['en-gb'] = "To prevent stale registrations SIP Force expires can override the client expire.";
 $text['description-sip_force_expires']['ar-eg'] = "منع تسجيلات البيع القوة تنتهي يمكن أن تبطل مفعول الزبون";
 $text['description-sip_force_expires']['de-at'] = "Um abgelaufene Registrierungen zu vermeiden kann SIP 'Force expires' des Endgeräts hier überschrieben werden.";
@@ -3346,7 +3346,7 @@ $text['description-sip_bypass_media']['zh-cn'] = "选择是点对点发送媒体
 $text['description-sip_bypass_media']['ja-jp'] = "メディア ストリームをポイントツーポイントで送信するか、透過プロキシ モードで送信するかを選択します。";
 $text['description-sip_bypass_media']['ko-kr'] = "미디어 스트림을 지점 간 또는 투명 프록시 모드로 보낼지 여부를 선택합니다.";
 
-$text['description-range']['en-us'] = "Enter the number of extensions to create. Increments each extension by 1.";
+$text['description-range']['en-us'] = "Select the number of extensions to create. Each extension number increases by 1.";
 $text['description-range']['en-gb'] = "Enter the number of extensions to create. Increments each extension by 1.";
 $text['description-range']['ar-eg'] = "أدخل عدد الامتدادات المراد إنشاؤها. يزيد كل امتداد بمقدار 1.";
 $text['description-range']['de-at'] = "Geben Sie die Anzahl der Nebenstellen an, die angelegt werden sollen. Nebenstellen werden automatisch um 1 erhöht.";
@@ -3589,7 +3589,7 @@ $text['description-nibble_account']['zh-cn'] = "输入nibblebill要使用的账�
 $text['description-nibble_account']['ja-jp'] = "nibblebill が使用するアカウント番号を入力します。";
 $text['description-nibble_account']['ko-kr'] = "니블빌이 사용할 계좌번호를 입력하세요.";
 
-$text['description-mwi_account']['en-us'] = "MWI Account with user@domain of the voicemail to monitor.";
+$text['description-mwi_account']['en-us'] = "Enter the MWI account in user@domain format for the mailbox you want to monitor.";
 $text['description-mwi_account']['en-gb'] = "MWI Account with user@domain of the voicemail to monitor.";
 $text['description-mwi_account']['ar-eg'] = "حساب MWI مع نطاق @ user للبريد الصوتي المراد مراقبته..";
 $text['description-mwi_account']['de-at'] = "MWI-Konto mit Benutzer@Domäne der zu überwachenden Voicemail.";
@@ -3643,7 +3643,7 @@ $text['description-absolute_codec_string']['zh-cn'] = "扩展的绝对编解码�
 $text['description-absolute_codec_string']['ja-jp'] = "拡張子の絶対コーデック文字列";
 $text['description-absolute_codec_string']['ko-kr'] = "확장에 대한 절대 코덱 문자열";
 
-$text['description-force_ping']['en-us'] = "Use OPTIONS to detect if extension is reacheable";
+$text['description-force_ping']['en-us'] = "Use SIP OPTIONS requests to check whether the extension is reachable.";
 $text['description-force_ping']['en-gb'] = "Use OPTIONS to detect if extension is reacheable";
 $text['description-force_ping']['ar-eg'] = "استخدام خيارات للكشف إذا كان التمديد يمكن الوصول إليه";
 $text['description-force_ping']['de-at'] = "Verwende diese Option um zu prüfen, ob die Nebenstelle ereichbar ist.";
@@ -3751,7 +3751,7 @@ $text['description-limit_max']['zh-cn'] = "输入允许的最大并发出站呼�
 $text['description-limit_max']['ja-jp'] = "許可される同時アウトバウンド コールの最大数を入力します。";
 $text['description-limit_max']['ko-kr'] = "허용되는 최대 동시 발신 통화 수를 입력합니다.";
 
-$text['description-limit_destination']['en-us'] = "Enter the destination to send the calls when the max number of outgoing calls has been reached.";
+$text['description-limit_destination']['en-us'] = "Enter the destination for calls that exceed the outbound call limit.";
 $text['description-limit_destination']['en-gb'] = "Enter the destination to send the calls when the max number of outgoing calls has been reached.";
 $text['description-limit_destination']['ar-eg'] = "أدخل المقصد لإرسال المكالمات عندما يتم الوصول إلى أكبر عدد من المكالمات";
 $text['description-limit_destination']['de-at'] = "Geben Sie das Ziel an, wohin der Anruf geleitet werden soll, falls die maximale Anzahl ausgehender Gespräche erreicht wurde.";
@@ -4048,7 +4048,7 @@ $text['description-effective_caller_id_name']['zh-cn'] = "在此处输入内部�
 $text['description-effective_caller_id_name']['ja-jp'] = "ここに内部発信者 ID 名を入力します。";
 $text['description-effective_caller_id_name']['ko-kr'] = "여기에 내부 발신자 ID 이름을 입력합니다.";
 
-$text['description-directory_visible']['en-us'] = "Select whether to hide the name from the directory.";
+$text['description-directory_visible']['en-us'] = "Choose whether to list this name in the directory.";
 $text['description-directory_visible']['en-gb'] = "Select whether to hide the name from the directory.";
 $text['description-directory_visible']['ar-eg'] = "اختيار ما إذا كان لإخفاء الاسم من الدليل.";
 $text['description-directory_visible']['de-at'] = "Wählen Sie ob der Name im Verzeichnis angegeben werden soll.";
@@ -4102,7 +4102,7 @@ $text['description-directory_full_name']['zh-cn'] = "输入名字，然后输入
 $text['description-directory_full_name']['ja-jp'] = "名、姓の順に入力します。";
 $text['description-directory_full_name']['ko-kr'] = "이름 다음에 성을 입력하십시오.";
 
-$text['description-directory_exten_visible']['en-us'] = "Select whether announce the extension when calling the directory.";
+$text['description-directory_exten_visible']['en-us'] = "Choose whether the directory announces the extension number to callers.";
 $text['description-directory_exten_visible']['en-gb'] = "Select whether announce the extension when calling the directory.";
 $text['description-directory_exten_visible']['ar-eg'] = "إختارْ ما إذا يُعلنُ التمديدَ عندما يَدْعو الدليلَ.";
 $text['description-directory_exten_visible']['de-at'] = "Geben Sie an, ob die Nebenstelle beim Aufruf des Verzeichnises angekündigt werden soll.";
@@ -4129,7 +4129,7 @@ $text['description-directory_exten_visible']['zh-cn'] = "选择呼叫目录时�
 $text['description-directory_exten_visible']['ja-jp'] = "電話をかけるときに内線をアナウンスするかどうかを選択します。";
 $text['description-directory_exten_visible']['ko-kr'] = "디렉토리를 호출할 때 내선을 알릴지 여부를 선택합니다.";
 
-$text['description-dial_string']['en-us'] = "Location of the endpoint.";
+$text['description-dial_string']['en-us'] = "Enter the dial string used to reach this endpoint.";
 $text['description-dial_string']['en-gb'] = "Location of the endpoint.";
 $text['description-dial_string']['ar-eg'] = "موقع نقطة النهاية";
 $text['description-dial_string']['de-at'] = "Standort des Endgeräts";

@@ -5174,7 +5174,7 @@ $text['label-enable_account']['zh-cn'] = "启用/禁用 SIP 帐户";
 $text['label-enable_account']['ja-jp'] = "SIP アカウントの有効化/無効化";
 $text['label-enable_account']['ko-kr'] = "SIP 계정 활성화/비활성화";
 
-$text['label-provison_now']['en-us'] = "Auto Provison Now";
+$text['label-provison_now']['en-us'] = "Auto Provision Now";
 $text['label-provison_now']['en-gb'] = "Auto Provison Now";
 $text['label-provison_now']['ar-eg'] = "مشرف السيارات الآن";
 $text['label-provison_now']['de-at'] = "Jetzt automatisch Bereitstellen";
@@ -6296,7 +6296,7 @@ $text['description-server_address']['zh-cn'] = "选择服务器地址。";
 $text['description-server_address']['ja-jp'] = "サーバーアドレスを選択します。";
 $text['description-server_address']['ko-kr'] = "서버 주소를 선택합니다.";
 
-$text['description-register_expires']['en-us'] = "Enter the expire time for the SIP registration.";
+$text['description-register_expires']['en-us'] = "Enter the SIP registration expiration interval.";
 $text['description-register_expires']['en-gb'] = "Enter the expire time for the SIP registration.";
 $text['description-register_expires']['ar-eg'] = "أدخل وقت صلاحية التسجيل الخاص بالشركة";
 $text['description-register_expires']['de-at'] = "Geben Sie die Ablaufzeit der SIP Registrierung an.";
@@ -6322,7 +6322,7 @@ $text['description-register_expires']['zh-cn'] = "输入 SIP 注册的到期时�
 $text['description-register_expires']['ja-jp'] = "SIP 登録の有効期限を入力します。";
 $text['description-register_expires']['ko-kr'] = "SIP 등록 만료 시간을 입력합니다.";
 
-$text['description-device_profiles']['en-us'] = "Define a set of keys as a profile.  Any changes to the profile effect all devices assigned to the profile.";
+$text['description-device_profiles']['en-us'] = "Define a set of keys as a profile. Changes to the profile affect all devices assigned to it.";
 $text['description-device_profiles']['en-gb'] = "Define a set of keys as a profile.  Any changes to the profile effect all devices assigned to the profile.";
 $text['description-device_profiles']['ar-eg'] = "عرّفْ a مجموعة مفاتيحِ كa ملف. أي تغيرات في الصورة العامة تؤثر على جميع الأجهزة الموكلة إلى الملف";
 $text['description-device_profiles']['de-at'] = "Definieren Sie eine Gruppe von Tasten als Profil. Jede Änderung in diesem Profil wirkt sich auf alle Geräte aus denen dieses Profil zugeordnet ist.";
