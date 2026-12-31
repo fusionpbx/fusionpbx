@@ -390,7 +390,7 @@ if (!empty($_POST) && empty($_POST["persistformvar"])) {
 		echo "	".$text['label-start_time']."\n";
 		echo "</td>\n";
 		echo "<td class='vtable' align='left' style='position: relative;'>\n";
-		echo "	<input class='formfld datetimepicker-future' type='text' id='broadcast_start_time' name='broadcast_start_time' value=\"".escape($broadcast_start_time)."\" data-toggle='datetimepicker' data-target='#broadcast_start_time' onblur=\"$(this).datetimepicker('hide');\">\n";
+		echo "	" . datepicker::create(['type'=>'datetime','name'=>'broadcast_start_time','id'=>'broadcast_start_time','value'=>$broadcast_start_time,'min_date'=>date('Y-m-d')]);
 		echo "<br />\n";
 		echo "".$text['description-start_time']."\n";
 		echo "</td>\n";
