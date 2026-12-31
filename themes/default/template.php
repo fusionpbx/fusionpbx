@@ -16,7 +16,6 @@
 
 {*//external css files *}
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap.min.css.php'>
-	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/bootstrap/css/bootstrap-tempusdominus.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/color_picker/color_picker.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/resources/fontawesome/css/all.min.css.php'>
 	<link rel='stylesheet' type='text/css' href='{$project_path}/themes/default/css.php?updated=202612241200'>
@@ -34,33 +33,7 @@
 {*//remote javascript *}
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/jquery/jquery.min.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/jquery/jquery.autosize.input.js.php'></script>
-	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/momentjs/moment-with-locales.min.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/bootstrap/js/bootstrap.min.js.php'></script>
-	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/bootstrap/js/bootstrap-tempusdominus.min.js.php'></script>
-	<script language='JavaScript' type='text/javascript'>
-		{literal}
-			//set tempusdominus (calendar/datetime picker) defaults here, not on document ready, so that
-			//pickers built by inline page scripts during body parse also get the correct font awesome icons
-			$.fn.datetimepicker.Constructor.Default = $.extend({}, $.fn.datetimepicker.Constructor.Default, {
-				buttons: {
-					showToday: true,
-					showClear: true,
-					showClose: true,
-				},
-				icons: {
-					time: 'fa-solid fa-clock',
-					date: 'fa-solid fa-calendar-days',
-					up: 'fa-solid fa-arrow-up',
-					down: 'fa-solid fa-arrow-down',
-					previous: 'fa-solid fa-chevron-left',
-					next: 'fa-solid fa-chevron-right',
-					today: 'fa-solid fa-calendar-check',
-					clear: 'fa-solid fa-trash',
-					close: 'fa-solid fa-xmark',
-				}
-			});
-		{/literal}
-	</script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/color_picker/color_picker.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/javascript/ui_effects.js.php'></script>
 	<script language='JavaScript' type='text/javascript' src='{$project_path}/resources/javascript/ui_helpers.js.php'></script>
@@ -671,31 +644,6 @@
 		//autosize jquery autosize plugin on applicable input fields
 			{literal}
 			$('input[type=text].txt.auto-size,input[type=number].txt.auto-size,input[type=password].txt.auto-size,input[type=text].formfld.auto-size,input[type=number].formfld.auto-size,input[type=password].formfld.auto-size').autosizeInput();
-			{/literal}
-
-		//initialize bootstrap tempusdominus (calendar/datetime picker) plugin
-			{literal}
-			$(function() {
-				//define formatting of individual classes
-					$('.datepicker').datetimepicker({ format: 'YYYY-MM-DD', });
-					{/literal}
-
-					{if !empty($time_format) && $time_format == '24h'}
-						{literal}
-						$(".datetimepicker").datetimepicker({ format: 'YYYY-MM-DD HH:mm', });
-						$(".datetimepicker-future").datetimepicker({ format: 'YYYY-MM-DD HH:mm', minDate: new Date(), });
-						$(".datetimesecpicker").datetimepicker({ format: 'YYYY-MM-DD HH:mm:ss', });
-						{/literal}
-					{else}
-						{literal}
-						$(".datetimepicker").datetimepicker({ format: 'YYYY-MM-DD hh:mm a', });
-						$(".datetimepicker-future").datetimepicker({ format: 'YYYY-MM-DD hh:mm a', minDate: new Date(), });
-						$(".datetimesecpicker").datetimepicker({ format: 'YYYY-MM-DD hh:mm:ss a', });
-						{/literal}
-					{/if}
-
-			{literal}
-			});
 			{/literal}
 
 		//apply bootstrap password strength plugin

@@ -3092,11 +3092,6 @@ else { //default: white
 		position: initial;
 		}
 
-		div.card:has(.datetimepicker),
-		div.card:has(.datetimesecpicker) {
-			overflow-x: visible;
-		}
-
 /* DASHBOARD **********************************************************************/
 
 	/* login message */
