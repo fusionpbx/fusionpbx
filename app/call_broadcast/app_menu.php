@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Массовые вызовы";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Samtalsdistribution";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Трансляція дзвінка";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "电话广播";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "语音群呼";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "コールブロードキャスト";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "통화 브로드캐스트";
 	$apps[$x]['menu'][$y]['uuid'] = "50153bbf-78c5-b49e-7bd9-4b3e4b1134e6";

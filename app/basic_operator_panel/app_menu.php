@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Панель оператора";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Telefonist Panel";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Панель оператора";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "操作面板";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "话务台";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "オペレータ パネル";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "운영자 패널";
 	$apps[$x]['menu'][$y]['uuid'] = "dd3d173a-5d51-4231-ab22-b18c5b712bb2";

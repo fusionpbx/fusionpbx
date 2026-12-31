@@ -23,7 +23,7 @@ $text['title-active_conferences']['ru-ru'] = "Активные конферен�
 $text['title-active_conferences']['sv-se'] = "Aktiva Konferenser";
 $text['title-active_conferences']['uk-ua'] = "Активні кноференції";
 $text['title-active_conferences']['tr-tr'] = "Aktif Konferanslar";
-$text['title-active_conferences']['zh-cn'] = "活动会议";
+$text['title-active_conferences']['zh-cn'] = "当前会议";
 $text['title-active_conferences']['ja-jp'] = "アクティブな会議";
 $text['title-active_conferences']['ko-kr'] = "활성 회의";
 
@@ -77,7 +77,7 @@ $text['message-connection']['ru-ru'] = "Подключение к Event Socket �
 $text['message-connection']['sv-se'] = "Anslutning till Händelse misslyckades";
 $text['message-connection']['uk-ua'] = "Помилка підключення до сокета подій.";
 $text['message-connection']['tr-tr'] = "Olay Soketine bağlantı başarısız oldu.";
-$text['message-connection']['zh-cn'] = "与事件套接字的连接失败。";
+$text['message-connection']['zh-cn'] = "连接事件套接字失败。";
 $text['message-connection']['ja-jp'] = "イベントソケットへの接続に失敗しました。";
 $text['message-connection']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
@@ -104,7 +104,7 @@ $text['message-click_to_unmute']['ru-ru'] = "Нажмите, чтобы вклю
 $text['message-click_to_unmute']['sv-se'] = "Klicka för att Aktivera Deltagares Mikrofon";
 $text['message-click_to_unmute']['uk-ua'] = "Натисніть, щоб включити учасника";
 $text['message-click_to_unmute']['tr-tr'] = "Üyenin Sesini Açmak İçin Tıklayın";
-$text['message-click_to_unmute']['zh-cn'] = "单击以取消静音成员";
+$text['message-click_to_unmute']['zh-cn'] = "单击可取消此与会者的静音";
 $text['message-click_to_unmute']['ja-jp'] = "クリックしてメンバーのミュートを解除";
 $text['message-click_to_unmute']['ko-kr'] = "회원을 음소거 해제하려면 클릭하세요.";
 
@@ -131,7 +131,7 @@ $text['message-click_to_mute']['ru-ru'] = "Нажмите, чтобы отклю
 $text['message-click_to_mute']['sv-se'] = "Klicka för att Stänga Av Deltagares Mikrofon";
 $text['message-click_to_mute']['uk-ua'] = "Натисніть, щоб вилючити учасника";
 $text['message-click_to_mute']['tr-tr'] = "Üyeyi sessize almak için tıklayın";
-$text['message-click_to_mute']['zh-cn'] = "点击静音成员";
+$text['message-click_to_mute']['zh-cn'] = "单击可将此与会者静音";
 $text['message-click_to_mute']['ja-jp'] = "クリックしてメンバーをミュート";
 $text['message-click_to_mute']['ko-kr'] = "회원을 음소거하려면 클릭하세요.";
 
@@ -158,7 +158,7 @@ $text['label-conference_center_room']['ru-ru'] = "Конференц-центр"
 $text['label-conference_center_room']['sv-se'] = "Konferenscenter";
 $text['label-conference_center_room']['uk-ua'] = "Конференц-центр";
 $text['label-conference_center_room']['tr-tr'] = "Konferans Merkezi Odası";
-$text['label-conference_center_room']['zh-cn'] = "会议中心室";
+$text['label-conference_center_room']['zh-cn'] = "会议中心的会议室";
 $text['label-conference_center_room']['ja-jp'] = "カンファレンスセンタールーム";
 $text['label-conference_center_room']['ko-kr'] = "컨퍼런스 센터룸";
 
@@ -185,7 +185,7 @@ $text['label-yes']['ru-ru'] = "Да";
 $text['label-yes']['sv-se'] = "Ja";
 $text['label-yes']['uk-ua'] = "Так";
 $text['label-yes']['tr-tr'] = "Evet";
-$text['label-yes']['zh-cn'] = "是的";
+$text['label-yes']['zh-cn'] = "是";
 $text['label-yes']['ja-jp'] = "はい";
 $text['label-yes']['ko-kr'] = "예";
 
@@ -212,7 +212,7 @@ $text['label-volume']['ru-ru'] = "Громкость";
 $text['label-volume']['sv-se'] = "Volym";
 $text['label-volume']['uk-ua'] = "Обсяг";
 $text['label-volume']['tr-tr'] = "Hacim";
-$text['label-volume']['zh-cn'] = "体积";
+$text['label-volume']['zh-cn'] = "音量";
 $text['label-volume']['ja-jp'] = "音量";
 $text['label-volume']['ko-kr'] = "용량";
 
@@ -266,7 +266,7 @@ $text['label-unmute-all']['ru-ru'] = "Включить все микрофоны
 $text['label-unmute-all']['sv-se'] = "Aktivera Allas Mikrofoner";
 $text['label-unmute-all']['uk-ua'] = "Увімкнути всі";
 $text['label-unmute-all']['tr-tr'] = "Tümünü sessize al";
-$text['label-unmute-all']['zh-cn'] = "全部取消静音";
+$text['label-unmute-all']['zh-cn'] = "取消全体静音";
 $text['label-unmute-all']['ja-jp'] = "すべてミュート解除";
 $text['label-unmute-all']['ko-kr'] = "모두 음소거 해제";
 
@@ -293,7 +293,7 @@ $text['label-unmute']['ru-ru'] = "Включить микрофон";
 $text['label-unmute']['sv-se'] = "Mikrofon Aktiv";
 $text['label-unmute']['uk-ua'] = "увімкнено звук";
 $text['label-unmute']['tr-tr'] = "Unmute";
-$text['label-unmute']['zh-cn'] = "云";
+$text['label-unmute']['zh-cn'] = "取消静音";
 $text['label-unmute']['ja-jp'] = "雲霧て";
 $text['label-unmute']['ko-kr'] = "구름 안개";
 
@@ -320,7 +320,7 @@ $text['label-unlock']['ru-ru'] = "Разблокировать";
 $text['label-unlock']['sv-se'] = "Lås Upp";
 $text['label-unlock']['uk-ua'] = "Розблокувати";
 $text['label-unlock']['tr-tr'] = "Kilidini aç";
-$text['label-unlock']['zh-cn'] = "开锁";
+$text['label-unlock']['zh-cn'] = "解锁";
 $text['label-unlock']['ja-jp'] = "ロック解除";
 $text['label-unlock']['ko-kr'] = "터놓다";
 
@@ -347,7 +347,7 @@ $text['label-undeaf']['ru-ru'] = "Undeaf";
 $text['label-undeaf']['sv-se'] = "Hörbarhet";
 $text['label-undeaf']['uk-ua'] = "Неглухий";
 $text['label-undeaf']['tr-tr'] = "Sağır olmayan";
-$text['label-undeaf']['zh-cn'] = "不聋";
+$text['label-undeaf']['zh-cn'] = "恢复收听";
 $text['label-undeaf']['ja-jp'] = "耳が聞こえない";
 $text['label-undeaf']['ko-kr'] = "귀머거리";
 
@@ -428,7 +428,7 @@ $text['label-talking']['ru-ru'] = "Разговривайте";
 $text['label-talking']['sv-se'] = "Talande";
 $text['label-talking']['uk-ua'] = "Розмова";
 $text['label-talking']['tr-tr'] = "Konuşmak";
-$text['label-talking']['zh-cn'] = "说";
+$text['label-talking']['zh-cn'] = "正在发言";
 $text['label-talking']['ja-jp'] = "おしゃべり";
 $text['label-talking']['ko-kr'] = "말하는";
 
@@ -455,7 +455,7 @@ $text['label-speak']['ru-ru'] = "Говорите";
 $text['label-speak']['sv-se'] = "Tala";
 $text['label-speak']['uk-ua'] = "Говорити";
 $text['label-speak']['tr-tr'] = "Konuşmak";
-$text['label-speak']['zh-cn'] = "说话";
+$text['label-speak']['zh-cn'] = "发言";
 $text['label-speak']['ja-jp'] = "話す";
 $text['label-speak']['ko-kr'] = "말하다";
 
@@ -482,7 +482,7 @@ $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
 $text['label-recording']['tr-tr'] = "Kayıt";
-$text['label-recording']['zh-cn'] = "记录";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "録音";
 $text['label-recording']['ko-kr'] = "녹음";
 
@@ -509,7 +509,7 @@ $text['label-quiet']['ru-ru'] = "Тихо";
 $text['label-quiet']['sv-se'] = "Tyst";
 $text['label-quiet']['uk-ua'] = "Спокійно";
 $text['label-quiet']['tr-tr'] = "Sessizlik";
-$text['label-quiet']['zh-cn'] = "安静的";
+$text['label-quiet']['zh-cn'] = "未发言时长";
 $text['label-quiet']['ja-jp'] = "静かな";
 $text['label-quiet']['ko-kr'] = "조용한";
 
@@ -536,7 +536,7 @@ $text['label-participant-pin']['ru-ru'] = "PIN участника";
 $text['label-participant-pin']['sv-se'] = "Pinkod deltagare";
 $text['label-participant-pin']['uk-ua'] = "PIN учасника";
 $text['label-participant-pin']['tr-tr'] = "Katılımcı PIN'i";
-$text['label-participant-pin']['zh-cn'] = "参与者密码";
+$text['label-participant-pin']['zh-cn'] = "与会者 PIN 码";
 $text['label-participant-pin']['ja-jp'] = "参加者暗証番号";
 $text['label-participant-pin']['ko-kr'] = "참가자 PIN";
 
@@ -563,7 +563,7 @@ $text['label-participant']['ru-ru'] = "Участник";
 $text['label-participant']['sv-se'] = "Deltagare";
 $text['label-participant']['uk-ua'] = "Учасник";
 $text['label-participant']['tr-tr'] = "Katılımcı";
-$text['label-participant']['zh-cn'] = "参与者";
+$text['label-participant']['zh-cn'] = "与会者";
 $text['label-participant']['ja-jp'] = "参加者";
 $text['label-participant']['ko-kr'] = "참가자";
 
@@ -590,7 +590,7 @@ $text['label-not-recording']['ru-ru'] = "Не записывается";
 $text['label-not-recording']['sv-se'] = "Spelar inte in";
 $text['label-not-recording']['uk-ua'] = "Не записується";
 $text['label-not-recording']['tr-tr'] = "Kayıt Yapılmıyor";
-$text['label-not-recording']['zh-cn'] = "不录音";
+$text['label-not-recording']['zh-cn'] = "未录音";
 $text['label-not-recording']['ja-jp'] = "記録しない";
 $text['label-not-recording']['ko-kr'] = "녹음하지 않음";
 
@@ -617,7 +617,7 @@ $text['label-no']['ru-ru'] = "Нет";
 $text['label-no']['sv-se'] = "Nej";
 $text['label-no']['uk-ua'] = "немає";
 $text['label-no']['tr-tr'] = "HAYIR";
-$text['label-no']['zh-cn'] = "不";
+$text['label-no']['zh-cn'] = "否";
 $text['label-no']['ja-jp'] = "いいえ";
 $text['label-no']['ko-kr'] = "아니요";
 
@@ -671,7 +671,7 @@ $text['label-mute-all']['ru-ru'] = "Отключить все микрофоны
 $text['label-mute-all']['sv-se'] = "Stäng av Allas mikrofon";
 $text['label-mute-all']['uk-ua'] = "Вимкнути всі";
 $text['label-mute-all']['tr-tr'] = "Tümünü Sessize Al";
-$text['label-mute-all']['zh-cn'] = "全部静音";
+$text['label-mute-all']['zh-cn'] = "全体静音";
 $text['label-mute-all']['ja-jp'] = "すべてミュート";
 $text['label-mute-all']['ko-kr'] = "모두 음소거";
 
@@ -698,7 +698,7 @@ $text['label-mute']['ru-ru'] = "Отключить микрофон";
 $text['label-mute']['sv-se'] = "Stäng av mikrofon";
 $text['label-mute']['uk-ua'] = "Вимкнути звук";
 $text['label-mute']['tr-tr'] = "Sesini kapatmak";
-$text['label-mute']['zh-cn'] = "沉默的";
+$text['label-mute']['zh-cn'] = "静音";
 $text['label-mute']['ja-jp'] = "無音";
 $text['label-mute']['ko-kr'] = "무음";
 
@@ -725,7 +725,7 @@ $text['label-hand_raised']['ru-ru'] = "Поднятая рука";
 $text['label-hand_raised']['sv-se'] = "Upphöjd hand";
 $text['label-hand_raised']['uk-ua'] = "Піднята рука";
 $text['label-hand_raised']['tr-tr'] = "El Kaldırıldı";
-$text['label-hand_raised']['zh-cn'] = "举手";
+$text['label-hand_raised']['zh-cn'] = "已举手";
 $text['label-hand_raised']['ja-jp'] = "挙手";
 $text['label-hand_raised']['ko-kr'] = "제기 손";
 
@@ -752,7 +752,7 @@ $text['label-moderator']['ru-ru'] = "Модератор";
 $text['label-moderator']['sv-se'] = "Värd";
 $text['label-moderator']['uk-ua'] = "Модератор";
 $text['label-moderator']['tr-tr'] = "Moderatör";
-$text['label-moderator']['zh-cn'] = "版主";
+$text['label-moderator']['zh-cn'] = "主持人";
 $text['label-moderator']['ja-jp'] = "モデレータ";
 $text['label-moderator']['ko-kr'] = "중재자";
 
@@ -779,7 +779,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
 $text['label-message']['tr-tr'] = "Mesaj";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "消息";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -833,7 +833,7 @@ $text['label-member-count']['ru-ru'] = "Количество участнико�
 $text['label-member-count']['sv-se'] = "Antal Deltagare";
 $text['label-member-count']['uk-ua'] = "Кількість учасиків";
 $text['label-member-count']['tr-tr'] = "Üye Sayısı";
-$text['label-member-count']['zh-cn'] = "会员人数";
+$text['label-member-count']['zh-cn'] = "与会人数";
 $text['label-member-count']['ja-jp'] = "メンバー数";
 $text['label-member-count']['ko-kr'] = "회원 수";
 
@@ -860,7 +860,7 @@ $text['label-lock']['ru-ru'] = "Заблокировать";
 $text['label-lock']['sv-se'] = "Lås";
 $text['label-lock']['uk-ua'] = "Блокувати";
 $text['label-lock']['tr-tr'] = "Kilit";
-$text['label-lock']['zh-cn'] = "锁";
+$text['label-lock']['zh-cn'] = "锁定";
 $text['label-lock']['ja-jp'] = "ロック";
 $text['label-lock']['ko-kr'] = "잠그다";
 
@@ -887,7 +887,7 @@ $text['label-kick']['ru-ru'] = "Выкинуть";
 $text['label-kick']['sv-se'] = "Sparka Ut";
 $text['label-kick']['uk-ua'] = "удар ногою";
 $text['label-kick']['tr-tr'] = "Tekme atmak";
-$text['label-kick']['zh-cn'] = "踢";
+$text['label-kick']['zh-cn'] = "移出会议";
 $text['label-kick']['ja-jp'] = "キック";
 $text['label-kick']['ko-kr'] = "발 차기";
 
@@ -914,7 +914,7 @@ $text['label-joined']['ru-ru'] = "Подключился";
 $text['label-joined']['sv-se'] = "Blev medlem";
 $text['label-joined']['uk-ua'] = "Приєднався";
 $text['label-joined']['tr-tr'] = "Katıldı";
-$text['label-joined']['zh-cn'] = "已加入";
+$text['label-joined']['zh-cn'] = "入会时长";
 $text['label-joined']['ja-jp'] = "参加しました";
 $text['label-joined']['ko-kr'] = "가입";
 
@@ -941,7 +941,7 @@ $text['label-interactive']['ru-ru'] = "Интерактивная конфере
 $text['label-interactive']['sv-se'] = "Interaktiv Konferens";
 $text['label-interactive']['uk-ua'] = "Інтерактивна конференція";
 $text['label-interactive']['tr-tr'] = "Etkileşimli Konferans";
-$text['label-interactive']['zh-cn'] = "互动会议";
+$text['label-interactive']['zh-cn'] = "交互式会议";
 $text['label-interactive']['ja-jp'] = "インタラクティブな会議";
 $text['label-interactive']['ko-kr'] = "인터랙티브 컨퍼런스";
 
@@ -995,7 +995,7 @@ $text['label-hear']['ru-ru'] = "Слушать";
 $text['label-hear']['sv-se'] = "Höra";
 $text['label-hear']['uk-ua'] = "Почуйте";
 $text['label-hear']['tr-tr'] = "Duymak";
-$text['label-hear']['zh-cn'] = "听到";
+$text['label-hear']['zh-cn'] = "收听";
 $text['label-hear']['ja-jp'] = "聞く";
 $text['label-hear']['ko-kr'] = "듣다";
 
@@ -1022,7 +1022,7 @@ $text['label-gain']['ru-ru'] = "Усиление";
 $text['label-gain']['sv-se'] = "Förstärka";
 $text['label-gain']['uk-ua'] = "посилення";
 $text['label-gain']['tr-tr'] = "Kazanmak";
-$text['label-gain']['zh-cn'] = "获得";
+$text['label-gain']['zh-cn'] = "增益";
 $text['label-gain']['ja-jp'] = "得";
 $text['label-gain']['ko-kr'] = "얻다";
 
@@ -1049,7 +1049,7 @@ $text['label-floor']['ru-ru'] = "Имеет пол";
 $text['label-floor']['sv-se'] = "Har Ordet";
 $text['label-floor']['uk-ua'] = "Має Поверх";
 $text['label-floor']['tr-tr'] = "Zemini Var";
-$text['label-floor']['zh-cn'] = "有楼层";
+$text['label-floor']['zh-cn'] = "拥有发言权";
 $text['label-floor']['ja-jp'] = "床あり";
 $text['label-floor']['ko-kr'] = "바닥 있음";
 
@@ -1076,7 +1076,7 @@ $text['label-energy']['ru-ru'] = "Энергия";
 $text['label-energy']['sv-se'] = "Energi";
 $text['label-energy']['uk-ua'] = "Енергія";
 $text['label-energy']['tr-tr'] = "Enerji";
-$text['label-energy']['zh-cn'] = "活力";
+$text['label-energy']['zh-cn'] = "音频能量";
 $text['label-energy']['ja-jp'] = "エネルギー";
 $text['label-energy']['ko-kr'] = "에너지";
 
@@ -1130,7 +1130,7 @@ $text['label-deaf']['ru-ru'] = "Глухой";
 $text['label-deaf']['sv-se'] = "Hör inte";
 $text['label-deaf']['uk-ua'] = "Глухий";
 $text['label-deaf']['tr-tr'] = "Sağır";
-$text['label-deaf']['zh-cn'] = "聋";
+$text['label-deaf']['zh-cn'] = "禁止收听";
 $text['label-deaf']['ja-jp'] = "聴覚障がい";
 $text['label-deaf']['ko-kr'] = "청각 장애인";
 
@@ -1157,7 +1157,7 @@ $text['label-cid-num']['ru-ru'] = "Номер Caller ID";
 $text['label-cid-num']['sv-se'] = "CID, nummerpresentation";
 $text['label-cid-num']['uk-ua'] = "CID Номер";
 $text['label-cid-num']['tr-tr'] = "CID Numarası";
-$text['label-cid-num']['zh-cn'] = "来电号码";
+$text['label-cid-num']['zh-cn'] = "主叫号码";
 $text['label-cid-num']['ja-jp'] = "CID 番号";
 $text['label-cid-num']['ko-kr'] = "CID 번호";
 
@@ -1184,7 +1184,7 @@ $text['label-cid-name']['ru-ru'] = "CID Имя";
 $text['label-cid-name']['sv-se'] = "CID, Namnpresentation";
 $text['label-cid-name']['uk-ua'] = "CID Ім’я";
 $text['label-cid-name']['tr-tr'] = "CID Adı";
-$text['label-cid-name']['zh-cn'] = "客户ID名称";
+$text['label-cid-name']['zh-cn'] = "主叫名称";
 $text['label-cid-name']['ja-jp'] = "CID名";
 $text['label-cid-name']['ko-kr'] = "CID 이름";
 
@@ -1211,7 +1211,7 @@ $text['label-capabilities']['ru-ru'] = "Возможности";
 $text['label-capabilities']['sv-se'] = "Möjligheter";
 $text['label-capabilities']['uk-ua'] = "Можливості";
 $text['label-capabilities']['tr-tr'] = "Yetenekler";
-$text['label-capabilities']['zh-cn'] = "能力";
+$text['label-capabilities']['zh-cn'] = "音视频功能";
 $text['label-capabilities']['ja-jp'] = "機能";
 $text['label-capabilities']['ko-kr'] = "기능";
 
@@ -1238,7 +1238,7 @@ $text['description-interactive']['ru-ru'] = "Используйте это, чт
 $text['description-interactive']['sv-se'] = "Använd detta för att Monitorera och Interagera med deltagare i Konferensen";
 $text['description-interactive']['uk-ua'] = "Використовуйте це для моніторингу та взаємодії з учасниками конференції.";
 $text['description-interactive']['tr-tr'] = "Bunu konferans üyelerini izlemek ve onlarla etkileşim kurmak için kullanın.";
-$text['description-interactive']['zh-cn'] = "使用它来监控会议成员并与之互动。";
+$text['description-interactive']['zh-cn'] = "查看与会者状态并管理与会者。";
 $text['description-interactive']['ja-jp'] = "これを使用して、会議のメンバーを監視したり、メンバーと対話したりできます。";
 $text['description-interactive']['ko-kr'] = "이를 사용하여 회의 구성원을 모니터링하고 상호 작용합니다.";
 
@@ -1265,7 +1265,7 @@ $text['description-active']['ru-ru'] = "Список всех активных �
 $text['description-active']['sv-se'] = "Lista alla konferenser som för närvarande är aktiva med en eller flera medlemmar.";
 $text['description-active']['uk-ua'] = "Перелічіть усі активні конференції з одним або кількома учасниками.";
 $text['description-active']['tr-tr'] = "Şu anda bir veya daha fazla üyesi olan aktif tüm konferansları listeleyin.";
-$text['description-active']['zh-cn'] = "列出当前有一名或多名成员参加的所有会议。";
+$text['description-active']['zh-cn'] = "列出当前至少有一名与会者的所有会议。";
 $text['description-active']['ja-jp'] = "1 人以上のメンバーと現在アクティブなすべての会議を一覧表示します。";
 $text['description-active']['ko-kr'] = "현재 한 명 이상의 구성원과 함께 활성화된 모든 회의를 나열합니다.";
 
@@ -1292,7 +1292,7 @@ $text['button-stop-rec']['ru-ru'] = "Остановить запись";
 $text['button-stop-rec']['sv-se'] = "Stoppa Inspelning";
 $text['button-stop-rec']['uk-ua'] = "Зупинити";
 $text['button-stop-rec']['tr-tr'] = "Kaydı Durdur";
-$text['button-stop-rec']['zh-cn'] = "停止记录";
+$text['button-stop-rec']['zh-cn'] = "停止录音";
 $text['button-stop-rec']['ja-jp'] = "記録の停止";
 $text['button-stop-rec']['ko-kr'] = "기록 중지";
 
@@ -1319,7 +1319,7 @@ $text['button-start-rec']['ru-ru'] = "Включить запись";
 $text['button-start-rec']['sv-se'] = "Starta Inspelning";
 $text['button-start-rec']['uk-ua'] = "Записувати";
 $text['button-start-rec']['tr-tr'] = "Kaydı Başlat";
-$text['button-start-rec']['zh-cn'] = "开始录制";
+$text['button-start-rec']['zh-cn'] = "开始录音";
 $text['button-start-rec']['ja-jp'] = "記録開始";
 $text['button-start-rec']['ko-kr'] = "기록 시작";
 
@@ -1373,7 +1373,7 @@ $text['status-warning']['ru-ru'] = "Проверка соединения";
 $text['status-warning']['sv-se'] = "Kontrollerar anslutning";
 $text['status-warning']['uk-ua'] = "Перевірка з'єднання";
 $text['status-warning']['tr-tr'] = "Bağlantı kontrol ediliyor";
-$text['status-warning']['zh-cn'] = "检查连接";
+$text['status-warning']['zh-cn'] = "正在检查连接";
 $text['status-warning']['ja-jp'] = "接続を確認中";
 $text['status-warning']['ko-kr'] = "연결 확인 중";
 
@@ -1400,7 +1400,7 @@ $text['status-disconnected']['ru-ru'] = "Отключено";
 $text['status-disconnected']['sv-se'] = "Frånkopplad";
 $text['status-disconnected']['uk-ua'] = "Відключено";
 $text['status-disconnected']['tr-tr'] = "Bağlantı kesildi";
-$text['status-disconnected']['zh-cn'] = "已断开";
+$text['status-disconnected']['zh-cn'] = "已断开连接";
 $text['status-disconnected']['ja-jp'] = "切断";
 $text['status-disconnected']['ko-kr'] = "연결 끊김";
 
@@ -1427,7 +1427,7 @@ $text['status-connecting']['ru-ru'] = "Подключение";
 $text['status-connecting']['sv-se'] = "Ansluter";
 $text['status-connecting']['uk-ua'] = "Підключення";
 $text['status-connecting']['tr-tr'] = "Bağlanıyor";
-$text['status-connecting']['zh-cn'] = "连接中";
+$text['status-connecting']['zh-cn'] = "正在连接";
 $text['status-connecting']['ja-jp'] = "接続中";
 $text['status-connecting']['ko-kr'] = "연결 중";
 

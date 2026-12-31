@@ -74,7 +74,7 @@ $text['description-conference_controls']['ro-ro'] = "Comenzile pentru apeluri pe
 $text['description-conference_controls']['ru-ru'] = "Элементы управления вызовами позволяют назначать цифры действиям. Их можно использовать для отключения звука, включения звука или других действий во время конференц-связи.";
 $text['description-conference_controls']['sv-se'] = "Samtalskontroller möjliggör tilldelning av siffror till handlingar. De kan användas för att stänga av, avaktivera eller andra åtgärder under konferenssamtalet.";
 $text['description-conference_controls']['uk-ua'] = "Елементи керування дзвінками дозволяють призначати цифри діям. Їх можна використовувати для вимкнення, увімкнення звуку або інших дій під час конференц-дзвінка.";
-$text['description-conference_controls']['zh-cn'] = "呼叫控制启用将数字分配给操作的能力。 它们可用于在电话会议期间静音、取消静音或执行其他操作。";
+$text['description-conference_controls']['zh-cn'] = "为按键分配操作，便可在会议通话中按键静音、取消静音或执行其他操作。";
 $text['description-conference_controls']['ja-jp'] = "コール制御により、数字をアクションに割り当てることができます。 これらは、電話会議中にミュート、ミュート解除、またはその他の操作を行うために使用できます。";
 $text['description-conference_controls']['ko-kr'] = "통화 제어를 사용하면 동작에 숫자를 할당할 수 있습니다. 회의 통화 중 음소거, 음소거 해제 또는 기타 작업에 사용할 수 있습니다.";
 
@@ -100,7 +100,7 @@ $text['label-control_name']['ro-ro'] = "Nume";
 $text['label-control_name']['ru-ru'] = "Имя";
 $text['label-control_name']['sv-se'] = "Namn";
 $text['label-control_name']['uk-ua'] = "Ім'я";
-$text['label-control_name']['zh-cn'] = "姓名";
+$text['label-control_name']['zh-cn'] = "名称";
 $text['label-control_name']['ja-jp'] = "名前";
 $text['label-control_name']['ko-kr'] = "이름";
 
@@ -126,7 +126,7 @@ $text['description-control_name']['ro-ro'] = "Introduceți numele de control al 
 $text['description-control_name']['ru-ru'] = "Введите имя управления конференцией.";
 $text['description-control_name']['sv-se'] = "Ange konferens kontroll namnet.";
 $text['description-control_name']['uk-ua'] = "Introduceți numele de control al conferinței.";
-$text['description-control_name']['zh-cn'] = "输入会控名称。";
+$text['description-control_name']['zh-cn'] = "输入会议控制名称。";
 $text['description-control_name']['ja-jp'] = "会議コントロール名を入力します。";
 $text['description-control_name']['ko-kr'] = "회의 제어 이름을 입력합니다.";
 
@@ -152,7 +152,7 @@ $text['label-control_enabled']['ro-ro'] = "Activat";
 $text['label-control_enabled']['ru-ru'] = "Включено";
 $text['label-control_enabled']['sv-se'] = "Aktiverad";
 $text['label-control_enabled']['uk-ua'] = "Увімкнено";
-$text['label-control_enabled']['zh-cn'] = "启用";
+$text['label-control_enabled']['zh-cn'] = "已启用";
 $text['label-control_enabled']['ja-jp'] = "有効";
 $text['label-control_enabled']['ko-kr'] = "사용";
 
@@ -178,7 +178,7 @@ $text['description-control_enabled']['ro-ro'] = "Setați starea controlului.";
 $text['description-control_enabled']['ru-ru'] = "Установите статус элемента управления.";
 $text['description-control_enabled']['sv-se'] = "Ange statusen för kontrollen.";
 $text['description-control_enabled']['uk-ua'] = "Встановити статус елемента керування.";
-$text['description-control_enabled']['zh-cn'] = "设置控件的状态。";
+$text['description-control_enabled']['zh-cn'] = "设置会议控制的启用状态。";
 $text['description-control_enabled']['ja-jp'] = "コントロールのステータスを設定します。";
 $text['description-control_enabled']['ko-kr'] = "컨트롤의 상태를 설정합니다.";
 
@@ -204,7 +204,7 @@ $text['label-control_description']['ro-ro'] = "Descriere";
 $text['label-control_description']['ru-ru'] = "Описание";
 $text['label-control_description']['sv-se'] = "Beskrivning";
 $text['label-control_description']['uk-ua'] = "опис";
-$text['label-control_description']['zh-cn'] = "描述";
+$text['label-control_description']['zh-cn'] = "说明";
 $text['label-control_description']['ja-jp'] = "説明";
 $text['label-control_description']['ko-kr'] = "설명";
 
@@ -256,7 +256,7 @@ $text['message-required']['ro-ro'] = "Vă rugăm să oferiți:";
 $text['message-required']['ru-ru'] = "Пожалуйста предоставьте:";
 $text['message-required']['sv-se'] = "Var god ange: ";
 $text['message-required']['uk-ua'] = "Будь ласка, надайте:";
-$text['message-required']['zh-cn'] = "请提供：";
+$text['message-required']['zh-cn'] = "请填写：";
 $text['message-required']['ja-jp'] = "どうか提供してください：";
 $text['message-required']['ko-kr'] = "제공 부탁드립니다:";
 
@@ -282,7 +282,7 @@ $text['title-conference_control_details']['ro-ro'] = "Controale";
 $text['title-conference_control_details']['ru-ru'] = "Элементы управления";
 $text['title-conference_control_details']['sv-se'] = "Kontroller";
 $text['title-conference_control_details']['uk-ua'] = "Елементи управління";
-$text['title-conference_control_details']['zh-cn'] = "控件";
+$text['title-conference_control_details']['zh-cn'] = "控制项";
 $text['title-conference_control_details']['ja-jp'] = "コントロール";
 $text['title-conference_control_details']['ko-kr'] = "통제 수단";
 
@@ -308,7 +308,7 @@ $text['title-conference_control_detail']['ro-ro'] = "Control";
 $text['title-conference_control_detail']['ru-ru'] = "Контроль";
 $text['title-conference_control_detail']['sv-se'] = "Kontrol";
 $text['title-conference_control_detail']['uk-ua'] = "КОНТРОЛЬ";
-$text['title-conference_control_detail']['zh-cn'] = "控制";
+$text['title-conference_control_detail']['zh-cn'] = "控制项";
 $text['title-conference_control_detail']['ja-jp'] = "コントロール";
 $text['title-conference_control_detail']['ko-kr'] = "제어";
 
@@ -334,7 +334,7 @@ $text['title_description-conference_control_detail']['ro-ro'] = "Comenzile pentr
 $text['title_description-conference_control_detail']['ru-ru'] = "Элементы управления вызовами позволяют назначать цифры действиям. Их можно использовать для отключения звука, включения звука или других действий во время конференц-связи.";
 $text['title_description-conference_control_detail']['sv-se'] = "Samtalskontroller gör det möjligt att tilldela siffror till åtgärder. De kan användas för att stänga av, stänga av ljudet eller andra åtgärder under konferenssamtalet.";
 $text['title_description-conference_control_detail']['uk-ua'] = "Елементи керування дзвінками дозволяють призначати цифри діям. Їх можна використовувати для вимкнення, увімкнення звуку або інших дій під час конференц-дзвінка.";
-$text['title_description-conference_control_detail']['zh-cn'] = "呼叫控制启用将数字分配给操作的能力。 它们可用于在电话会议期间静音、取消静音或执行其他操作。";
+$text['title_description-conference_control_detail']['zh-cn'] = "为按键分配操作，便可在会议通话中按键静音、取消静音或执行其他操作。";
 $text['title_description-conference_control_detail']['ja-jp'] = "コール制御により、数字をアクションに割り当てることができます。 これらは、電話会議中にミュート、ミュート解除、またはその他の操作を行うために使用できます。";
 $text['title_description-conference_control_detail']['ko-kr'] = "통화 제어를 사용하면 동작에 숫자를 할당할 수 있습니다. 회의 통화 중 음소거, 음소거 해제 또는 기타 작업에 사용할 수 있습니다.";
 
@@ -360,7 +360,7 @@ $text['label-control_digits']['ro-ro'] = "Cifre";
 $text['label-control_digits']['ru-ru'] = "Цифры";
 $text['label-control_digits']['sv-se'] = "Siffror";
 $text['label-control_digits']['uk-ua'] = "Cifre";
-$text['label-control_digits']['zh-cn'] = "位数";
+$text['label-control_digits']['zh-cn'] = "按键序列";
 $text['label-control_digits']['ja-jp'] = "数字";
 $text['label-control_digits']['ko-kr'] = "숫자";
 
@@ -386,7 +386,7 @@ $text['description-control_digits']['ro-ro'] = "Introduceți cifrele.";
 $text['description-control_digits']['ru-ru'] = "Введите цифры.";
 $text['description-control_digits']['sv-se'] = "Ange siffrorna.";
 $text['description-control_digits']['uk-ua'] = "Введіть цифри.";
-$text['description-control_digits']['zh-cn'] = "输入数字。";
+$text['description-control_digits']['zh-cn'] = "输入按键序列。";
 $text['description-control_digits']['ja-jp'] = "数字を入力します。";
 $text['description-control_digits']['ko-kr'] = "숫자를 입력합니다.";
 
@@ -412,7 +412,7 @@ $text['label-control_action']['ro-ro'] = "Acțiune";
 $text['label-control_action']['ru-ru'] = "Действие";
 $text['label-control_action']['sv-se'] = "Handling";
 $text['label-control_action']['uk-ua'] = "Дія";
-$text['label-control_action']['zh-cn'] = "行动";
+$text['label-control_action']['zh-cn'] = "操作";
 $text['label-control_action']['ja-jp'] = "アクション";
 $text['label-control_action']['ko-kr'] = "행동";
 

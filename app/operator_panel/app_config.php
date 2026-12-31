@@ -55,6 +55,7 @@
 	$apps[$x]['description']['ru-ru'] = "";
 	$apps[$x]['description']['sv-se'] = "";
 	$apps[$x]['description']['uk-ua'] = "";
+	$apps[$x]['description']['zh-cn'] = "话务台通过 WebSocket 实时管理通话、会议和座席。";
 
 // Core permissions (migrated from basic_operator_panel uuid: dd3d173a-5d51-4231-ab22-b18c5b712bb2)
 	$y = 0;

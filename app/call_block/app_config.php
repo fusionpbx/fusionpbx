@@ -30,6 +30,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "按电话号码拦截呼入或呼出。";
 
 	//default settings
 		$y=0;

@@ -29,6 +29,7 @@
 	$apps[$x]['description']['ru-ru'] = "";
 	$apps[$x]['description']['sv-se'] = "";
 	$apps[$x]['description']['uk-ua'] = "";
+	$apps[$x]['description']['zh-cn'] = "实时查看和主持正在进行的会议。";
 
 //permission details
 	$y=0;

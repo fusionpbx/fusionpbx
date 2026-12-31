@@ -9,6 +9,7 @@
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "https://www.fusionpbx.com";
 		$apps[$x]['description']['en-us'] = "Manage paging groups and intercom features.";
+		$apps[$x]['description']['zh-cn'] = "管理广播组及对讲功能。";
 
 	//destination details
 		$y = 0;

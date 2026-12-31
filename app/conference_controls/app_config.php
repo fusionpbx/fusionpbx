@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "为按键分配操作，便可在会议通话中按键静音、取消静音或执行其他操作。";
 
 	//permission details
 		$y=0;

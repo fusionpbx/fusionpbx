@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "IVR 菜单通过录音或预设语音短语向主叫方播报选项。每个选项对应一个目的地，例如分机、话音信箱、IVR 菜单、寻线组或传真分机。";
 
 	//destination details
 		$y=0;

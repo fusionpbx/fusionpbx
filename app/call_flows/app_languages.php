@@ -23,7 +23,7 @@ $text['title-call_flows']['ru-ru'] = "Переключатели вызовов"
 $text['title-call_flows']['sv-se'] = "Samtalsflöden";
 $text['title-call_flows']['uk-ua'] = "Потоки дзвінків";
 $text['title-call_flows']['tr-tr'] = "Çağrı Akışları";
-$text['title-call_flows']['zh-cn'] = "通话流程";
+$text['title-call_flows']['zh-cn'] = "呼叫流程";
 $text['title-call_flows']['ja-jp'] = "コール フロー";
 $text['title-call_flows']['ko-kr'] = "통화 흐름";
 
@@ -50,7 +50,7 @@ $text['title-call_flow']['ru-ru'] = "Переключатель вызовов";
 $text['title-call_flow']['sv-se'] = "Samtalsflöde";
 $text['title-call_flow']['uk-ua'] = "Потік дзвінків";
 $text['title-call_flow']['tr-tr'] = "Çağrı akışı";
-$text['title-call_flow']['zh-cn'] = "通话流程";
+$text['title-call_flow']['zh-cn'] = "呼叫流程";
 $text['title-call_flow']['ja-jp'] = "通話の流れ";
 $text['title-call_flow']['ko-kr'] = "통화 흐름";
 
@@ -77,7 +77,7 @@ $text['title-call_flow_extension']['ru-ru'] = "Переключатели выз
 $text['title-call_flow_extension']['sv-se'] = "Samtalsflöden - Destination";
 $text['title-call_flow_extension']['uk-ua'] = "Потоки дзвінків - Номер";
 $text['title-call_flow_extension']['tr-tr'] = "Çağrı Akışları - Uzantı";
-$text['title-call_flow_extension']['zh-cn'] = "呼叫流程 - 分机";
+$text['title-call_flow_extension']['zh-cn'] = "呼叫流程分机";
 $text['title-call_flow_extension']['ja-jp'] = "コール フロー - 内線番号";
 $text['title-call_flow_extension']['ko-kr'] = "통화 흐름 - 내선";
 
@@ -104,7 +104,7 @@ $text['title-call_flow_feature']['ru-ru'] = "Переключатели вызо
 $text['title-call_flow_feature']['sv-se'] = "Samtalsflöden - Funktionskod";
 $text['title-call_flow_feature']['uk-ua'] = "Потоки дзвінків";
 $text['title-call_flow_feature']['tr-tr'] = "Çağrı Akışları - Özellik";
-$text['title-call_flow_feature']['zh-cn'] = "呼叫流程 - 功能";
+$text['title-call_flow_feature']['zh-cn'] = "呼叫流程功能";
 $text['title-call_flow_feature']['ja-jp'] = "コール フロー - 機能";
 $text['title-call_flow_feature']['ko-kr'] = "통화 흐름 - 기능";
 
@@ -131,7 +131,7 @@ $text['label-call_flow_name']['ru-ru'] = "Имя";
 $text['label-call_flow_name']['sv-se'] = "Namn";
 $text['label-call_flow_name']['uk-ua'] = "Назва";
 $text['label-call_flow_name']['tr-tr'] = "İsim";
-$text['label-call_flow_name']['zh-cn'] = "姓名";
+$text['label-call_flow_name']['zh-cn'] = "名称";
 $text['label-call_flow_name']['ja-jp'] = "名前";
 $text['label-call_flow_name']['ko-kr'] = "이름";
 
@@ -158,7 +158,7 @@ $text['label-call_flow_status']['ru-ru'] = "Статус";
 $text['label-call_flow_status']['sv-se'] = "Status";
 $text['label-call_flow_status']['uk-ua'] = "Статус";
 $text['label-call_flow_status']['tr-tr'] = "Durum";
-$text['label-call_flow_status']['zh-cn'] = "地位";
+$text['label-call_flow_status']['zh-cn'] = "状态";
 $text['label-call_flow_status']['ja-jp'] = "スターテス";
 $text['label-call_flow_status']['ko-kr'] = "상태";
 
@@ -185,7 +185,7 @@ $text['label-call_flow_pin_number']['ru-ru'] = "PIN код";
 $text['label-call_flow_pin_number']['sv-se'] = "Pinkod";
 $text['label-call_flow_pin_number']['uk-ua'] = "PIN-код";
 $text['label-call_flow_pin_number']['tr-tr'] = "PIN numarası";
-$text['label-call_flow_pin_number']['zh-cn'] = "密码";
+$text['label-call_flow_pin_number']['zh-cn'] = "个人识别号码（PIN）";
 $text['label-call_flow_pin_number']['ja-jp'] = "暗証番号";
 $text['label-call_flow_pin_number']['ko-kr'] = "핀 번호";
 
@@ -212,7 +212,7 @@ $text['label-call_flow_feature_code']['ru-ru'] = "Код функции";
 $text['label-call_flow_feature_code']['sv-se'] = "Funktionskod";
 $text['label-call_flow_feature_code']['uk-ua'] = "Код функції";
 $text['label-call_flow_feature_code']['tr-tr'] = "Özellik Kodu";
-$text['label-call_flow_feature_code']['zh-cn'] = "特征码";
+$text['label-call_flow_feature_code']['zh-cn'] = "功能码";
 $text['label-call_flow_feature_code']['ja-jp'] = "機能コード";
 $text['label-call_flow_feature_code']['ko-kr'] = "기능 코드";
 
@@ -239,7 +239,7 @@ $text['label-call_flow_extension']['ru-ru'] = "Внутренний номер";
 $text['label-call_flow_extension']['sv-se'] = "Anknytning";
 $text['label-call_flow_extension']['uk-ua'] = "Розширення (Extention)";
 $text['label-call_flow_extension']['tr-tr'] = "Eklenti";
-$text['label-call_flow_extension']['zh-cn'] = "扩大";
+$text['label-call_flow_extension']['zh-cn'] = "分机";
 $text['label-call_flow_extension']['ja-jp'] = "拡大";
 $text['label-call_flow_extension']['ko-kr'] = "확대";
 
@@ -266,7 +266,7 @@ $text['label-call_flow_label']['ru-ru'] = "Название направлени
 $text['label-call_flow_label']['sv-se'] = "Destinations Etikett";
 $text['label-call_flow_label']['uk-ua'] = "призначення етикетки";
 $text['label-call_flow_label']['tr-tr'] = "Hedef Etiketi";
-$text['label-call_flow_label']['zh-cn'] = "目的地标签";
+$text['label-call_flow_label']['zh-cn'] = "主目的地标签";
 $text['label-call_flow_label']['ja-jp'] = "宛先ラベル";
 $text['label-call_flow_label']['ko-kr'] = "목적지 라벨";
 
@@ -320,7 +320,7 @@ $text['label-call_flow_context']['ru-ru'] = "Контекст";
 $text['label-call_flow_context']['sv-se'] = "Context";
 $text['label-call_flow_context']['uk-ua'] = "Контекст";
 $text['label-call_flow_context']['tr-tr'] = "Bağlam";
-$text['label-call_flow_context']['zh-cn'] = "语境";
+$text['label-call_flow_context']['zh-cn'] = "上下文";
 $text['label-call_flow_context']['ja-jp'] = "コンテクスト";
 $text['label-call_flow_context']['ko-kr'] = "문맥";
 
@@ -347,7 +347,7 @@ $text['label-call_flow_alternate_label']['ru-ru'] = "Название альте
 $text['label-call_flow_alternate_label']['sv-se'] = "Alternativ Etikett";
 $text['label-call_flow_alternate_label']['uk-ua'] = "альтернативні етикетки";
 $text['label-call_flow_alternate_label']['tr-tr'] = "Alternatif Etiket";
-$text['label-call_flow_alternate_label']['zh-cn'] = "备用标签";
+$text['label-call_flow_alternate_label']['zh-cn'] = "备用目的地标签";
 $text['label-call_flow_alternate_label']['ja-jp'] = "代替ラベル";
 $text['label-call_flow_alternate_label']['ko-kr'] = "대체 레이블";
 
@@ -401,7 +401,7 @@ $text['label-call_flow_sound']['ru-ru'] = "Звук";
 $text['label-call_flow_sound']['sv-se'] = "Ljud";
 $text['label-call_flow_sound']['uk-ua'] = "звук";
 $text['label-call_flow_sound']['tr-tr'] = "Ses";
-$text['label-call_flow_sound']['zh-cn'] = "声音";
+$text['label-call_flow_sound']['zh-cn'] = "提示音";
 $text['label-call_flow_sound']['ja-jp'] = "音";
 $text['label-call_flow_sound']['ko-kr'] = "소리";
 
@@ -428,7 +428,7 @@ $text['label-call_flow_alternate_sound']['ru-ru'] = "Альтернативны�
 $text['label-call_flow_alternate_sound']['sv-se'] = "alternativt ljud";
 $text['label-call_flow_alternate_sound']['uk-ua'] = "альтернативний звук";
 $text['label-call_flow_alternate_sound']['tr-tr'] = "Alternatif Ses";
-$text['label-call_flow_alternate_sound']['zh-cn'] = "替代声音";
+$text['label-call_flow_alternate_sound']['zh-cn'] = "备用提示音";
 $text['label-call_flow_alternate_sound']['ja-jp'] = "代替サウンド";
 $text['label-call_flow_alternate_sound']['ko-kr'] = "대체 사운드";
 
@@ -455,7 +455,7 @@ $text['label-call_flow_description']['ru-ru'] = "Описание";
 $text['label-call_flow_description']['sv-se'] = "Beskrivning";
 $text['label-call_flow_description']['uk-ua'] = "Опис";
 $text['label-call_flow_description']['tr-tr'] = "Tanım";
-$text['label-call_flow_description']['zh-cn'] = "描述";
+$text['label-call_flow_description']['zh-cn'] = "说明";
 $text['label-call_flow_description']['ja-jp'] = "説明";
 $text['label-call_flow_description']['ko-kr'] = "설명";
 
@@ -482,7 +482,7 @@ $text['header-call_flows']['ru-ru'] = "Переключатель вызовов
 $text['header-call_flows']['sv-se'] = "Samtalsflöden";
 $text['header-call_flows']['uk-ua'] = "Потоки дзвінків";
 $text['header-call_flows']['tr-tr'] = "Çağrı Akışları";
-$text['header-call_flows']['zh-cn'] = "通话流程";
+$text['header-call_flows']['zh-cn'] = "呼叫流程";
 $text['header-call_flows']['ja-jp'] = "コール フロー";
 $text['header-call_flows']['ko-kr'] = "통화 흐름";
 
@@ -509,7 +509,7 @@ $text['header-call_flow']['ru-ru'] = "Переключатель вызовов"
 $text['header-call_flow']['sv-se'] = "Samtalsflöde";
 $text['header-call_flow']['uk-ua'] = "Потік дзвінка";
 $text['header-call_flow']['tr-tr'] = "Çağrı akışı";
-$text['header-call_flow']['zh-cn'] = "通话流程";
+$text['header-call_flow']['zh-cn'] = "呼叫流程";
 $text['header-call_flow']['ja-jp'] = "通話の流れ";
 $text['header-call_flow']['ko-kr'] = "통화 흐름";
 
@@ -563,7 +563,7 @@ $text['description-call_flow_pin_number']['ru-ru'] = "Введите пин-ко
 $text['description-call_flow_pin_number']['sv-se'] = "Ange Pinkod.";
 $text['description-call_flow_pin_number']['uk-ua'] = "Введіть пін - код.";
 $text['description-call_flow_pin_number']['tr-tr'] = "Pin numarasını girin.";
-$text['description-call_flow_pin_number']['zh-cn'] = "输入密码。";
+$text['description-call_flow_pin_number']['zh-cn'] = "输入 PIN 码。";
 $text['description-call_flow_pin_number']['ja-jp'] = "ピン番号を入力します。";
 $text['description-call_flow_pin_number']['ko-kr'] = "핀번호를 입력하세요.";
 
@@ -617,7 +617,7 @@ $text['description-call_flow_feature_code']['ru-ru'] = "Введите код ф
 $text['description-call_flow_feature_code']['sv-se'] = "Ange Funktionskoden.";
 $text['description-call_flow_feature_code']['uk-ua'] = "Введіть код об'єкта.";
 $text['description-call_flow_feature_code']['tr-tr'] = "Özellik kodunu girin.";
-$text['description-call_flow_feature_code']['zh-cn'] = "输入功能代码。";
+$text['description-call_flow_feature_code']['zh-cn'] = "输入功能码。";
 $text['description-call_flow_feature_code']['ja-jp'] = "機能コードを入力します。";
 $text['description-call_flow_feature_code']['ko-kr'] = "기능 코드를 입력합니다.";
 
@@ -644,7 +644,7 @@ $text['description-call_flow_extension']['ru-ru'] = "Введите внутре
 $text['description-call_flow_extension']['sv-se'] = "Ange anknytningsnumret.";
 $text['description-call_flow_extension']['uk-ua'] = "Введіть номер розширення.";
 $text['description-call_flow_extension']['tr-tr'] = "Dahili numarayı girin.";
-$text['description-call_flow_extension']['zh-cn'] = "输入分机号码。";
+$text['description-call_flow_extension']['zh-cn'] = "输入分机号。";
 $text['description-call_flow_extension']['ja-jp'] = "内線番号を入力します。";
 $text['description-call_flow_extension']['ko-kr'] = "내선번호를 입력하세요.";
 
@@ -752,7 +752,7 @@ $text['description-call_flows']['ru-ru'] = "Переключите вызовы 
 $text['description-call_flows']['sv-se'] = "Samtal mellan två destinationer genom att ringa en funktionskod.";
 $text['description-call_flows']['uk-ua'] = "Прямі виклики між двома пунктами шляхом виклику коду функції.";
 $text['description-call_flows']['tr-tr'] = "Bir özellik kodunu çağırarak iki hedef arasında doğrudan arama yapın.";
-$text['description-call_flows']['zh-cn'] = "通过呼叫功能代码在两个目的地之间直接呼叫。";
+$text['description-call_flows']['zh-cn'] = "拨打功能码，在两个呼叫目的地之间切换。";
 $text['description-call_flows']['ja-jp'] = "機能コードを呼び出して、2 つの宛先間で直接呼び出しを行います。";
 $text['description-call_flows']['ko-kr'] = "기능 코드를 호출하여 두 대상 간에 직접 호출합니다.";
 
@@ -833,7 +833,7 @@ $text['description-call_flow_sound']['ru-ru'] = "Выберите звук дл�
 $text['description-call_flow_sound']['sv-se'] = "Välj ljud att spela när status är inställd på destinationen.";
 $text['description-call_flow_sound']['uk-ua'] = "Виберіть звук для відтворення , коли статус встановлений в пункти призначення.";
 $text['description-call_flow_sound']['tr-tr'] = "Durum hedeflere ayarlandığında çalınacak sesi seçin.";
-$text['description-call_flow_sound']['zh-cn'] = "当状态设置为目的地时，选择要播放的声音。";
+$text['description-call_flow_sound']['zh-cn'] = "选择切换至主目的地时播放的提示音。";
 $text['description-call_flow_sound']['ja-jp'] = "ステータスが目的地に設定されたときに再生するサウンドを選択します。";
 $text['description-call_flow_sound']['ko-kr'] = "상태가 목적지로 설정되었을 때 재생할 사운드를 선택합니다.";
 
@@ -860,7 +860,7 @@ $text['description-call_flow_alternate_sound']['ru-ru'] = "Выберите зв
 $text['description-call_flow_alternate_sound']['sv-se'] = "Välj ljud att spela när status är inställd på den alternativa destinationen.";
 $text['description-call_flow_alternate_sound']['uk-ua'] = "Виберіть звук для відтворення , коли встановлено стан альтернативного призначення.";
 $text['description-call_flow_alternate_sound']['tr-tr'] = "Durum alternatif hedef olarak ayarlandığında çalınacak sesi seçin.";
-$text['description-call_flow_alternate_sound']['zh-cn'] = "选择当状态设置为备用目的地时要播放的声音。";
+$text['description-call_flow_alternate_sound']['zh-cn'] = "选择切换至备用目的地时播放的提示音。";
 $text['description-call_flow_alternate_sound']['ja-jp'] = "ステータスが代替宛先に設定されている場合に再生するサウンドを選択します。";
 $text['description-call_flow_alternate_sound']['ko-kr'] = "상태가 대체 대상으로 설정된 경우 재생할 사운드를 선택합니다.";
 
@@ -887,7 +887,7 @@ $text['recordings']['ru-ru'] = "Записи";
 $text['recordings']['sv-se'] = "inspelningar";
 $text['recordings']['uk-ua'] = "записи";
 $text['recordings']['tr-tr'] = "Kayıtlar";
-$text['recordings']['zh-cn'] = "录音";
+$text['recordings']['zh-cn'] = "录音文件";
 $text['recordings']['ja-jp'] = "録音";
 $text['recordings']['ko-kr'] = "녹음";
 
@@ -914,7 +914,7 @@ $text['miscellaneous']['ru-ru'] = "Разное";
 $text['miscellaneous']['sv-se'] = "Diverse";
 $text['miscellaneous']['uk-ua'] = "Різне";
 $text['miscellaneous']['tr-tr'] = "Çeşitli";
-$text['miscellaneous']['zh-cn'] = "各种各样的";
+$text['miscellaneous']['zh-cn'] = "其他";
 $text['miscellaneous']['ja-jp'] = "その他";
 $text['miscellaneous']['ko-kr'] = "여러 가지 잡다한";
 
@@ -941,7 +941,7 @@ $text['sounds']['ru-ru'] = "Звуки";
 $text['sounds']['sv-se'] = "Ljud";
 $text['sounds']['uk-ua'] = "звуки";
 $text['sounds']['tr-tr'] = "Sesler";
-$text['sounds']['zh-cn'] = "声音";
+$text['sounds']['zh-cn'] = "声音文件";
 $text['sounds']['ja-jp'] = "サウンド";
 $text['sounds']['ko-kr'] = "소리";
 

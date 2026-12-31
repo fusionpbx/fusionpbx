@@ -22,7 +22,7 @@ $text['label-click2call']['ro-ro'] = "Fă clic pentru a apela";
 $text['label-click2call']['ru-ru'] = "Вызов по клику";
 $text['label-click2call']['sv-se'] = "Klicka för att ringa";
 $text['label-click2call']['uk-ua'] = "Натисніть, щоб подзвонити";
-$text['label-click2call']['zh-cn'] = "点击通话";
+$text['label-click2call']['zh-cn'] = "点击拨号";
 $text['label-click2call']['ja-jp'] = "電話するにはクリック";
 $text['label-click2call']['ko-kr'] = "클릭 투 콜";
 
@@ -48,7 +48,7 @@ $text['desc-click2call']['ro-ro'] = "Furnizați următoarele informații pentru 
 $text['desc-click2call']['ru-ru'] = "Предоставьте следующую информацию, чтобы сделать вызов от исходного номера до номера адресата.";
 $text['desc-click2call']['sv-se'] = "Ange följande information för att ringa från källnumret till destinationsnumret.";
 $text['desc-click2call']['uk-ua'] = "Надайте наступну інформацію, щоб здійснити дзвінок з номера джерела на номер призначення.";
-$text['desc-click2call']['zh-cn'] = "提供以下信息以从源号码呼叫目标号码。";
+$text['desc-click2call']['zh-cn'] = "填写以下信息，从源号码呼叫目的号码。";
 $text['desc-click2call']['ja-jp'] = "発信元番号から宛先番号に電話をかけるには、次の情報を入力します。";
 $text['desc-click2call']['ko-kr'] = "발신 번호에서 착신 번호로 전화를 걸려면 다음 정보를 입력하세요.";
 
@@ -74,7 +74,7 @@ $text['label-src-caller-id-nam']['ro-ro'] = "Nume ID apelant sursă";
 $text['label-src-caller-id-nam']['ru-ru'] = "Исходящее Caller ID Имя";
 $text['label-src-caller-id-nam']['sv-se'] = "Caller ID Namn på källa";
 $text['label-src-caller-id-nam']['uk-ua'] = "Ім'я ідентифікатора абонента джерела";
-$text['label-src-caller-id-nam']['zh-cn'] = "源来电显示名称";
+$text['label-src-caller-id-nam']['zh-cn'] = "本端显示的主叫名称";
 $text['label-src-caller-id-nam']['ja-jp'] = "発信元の発信者ID名";
 $text['label-src-caller-id-nam']['ko-kr'] = "소스 발신자 ID 이름";
 
@@ -100,7 +100,7 @@ $text['desc-src-caller-id-nam']['ro-ro'] = "Introduceți numele de identificare 
 $text['desc-src-caller-id-nam']['ru-ru'] = "Введите имя вызывающего абонента для отправки на свой телефон.";
 $text['desc-src-caller-id-nam']['sv-se'] = "Ange Caller ID Namn som skall skickas till din telefon.";
 $text['desc-src-caller-id-nam']['uk-ua'] = "Введіть ідентифікатор абонента, який потрібно надіслати на ваш телефон.";
-$text['desc-src-caller-id-nam']['zh-cn'] = "输入来电显示名称以发送到您的电话。";
+$text['desc-src-caller-id-nam']['zh-cn'] = "输入在您的话机上显示的主叫名称。";
 $text['desc-src-caller-id-nam']['ja-jp'] = "電話に送信する発信者 ID 名を入力します。";
 $text['desc-src-caller-id-nam']['ko-kr'] = "전화로 보낼 발신자 ID 이름을 입력하십시오.";
 
@@ -126,7 +126,7 @@ $text['label-src-caller-id-num']['ro-ro'] = "Numărul de identificare a apelantu
 $text['label-src-caller-id-num']['ru-ru'] = "Исходящий Caller ID Номер";
 $text['label-src-caller-id-num']['sv-se'] = "Källa Caller ID Nummer";
 $text['label-src-caller-id-num']['uk-ua'] = "Вихідний ідентифікаційний номер абонента";
-$text['label-src-caller-id-num']['zh-cn'] = "源来电显示号码";
+$text['label-src-caller-id-num']['zh-cn'] = "本端显示的主叫号码";
 $text['label-src-caller-id-num']['ja-jp'] = "発信元の発信者番号";
 $text['label-src-caller-id-num']['ko-kr'] = "소스 발신자 ID 번호";
 
@@ -152,7 +152,7 @@ $text['desc-src-caller-id-num']['ro-ro'] = "Introduceți numărul de identificar
 $text['desc-src-caller-id-num']['ru-ru'] = "Введите номер вызывающего абонента для отправки на свой телефон (возможно, вы хотите чтобы он был то же, что и номер назначения).";
 $text['desc-src-caller-id-num']['sv-se'] = "Ange nummeret för nummerpresentation som ska skickas till din telefon (du vill noga att det här är detsamma som destinationsnumret).";
 $text['desc-src-caller-id-num']['uk-ua'] = "Введіть ідентифікаційний номер абонента, який потрібно надіслати на ваш телефон (можливо, ви хочете, щоб він збігався з номером призначення).";
-$text['desc-src-caller-id-num']['zh-cn'] = "输入来电显示号码以发送到您的手机（您可能希望此号码与目的地号码相同）。";
+$text['desc-src-caller-id-num']['zh-cn'] = "输入在您的话机上显示的主叫号码，通常填目的号码。";
 $text['desc-src-caller-id-num']['ja-jp'] = "電話に送信する発信者 ID 番号を入力します (おそらく、これを宛先番号と同じにする必要があります)。";
 $text['desc-src-caller-id-num']['ko-kr'] = "전화로 보낼 발신자 ID 번호를 입력합니다(대상 번호와 동일하게 하고 싶을 것입니다).";
 
@@ -178,7 +178,7 @@ $text['label-dest-caller-id-nam']['ro-ro'] = "Nume ID-ul apelantului de destina�
 $text['label-dest-caller-id-nam']['ru-ru'] = "Удаленное Caller ID Имя";
 $text['label-dest-caller-id-nam']['sv-se'] = "Destination Caller ID Nummer";
 $text['label-dest-caller-id-nam']['uk-ua'] = "Ідентифікатор абонента призначення";
-$text['label-dest-caller-id-nam']['zh-cn'] = "目的地来电显示名称";
+$text['label-dest-caller-id-nam']['zh-cn'] = "对端显示的主叫名称";
 $text['label-dest-caller-id-nam']['ja-jp'] = "宛先の発信者ID名";
 $text['label-dest-caller-id-nam']['ko-kr'] = "대상 발신자 ID 이름";
 
@@ -204,7 +204,7 @@ $text['desc-dest-caller-id-nam']['ro-ro'] = "Introduceți numele ID-ului apelant
 $text['desc-dest-caller-id-nam']['ru-ru'] = "Введите имя вызывающего абонента для отправки на номер назначения.";
 $text['desc-dest-caller-id-nam']['sv-se'] = "Ange Caller ID Namn som skall skickas till destinationen.";
 $text['desc-dest-caller-id-nam']['uk-ua'] = "Введіть ідентифікатор абонента, який потрібно надіслати на номер призначення.";
-$text['desc-dest-caller-id-nam']['zh-cn'] = "输入要发送到目的地号码的来电显示名称。";
+$text['desc-dest-caller-id-nam']['zh-cn'] = "输入在对方话机上显示的主叫名称。";
 $text['desc-dest-caller-id-nam']['ja-jp'] = "宛先番号に送信する発信者 ID 名を入力します。";
 $text['desc-dest-caller-id-nam']['ko-kr'] = "상대방 번호로 보낼 발신번호를 입력하세요.";
 
@@ -230,7 +230,7 @@ $text['label-dest-caller-id-num']['ro-ro'] = "Numărul de identificare a apelant
 $text['label-dest-caller-id-num']['ru-ru'] = "Удаленный Caller ID Номер";
 $text['label-dest-caller-id-num']['sv-se'] = "Destination Caller ID Nummer";
 $text['label-dest-caller-id-num']['uk-ua'] = "Ідентифікаційний номер абонента призначення";
-$text['label-dest-caller-id-num']['zh-cn'] = "目的地来电显示号码";
+$text['label-dest-caller-id-num']['zh-cn'] = "对端显示的主叫号码";
 $text['label-dest-caller-id-num']['ja-jp'] = "宛先の発信者番号";
 $text['label-dest-caller-id-num']['ko-kr'] = "대상 발신자 ID 번호";
 
@@ -256,7 +256,7 @@ $text['desc-dest-caller-id-num']['ro-ro'] = "Introduceți numărul de identifica
 $text['desc-dest-caller-id-num']['ru-ru'] = "Введите номер вызывающего абонента для отправки на номер адресата (возможно, вы хотите, чтобы это был ваш номер телефона).";
 $text['desc-dest-caller-id-num']['sv-se'] = "Ange Caller ID nummret för att skicka till destinationen (du vill säkert att detta ska vara ditt telefonnummer).";
 $text['desc-dest-caller-id-num']['uk-ua'] = "Введіть ідентифікаційний номер абонента, який потрібно надіслати на номер призначення (ймовірно, ви хочете, щоб це був ваш номер телефону).";
-$text['desc-dest-caller-id-num']['zh-cn'] = "输入要发送到目标号码的来电显示号码（您可能希望这是您的电话号码）。";
+$text['desc-dest-caller-id-num']['zh-cn'] = "输入在对方话机上显示的主叫号码，通常填您自己的电话号码。";
 $text['desc-dest-caller-id-num']['ja-jp'] = "宛先番号に送信する発信者 ID 番号を入力します (これを自分の電話番号にするとよいでしょう)。";
 $text['desc-dest-caller-id-num']['ko-kr'] = "대상 번호로 보낼 발신자 ID 번호를 입력합니다(아마도 이 번호를 전화번호로 사용하고 싶을 것입니다).";
 
@@ -282,7 +282,7 @@ $text['label-src-num']['ro-ro'] = "Număr sursă";
 $text['label-src-num']['ru-ru'] = "Исходящий номер";
 $text['label-src-num']['sv-se'] = "Nummer på källa";
 $text['label-src-num']['uk-ua'] = "Номер джерела";
-$text['label-src-num']['zh-cn'] = "来源编号";
+$text['label-src-num']['zh-cn'] = "源号码";
 $text['label-src-num']['ja-jp'] = "ソース番号";
 $text['label-src-num']['ko-kr'] = "소스 번호";
 
@@ -308,7 +308,7 @@ $text['desc-src-num']['ro-ro'] = "Introdu numarul tau de telefon. Aceasta poate 
 $text['desc-src-num']['ru-ru'] = "Введите свой номер телефона. Это может быть внутренний номер или другой номер (например, мобильный).";
 $text['desc-src-num']['sv-se'] = "Skriv in ditt telefonnummer. Detta kan vara en anknytning i systemet, eller ett annat nummer (t ex: mobiltelefon).";
 $text['desc-src-num']['uk-ua'] = "Введіть свій номер телефону. Це може бути розширення в системі або інший номер (наприклад, мобільний телефон).";
-$text['desc-src-num']['zh-cn'] = "输入你的电话号码。 这可以是系统的分机号，或另一个号码（例如：移动电话）。";
+$text['desc-src-num']['zh-cn'] = "输入您的电话号码，可以是本系统的分机号，也可以是其他号码（如手机号码）。";
 $text['desc-src-num']['ja-jp'] = "電話番号を入力してください。 これは、システム上の内線番号、または別の番号 (例: 携帯電話) です。";
 $text['desc-src-num']['ko-kr'] = "전화번호를 입력하세요. 이것은 시스템의 내선 번호이거나 다른 번호(예: 휴대폰)일 수 있습니다.";
 
@@ -334,7 +334,7 @@ $text['label-dest-num']['ro-ro'] = "Numarul destinatiei";
 $text['label-dest-num']['ru-ru'] = "Номер назначения";
 $text['label-dest-num']['sv-se'] = "Destination Nummer";
 $text['label-dest-num']['uk-ua'] = "Номер призначення";
-$text['label-dest-num']['zh-cn'] = "目的地号码";
+$text['label-dest-num']['zh-cn'] = "目的号码";
 $text['label-dest-num']['ja-jp'] = "宛先番号";
 $text['label-dest-num']['ko-kr'] = "목적지 번호";
 
@@ -360,7 +360,7 @@ $text['desc-dest-num']['ro-ro'] = "Introduceți numărul de apelat. Aceasta poat
 $text['desc-dest-num']['ru-ru'] = "Введите номер для вызова. Это может быть внутренний номер, другой номер или sip uri. SIP URI имеют вид 5551234567@voip.example.com:5080 (5080 для freeswitch или 5060 для других систем).";
 $text['desc-dest-num']['sv-se'] = "Ange numret som ska ringas. Detta kan vara en anknytning i systemet, ett annat nummer eller en sip uri. SIP URIs är av formatet 5551234567@voip.example.com: 5080 (5080 för freeswitch eller 5060 för andra system).";
 $text['desc-dest-num']['uk-ua'] = "Введіть номер для дзвінка. Це може бути розширення в системі, інший номер або sip uri. URI Sip мають вигляд 5551234567@voip.example.com:5080 (5080 для freeswitch або 5060 для інших систем).";
-$text['desc-dest-num']['zh-cn'] = "输入要呼叫的号码。 这可以是系统上的分机、另一个号码或 sip uri。 Sip URI 的格式为 5551234567@voip.example.com:5080（freeswitch 为 5080，其他系统为 5060）。";
+$text['desc-dest-num']['zh-cn'] = "输入要呼叫的分机号、其他电话号码或 SIP 地址，例如 5551234567@voip.example.com。";
 $text['desc-dest-num']['ja-jp'] = "電話をかける番号を入力します。 これは、システム上の内線番号、別の番号、または sip URI にすることができます。 Sip URI の形式は 5551234567@voip.example.com:5080 (freeswitch の場合は 5080、その他のシステムの場合は 5060) です。";
 $text['desc-dest-num']['ko-kr'] = "전화를 걸 번호를 입력하세요. 이것은 시스템의 내선 번호, 다른 번호 또는 sip uri일 수 있습니다. Sip URI는 5551234567@voip.example.com:5080(freeswitch의 경우 5080, 기타 시스템의 경우 5060) 형식입니다.";
 
@@ -412,7 +412,7 @@ $text['desc-auto-answer']['ro-ro'] = "Selectați dacă doriți să activați ră
 $text['desc-auto-answer']['ru-ru'] = "Выберите для включения автоответа.";
 $text['desc-auto-answer']['sv-se'] = "Välj för att aktivera auto svara.";
 $text['desc-auto-answer']['uk-ua'] = "Виберіть, чи вмикати автоматичну відповідь.";
-$text['desc-auto-answer']['zh-cn'] = "选择是否启用自动接听。";
+$text['desc-auto-answer']['zh-cn'] = "选择是否启用自动应答。";
 $text['desc-auto-answer']['ja-jp'] = "自動応答を有効にするかどうかを選択します。";
 $text['desc-auto-answer']['ko-kr'] = "자동 응답 활성화 여부를 선택합니다.";
 
@@ -438,7 +438,7 @@ $text['label-record']['ro-ro'] = "Record";
 $text['label-record']['ru-ru'] = "Запись";
 $text['label-record']['sv-se'] = "Spela In";
 $text['label-record']['uk-ua'] = "запис";
-$text['label-record']['zh-cn'] = "记录";
+$text['label-record']['zh-cn'] = "录音";
 $text['label-record']['ja-jp'] = "記録";
 $text['label-record']['ko-kr'] = "기록";
 
@@ -464,7 +464,7 @@ $text['label-true']['ro-ro'] = "Adevărat";
 $text['label-true']['ru-ru'] = "да";
 $text['label-true']['sv-se'] = "sann";
 $text['label-true']['uk-ua'] = "правда";
-$text['label-true']['zh-cn'] = "真的";
+$text['label-true']['zh-cn'] = "是";
 $text['label-true']['ja-jp'] = "真実";
 $text['label-true']['ko-kr'] = "진실";
 
@@ -490,7 +490,7 @@ $text['label-false']['ro-ro'] = "שֶׁקֶר";
 $text['label-false']['ru-ru'] = "нет";
 $text['label-false']['sv-se'] = "falsk";
 $text['label-false']['uk-ua'] = "помилковий";
-$text['label-false']['zh-cn'] = "错误的";
+$text['label-false']['zh-cn'] = "否";
 $text['label-false']['ja-jp'] = "間違い";
 $text['label-false']['ko-kr'] = "거짓";
 
@@ -516,7 +516,7 @@ $text['desc-record']['ro-ro'] = "Selectați dacă doriți să înregistrați ape
 $text['desc-record']['ru-ru'] = "Выберите для включения записи.";
 $text['desc-record']['sv-se'] = "Välj om samtalet skall spelas in.";
 $text['desc-record']['uk-ua'] = "Виберіть, чи записувати дзвінок.";
-$text['desc-record']['zh-cn'] = "选择是否对通话进行录音。";
+$text['desc-record']['zh-cn'] = "选择是否对通话录音。";
 $text['desc-record']['ja-jp'] = "通話を録音するかどうかを選択します。";
 $text['desc-record']['ko-kr'] = "통화 녹음 여부를 선택합니다.";
 
@@ -542,7 +542,7 @@ $text['label-ringback']['ro-ro'] = "Suna inapoi";
 $text['label-ringback']['ru-ru'] = "Контроль посылки вызова (КПВ)";
 $text['label-ringback']['sv-se'] = "Tillbakaringning";
 $text['label-ringback']['uk-ua'] = "Зворотний дзвінок";
-$text['label-ringback']['zh-cn'] = "回电";
+$text['label-ringback']['zh-cn'] = "回铃音";
 $text['label-ringback']['ja-jp'] = "リングバック";
 $text['label-ringback']['ko-kr'] = "링백";
 
@@ -568,7 +568,7 @@ $text['desc-ringback']['ro-ro'] = "Definește ce veți auzi în timp ce destina�
 $text['desc-ringback']['ru-ru'] = "Определяет что вы услышите во время вызова номера назначения. Вы можете выбрать music (музыка на удержании) или ring (звонок).";
 $text['desc-ringback']['sv-se'] = "Definierar vad du kommer att höra när destinationen rings upp. Valet är musik (musik i vänteläge) ring (ringsignal).";
 $text['desc-ringback']['uk-ua'] = "Визначає, що ви почуєте під час виклику пункту призначення. Вибір: музика (музика на утриманні) дзвінок (мелодія дзвінка).";
-$text['desc-ringback']['zh-cn'] = "定义在呼叫目的地时您将听到的内容。 选项有音乐（music on hold）和铃声（ring tone）。";
+$text['desc-ringback']['zh-cn'] = "设置等待对方应答时您听到的声音，可选择保持音乐或回铃音。";
 $text['desc-ringback']['ja-jp'] = "宛先が呼び出されているときに聞こえる内容を定義します。 選択肢は音楽（保留音）着信音（着信音）です。";
 $text['desc-ringback']['ko-kr'] = "목적지가 호출되는 동안 듣게 될 내용을 정의합니다. 선택 항목은 음악(보류 중인 음악) ring(벨소리)입니다.";
 
@@ -594,7 +594,7 @@ $text['opt-usring']['ro-ro'] = "us-ring";
 $text['opt-usring']['ru-ru'] = "us-ring";
 $text['opt-usring']['sv-se'] = "us-ring";
 $text['opt-usring']['uk-ua'] = "us-ring";
-$text['opt-usring']['zh-cn'] = "美国环";
+$text['opt-usring']['zh-cn'] = "美国回铃音";
 $text['opt-usring']['ja-jp'] = "アメリカのリング";
 $text['opt-usring']['ko-kr'] = "미국 반지";
 
@@ -620,7 +620,7 @@ $text['opt-frring']['ro-ro'] = "fr-ring";
 $text['opt-frring']['ru-ru'] = "fr-ring";
 $text['opt-frring']['sv-se'] = "fr-ring";
 $text['opt-frring']['uk-ua'] = "fr-ring";
-$text['opt-frring']['zh-cn'] = "弗林";
+$text['opt-frring']['zh-cn'] = "法国回铃音";
 $text['opt-frring']['ja-jp'] = "frリング";
 $text['opt-frring']['ko-kr'] = "프 링";
 
@@ -646,7 +646,7 @@ $text['opt-ptring']['ro-ro'] = "pt-ring";
 $text['opt-ptring']['ru-ru'] = "pt-ring";
 $text['opt-ptring']['sv-se'] = "pt-ring";
 $text['opt-ptring']['uk-ua'] = "pt-ring";
-$text['opt-ptring']['zh-cn'] = "pt环";
+$text['opt-ptring']['zh-cn'] = "葡萄牙回铃音";
 $text['opt-ptring']['ja-jp'] = "ptリング";
 $text['opt-ptring']['ko-kr'] = "pt-링";
 
@@ -672,7 +672,7 @@ $text['opt-ukring']['ro-ro'] = "uk-ring";
 $text['opt-ukring']['ru-ru'] = "uk-ring";
 $text['opt-ukring']['sv-se'] = "uk-ring";
 $text['opt-ukring']['uk-ua'] = "uk-ring";
-$text['opt-ukring']['zh-cn'] = "英国环";
+$text['opt-ukring']['zh-cn'] = "英国回铃音";
 $text['opt-ukring']['ja-jp'] = "英国リング";
 $text['opt-ukring']['ko-kr'] = "영국 링";
 
@@ -698,7 +698,7 @@ $text['opt-rsring']['ro-ro'] = "rs-ring";
 $text['opt-rsring']['ru-ru'] = "rs-ring";
 $text['opt-rsring']['sv-se'] = "rs-ring";
 $text['opt-rsring']['uk-ua'] = "rs-ring";
-$text['opt-rsring']['zh-cn'] = "rs环";
+$text['opt-rsring']['zh-cn'] = "回铃音（rs-ring）";
 $text['opt-rsring']['ja-jp'] = "rs-リング";
 $text['opt-rsring']['ko-kr'] = "rs-링";
 
@@ -724,7 +724,7 @@ $text['opt-ruring']['ro-ro'] = "ru-ring";
 $text['opt-ruring']['ru-ru'] = "ru-ring";
 $text['opt-ruring']['sv-se'] = "ru-ring";
 $text['opt-ruring']['uk-ua'] = "ru-ring";
-$text['opt-ruring']['zh-cn'] = "ru环";
+$text['opt-ruring']['zh-cn'] = "俄罗斯回铃音";
 $text['opt-ruring']['ja-jp'] = "ルーリング";
 $text['opt-ruring']['ko-kr'] = "루링";
 
@@ -750,7 +750,7 @@ $text['opt-itring']['ro-ro'] = "it-ring";
 $text['opt-itring']['ru-ru'] = "it-ring";
 $text['opt-itring']['sv-se'] = "it-ring";
 $text['opt-itring']['uk-ua'] = "it-ring";
-$text['opt-itring']['zh-cn'] = "戒指";
+$text['opt-itring']['zh-cn'] = "意大利回铃音";
 $text['opt-itring']['ja-jp'] = "それリング";
 $text['opt-itring']['ko-kr'] = "잇링";
 
@@ -776,7 +776,7 @@ $text['opt-dering']['ro-ro'] = "de-ring";
 $text['opt-dering']['ru-ru'] = "de-ring";
 $text['opt-dering']['sv-se'] = "de-ring";
 $text['opt-dering']['uk-ua'] = "de-ring";
-$text['opt-dering']['zh-cn'] = "戒指";
+$text['opt-dering']['zh-cn'] = "德国回铃音";
 $text['opt-dering']['ja-jp'] = "リング";
 $text['opt-dering']['ko-kr'] = "반지";
 
@@ -828,7 +828,7 @@ $text['button-call']['ro-ro'] = "Apel";
 $text['button-call']['ru-ru'] = "Call";
 $text['button-call']['sv-se'] = "Ring";
 $text['button-call']['uk-ua'] = "Телефонуйте";
-$text['button-call']['zh-cn'] = "称呼";
+$text['button-call']['zh-cn'] = "呼叫";
 $text['button-call']['ja-jp'] = "電話";
 $text['button-call']['ko-kr'] = "부르다";
 

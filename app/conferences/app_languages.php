@@ -22,7 +22,7 @@ $text['title-conferences']['ro-ro'] = "Conferințe";
 $text['title-conferences']['ru-ru'] = "Конференции";
 $text['title-conferences']['sv-se'] = "Konferenser";
 $text['title-conferences']['uk-ua'] = "Конференції";
-$text['title-conferences']['zh-cn'] = "会议";
+$text['title-conferences']['zh-cn'] = "电话会议";
 $text['title-conferences']['ja-jp'] = "カンファレンス";
 $text['title-conferences']['ko-kr'] = "컨퍼런스";
 
@@ -48,7 +48,7 @@ $text['title-conference']['ro-ro'] = "Конференція";
 $text['title-conference']['ru-ru'] = "Конференции";
 $text['title-conference']['sv-se'] = "Konferenser";
 $text['title-conference']['uk-ua'] = "Конференція";
-$text['title-conference']['zh-cn'] = "会议";
+$text['title-conference']['zh-cn'] = "电话会议";
 $text['title-conference']['ja-jp'] = "会議";
 $text['title-conference']['ko-kr'] = "회의";
 
@@ -74,7 +74,7 @@ $text['description']['ro-ro'] = "Conferința este folosită pentru a configura s
 $text['description']['ru-ru'] = "Конференции используются для настройки конференц-залов с именем, описанием и необязательным номером контакта.";
 $text['description']['sv-se'] = "Konferenser används för att konfigurera konferensrum med namn, beskrivning och frivillig pinkod.";
 $text['description']['uk-ua'] = "Конференція використовується для налаштування конференц-кімнат із назвою, описом і додатковим PIN-кодом.";
-$text['description']['zh-cn'] = "Conference 用于设置带有名称、描述和可选密码的会议室。";
+$text['description']['zh-cn'] = "创建会议室并设置名称、说明和可选的 PIN 码。";
 $text['description']['ja-jp'] = "会議は、名前、説明、およびオプションのピン番号を使用して会議室をセットアップするために使用されます。";
 $text['description']['ko-kr'] = "Conference는 이름, 설명 및 선택적 핀 번호로 회의실을 설정하는 데 사용됩니다.";
 
@@ -100,7 +100,7 @@ $text['label-active_conferences']['ro-ro'] = "Conferințe active";
 $text['label-active_conferences']['ru-ru'] = "Активные Конференции";
 $text['label-active_conferences']['sv-se'] = "Aktiva Konferenser";
 $text['label-active_conferences']['uk-ua'] = "Активні конференції";
-$text['label-active_conferences']['zh-cn'] = "活动会议";
+$text['label-active_conferences']['zh-cn'] = "当前会议";
 $text['label-active_conferences']['ja-jp'] = "アクティブな会議";
 $text['label-active_conferences']['ko-kr'] = "활성 회의";
 
@@ -126,7 +126,7 @@ $text['button-view_active']['ro-ro'] = "Vizualizare activă";
 $text['button-view_active']['ru-ru'] = "Просмотр Активных";
 $text['button-view_active']['sv-se'] = "Visa Aktiva";
 $text['button-view_active']['uk-ua'] = "Переглянути активний";
-$text['button-view_active']['zh-cn'] = "查看活动";
+$text['button-view_active']['zh-cn'] = "查看当前会议";
 $text['button-view_active']['ja-jp'] = "アクティブを表示";
 $text['button-view_active']['ko-kr'] = "활성 보기";
 
@@ -152,7 +152,7 @@ $text['table-name']['ro-ro'] = "Nume";
 $text['table-name']['ru-ru'] = "Имя";
 $text['table-name']['sv-se'] = "Namn";
 $text['table-name']['uk-ua'] = "Ім'я";
-$text['table-name']['zh-cn'] = "姓名";
+$text['table-name']['zh-cn'] = "名称";
 $text['table-name']['ja-jp'] = "名前";
 $text['table-name']['ko-kr'] = "이름";
 
@@ -178,7 +178,7 @@ $text['table-extension']['ro-ro'] = "Extensie";
 $text['table-extension']['ru-ru'] = "Внутренний Номер";
 $text['table-extension']['sv-se'] = "Anknytning";
 $text['table-extension']['uk-ua'] = "Розширення";
-$text['table-extension']['zh-cn'] = "扩大";
+$text['table-extension']['zh-cn'] = "分机";
 $text['table-extension']['ja-jp'] = "拡大";
 $text['table-extension']['ko-kr'] = "확대";
 
@@ -204,7 +204,7 @@ $text['table-profile']['ro-ro'] = "Profil";
 $text['table-profile']['ru-ru'] = "Профиль";
 $text['table-profile']['sv-se'] = "Profil";
 $text['table-profile']['uk-ua'] = "Профіль";
-$text['table-profile']['zh-cn'] = "轮廓";
+$text['table-profile']['zh-cn'] = "会议配置";
 $text['table-profile']['ja-jp'] = "プロフィール";
 $text['table-profile']['ko-kr'] = "프로필";
 
@@ -230,7 +230,7 @@ $text['table-order']['ro-ro'] = "Ordin";
 $text['table-order']['ru-ru'] = "Приоритет";
 $text['table-order']['sv-se'] = "Ordning";
 $text['table-order']['uk-ua'] = "порядок";
-$text['table-order']['zh-cn'] = "命令";
+$text['table-order']['zh-cn'] = "顺序";
 $text['table-order']['ja-jp'] = "注文";
 $text['table-order']['ko-kr'] = "주문하다";
 
@@ -256,7 +256,7 @@ $text['table-enabled']['ro-ro'] = "Activat";
 $text['table-enabled']['ru-ru'] = "Включено";
 $text['table-enabled']['sv-se'] = "Aktiverad";
 $text['table-enabled']['uk-ua'] = "Увімкнено";
-$text['table-enabled']['zh-cn'] = "启用";
+$text['table-enabled']['zh-cn'] = "已启用";
 $text['table-enabled']['ja-jp'] = "有効";
 $text['table-enabled']['ko-kr'] = "사용";
 
@@ -282,7 +282,7 @@ $text['table-description']['ro-ro'] = "Descriere";
 $text['table-description']['ru-ru'] = "Описание";
 $text['table-description']['sv-se'] = "Beskrivning";
 $text['table-description']['uk-ua'] = "опис";
-$text['table-description']['zh-cn'] = "描述";
+$text['table-description']['zh-cn'] = "说明";
 $text['table-description']['ja-jp'] = "説明";
 $text['table-description']['ko-kr'] = "설명";
 
@@ -308,7 +308,7 @@ $text['confirm-add']['ro-ro'] = "Adăugați complet";
 $text['confirm-add']['ru-ru'] = "Добавление Выполнено";
 $text['confirm-add']['sv-se'] = "Tillagd";
 $text['confirm-add']['uk-ua'] = "Додати завершено";
-$text['confirm-add']['zh-cn'] = "添加完成";
+$text['confirm-add']['zh-cn'] = "已添加";
 $text['confirm-add']['ja-jp'] = "追加完了";
 $text['confirm-add']['ko-kr'] = "추가완료";
 
@@ -334,7 +334,7 @@ $text['confirm-update']['ro-ro'] = "Actualizare finalizată";
 $text['confirm-update']['ru-ru'] = "Обновление Выполнено";
 $text['confirm-update']['sv-se'] = "Ändring Utförd";
 $text['confirm-update']['uk-ua'] = "Оновлення завершено";
-$text['confirm-update']['zh-cn'] = "更新完成";
+$text['confirm-update']['zh-cn'] = "已更新";
 $text['confirm-update']['ja-jp'] = "アップデート完了";
 $text['confirm-update']['ko-kr'] = "업데이트 완료";
 
@@ -360,7 +360,7 @@ $text['confirm-name']['ro-ro'] = "Vă rugăm să furnizați: Nume";
 $text['confirm-name']['ru-ru'] = "Просьба указать: ФИО";
 $text['confirm-name']['sv-se'] = "Var god ange: Namn";
 $text['confirm-name']['uk-ua'] = "Будь ласка, вкажіть: Ім'я";
-$text['confirm-name']['zh-cn'] = "请提供：姓名";
+$text['confirm-name']['zh-cn'] = "请填写名称。";
 $text['confirm-name']['ja-jp'] = "入力してください: 名前";
 $text['confirm-name']['ko-kr'] = "제공하십시오: 이름";
 
@@ -386,7 +386,7 @@ $text['confirm-extension']['ro-ro'] = "Vă rugăm să furnizați: Extensie";
 $text['confirm-extension']['ru-ru'] = "Просьба указать: Внутренний Номер";
 $text['confirm-extension']['sv-se'] = "Var god ange: Anknytning";
 $text['confirm-extension']['uk-ua'] = "Будь ласка, надайте: Розширення";
-$text['confirm-extension']['zh-cn'] = "请提供：延期";
+$text['confirm-extension']['zh-cn'] = "请输入分机号。";
 $text['confirm-extension']['ja-jp'] = "提供してください: 拡張子";
 $text['confirm-extension']['ko-kr'] = "제공하십시오: 내선";
 
@@ -412,7 +412,7 @@ $text['confirm-pin_number']['ro-ro'] = "Vă rugăm să furnizați: Numarul pin";
 $text['confirm-pin_number']['ru-ru'] = "Просьба указать: PIN Номер";
 $text['confirm-pin_number']['sv-se'] = "Var god ange: Pinkod";
 $text['confirm-pin_number']['uk-ua'] = "Будь ласка, вкажіть: PIN-код";
-$text['confirm-pin_number']['zh-cn'] = "请提供：PIN 码";
+$text['confirm-pin_number']['zh-cn'] = "请输入 PIN 码。";
 $text['confirm-pin_number']['ja-jp'] = "提供してください: ピン番号";
 $text['confirm-pin_number']['ko-kr'] = "제공하십시오: 핀 번호";
 
@@ -438,7 +438,7 @@ $text['confirm-profile']['ro-ro'] = "Vă rugăm să furnizați: Profil";
 $text['confirm-profile']['ru-ru'] = "Просьба указать: Профиль";
 $text['confirm-profile']['sv-se'] = "Var god ange: Profil";
 $text['confirm-profile']['uk-ua'] = "Будь ласка, надайте: Профіль";
-$text['confirm-profile']['zh-cn'] = "请提供：简介";
+$text['confirm-profile']['zh-cn'] = "请选择会议配置。";
 $text['confirm-profile']['ja-jp'] = "提供してください: プロフィール";
 $text['confirm-profile']['ko-kr'] = "제공하십시오: 프로필";
 
@@ -464,7 +464,7 @@ $text['confirm-enabled']['ro-ro'] = "Vă rugăm să furnizați: Activat";
 $text['confirm-enabled']['ru-ru'] = "Просьба указать: Включено";
 $text['confirm-enabled']['sv-se'] = "Var god ange: Aktiverad";
 $text['confirm-enabled']['uk-ua'] = "Будь ласка, вкажіть: Увімкнено";
-$text['confirm-enabled']['zh-cn'] = "请提供：启用";
+$text['confirm-enabled']['zh-cn'] = "请选择是否启用。";
 $text['confirm-enabled']['ja-jp'] = "提供してください: 有効";
 $text['confirm-enabled']['ko-kr'] = "제공하십시오: 활성화됨";
 
@@ -490,7 +490,7 @@ $text['message-numbers_only']['ro-ro'] = "(numai numere)";
 $text['message-numbers_only']['ru-ru'] = "(только цифры)";
 $text['message-numbers_only']['sv-se'] = "(endast siffror)";
 $text['message-numbers_only']['uk-ua'] = "(лише цифри)";
-$text['message-numbers_only']['zh-cn'] = "(仅限数字)";
+$text['message-numbers_only']['zh-cn'] = "（仅限数字）";
 $text['message-numbers_only']['ja-jp'] = "(数字のみ)";
 $text['message-numbers_only']['ko-kr'] = "(숫자만)";
 
@@ -516,7 +516,7 @@ $text['label-conference-add']['ro-ro'] = "Conferințe Adaugă";
 $text['label-conference-add']['ru-ru'] = "Добавить Конференции";
 $text['label-conference-add']['sv-se'] = "Lägg Till Konferens";
 $text['label-conference-add']['uk-ua'] = "Конференції Дод";
-$text['label-conference-add']['zh-cn'] = "会议添加";
+$text['label-conference-add']['zh-cn'] = "添加会议";
 $text['label-conference-add']['ja-jp'] = "カンファレンス追加";
 $text['label-conference-add']['ko-kr'] = "컨퍼런스 추가";
 
@@ -542,7 +542,7 @@ $text['label-conference-edit']['ro-ro'] = "Conferințe Editare";
 $text['label-conference-edit']['ru-ru'] = "Редактировать Конференции";
 $text['label-conference-edit']['sv-se'] = "Ändra Konferens";
 $text['label-conference-edit']['uk-ua'] = "Конференції Редаг";
-$text['label-conference-edit']['zh-cn'] = "会议编辑";
+$text['label-conference-edit']['zh-cn'] = "编辑会议";
 $text['label-conference-edit']['ja-jp'] = "カンファレンス 編集";
 $text['label-conference-edit']['ko-kr'] = "컨퍼런스 편집";
 
@@ -568,7 +568,7 @@ $text['label-extension']['ro-ro'] = "Extensie";
 $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Extension";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -620,7 +620,7 @@ $text['description-extension']['ro-ro'] = "Introduceți numărul extensiei confe
 $text['description-extension']['ru-ru'] = "Введите добавочный номер конференции.";
 $text['description-extension']['sv-se'] = "Ange konferensens anknytnings nummer.";
 $text['description-extension']['uk-ua'] = "Введіть додатковий номер конференції.";
-$text['description-extension']['zh-cn'] = "输入会议分机号码。";
+$text['description-extension']['zh-cn'] = "输入会议分机号。";
 $text['description-extension']['ja-jp'] = "会議の内線番号を入力します。";
 $text['description-extension']['ko-kr'] = "회의 내선 번호를 입력합니다.";
 
@@ -646,7 +646,7 @@ $text['description-3']['ro-ro'] = "să monitorizeze și să interacționeze cu s
 $text['description-3']['ru-ru'] = "Контролировать и взаимодействовать с конференц-залом.";
 $text['description-3']['sv-se'] = "för att interagera med konferens rum.";
 $text['description-3']['uk-ua'] = "для моніторингу та взаємодії з конференц-залом.";
-$text['description-3']['zh-cn'] = "监控会议室并与之互动。";
+$text['description-3']['zh-cn'] = "可查看会议室状态并管理会议。";
 $text['description-3']['ja-jp'] = "会議室を監視および操作するため。";
 $text['description-3']['ko-kr'] = "회의실을 모니터링하고 상호 작용합니다.";
 
@@ -672,7 +672,7 @@ $text['label-pin']['ro-ro'] = "Numarul pin";
 $text['label-pin']['ru-ru'] = "PIN Номер";
 $text['label-pin']['sv-se'] = "Pinkod";
 $text['label-pin']['uk-ua'] = "PIN-код";
-$text['label-pin']['zh-cn'] = "密码";
+$text['label-pin']['zh-cn'] = "PIN 码";
 $text['label-pin']['ja-jp'] = "ピン番号";
 $text['label-pin']['ko-kr'] = "핀 번호";
 
@@ -698,7 +698,7 @@ $text['description-pin']['ro-ro'] = "Număr PIN opțional pentru a securiza acce
 $text['description-pin']['ru-ru'] = "Дополнительный PIN номер контакта для обеспечения доступа к конференции.";
 $text['description-pin']['sv-se'] = "Valfritt, pinkod för att säkra åtkomst till konferensen.";
 $text['description-pin']['uk-ua'] = "Додатковий PIN-код для безпечного доступу до конференції.";
-$text['description-pin']['zh-cn'] = "可选的 PIN 码以确保会议访问安全。";
+$text['description-pin']['zh-cn'] = "可设置 PIN 码以限制入会。";
 $text['description-pin']['ja-jp'] = "会議へのアクセスを保護するためのオプションの暗証番号。";
 $text['description-pin']['ko-kr'] = "회의에 대한 액세스를 보호하기 위한 선택적 핀 번호입니다.";
 
@@ -724,7 +724,7 @@ $text['label-email_address']['ro-ro'] = "Adresa de e-mail";
 $text['label-email_address']['ru-ru'] = "Электронная Почта";
 $text['label-email_address']['sv-se'] = "E-post";
 $text['label-email_address']['uk-ua'] = "Електронна пошта";
-$text['label-email_address']['zh-cn'] = "电子邮件地址";
+$text['label-email_address']['zh-cn'] = "电子邮箱地址";
 $text['label-email_address']['ja-jp'] = "電子メールアドレス";
 $text['label-email_address']['ko-kr'] = "이메일 주소";
 
@@ -750,7 +750,7 @@ $text['description-email_address']['ro-ro'] = "Opțional adresa de e-mail a conf
 $text['description-email_address']['ru-ru'] = "Дополнительный адрес электронной почты конференции.";
 $text['description-email_address']['sv-se'] = "Valfri e-postadress för konferens.";
 $text['description-email_address']['uk-ua'] = "Додаткова електронна адреса конференції.";
-$text['description-email_address']['zh-cn'] = "可选的会议电子邮件地址。";
+$text['description-email_address']['zh-cn'] = "会议的电子邮箱地址，选填。";
 $text['description-email_address']['ja-jp'] = "オプションの会議の電子メール アドレス。";
 $text['description-email_address']['ko-kr'] = "선택적 컨퍼런스 이메일 주소.";
 
@@ -776,7 +776,7 @@ $text['confirm-delete-2']['ro-ro'] = "Chiar vrei să ștergi asta?";
 $text['confirm-delete-2']['ru-ru'] = "Вы действительно хотите удалить это?";
 $text['confirm-delete-2']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete-2']['uk-ua'] = "Ви справді хочете це видалити?";
-$text['confirm-delete-2']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete-2']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete-2']['ja-jp'] = "本当にこれを削除しますか?";
 $text['confirm-delete-2']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -828,7 +828,7 @@ $text['description-conference-enable']['ro-ro'] = "Selectați dacă activați sa
 $text['description-conference-enable']['ru-ru'] = "Выберите, включить или отключить конференцию.";
 $text['description-conference-enable']['sv-se'] = "Välj om konferensen skall vara aktiverad eller ej.";
 $text['description-conference-enable']['uk-ua'] = "Виберіть, увімкнути чи вимкнути конференцію.";
-$text['description-conference-enable']['zh-cn'] = "选择是启用还是禁用会议。";
+$text['description-conference-enable']['zh-cn'] = "选择是否启用会议。";
 $text['description-conference-enable']['ja-jp'] = "会議を有効にするか無効にするかを選択します。";
 $text['description-conference-enable']['ko-kr'] = "회의 활성화 또는 비활성화 여부를 선택합니다.";
 
@@ -854,7 +854,7 @@ $text['description-order']['ro-ro'] = "Introduceți numărul comenzii.";
 $text['description-order']['ru-ru'] = "Введите номер заказа.";
 $text['description-order']['sv-se'] = "Ange ordnings numret.";
 $text['description-order']['uk-ua'] = "Введіть номер замовлення.";
-$text['description-order']['zh-cn'] = "输入订单号。";
+$text['description-order']['zh-cn'] = "输入顺序号。";
 $text['description-order']['ja-jp'] = "注文番号を入力します。";
 $text['description-order']['ko-kr'] = "주문번호를 입력하세요.";
 
@@ -880,7 +880,7 @@ $text['description-user-add']['ro-ro'] = "Atribuiți utilizatorii care pot gesti
 $text['description-user-add']['ru-ru'] = "Назначьте пользователей, которые могут управлять этим Внутренним Номером конференции.";
 $text['description-user-add']['sv-se'] = "Lägg till användarna som kan managera denna konferens anknytning.";
 $text['description-user-add']['uk-ua'] = "Призначте користувачів, які можуть керувати цим розширенням конференції.";
-$text['description-user-add']['zh-cn'] = "分配可以管理此会议分机的用户。";
+$text['description-user-add']['zh-cn'] = "指定可管理此会议分机的用户。";
 $text['description-user-add']['ja-jp'] = "この会議の内線番号を管理できるユーザーを割り当てます。";
 $text['description-user-add']['ko-kr'] = "이 회의 확장을 관리할 수 있는 사용자를 할당합니다.";
 
@@ -906,7 +906,7 @@ $text['description-profile']['ro-ro'] = "Profilul conferinței este o colecție 
 $text['description-profile']['ru-ru'] = "Профиль конференции - это набор настроек для конференции.";
 $text['description-profile']['sv-se'] = "Konferensprofil är en samling inställningar för konferensen.";
 $text['description-profile']['uk-ua'] = "Профіль конференції – це набір параметрів для конференції.";
-$text['description-profile']['zh-cn'] = "会议配置文件是会议设置的集合。";
+$text['description-profile']['zh-cn'] = "会议配置包含本次会议使用的一组设置。";
 $text['description-profile']['ja-jp'] = "会議プロファイルは、会議の設定のコレクションです。";
 $text['description-profile']['ko-kr'] = "회의 프로필은 회의 설정 모음입니다.";
 
@@ -932,7 +932,7 @@ $text['description-flags']['ro-ro'] = "Steaguri opționale de conferință. exem
 $text['description-flags']['ru-ru'] = "Дополнительные флаги конференции. Примеры: откл. Микрофон | откл. Динамик | Временное отсутствие | Модератор";
 $text['description-flags']['sv-se'] = "Valfria konferensflaggor. Exempel: mute|deaf|waste|moderator";
 $text['description-flags']['uk-ua'] = "Додаткові прапори конференції. приклади: німий|глухий|марний|модератор";
-$text['description-flags']['zh-cn'] = "可选的会议标志。 示例：静音|聋|浪费|主持人。";
+$text['description-flags']['zh-cn'] = "可选的会议标志，例如 mute|deaf|waste|moderator";
 $text['description-flags']['ja-jp'] = "オプションの会議フラグ。 例: ミュート|聴覚障害者|廃棄物|司会者の意見。";
 $text['description-flags']['ko-kr'] = "선택적 컨퍼런스 플래그. 예: 음소거|귀머거리|폐기물|조정자.";
 
@@ -958,7 +958,7 @@ $text['description-account_code']['ro-ro'] = "Introdu aici codul contului.";
 $text['description-account_code']['ru-ru'] = "Введите здесь код счета.";
 $text['description-account_code']['sv-se'] = "Ange 'account code' här.";
 $text['description-account_code']['uk-ua'] = "Введіть тут код облікового запису.";
-$text['description-account_code']['zh-cn'] = "在此处输入帐户代码。";
+$text['description-account_code']['zh-cn'] = "输入计费代码。";
 $text['description-account_code']['ja-jp'] = "ここにアカウントコードを入力してください。";
 $text['description-account_code']['ko-kr'] = "여기에 계정 코드를 입력하세요.";
 
@@ -1010,7 +1010,7 @@ $text['label-flags']['ro-ro'] = "Steaguri";
 $text['label-flags']['ru-ru'] = "Флаги";
 $text['label-flags']['sv-se'] = "Flaggor";
 $text['label-flags']['uk-ua'] = "Прапори";
-$text['label-flags']['zh-cn'] = "旗帜";
+$text['label-flags']['zh-cn'] = "标志";
 $text['label-flags']['ja-jp'] = "フラグ";
 $text['label-flags']['ko-kr'] = "플래그";
 
@@ -1036,7 +1036,7 @@ $text['label-account_code']['ro-ro'] = "Codul contului";
 $text['label-account_code']['ru-ru'] = "Код Учетной Записи";
 $text['label-account_code']['sv-se'] = "Kontokod";
 $text['label-account_code']['uk-ua'] = "Codul contului";
-$text['label-account_code']['zh-cn'] = "帐户代码";
+$text['label-account_code']['zh-cn'] = "计费代码";
 $text['label-account_code']['ja-jp'] = "口座番号";
 $text['label-account_code']['ko-kr'] = "계정 코드";
 
@@ -1062,7 +1062,7 @@ $text['label-view']['ro-ro'] = "Vedere";
 $text['label-view']['ru-ru'] = "Просмотр";
 $text['label-view']['sv-se'] = "Visa";
 $text['label-view']['uk-ua'] = "Перегляд";
-$text['label-view']['zh-cn'] = "看法";
+$text['label-view']['zh-cn'] = "查看";
 $text['label-view']['ja-jp'] = "意見";
 $text['label-view']['ko-kr'] = "보다";
 

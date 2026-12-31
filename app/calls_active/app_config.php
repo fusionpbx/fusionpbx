@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Активные каналы в системе";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "系统中当前活动的通道。";
 /*
  *
  * Permissions have been migrated to the active_calls app

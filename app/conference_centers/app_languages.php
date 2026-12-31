@@ -74,7 +74,7 @@ $text['title_description-conference_centers']['ro-ro'] = "Centrele de conferinț
 $text['title_description-conference_centers']['ru-ru'] = "Конференс-центр это группа конференц залов. Они могут быть организованы по загрузке, географически, или по другим критериям.";
 $text['title_description-conference_centers']['sv-se'] = "Konferenscenter är en grupp med konferensrum. De kan sorteras på kostnadscenter, geografisk placering eller andra kriterier.";
 $text['title_description-conference_centers']['uk-ua'] = "Конференц-центри є група конференц-залів. Вони можуть бути організовані МВЗ, географічно або інших критеріїв.";
-$text['title_description-conference_centers']['zh-cn'] = "会议中心是一组会议室。 它们可以按成本中心、地理位置或其他标准组织。";
+$text['title_description-conference_centers']['zh-cn'] = "会议中心由一组会议室组成，可按成本中心、地区或其他条件划分。";
 $text['title_description-conference_centers']['ja-jp'] = "カンファレンスセンターは会議室のグループです。 コストセンター、地理的に、または他の条件で編成できます。";
 $text['title_description-conference_centers']['ko-kr'] = "컨퍼런스 센터는 회의실의 그룹입니다. 해당 이용 후기에 달린 코멘트가 없습니다.";
 
@@ -100,7 +100,7 @@ $text['title_description-conference_rooms']['ro-ro'] = "Sălile de conferințe s
 $text['title_description-conference_rooms']['ru-ru'] = "Конференц-залы — это отдельные места для встреч в конференц-центре.";
 $text['title_description-conference_rooms']['sv-se'] = "Konferensrum är individuella mötesplatser inom ett konferenscenter.";
 $text['title_description-conference_rooms']['uk-ua'] = "Конференц-зали — це окремі місця для зустрічей у конференц-центрі.";
-$text['title_description-conference_rooms']['zh-cn'] = "会议室是会议中心内的单独会议地点。";
+$text['title_description-conference_rooms']['zh-cn'] = "会议室是会议中心内各自独立的会议场所。";
 $text['title_description-conference_rooms']['ja-jp'] = "カンファレンスルームは、会議センター内の個別のミーティング場所に位置しています。";
 $text['title_description-conference_rooms']['ko-kr'] = "컨퍼런스룸은 회의장 내에서 개별 회의 장소입니다.";
 
@@ -126,7 +126,7 @@ $text['label-conference_center_name']['ro-ro'] = "Nume";
 $text['label-conference_center_name']['ru-ru'] = "Имя";
 $text['label-conference_center_name']['sv-se'] = "Namn";
 $text['label-conference_center_name']['uk-ua'] = "Назва";
-$text['label-conference_center_name']['zh-cn'] = "姓名";
+$text['label-conference_center_name']['zh-cn'] = "名称";
 $text['label-conference_center_name']['ja-jp'] = "お名前";
 $text['label-conference_center_name']['ko-kr'] = "이름";
 
@@ -152,7 +152,7 @@ $text['description-conference_center_name']['ro-ro'] = "Introduceți numele cent
 $text['description-conference_center_name']['ru-ru'] = "Введите имя конференц-центра.";
 $text['description-conference_center_name']['sv-se'] = "Ange namn på konferenscenter.";
 $text['description-conference_center_name']['uk-ua'] = "Введіть назву конференц-ценру";
-$text['description-conference_center_name']['zh-cn'] = "进入会议中心名称。";
+$text['description-conference_center_name']['zh-cn'] = "输入会议中心名称。";
 $text['description-conference_center_name']['ja-jp'] = "会議センター名を入力してください。";
 $text['description-conference_center_name']['ko-kr'] = "회의 센터 이름을 입력하십시오.";
 
@@ -178,7 +178,7 @@ $text['label-conference_center_extension']['ro-ro'] = "Estensione";
 $text['label-conference_center_extension']['ru-ru'] = "Внутренний номер";
 $text['label-conference_center_extension']['sv-se'] = "Anknytning";
 $text['label-conference_center_extension']['uk-ua'] = "Розширення (Extention)";
-$text['label-conference_center_extension']['zh-cn'] = "延期";
+$text['label-conference_center_extension']['zh-cn'] = "分机";
 $text['label-conference_center_extension']['ja-jp'] = "エクステンション";
 $text['label-conference_center_extension']['ko-kr'] = "제품 정보";
 
@@ -204,7 +204,7 @@ $text['description-conference_center_extension']['ro-ro'] = "Introduceți număr
 $text['description-conference_center_extension']['ru-ru'] = "Введите внутренний номер конференц-центра.";
 $text['description-conference_center_extension']['sv-se'] = "Ange konferenscenter anknytningsnummer.";
 $text['description-conference_center_extension']['uk-ua'] = "Введіть номер розширення конференц-центру.";
-$text['description-conference_center_extension']['zh-cn'] = "进入会议中心展期。";
+$text['description-conference_center_extension']['zh-cn'] = "输入会议中心分机号。";
 $text['description-conference_center_extension']['ja-jp'] = "会議センターの延長番号を入力してください。";
 $text['description-conference_center_extension']['ko-kr'] = "회의 센터 확장 번호를 입력하십시오.";
 
@@ -230,7 +230,7 @@ $text['label-conference_center_pin_length']['ro-ro'] = "Lungimea PIN-ului";
 $text['label-conference_center_pin_length']['ru-ru'] = "Длина PIN кода";
 $text['label-conference_center_pin_length']['sv-se'] = "Pinkod längd";
 $text['label-conference_center_pin_length']['uk-ua'] = "Довжина PIN-коду ";
-$text['label-conference_center_pin_length']['zh-cn'] = "胎体长度";
+$text['label-conference_center_pin_length']['zh-cn'] = "PIN 码长度";
 $text['label-conference_center_pin_length']['ja-jp'] = "PINの長さ";
 $text['label-conference_center_pin_length']['ko-kr'] = "PIN 길이";
 
@@ -256,7 +256,7 @@ $text['description-conference_center_pin_length']['ro-ro'] = "Introduceți lungi
 $text['description-conference_center_pin_length']['ru-ru'] = "Введите минимальную длину PIN кода.";
 $text['description-conference_center_pin_length']['sv-se'] = "Ange minimum längd for pinkod.";
 $text['description-conference_center_pin_length']['uk-ua'] = "Введіть мінімальну довжину PIN-коду.";
-$text['description-conference_center_pin_length']['zh-cn'] = "进入最低生活标准长度。";
+$text['description-conference_center_pin_length']['zh-cn'] = "输入 PIN 码的最小长度。";
 $text['description-conference_center_pin_length']['ja-jp'] = "最小PIN番号を入力してください。";
 $text['description-conference_center_pin_length']['ko-kr'] = "최소 PIN 길이를 입력합니다.";
 
@@ -282,7 +282,7 @@ $text['label-email_address']['ro-ro'] = "Adresa de e-mail";
 $text['label-email_address']['ru-ru'] = "Электронная Почта";
 $text['label-email_address']['sv-se'] = "E-post";
 $text['label-email_address']['uk-ua'] = "Електронна пошта";
-$text['label-email_address']['zh-cn'] = "电子邮件地址";
+$text['label-email_address']['zh-cn'] = "电子邮箱地址";
 $text['label-email_address']['ja-jp'] = "メールアドレス";
 $text['label-email_address']['ko-kr'] = "이메일 주소";
 
@@ -308,7 +308,7 @@ $text['description-email_address']['ro-ro'] = "Opțional adresa de e-mail a conf
 $text['description-email_address']['ru-ru'] = "Электронная Почта";
 $text['description-email_address']['sv-se'] = "E-post";
 $text['description-email_address']['uk-ua'] = "Електронна пошта";
-$text['description-email_address']['zh-cn'] = "任择会议电子邮件地址。";
+$text['description-email_address']['zh-cn'] = "会议的电子邮箱地址，选填。";
 $text['description-email_address']['ja-jp'] = "オプションの会議メールアドレス。";
 $text['description-email_address']['ko-kr'] = "선택 회의 이메일 주소.";
 
@@ -334,7 +334,7 @@ $text['label-conference_center_greeting']['ro-ro'] = "Salut";
 $text['label-conference_center_greeting']['ru-ru'] = "Приветствие";
 $text['label-conference_center_greeting']['sv-se'] = "Hälsning";
 $text['label-conference_center_greeting']['uk-ua'] = "Привітання";
-$text['label-conference_center_greeting']['zh-cn'] = "招标";
+$text['label-conference_center_greeting']['zh-cn'] = "问候语";
 $text['label-conference_center_greeting']['ja-jp'] = "お問い合わせ";
 $text['label-conference_center_greeting']['ko-kr'] = "주요연혁";
 
@@ -360,7 +360,7 @@ $text['description-conference_center_greeting']['ro-ro'] = "Selectați salutul c
 $text['description-conference_center_greeting']['ru-ru'] = "Выберите приветствие, которое будет проигрываться перед входом в комнату.";
 $text['description-conference_center_greeting']['sv-se'] = "Välj hälsningsmeddelande som skall spelas upp före anslutning till konferensrummet.";
 $text['description-conference_center_greeting']['uk-ua'] = "Виберіть привітання, яке грає до вступу в конференц-зал.";
-$text['description-conference_center_greeting']['zh-cn'] = "选择在加入会议室之前的问候。 注: 没有PIN即刻。";
+$text['description-conference_center_greeting']['zh-cn'] = "选择进入会议室前播放的问候语。系统不会播放输入 PIN 码的提示。";
 $text['description-conference_center_greeting']['ja-jp'] = "会議室に参加する前に再生される挨拶を選択します。 注意: PIN プロンプトが表示されません。";
 $text['description-conference_center_greeting']['ko-kr'] = "회의실에 가입하기 전에 재생되는 인사를 선택하십시오. 참고 : PIN 프롬프트가 재생되지 않습니다.";
 
@@ -386,7 +386,7 @@ $text['label-account_code']['ro-ro'] = "Codul contului";
 $text['label-account_code']['ru-ru'] = "Код Учетной Записи";
 $text['label-account_code']['sv-se'] = "Kontokod";
 $text['label-account_code']['uk-ua'] = "Код рахунку";
-$text['label-account_code']['zh-cn'] = "账户法";
+$text['label-account_code']['zh-cn'] = "计费代码";
 $text['label-account_code']['ja-jp'] = "アカウントコード";
 $text['label-account_code']['ko-kr'] = "계정 코드";
 
@@ -412,7 +412,7 @@ $text['description-account_code']['ro-ro'] = "Introdu aici codul contului.";
 $text['description-account_code']['ru-ru'] = "Введите здесь код счета.";
 $text['description-account_code']['sv-se'] = "Ange 'account code' här.";
 $text['description-account_code']['uk-ua'] = "Введіть тут код облікового запису.";
-$text['description-account_code']['zh-cn'] = "此处加入账户代码。";
+$text['description-account_code']['zh-cn'] = "输入计费代码。";
 $text['description-account_code']['ja-jp'] = "アカウントコードを入力してください。";
 $text['description-account_code']['ko-kr'] = "계정 코드를 입력하세요.";
 
@@ -438,7 +438,7 @@ $text['label-conference_center_enabled']['ro-ro'] = "Activat";
 $text['label-conference_center_enabled']['ru-ru'] = "Включено";
 $text['label-conference_center_enabled']['sv-se'] = "Aktiverad";
 $text['label-conference_center_enabled']['uk-ua'] = "Включено";
-$text['label-conference_center_enabled']['zh-cn'] = "授权";
+$text['label-conference_center_enabled']['zh-cn'] = "已启用";
 $text['label-conference_center_enabled']['ja-jp'] = "有効化";
 $text['label-conference_center_enabled']['ko-kr'] = "이름";
 
@@ -464,7 +464,7 @@ $text['description-conference_center_enabled']['ro-ro'] = "Seleziona se abilitar
 $text['description-conference_center_enabled']['ru-ru'] = "Укажите, следует ли включить или отключить конференц-центр.";
 $text['description-conference_center_enabled']['sv-se'] = "Välj om konferenscenter skall vara aktiv eller ej.";
 $text['description-conference_center_enabled']['uk-ua'] = "Виберіть, щоб включити або відключити конференц-центр.";
-$text['description-conference_center_enabled']['zh-cn'] = "选择是否使会议中心能够运行或脱离。";
+$text['description-conference_center_enabled']['zh-cn'] = "选择是否启用会议中心。";
 $text['description-conference_center_enabled']['ja-jp'] = "会議センターを有効または無効にするかどうかを選択します。";
 $text['description-conference_center_enabled']['ko-kr'] = "회의 센터를 활성화하거나 비활성화 할 수 있는지 선택하십시오.";
 
@@ -516,7 +516,7 @@ $text['title-conference_sessions']['ro-ro'] = "Sesiuni de Conferință";
 $text['title-conference_sessions']['ru-ru'] = "Сессии конференции";
 $text['title-conference_sessions']['sv-se'] = "Konferenssessioner";
 $text['title-conference_sessions']['uk-ua'] = "Сесії конференції";
-$text['title-conference_sessions']['zh-cn'] = "会议";
+$text['title-conference_sessions']['zh-cn'] = "会议记录";
 $text['title-conference_sessions']['ja-jp'] = "会議セッション";
 $text['title-conference_sessions']['ko-kr'] = "컨퍼런스";
 
@@ -542,7 +542,7 @@ $text['title-conference_session_details']['ro-ro'] = "Detalii despre sesiunea co
 $text['title-conference_session_details']['ru-ru'] = "Детали сессии конференции";
 $text['title-conference_session_details']['sv-se'] = "Konferens Session Detaljer";
 $text['title-conference_session_details']['uk-ua'] = "Деталі сесії конференції";
-$text['title-conference_session_details']['zh-cn'] = "会议报告";
+$text['title-conference_session_details']['zh-cn'] = "会议记录详情";
 $text['title-conference_session_details']['ja-jp'] = "会議セッション詳細";
 $text['title-conference_session_details']['ko-kr'] = "컨퍼런스";
 
@@ -594,7 +594,7 @@ $text['title-conference_room']['ro-ro'] = "Sală de conferință";
 $text['title-conference_room']['ru-ru'] = "Конференц комната";
 $text['title-conference_room']['sv-se'] = "Konferensrum";
 $text['title-conference_room']['uk-ua'] = "Конференц-зал";
-$text['title-conference_room']['zh-cn'] = "纽约总部";
+$text['title-conference_room']['zh-cn'] = "会议室";
 $text['title-conference_room']['ja-jp'] = "会議室";
 $text['title-conference_room']['ko-kr'] = "회의실";
 
@@ -620,7 +620,7 @@ $text['message-unique_participant_pin']['ro-ro'] = "Vă rugăm să furnizați un
 $text['message-unique_participant_pin']['ru-ru'] = "Пожалуйста, задайте уникальный PIN код участника.";
 $text['message-unique_participant_pin']['sv-se'] = "Ange en unik PIN kod för deltagare.";
 $text['message-unique_participant_pin']['uk-ua'] = "Будь ласка, надайте унікальний PIN-код для учасника";
-$text['message-unique_participant_pin']['zh-cn'] = "请提供独一无二的参与者人数。";
+$text['message-unique_participant_pin']['zh-cn'] = "请输入未被占用的与会者 PIN 码。";
 $text['message-unique_participant_pin']['ja-jp'] = "個性的なPIN番号を入力してください。";
 $text['message-unique_participant_pin']['ko-kr'] = "독특한 참가자 PIN 번호를 제공하십시오.";
 
@@ -646,7 +646,7 @@ $text['message-unique_moderator_pin']['ro-ro'] = "Vă rugăm să furnizați un n
 $text['message-unique_moderator_pin']['ru-ru'] = "Пожалуйста, задайте уникальный PIN код модератора.";
 $text['message-unique_moderator_pin']['sv-se'] = "Ange en unik PIN kod för moderator.";
 $text['message-unique_moderator_pin']['uk-ua'] = "Будь ласка, надайте унікальний PIN-код для модератора.";
-$text['message-unique_moderator_pin']['zh-cn'] = "请提供独一无二的主持人人数。";
+$text['message-unique_moderator_pin']['zh-cn'] = "请输入未被占用的主持人 PIN 码。";
 $text['message-unique_moderator_pin']['ja-jp'] = "独自のモデレーターPIN番号を入力してください。";
 $text['message-unique_moderator_pin']['ko-kr'] = "독특한 Moderator PIN 번호를 제공하십시오.";
 
@@ -672,7 +672,7 @@ $text['message-non_unique_pin']['ro-ro'] = "Numerele PIN ale moderatorului și a
 $text['message-non_unique_pin']['ru-ru'] = "PIN коды модератора и участника должны быть уникальными.";
 $text['message-non_unique_pin']['sv-se'] = "Moderator och Deltagar PIN koder måste vara unika.";
 $text['message-non_unique_pin']['uk-ua'] = "PIN-коди модератора і учасника повинні бути унікальними.";
-$text['message-non_unique_pin']['zh-cn'] = "主持人和参与者必须具有独特性。";
+$text['message-non_unique_pin']['zh-cn'] = "主持人和与会者的 PIN 码必须不同。";
 $text['message-non_unique_pin']['ja-jp'] = "モデレータと参加者PIN番号はユニークでなければなりません。";
 $text['message-non_unique_pin']['ko-kr'] = "모더레이터 및 참가자 PIN 번호는 고유해야합니다.";
 
@@ -698,7 +698,7 @@ $text['message-minimum_pin_length']['ro-ro'] = "Lungimea PIN minimă necesară:"
 $text['message-minimum_pin_length']['ru-ru'] = "Минимальная длина PIN кода:";
 $text['message-minimum_pin_length']['sv-se'] = "Minimum läng på PIN:";
 $text['message-minimum_pin_length']['uk-ua'] = "Мінімальна довжина PIN-коду:";
-$text['message-minimum_pin_length']['zh-cn'] = "最低生活年限:";
+$text['message-minimum_pin_length']['zh-cn'] = "PIN 码最小长度：";
 $text['message-minimum_pin_length']['ja-jp'] = "必要な最低PINの長さ:";
 $text['message-minimum_pin_length']['ko-kr'] = "요구되는 최소한도 PIN 길이:";
 
@@ -724,7 +724,7 @@ $text['message-conference_center_required']['ro-ro'] = "Centru de conferințe ne
 $text['message-conference_center_required']['ru-ru'] = "Требуется конференц-зал";
 $text['message-conference_center_required']['sv-se'] = "Konferenscenter krävs";
 $text['message-conference_center_required']['uk-ua'] = "Потрібен конференц-зал";
-$text['message-conference_center_required']['zh-cn'] = "需要会议中心";
+$text['message-conference_center_required']['zh-cn'] = "请选择会议中心";
 $text['message-conference_center_required']['ja-jp'] = "会議センターが必要です";
 $text['message-conference_center_required']['ko-kr'] = "회의 센터가 필요합니다";
 
@@ -750,7 +750,7 @@ $text['label-wait_moderator']['ro-ro'] = "Sigur";
 $text['label-wait_moderator']['ru-ru'] = "Безопасно";
 $text['label-wait_moderator']['sv-se'] = "Säker";
 $text['label-wait_moderator']['uk-ua'] = "Захищено";
-$text['label-wait_moderator']['zh-cn'] = "安全";
+$text['label-wait_moderator']['zh-cn'] = "等待主持人";
 $text['label-wait_moderator']['ja-jp'] = "セキュア";
 $text['label-wait_moderator']['ko-kr'] = "제품정보";
 
@@ -802,7 +802,7 @@ $text['label-moderator_endconf']['ro-ro'] = "Moderator endconf";
 $text['label-moderator_endconf']['ru-ru'] = "модератор endconf";
 $text['label-moderator_endconf']['sv-se'] = "Moderator endconf";
 $text['label-moderator_endconf']['uk-ua'] = "Модератор endconf";
-$text['label-moderator_endconf']['zh-cn'] = "主持人终端会议";
+$text['label-moderator_endconf']['zh-cn'] = "主持人退出时结束会议";
 $text['label-moderator_endconf']['ja-jp'] = "モデレータのendconf";
 $text['label-moderator_endconf']['ko-kr'] = "최종 설정";
 
@@ -828,7 +828,7 @@ $text['label-view']['ro-ro'] = "Vedere";
 $text['label-view']['ru-ru'] = "Просмотр";
 $text['label-view']['sv-se'] = "Visa";
 $text['label-view']['uk-ua'] = "Перегляд";
-$text['label-view']['zh-cn'] = "观点";
+$text['label-view']['zh-cn'] = "查看";
 $text['label-view']['ja-jp'] = "ニュース";
 $text['label-view']['ko-kr'] = "연혁";
 
@@ -958,7 +958,7 @@ $text['label-to']['ro-ro'] = "La";
 $text['label-to']['ru-ru'] = "До";
 $text['label-to']['sv-se'] = "Till";
 $text['label-to']['uk-ua'] = "До";
-$text['label-to']['zh-cn'] = "页";
+$text['label-to']['zh-cn'] = "结束时间";
 $text['label-to']['ja-jp'] = "お問い合わせ";
 $text['label-to']['ko-kr'] = "으로";
 
@@ -984,7 +984,7 @@ $text['label-time']['ro-ro'] = "Timp";
 $text['label-time']['ru-ru'] = "Время";
 $text['label-time']['sv-se'] = "Tid";
 $text['label-time']['uk-ua'] = "Час";
-$text['label-time']['zh-cn'] = "时间";
+$text['label-time']['zh-cn'] = "时长";
 $text['label-time']['ja-jp'] = "イベント";
 $text['label-time']['ko-kr'] = "(주)";
 
@@ -1010,7 +1010,7 @@ $text['label-start']['ro-ro'] = "start";
 $text['label-start']['ru-ru'] = "Начало";
 $text['label-start']['sv-se'] = "Starta";
 $text['label-start']['uk-ua'] = "Запустити";
-$text['label-start']['zh-cn'] = "开始";
+$text['label-start']['zh-cn'] = "开始时间";
 $text['label-start']['ja-jp'] = "スタート";
 $text['label-start']['ko-kr'] = "지원하다";
 
@@ -1036,7 +1036,7 @@ $text['label-sounds']['ro-ro'] = "Sunete";
 $text['label-sounds']['ru-ru'] = "Звуки";
 $text['label-sounds']['sv-se'] = "Ljud";
 $text['label-sounds']['uk-ua'] = "Мелодії";
-$text['label-sounds']['zh-cn'] = "固体";
+$text['label-sounds']['zh-cn'] = "声音文件";
 $text['label-sounds']['ja-jp'] = "サウンド";
 $text['label-sounds']['ko-kr'] = "언어 선택";
 
@@ -1062,7 +1062,7 @@ $text['label-sessions']['ro-ro'] = "Sesiuni";
 $text['label-sessions']['ru-ru'] = "Сессии";
 $text['label-sessions']['sv-se'] = "Sessioner";
 $text['label-sessions']['uk-ua'] = "Сесії";
-$text['label-sessions']['zh-cn'] = "会议";
+$text['label-sessions']['zh-cn'] = "会议记录";
 $text['label-sessions']['ja-jp'] = "セッション";
 $text['label-sessions']['ko-kr'] = "교육과정";
 
@@ -1088,7 +1088,7 @@ $text['label-schedule']['ro-ro'] = "Programa";
 $text['label-schedule']['ru-ru'] = "Планировщик";
 $text['label-schedule']['sv-se'] = "Schema";
 $text['label-schedule']['uk-ua'] = "Розклад";
-$text['label-schedule']['zh-cn'] = "表格";
+$text['label-schedule']['zh-cn'] = "日程";
 $text['label-schedule']['ja-jp'] = "スケジュール";
 $text['label-schedule']['ko-kr'] = "연혁";
 
@@ -1140,7 +1140,7 @@ $text['label-recording']['ro-ro'] = "Înregistrare";
 $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
-$text['label-recording']['zh-cn'] = "记录";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "レコーディング";
 $text['label-recording']['ko-kr'] = "관련 기사";
 
@@ -1166,7 +1166,7 @@ $text['label-record']['ro-ro'] = "Record";
 $text['label-record']['ru-ru'] = "Запись";
 $text['label-record']['sv-se'] = "Spela In";
 $text['label-record']['uk-ua'] = "Запис";
-$text['label-record']['zh-cn'] = "记录";
+$text['label-record']['zh-cn'] = "录音";
 $text['label-record']['ja-jp'] = "レコード";
 $text['label-record']['ko-kr'] = "이름";
 
@@ -1192,7 +1192,7 @@ $text['label-profile']['ro-ro'] = "Profil";
 $text['label-profile']['ru-ru'] = "Профиль";
 $text['label-profile']['sv-se'] = "Profil";
 $text['label-profile']['uk-ua'] = "Профіль";
-$text['label-profile']['zh-cn'] = "概况";
+$text['label-profile']['zh-cn'] = "会议配置";
 $text['label-profile']['ja-jp'] = "プロフィール";
 $text['label-profile']['ko-kr'] = "제품정보";
 
@@ -1218,7 +1218,7 @@ $text['label-play']['ro-ro'] = "Joaca";
 $text['label-play']['ru-ru'] = "Воспроизвести";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
-$text['label-play']['zh-cn'] = "游乐";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "プレイ";
 $text['label-play']['ko-kr'] = "뚱 베어";
 
@@ -1244,7 +1244,7 @@ $text['label-participant-pin']['ro-ro'] = "Participant";
 $text['label-participant-pin']['ru-ru'] = "Участник";
 $text['label-participant-pin']['sv-se'] = "Deltagare";
 $text['label-participant-pin']['uk-ua'] = "Учасник";
-$text['label-participant-pin']['zh-cn'] = "参与人";
+$text['label-participant-pin']['zh-cn'] = "与会者";
 $text['label-participant-pin']['ja-jp'] = "参加資格";
 $text['label-participant-pin']['ko-kr'] = "회사 소개";
 
@@ -1296,7 +1296,7 @@ $text['label-mute']['ro-ro'] = "Mut";
 $text['label-mute']['ru-ru'] = "Отключить микрофон";
 $text['label-mute']['sv-se'] = "Mikrofon Av";
 $text['label-mute']['uk-ua'] = "Приглушити";
-$text['label-mute']['zh-cn'] = "沉默的";
+$text['label-mute']['zh-cn'] = "静音";
 $text['label-mute']['ja-jp'] = "ミュート";
 $text['label-mute']['ko-kr'] = "이름";
 
@@ -1374,7 +1374,7 @@ $text['label-members']['ro-ro'] = "Numara";
 $text['label-members']['ru-ru'] = "Всего";
 $text['label-members']['sv-se'] = "Antal";
 $text['label-members']['uk-ua'] = "Кількість";
-$text['label-members']['zh-cn'] = "数量";
+$text['label-members']['zh-cn'] = "与会人数";
 $text['label-members']['ja-jp'] = "カウント数";
 $text['label-members']['ko-kr'] = "제품정보";
 
@@ -1400,7 +1400,7 @@ $text['label-member-type-participant']['ro-ro'] = "participant";
 $text['label-member-type-participant']['ru-ru'] = "участник";
 $text['label-member-type-participant']['sv-se'] = "deltagare";
 $text['label-member-type-participant']['uk-ua'] = "учасник";
-$text['label-member-type-participant']['zh-cn'] = "参加者";
+$text['label-member-type-participant']['zh-cn'] = "与会者";
 $text['label-member-type-participant']['ja-jp'] = "参加人数";
 $text['label-member-type-participant']['ko-kr'] = "이름";
 
@@ -1452,7 +1452,7 @@ $text['label-member-pin']['ro-ro'] = "Numerele PIN";
 $text['label-member-pin']['ru-ru'] = "PIN коды";
 $text['label-member-pin']['sv-se'] = "PIN Kod";
 $text['label-member-pin']['uk-ua'] = "PIN ";
-$text['label-member-pin']['zh-cn'] = "PIN 人数";
+$text['label-member-pin']['zh-cn'] = "与会者 PIN 码";
 $text['label-member-pin']['ja-jp'] = "PIN番号";
 $text['label-member-pin']['ko-kr'] = "PIN 번호";
 
@@ -1478,7 +1478,7 @@ $text['label-max-members']['ro-ro'] = "Max membri";
 $text['label-max-members']['ru-ru'] = "Участников, не более";
 $text['label-max-members']['sv-se'] = "Max Antal Medlemmar";
 $text['label-max-members']['uk-ua'] = "Макс. учасників";
-$text['label-max-members']['zh-cn'] = "最多成员";
+$text['label-max-members']['zh-cn'] = "人数上限";
 $text['label-max-members']['ja-jp'] = "マックスメンバー";
 $text['label-max-members']['ko-kr'] = "최대 회원";
 
@@ -1504,7 +1504,7 @@ $text['label-from']['ro-ro'] = "Din";
 $text['label-from']['ru-ru'] = "От";
 $text['label-from']['sv-se'] = "Från";
 $text['label-from']['uk-ua'] = "Від";
-$text['label-from']['zh-cn'] = "收入";
+$text['label-from']['zh-cn'] = "开始时间";
 $text['label-from']['ja-jp'] = "から";
 $text['label-from']['ko-kr'] = "에서";
 
@@ -1530,7 +1530,7 @@ $text['label-exit-sound']['ro-ro'] = "Ieșiți din sunet";
 $text['label-exit-sound']['ru-ru'] = "Звук при выходе";
 $text['label-exit-sound']['sv-se'] = "Avslutningsljud";
 $text['label-exit-sound']['uk-ua'] = "Мелодія при виході";
-$text['label-exit-sound']['zh-cn'] = "货物正确";
+$text['label-exit-sound']['zh-cn'] = "离会提示音";
 $text['label-exit-sound']['ja-jp'] = "出口の音";
 $text['label-exit-sound']['ko-kr'] = "출구 소리";
 
@@ -1556,7 +1556,7 @@ $text['label-enter-sound']['ro-ro'] = "Introduceți sunet";
 $text['label-enter-sound']['ru-ru'] = "Звук при входе";
 $text['label-enter-sound']['sv-se'] = "Startljud";
 $text['label-enter-sound']['uk-ua'] = "Мелодія при вході";
-$text['label-enter-sound']['zh-cn'] = "穿透";
+$text['label-enter-sound']['zh-cn'] = "入会提示音";
 $text['label-enter-sound']['ja-jp'] = "サウンドを入力";
 $text['label-enter-sound']['ko-kr'] = "사운드 입력";
 
@@ -1582,7 +1582,7 @@ $text['label-end']['ro-ro'] = "Sfârşit";
 $text['label-end']['ru-ru'] = "Конец";
 $text['label-end']['sv-se'] = "Slut";
 $text['label-end']['uk-ua'] = "Кінець";
-$text['label-end']['zh-cn'] = "结尾";
+$text['label-end']['zh-cn'] = "结束时间";
 $text['label-end']['ja-jp'] = "終わり";
 $text['label-end']['ko-kr'] = "끝";
 
@@ -1660,7 +1660,7 @@ $text['label-details']['ro-ro'] = "Detalii";
 $text['label-details']['ru-ru'] = "Детали";
 $text['label-details']['sv-se'] = "Detaljer";
 $text['label-details']['uk-ua'] = "Деталі";
-$text['label-details']['zh-cn'] = "详细情况";
+$text['label-details']['zh-cn'] = "详细信息";
 $text['label-details']['ja-jp'] = "インフォメーション";
 $text['label-details']['ko-kr'] = "제품 정보";
 
@@ -1712,7 +1712,7 @@ $text['label-cdr']['ro-ro'] = "CDR";
 $text['label-cdr']['ru-ru'] = "CDR";
 $text['label-cdr']['sv-se'] = "CDR";
 $text['label-cdr']['uk-ua'] = "CDR ";
-$text['label-cdr']['zh-cn'] = "CDR";
+$text['label-cdr']['zh-cn'] = "呼叫详单（CDR）";
 $text['label-cdr']['ja-jp'] = "CDR";
 $text['label-cdr']['ko-kr'] = "CDR";
 
@@ -1738,7 +1738,7 @@ $text['label-caller-id-number']['ro-ro'] = "Numărul de identificare a apelantul
 $text['label-caller-id-number']['ru-ru'] = "Caller ID номер звонящего";
 $text['label-caller-id-number']['sv-se'] = "Nummerpresentation";
 $text['label-caller-id-number']['uk-ua'] = "Caller ID Номер";
-$text['label-caller-id-number']['zh-cn'] = "Caller ID号码";
+$text['label-caller-id-number']['zh-cn'] = "主叫号码";
 $text['label-caller-id-number']['ja-jp'] = "発信者ID番号";
 $text['label-caller-id-number']['ko-kr'] = "전화 번호";
 
@@ -1764,7 +1764,7 @@ $text['label-caller-id-name']['ro-ro'] = "Nume ID apelant";
 $text['label-caller-id-name']['ru-ru'] = "Caller ID имя звонящего";
 $text['label-caller-id-name']['sv-se'] = "Namnpresentation";
 $text['label-caller-id-name']['uk-ua'] = "Caller ID Ім’я";
-$text['label-caller-id-name']['zh-cn'] = "Caller ID name";
+$text['label-caller-id-name']['zh-cn'] = "主叫名称";
 $text['label-caller-id-name']['ja-jp'] = "呼び出し者 ID 名";
 $text['label-caller-id-name']['ko-kr'] = "ID 이름";
 
@@ -1790,7 +1790,7 @@ $text['label-announce_name']['ro-ro'] = "Anunțați numele";
 $text['label-announce_name']['ru-ru'] = "Анонс";
 $text['label-announce_name']['sv-se'] = "Meddela Namn";
 $text['label-announce_name']['uk-ua'] = "Анонс";
-$text['label-announce_name']['zh-cn'] = "姓名";
+$text['label-announce_name']['zh-cn'] = "播报姓名";
 $text['label-announce_name']['ja-jp'] = "発表者名";
 $text['label-announce_name']['ko-kr'] = "이름";
 
@@ -1816,7 +1816,7 @@ $text['label-announce_count']['ro-ro'] = "Anunțați numărul";
 $text['label-announce_count']['ru-ru'] = "Анонс";
 $text['label-announce_count']['sv-se'] = "Meddela Antal";
 $text['label-announce_count']['uk-ua'] = "Анонс";
-$text['label-announce_count']['zh-cn'] = "Announce州";
+$text['label-announce_count']['zh-cn'] = "播报人数";
 $text['label-announce_count']['ja-jp'] = "カウントを発表";
 $text['label-announce_count']['ko-kr'] = "공지사항";
 
@@ -1842,7 +1842,7 @@ $text['label-announce_recording']['ro-ro'] = "Anunțați înregistrarea";
 $text['label-announce_recording']['ru-ru'] = "Анонс";
 $text['label-announce_recording']['sv-se'] = "Meddela Inspelning";
 $text['label-announce_recording']['uk-ua'] = "Анонс";
-$text['label-announce_recording']['zh-cn'] = "放弃记录";
+$text['label-announce_recording']['zh-cn'] = "提示正在录音";
 $text['label-announce_recording']['ja-jp'] = "記録発表";
 $text['label-announce_recording']['ko-kr'] = "공지사항";
 
@@ -1868,7 +1868,7 @@ $text['description-users']['ro-ro'] = "Atribuiți utilizatori suplimentari ca ad
 $text['description-users']['ru-ru'] = "Назначьте дополнительных пользователей как администраторов для данной комнаты.";
 $text['description-users']['sv-se'] = "Lägg till ytterligare användare som administratörer för detta konferensrum.";
 $text['description-users']['uk-ua'] = "Зв'язати додаткових користувачів як адміністраторів цього конференц-залу.";
-$text['description-users']['zh-cn'] = "增派用户担任本会议室的管理人员。";
+$text['description-users']['zh-cn'] = "指定其他用户担任此会议室的管理员。";
 $text['description-users']['ja-jp'] = "この会議室の管理者として追加ユーザーを割り当てます。";
 $text['description-users']['ko-kr'] = "이 회의실의 관리자로 추가 사용자 할당.";
 
@@ -1894,7 +1894,7 @@ $text['description-schedule']['ro-ro'] = "Setați o dată/oră de începere și 
 $text['description-schedule']['ru-ru'] = "Установить дату / время начала и окончания для этой комнаты.";
 $text['description-schedule']['sv-se'] = "Sätt en start och stopp datum/tid för detta rum.";
 $text['description-schedule']['uk-ua'] = "Встановіть час початку/завершення для цієї кімнати.";
-$text['description-schedule']['zh-cn'] = "为这个房间规定一个起步和停工日期/时间。";
+$text['description-schedule']['zh-cn'] = "设置此会议室的开放和关闭日期及时间。";
 $text['description-schedule']['ja-jp'] = "出発日と出発日/時刻を設定します。";
 $text['description-schedule']['ko-kr'] = "이 방의 시작 및 중지 날짜 / 시간 설정.";
 
@@ -1920,7 +1920,7 @@ $text['description-room-name']['ro-ro'] = "Introduceți un nume pentru sala de c
 $text['description-room-name']['ru-ru'] = "Введите имя для комнаты.";
 $text['description-room-name']['sv-se'] = "Ange namn för detta konferensrum";
 $text['description-room-name']['uk-ua'] = "Введіть назву конференц-залу.";
-$text['description-room-name']['zh-cn'] = "进入会议室名称。";
+$text['description-room-name']['zh-cn'] = "输入会议室名称。";
 $text['description-room-name']['ja-jp'] = "会議室名を入力してください。";
 $text['description-room-name']['ko-kr'] = "회의실의 이름을 입력하십시오.";
 
@@ -1946,7 +1946,7 @@ $text['description-profile']['ro-ro'] = "פרופיל ועידה הוא אוסף
 $text['description-profile']['ru-ru'] = "Профили конференции это набор настроек для конференц-центра.";
 $text['description-profile']['sv-se'] = "Konferensprofil är en samling av inställningar för konferens centret.";
 $text['description-profile']['uk-ua'] = "Профіль конференції є колекція налаштувань для конференц-центру.";
-$text['description-profile']['zh-cn'] = "会议概况为会议中心收集环境。";
+$text['description-profile']['zh-cn'] = "会议配置包含会议中心使用的一组设置。";
 $text['description-profile']['ja-jp'] = "カンファレンスプロファイルは、会議センターの設定のコレクションです。";
 $text['description-profile']['ko-kr'] = "컨퍼런스 프로필은 회의 센터의 설정 모음입니다.";
 
@@ -1972,7 +1972,7 @@ $text['description-participant-pin']['ro-ro'] = "Numărul PIN pentru participan�
 $text['description-participant-pin']['ru-ru'] = "PIN код для участников.";
 $text['description-participant-pin']['sv-se'] = "PIN kod för deltagare";
 $text['description-participant-pin']['uk-ua'] = "PIN-код для учасників.";
-$text['description-participant-pin']['zh-cn'] = "与会者人数。";
+$text['description-participant-pin']['zh-cn'] = "与会者使用的 PIN 码。";
 $text['description-participant-pin']['ja-jp'] = "参加者のピン番号";
 $text['description-participant-pin']['ko-kr'] = "참가자의 핀 번호.";
 
@@ -1998,7 +1998,7 @@ $text['description-moderator_pin']['ro-ro'] = "Număr PIN pentru moderatori.";
 $text['description-moderator_pin']['ru-ru'] = "PIN код для модераторов.";
 $text['description-moderator_pin']['sv-se'] = "PIN kod för moderator.";
 $text['description-moderator_pin']['uk-ua'] = "PIN-код для  модераторів.";
-$text['description-moderator_pin']['zh-cn'] = "主持人人数。";
+$text['description-moderator_pin']['zh-cn'] = "主持人使用的 PIN 码。";
 $text['description-moderator_pin']['ja-jp'] = "モデレータのピン番号。";
 $text['description-moderator_pin']['ko-kr'] = "모더레이터의 핀 번호.";
 
@@ -2024,7 +2024,7 @@ $text['description-conference_sessions']['ro-ro'] = "Sesiunile de conferință s
 $text['description-conference_sessions']['ru-ru'] = "Сессии конференции - это данные журнала о конференциях.";
 $text['description-conference_sessions']['sv-se'] = "Konferenssessioner är detaljerad log om konferenserna.";
 $text['description-conference_sessions']['uk-ua'] = "Сесії конференції є даних журналу про конференції.";
-$text['description-conference_sessions']['zh-cn'] = "会议详细记录会议情况。";
+$text['description-conference_sessions']['zh-cn'] = "会议记录包含每场会议的详细日志。";
 $text['description-conference_sessions']['ja-jp'] = "会議セッションは、会議に関するログ情報です。";
 $text['description-conference_sessions']['ko-kr'] = "회의 세션은 회의에 대한 정보를 기록합니다.";
 
@@ -2050,7 +2050,7 @@ $text['description-conference_session_details']['ro-ro'] = "Sesiunile de conferi
 $text['description-conference_session_details']['ru-ru'] = "Сеансы конференции - это журнал событий конференций.";
 $text['description-conference_session_details']['sv-se'] = "Konferenssessioner är detaljerad log om konferenserna.";
 $text['description-conference_session_details']['uk-ua'] = "Сесії конференції є відомості з журналу викликів конференцій.";
-$text['description-conference_session_details']['zh-cn'] = "会议是会议呼吁的标志性细节。";
+$text['description-conference_session_details']['zh-cn'] = "会议记录包含电话会议的详细日志。";
 $text['description-conference_session_details']['ja-jp'] = "会議セッションは、会議の呼び出しのログ詳細です。";
 $text['description-conference_session_details']['ko-kr'] = "회의 회의는 회의 통화의 로그 세부 사항입니다.";
 
@@ -2076,7 +2076,7 @@ $text['description-conference_centers']['ro-ro'] = "Centrele de conferințe sunt
 $text['description-conference_centers']['ru-ru'] = "Конференц-центры это группа конференц-комнат. Они могут быть организованы по загрузке, географически, или по другим критериям.";
 $text['description-conference_centers']['sv-se'] = "Konferenscenter är en grupp med konferensrum. De kan sorteras på kostnadscenter, geografisk placering eller andra kriterier.";
 $text['description-conference_centers']['uk-ua'] = "Конференц-центри є група конференц-залів. Вони можуть бути організовані МВЗ, географічно або інших критеріїв.";
-$text['description-conference_centers']['zh-cn'] = "会议中心是一组会议室。 它们可以按成本中心、地理位置或其他标准组织。";
+$text['description-conference_centers']['zh-cn'] = "会议中心由一组会议室组成，可按成本中心、地区或其他条件划分。";
 $text['description-conference_centers']['ja-jp'] = "カンファレンスセンターは会議室のグループです。 コストセンター、地理的に、または他の条件で編成できます。";
 $text['description-conference_centers']['ko-kr'] = "컨퍼런스 센터는 회의실의 그룹입니다. 해당 이용 후기에 달린 코멘트가 없습니다.";
 
@@ -2102,7 +2102,7 @@ $text['description-conference_center']['ro-ro'] = "Centrul de conferințe este u
 $text['description-conference_center']['ru-ru'] = "Конференц-центр используется для настройки одной и более комнат и таких параметров как имя, внутренний номер, длину PIN кода, и описание.";
 $text['description-conference_center']['sv-se'] = "Konferenscenter används för att sätt aupp en eller fler konferensrum med ett namn, anknytningsnummer, PIN kod och en beskrivning.";
 $text['description-conference_center']['uk-ua'] = "Конференц-центр використовується для установки одного або декількох конференц-залів з ім'ям, додатковий номер, в необхідної довжини контактний номер та опис.";
-$text['description-conference_center']['zh-cn'] = "会议中心用来设立一个或多个会议室,名称、展期号码、所需品位长度和说明。";
+$text['description-conference_center']['zh-cn'] = "在会议中心创建一个或多个会议室，并设置名称、分机号、PIN 码最短长度及说明。";
 $text['description-conference_center']['ja-jp'] = "会議センターは、名前、延長番号、必須ピン番号の長さ、および説明の1つ以上の会議室をセットアップするために使用されます。";
 $text['description-conference_center']['ko-kr'] = "컨퍼런스 센터는 이름, 연장 번호, 필요한 핀 번호 길이 및 설명을 가진 1개 이상의 회의실을 설치하기 위하여 이용됩니다.";
 
@@ -2128,7 +2128,7 @@ $text['button-sessions']['ro-ro'] = "Sesiuni";
 $text['button-sessions']['ru-ru'] = "Сессии";
 $text['button-sessions']['sv-se'] = "Sessioner";
 $text['button-sessions']['uk-ua'] = "Сесії";
-$text['button-sessions']['zh-cn'] = "会议";
+$text['button-sessions']['zh-cn'] = "会议记录";
 $text['button-sessions']['ja-jp'] = "セッション";
 $text['button-sessions']['ko-kr'] = "교육과정";
 
@@ -2180,7 +2180,7 @@ $text['button-view_active']['ro-ro'] = "Vizualizare activă";
 $text['button-view_active']['ru-ru'] = "Просмотр Активных";
 $text['button-view_active']['sv-se'] = "Visa Aktiva";
 $text['button-view_active']['uk-ua'] = "Переглянути активний";
-$text['button-view_active']['zh-cn'] = "积极";
+$text['button-view_active']['zh-cn'] = "查看当前会议";
 $text['button-view_active']['ja-jp'] = "アクティブを見る";
 $text['button-view_active']['ko-kr'] = "연락처";
 

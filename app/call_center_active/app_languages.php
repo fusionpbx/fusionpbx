@@ -23,7 +23,7 @@ $text['title-call_center_queue_activity']['ru-ru'] = "Активность оч�
 $text['title-call_center_queue_activity']['sv-se'] = "Call Center Grupp Aktivitet";
 $text['title-call_center_queue_activity']['uk-ua'] = "Діяльність черги кол-центру";
 $text['title-call_center_queue_activity']['tr-tr'] = "Çağrı Merkezi Sıra Etkinliği";
-$text['title-call_center_queue_activity']['zh-cn'] = "呼叫中心队列活动";
+$text['title-call_center_queue_activity']['zh-cn'] = "呼叫中心队列动态";
 $text['title-call_center_queue_activity']['ja-jp'] = "コール センター キュー アクティビティ";
 $text['title-call_center_queue_activity']['ko-kr'] = "콜센터 대기열 활동";
 
@@ -50,7 +50,7 @@ $text['title-active_call_center']['ru-ru'] = "Активные Колл-цент
 $text['title-active_call_center']['sv-se'] = "Aktivt Call Center";
 $text['title-active_call_center']['uk-ua'] = "Активний Call Center";
 $text['title-active_call_center']['tr-tr'] = "Aktif Çağrı Merkezi";
-$text['title-active_call_center']['zh-cn'] = "主动呼叫中心";
+$text['title-active_call_center']['zh-cn'] = "呼叫中心监控";
 $text['title-active_call_center']['ja-jp'] = "アクティブ コール センター";
 $text['title-active_call_center']['ko-kr'] = "활성 콜 센터";
 
@@ -77,7 +77,7 @@ $text['message-confirm']['ru-ru'] = "Вы действительно хотит�
 $text['message-confirm']['sv-se'] = "Vill du verkligen göra det här?";
 $text['message-confirm']['uk-ua'] = "Ви дійсно хочете це зробити?";
 $text['message-confirm']['tr-tr'] = "Gerçekten bunu yapmak istiyor musun?";
-$text['message-confirm']['zh-cn'] = "你真的要这样做吗？";
+$text['message-confirm']['zh-cn'] = "确定要执行此操作吗？";
 $text['message-confirm']['ja-jp'] = "本当にやりたいですか？";
 $text['message-confirm']['ko-kr'] = "정말로 이것을 하시겠습니까?";
 
@@ -104,7 +104,7 @@ $text['label-waiting']['ru-ru'] = "Ожидание";
 $text['label-waiting']['sv-se'] = "Väntar";
 $text['label-waiting']['uk-ua'] = "Очікування";
 $text['label-waiting']['tr-tr'] = "Beklemek";
-$text['label-waiting']['zh-cn'] = "等待";
+$text['label-waiting']['zh-cn'] = "等待中";
 $text['label-waiting']['ja-jp'] = "待っている";
 $text['label-waiting']['ko-kr'] = "대기 중";
 
@@ -131,7 +131,7 @@ $text['label-trying']['ru-ru'] = "Попытка";
 $text['label-trying']['sv-se'] = "Försöker";
 $text['label-trying']['uk-ua'] = "Намагається";
 $text['label-trying']['tr-tr'] = "deniyorum";
-$text['label-trying']['zh-cn'] = "试";
+$text['label-trying']['zh-cn'] = "正在尝试接通";
 $text['label-trying']['ja-jp'] = "しようとしている";
 $text['label-trying']['ko-kr'] = "견딜 수 없는";
 
@@ -158,7 +158,7 @@ $text['label-transfer']['ru-ru'] = "Перевод";
 $text['label-transfer']['sv-se'] = "Överför";
 $text['label-transfer']['uk-ua'] = "Трансфер";
 $text['label-transfer']['tr-tr'] = "Aktar";
-$text['label-transfer']['zh-cn'] = "转移";
+$text['label-transfer']['zh-cn'] = "转接";
 $text['label-transfer']['ja-jp'] = "移行";
 $text['label-transfer']['ko-kr'] = "옮기다";
 
@@ -185,7 +185,7 @@ $text['label-time_base_score']['ru-ru'] = "Оценка по времени";
 $text['label-time_base_score']['sv-se'] = "Tidsbaserat Resultat";
 $text['label-time_base_score']['uk-ua'] = "Оцінка бази часу";
 $text['label-time_base_score']['tr-tr'] = "Zaman Tabanı Puanı";
-$text['label-time_base_score']['zh-cn'] = "时基分数";
+$text['label-time_base_score']['zh-cn'] = "计分时间基准";
 $text['label-time_base_score']['ja-jp'] = "タイムベーススコア";
 $text['label-time_base_score']['ko-kr'] = "시간축 점수";
 
@@ -212,7 +212,7 @@ $text['label-time']['ru-ru'] = "Время";
 $text['label-time']['sv-se'] = "Tid";
 $text['label-time']['uk-ua'] = "час";
 $text['label-time']['tr-tr'] = "Zaman";
-$text['label-time']['zh-cn'] = "时间";
+$text['label-time']['zh-cn'] = "排队时长";
 $text['label-time']['ja-jp'] = "時間";
 $text['label-time']['ko-kr'] = "시간";
 
@@ -239,7 +239,7 @@ $text['label-tier_state']['ru-ru'] = "Состояние компетенции"
 $text['label-tier_state']['sv-se'] = "Nivå Status";
 $text['label-tier_state']['uk-ua'] = "Стан рівня";
 $text['label-tier_state']['tr-tr'] = "Seviye Durumu";
-$text['label-tier_state']['zh-cn'] = "等级状态";
+$text['label-tier_state']['zh-cn'] = "分层状态";
 $text['label-tier_state']['ja-jp'] = "層の状態";
 $text['label-tier_state']['ko-kr'] = "계층 상태";
 
@@ -266,7 +266,7 @@ $text['label-tier_rules_apply']['ru-ru'] = "Применять правила к
 $text['label-tier_rules_apply']['sv-se'] = "Tillämpa nivåregler";
 $text['label-tier_rules_apply']['uk-ua'] = "Застосовуються правила рівня";
 $text['label-tier_rules_apply']['tr-tr'] = "Kademe Kuralları Geçerlidir";
-$text['label-tier_rules_apply']['zh-cn'] = "等级规则适用";
+$text['label-tier_rules_apply']['zh-cn'] = "启用分层规则";
 $text['label-tier_rules_apply']['ja-jp'] = "ティアルール適用";
 $text['label-tier_rules_apply']['ko-kr'] = "계층 규칙 적용";
 
@@ -293,7 +293,7 @@ $text['label-tier_rule_wait_second']['ru-ru'] = "Правило компетен
 $text['label-tier_rule_wait_second']['sv-se'] = "Nivåregel Väntetid i Sekunder";
 $text['label-tier_rule_wait_second']['uk-ua'] = "Правило рівня Зачекайте секунду";
 $text['label-tier_rule_wait_second']['tr-tr'] = "Kademe Kuralı İkinciyi Bekle";
-$text['label-tier_rule_wait_second']['zh-cn'] = "等级规则等待第二";
+$text['label-tier_rule_wait_second']['zh-cn'] = "分层等待时间（秒）";
 $text['label-tier_rule_wait_second']['ja-jp'] = "層ルール待機秒";
 $text['label-tier_rule_wait_second']['ko-kr'] = "계층 규칙 대기 초";
 
@@ -320,7 +320,7 @@ $text['label-tier_rule_wait_multiply_level']['ru-ru'] = "Правило комп
 $text['label-tier_rule_wait_multiply_level']['sv-se'] = "Nivåregel Väntetid Multipla Värden";
 $text['label-tier_rule_wait_multiply_level']['uk-ua'] = "Рівень Правило Очікування Множення Рівень";
 $text['label-tier_rule_wait_multiply_level']['tr-tr'] = "Katman Kuralı Bekleme Çarpma Düzeyi";
-$text['label-tier_rule_wait_multiply_level']['zh-cn'] = "Tier Rule Wait 乘法级别";
+$text['label-tier_rule_wait_multiply_level']['zh-cn'] = "等待时间乘以层级";
 $text['label-tier_rule_wait_multiply_level']['ja-jp'] = "層ルール待機乗算レベル";
 $text['label-tier_rule_wait_multiply_level']['ko-kr'] = "계층 규칙 대기 배수 수준";
 
@@ -347,7 +347,7 @@ $text['label-tier_rule_no_agent_no_wait']['ru-ru'] = "Правило компе�
 $text['label-tier_rule_no_agent_no_wait']['sv-se'] = "Nivåregel Ingen Agent Ingen Väntan";
 $text['label-tier_rule_no_agent_no_wait']['uk-ua'] = "Правило рівня Немає агентів Не чекайте";
 $text['label-tier_rule_no_agent_no_wait']['tr-tr'] = "Kademe Kuralı Temsilci Yok Bekleme Yok";
-$text['label-tier_rule_no_agent_no_wait']['zh-cn'] = "等级规则没有代理没有等待";
+$text['label-tier_rule_no_agent_no_wait']['zh-cn'] = "本层无可用座席时跳过等待";
 $text['label-tier_rule_no_agent_no_wait']['ja-jp'] = "Tier ルール No Agent No Wait";
 $text['label-tier_rule_no_agent_no_wait']['ko-kr'] = "계층 규칙 에이전트 없음 대기 없음";
 
@@ -374,7 +374,7 @@ $text['label-tier_position']['ru-ru'] = "Позиция компетенции";
 $text['label-tier_position']['sv-se'] = "Nivå Position";
 $text['label-tier_position']['uk-ua'] = "Позиція рівня";
 $text['label-tier_position']['tr-tr'] = "Seviye Konumu";
-$text['label-tier_position']['zh-cn'] = "等级位置";
+$text['label-tier_position']['zh-cn'] = "层内顺序";
 $text['label-tier_position']['ja-jp'] = "ティアの位置";
 $text['label-tier_position']['ko-kr'] = "계층 위치";
 
@@ -455,7 +455,7 @@ $text['label-strategy']['ru-ru'] = "Стратегия";
 $text['label-strategy']['sv-se'] = "Strategi";
 $text['label-strategy']['uk-ua'] = "Стратегія";
 $text['label-strategy']['tr-tr'] = "Strateji";
-$text['label-strategy']['zh-cn'] = "战略";
+$text['label-strategy']['zh-cn'] = "分配策略";
 $text['label-strategy']['ja-jp'] = "ストラテジー";
 $text['label-strategy']['ko-kr'] = "전략";
 
@@ -482,7 +482,7 @@ $text['label-last_bridge_end']['ru-ru'] = "Последний звонок";
 $text['label-last_bridge_end']['sv-se'] = "Sista chansen";
 $text['label-last_bridge_end']['uk-ua'] = "Останній дзвінок";
 $text['label-last_bridge_end']['tr-tr'] = "Son çağrı";
-$text['label-last_bridge_end']['zh-cn'] = "最后一次通话";
+$text['label-last_bridge_end']['zh-cn'] = "距上次通话结束";
 $text['label-last_bridge_end']['ja-jp'] = "ラスト・オーダー";
 $text['label-last_bridge_end']['ko-kr'] = "마지막 호출";
 
@@ -509,7 +509,7 @@ $text['label-status_change']['ru-ru'] = "Изменения статуса";
 $text['label-status_change']['sv-se'] = "Status Ändrad";
 $text['label-status_change']['uk-ua'] = "Зміна статусу";
 $text['label-status_change']['tr-tr'] = "Durum değişikliği";
-$text['label-status_change']['zh-cn'] = "状态改变";
+$text['label-status_change']['zh-cn'] = "当前状态持续时间";
 $text['label-status_change']['ja-jp'] = "ステータス変更";
 $text['label-status_change']['ko-kr'] = "상태 변경";
 
@@ -536,7 +536,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -563,7 +563,7 @@ $text['description-status']['ru-ru'] = "Вышел из системы — не 
 $text['description-status']['sv-se'] = "Utloggad - Kan inte ta emot kösamtal.\nTillgänglig - Klar att ta emot kösamtal.\nTillgänglig (på begäran) - Status kommer att ställas in på 'Idle' när samtalet avslutas (inte automatiskt inställt på 'Väntar').\nPå paus - Fortfarande inloggad, men tar inte emot kösamtal.";
 $text['description-status']['uk-ua'] = "Вийшов із системи – неможливо отримати виклики в черзі.\nДоступно – готовий приймати виклики в черзі.\nДоступно (на вимогу) – стан буде встановлено на «Неактивний» після завершення виклику (не автоматично встановлено на «Очікування»).\nНа перерві – Ви все ще ввійшли, але не отримуватимете викликів із черги.";
 $text['description-status']['tr-tr'] = "Oturum Kapatıldı - Sıradaki çağrılar alınamıyor.\nKullanılabilir - Sıradaki çağrıları almaya hazır.\nKullanılabilir (İstek Üzerine) - Çağrı sona erdiğinde durum 'Boşta' olarak ayarlanacaktır (otomatik olarak 'Bekleme' olarak ayarlanmaz).\nArada - Hala Oturum açmış durumdasınız ancak sıradaki çağrıları alamayacaksınız.";
-$text['description-status']['zh-cn'] = "已注销 - 无法接收队列呼叫。\n可用 - 准备好接收队列呼叫。\n可用（按需） - 一旦呼叫结束，状态将设置为“空闲”（不会自动设置为“等待”）。\n中断时 - 仍处于登录状态，但不会接收队列呼叫。";
+$text['description-status']['zh-cn'] = "已签出（Logged Out）：不接收队列呼叫。\n就绪（Available）：可以接收队列呼叫。\n就绪（按需接听）（Available (On Demand)）：通话结束后进入“空闲”状态，不会自动进入“等待中”状态。\n小休（On Break）：\t仍处于签入状态，但不接收队列呼叫。";
 $text['description-status']['ja-jp'] = "ログアウト - キュー コールを受信できません。\n利用可能 - キュー コールを受信する準備ができています。\n利用可能 (オンデマンド) - 通話が終了すると、状態は「アイドル」に設定されます (自動的に「待機中」には設定されません)。\n休憩中 - まだログインしていますが、キュー呼び出しを受信しません。";
 $text['description-status']['ko-kr'] = "로그아웃됨 - 대기열 호출을 받을 수 없습니다.\n사용 가능 - 대기열 호출을 받을 준비가 되었습니다.\n사용 가능(요청 시) - 통화가 종료되면 상태가 '유휴'로 설정됩니다('대기 중'으로 자동 설정되지 않음).\n휴식 중 - 여전히 로그인되어 있지만 대기열 통화를 받지 않습니다.";
 
@@ -590,7 +590,7 @@ $text['label-state']['ru-ru'] = "Состояние";
 $text['label-state']['sv-se'] = "Tillstånd";
 $text['label-state']['uk-ua'] = "Держава";
 $text['label-state']['tr-tr'] = "Durum";
-$text['label-state']['zh-cn'] = "状态";
+$text['label-state']['zh-cn'] = "呼叫状态";
 $text['label-state']['ja-jp'] = "州";
 $text['label-state']['ko-kr'] = "상태";
 
@@ -617,7 +617,7 @@ $text['description-state']['ru-ru'] = "Бездействие — ничего �
 $text['description-state']['sv-se'] = "Inaktiv - Gör ingenting, inga samtal ges.\nVäntar - Redo att ta emot samtal.\nTar emot - Ett kösamtal erbjuds just nu till agenten.\nI ett kösamtal - För närvarande i ett kösamtal.";
 $text['description-state']['uk-ua'] = "Неактивний – нічого не робить, виклики не надходять.\nОчікування – готовий приймати виклики.\nОтримання – агенту наразі пропонується виклик із черги.\nВиклик із черги – наразі виклик із черги.";
 $text['description-state']['tr-tr'] = "Idle - Does nothing, no calls are given.\nWaiting - Ready to receive calls.\nReceiving - A queue call is currently being offered to the agent.\nIn a queue call - Currently on a queue call.";
-$text['description-state']['zh-cn'] = "空闲 - 不执行任何操作，不会发出任何呼叫。\n等待 - 准备好接收呼叫。\n正在接收 - 当前正在向客服人员提供队列呼叫。\n队列呼叫中 - 当前正在进行队列呼叫。";
+$text['description-state']['zh-cn'] = "空闲（Idle）：不分配呼叫。\n等待中（Waiting）：准备接收呼叫。\n来电待接（Receiving）：队列呼叫已分配给此座席，等待接听。\n队列通话中（In a queue call）：座席正在处理队列呼叫。";
 $text['description-state']['ja-jp'] = "アイドル - 何もせず、通話は行われません。\n待機中 - 通話を受信する準備ができています。\n受信中 - 現在エージェントにキュー コールが提供されています。\nキュー コール中 - 現在キュー コール中です。";
 $text['description-state']['ko-kr'] = "유휴 - 아무것도 하지 않고 통화가 제공되지 않습니다.\n대기 중 - 전화를 받을 준비가 되었습니다.\n수신 중 - 현재 상담원에게 대기열 통화가 제공되고 있습니다.\n대기열 통화 중 - 현재 대기열 통화 중입니다.";
 
@@ -644,7 +644,7 @@ $text['label-record_template']['ru-ru'] = "Шаблон записи";
 $text['label-record_template']['sv-se'] = "Spela In Mall";
 $text['label-record_template']['uk-ua'] = "Шаблон запису";
 $text['label-record_template']['tr-tr'] = "Kayıt Şablonu";
-$text['label-record_template']['zh-cn'] = "记录模板";
+$text['label-record_template']['zh-cn'] = "录音模板";
 $text['label-record_template']['ja-jp'] = "記録テンプレート";
 $text['label-record_template']['ko-kr'] = "레코드 템플릿";
 
@@ -752,7 +752,7 @@ $text['label-number']['ru-ru'] = "Номер";
 $text['label-number']['sv-se'] = "Nummer";
 $text['label-number']['uk-ua'] = "Номер";
 $text['label-number']['tr-tr'] = "Sayı";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "号码";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -779,7 +779,7 @@ $text['label-music_on_hold']['ru-ru'] = "Музыка на удержании";
 $text['label-music_on_hold']['sv-se'] = "Väntmusik";
 $text['label-music_on_hold']['uk-ua'] = "Музика на утриманні";
 $text['label-music_on_hold']['tr-tr'] = "Beklemedeki Müzik";
-$text['label-music_on_hold']['zh-cn'] = "保留音乐";
+$text['label-music_on_hold']['zh-cn'] = "保持音乐";
 $text['label-music_on_hold']['ja-jp'] = "保留音";
 $text['label-music_on_hold']['ko-kr'] = "음악 보류";
 
@@ -806,7 +806,7 @@ $text['label-missed']['ru-ru'] = "Пропущенный";
 $text['label-missed']['sv-se'] = "Missade";
 $text['label-missed']['uk-ua'] = "Пропущений";
 $text['label-missed']['tr-tr'] = "Kaçırıldı";
-$text['label-missed']['zh-cn'] = "错过了";
+$text['label-missed']['zh-cn'] = "未接";
 $text['label-missed']['ja-jp'] = "逃した";
 $text['label-missed']['ko-kr'] = "놓친";
 
@@ -833,7 +833,7 @@ $text['label-max_wait_time_with_no_agent']['ru-ru'] = "Максимальное 
 $text['label-max_wait_time_with_no_agent']['sv-se'] = "Max Vänt Tid (Ingen Agent)";
 $text['label-max_wait_time_with_no_agent']['uk-ua'] = "Максимальний час очікування без агента";
 $text['label-max_wait_time_with_no_agent']['tr-tr'] = "Temsilci Olmadan Maksimum Bekleme Süresi";
-$text['label-max_wait_time_with_no_agent']['zh-cn'] = "无代理的最长等待时间";
+$text['label-max_wait_time_with_no_agent']['zh-cn'] = "无座席时的最长等待时间";
 $text['label-max_wait_time_with_no_agent']['ja-jp'] = "エージェントなしの最大待機時間";
 $text['label-max_wait_time_with_no_agent']['ko-kr'] = "에이전트 없는 최대 대기 시간";
 
@@ -887,7 +887,7 @@ $text['label-extension']['ru-ru'] = "Внутренний номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -914,7 +914,7 @@ $text['label-eavesdrop']['ru-ru'] = "Подслушать";
 $text['label-eavesdrop']['sv-se'] = "Medlyssning";
 $text['label-eavesdrop']['uk-ua'] = "Підслуховувати";
 $text['label-eavesdrop']['tr-tr'] = "Kulak misafiri olmak";
-$text['label-eavesdrop']['zh-cn'] = "窃听";
+$text['label-eavesdrop']['zh-cn'] = "监听";
 $text['label-eavesdrop']['ja-jp'] = "盗聴";
 $text['label-eavesdrop']['ko-kr'] = "엿듣다";
 
@@ -941,7 +941,7 @@ $text['label-discard_abandoned_after']['ru-ru'] = "Сбросить вызов �
 $text['label-discard_abandoned_after']['sv-se'] = "Uteslut Övergivna Efter ";
 $text['label-discard_abandoned_after']['uk-ua'] = "Відкинути покинуте після";
 $text['label-discard_abandoned_after']['tr-tr'] = "Daha Sonra Terk Edilenleri At";
-$text['label-discard_abandoned_after']['zh-cn'] = "放弃后放弃";
+$text['label-discard_abandoned_after']['zh-cn'] = "放弃呼叫的保留时间";
 $text['label-discard_abandoned_after']['ja-jp'] = "次の後に放棄されたものを破棄";
 $text['label-discard_abandoned_after']['ko-kr'] = "폐기 후 폐기";
 
@@ -968,7 +968,7 @@ $text['label-call']['ru-ru'] = "Вызов";
 $text['label-call']['sv-se'] = "Samtal";
 $text['label-call']['uk-ua'] = "Телефонуйте";
 $text['label-call']['tr-tr'] = "Arama";
-$text['label-call']['zh-cn'] = "称呼";
+$text['label-call']['zh-cn'] = "呼叫";
 $text['label-call']['ja-jp'] = "電話";
 $text['label-call']['ko-kr'] = "부르다";
 
@@ -995,7 +995,7 @@ $text['label-answered']['ru-ru'] = "Отвеченый";
 $text['label-answered']['sv-se'] = "Besvarad";
 $text['label-answered']['uk-ua'] = "відповів";
 $text['label-answered']['tr-tr'] = "Yanıtlandı";
-$text['label-answered']['zh-cn'] = "已回答";
+$text['label-answered']['zh-cn'] = "已应答";
 $text['label-answered']['ja-jp'] = "回答済み";
 $text['label-answered']['ko-kr'] = "대답했다";
 
@@ -1022,7 +1022,7 @@ $text['label-agent']['ru-ru'] = "Оператор";
 $text['label-agent']['sv-se'] = "Agent";
 $text['label-agent']['uk-ua'] = "Агент";
 $text['label-agent']['tr-tr'] = "Ajan";
-$text['label-agent']['zh-cn'] = "代理人";
+$text['label-agent']['zh-cn'] = "座席";
 $text['label-agent']['ja-jp'] = "エージェント";
 $text['label-agent']['ko-kr'] = "대리인";
 
@@ -1049,7 +1049,7 @@ $text['label-abandoned_resume_allowed']['ru-ru'] = "Разрешить восс�
 $text['label-abandoned_resume_allowed']['sv-se'] = "Återuppta Övergivna Tillåtet";
 $text['label-abandoned_resume_allowed']['uk-ua'] = "Залишене резюме дозволено";
 $text['label-abandoned_resume_allowed']['tr-tr'] = "Terk Edilmiş Özgeçmişe İzin Verildi";
-$text['label-abandoned_resume_allowed']['zh-cn'] = "允许放弃简历";
+$text['label-abandoned_resume_allowed']['zh-cn'] = "允许恢复排队位置";
 $text['label-abandoned_resume_allowed']['ja-jp'] = "放棄された履歴書を許可";
 $text['label-abandoned_resume_allowed']['ko-kr'] = "포기한 이력서 허용";
 
@@ -1076,7 +1076,7 @@ $text['header-agents']['ru-ru'] = "Операторы";
 $text['header-agents']['sv-se'] = "Agenter";
 $text['header-agents']['uk-ua'] = "Агенти";
 $text['header-agents']['tr-tr'] = "Agents";
-$text['header-agents']['zh-cn'] = "代理商";
+$text['header-agents']['zh-cn'] = "座席";
 $text['header-agents']['ja-jp'] = "エージェント";
 $text['header-agents']['ko-kr'] = "자치령 대표";
 
@@ -1103,7 +1103,7 @@ $text['header-active_call_center']['ru-ru'] = "Активный Колл-цен�
 $text['header-active_call_center']['sv-se'] = "Aktivt Call Center";
 $text['header-active_call_center']['uk-ua'] = "Активний Call Center";
 $text['header-active_call_center']['tr-tr'] = "Aktif Çağrı Merkezi";
-$text['header-active_call_center']['zh-cn'] = "主动呼叫中心";
+$text['header-active_call_center']['zh-cn'] = "呼叫中心监控";
 $text['header-active_call_center']['ja-jp'] = "アクティブ コール センター";
 $text['header-active_call_center']['ko-kr'] = "활성 콜 센터";
 
@@ -1130,7 +1130,7 @@ $text['description-queue']['ru-ru'] = "Текущий список звонящ�
 $text['description-queue']['sv-se'] = "Aktuell lista med samtal i kö";
 $text['description-queue']['uk-ua'] = "Поточний список абонентів у черзі наведено нижче.";
 $text['description-queue']['tr-tr'] = "Kuyruktaki arayanların güncel listesi aşağıdadır.";
-$text['description-queue']['zh-cn'] = "队列中的当前呼叫者列表如下。";
+$text['description-queue']['zh-cn'] = "下方列出当前在队列中等待的主叫方。";
 $text['description-queue']['ja-jp'] = "キュー内の発信者の現在のリストは次のとおりです。";
 $text['description-queue']['ko-kr'] = "대기열에 있는 현재 발신자 목록은 다음과 같습니다.";
 
@@ -1157,7 +1157,7 @@ $text['description-agents']['ru-ru'] = "Текущий список операт
 $text['description-agents']['sv-se'] = "Aktuell lista med Agenter";
 $text['description-agents']['uk-ua'] = "Поточний список агентів наведено нижче.";
 $text['description-agents']['tr-tr'] = "Güncel acente listesi aşağıdadır.";
-$text['description-agents']['zh-cn'] = "当前的代理列表如下。";
+$text['description-agents']['zh-cn'] = "下方列出当前座席。";
 $text['description-agents']['ja-jp'] = "現在のエージェントのリストは以下のとおりです。";
 $text['description-agents']['ko-kr'] = "현재 에이전트 목록은 다음과 같습니다.";
 
@@ -1184,7 +1184,7 @@ $text['description-active_call_center']['ru-ru'] = "Выберите очере�
 $text['description-active_call_center']['sv-se'] = "Välj en Call Center Grupp från listan nedan för att se dess aktivitet";
 $text['description-active_call_center']['uk-ua'] = "Виберіть чергу кол-центру зі списку нижче, щоб переглянути його активність.";
 $text['description-active_call_center']['tr-tr'] = "Etkinliğini görüntülemek için aşağıdaki listeden bir Çağrı Merkezi Kuyruğu seçin.";
-$text['description-active_call_center']['zh-cn'] = "从下面的列表中选择呼叫中心队列以查看其活动。";
+$text['description-active_call_center']['zh-cn'] = "从下方选择呼叫中心队列，查看队列动态。";
 $text['description-active_call_center']['ja-jp'] = "以下のリストからコール センター キューを選択して、そのアクティビティを表示します。";
 $text['description-active_call_center']['ko-kr'] = "활동을 보려면 아래 목록에서 콜 센터 대기열을 선택하십시오.";
 
@@ -1211,7 +1211,7 @@ $text['label-available']['ru-ru'] = "Доступно";
 $text['label-available']['sv-se'] = "Tillgänglig";
 $text['label-available']['uk-ua'] = "Доступний";
 $text['label-available']['tr-tr'] = "Kullanılabilir";
-$text['label-available']['zh-cn'] = "可用";
+$text['label-available']['zh-cn'] = "就绪";
 $text['label-available']['ja-jp'] = "利用可能";
 $text['label-available']['ko-kr'] = "사용 가능";
 
@@ -1238,7 +1238,7 @@ $text['label-available_on_demand']['ru-ru'] = "Доступно (по запро
 $text['label-available_on_demand']['sv-se'] = "Tillgänglig (på begäran)";
 $text['label-available_on_demand']['uk-ua'] = "Доступний (за запитом)";
 $text['label-available_on_demand']['tr-tr'] = "İsteğe Göre Kullanılabilir";
-$text['label-available_on_demand']['zh-cn'] = "按需可用";
+$text['label-available_on_demand']['zh-cn'] = "就绪（按需接听）";
 $text['label-available_on_demand']['ja-jp'] = "需要時に利用可能";
 $text['label-available_on_demand']['ko-kr'] = "요청 시 사용 가능";
 
@@ -1292,7 +1292,7 @@ $text['label-on_break']['ru-ru'] = "Перерыв";
 $text['label-on_break']['sv-se'] = "Paus";
 $text['label-on_break']['uk-ua'] = "В паузі";
 $text['label-on_break']['tr-tr'] = "Mola";
-$text['label-on_break']['zh-cn'] = "休息中";
+$text['label-on_break']['zh-cn'] = "小休";
 $text['label-on_break']['ja-jp'] = "休憩中";
 $text['label-on_break']['ko-kr'] = "쉬는 시간";
 
@@ -1319,6 +1319,6 @@ $text['label-logged_out']['ru-ru'] = "Вышел из системы";
 $text['label-logged_out']['sv-se'] = "Utloggad";
 $text['label-logged_out']['uk-ua'] = "Вийшов з системи";
 $text['label-logged_out']['tr-tr'] = "Çıkış Yapıldı";
-$text['label-logged_out']['zh-cn'] = "已注销";
+$text['label-logged_out']['zh-cn'] = "已签出";
 $text['label-logged_out']['ja-jp'] = "ログアウト";
 $text['label-logged_out']['ko-kr'] = "로그아웃됨";

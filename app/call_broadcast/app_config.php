@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "立即发起群呼或预约群呼。应答后，将呼叫接至分机、IVR 菜单、会议室或其他号码。";
 
 	//permission details
 		$y=0;

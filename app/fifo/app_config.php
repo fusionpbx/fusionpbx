@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "来电按到达顺序排队等候接听，这类队列也称为先进先出（FIFO）队列。";
 
 	//destination details
 		$y=0;

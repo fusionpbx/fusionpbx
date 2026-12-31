@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Вызов по клику";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Klicka för att ringa";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Натисніть, щоб викликати";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "点击通话";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "点击拨号";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "電話するにはクリック";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "클릭 투 콜";
 	$apps[$x]['menu'][$y]['uuid'] = "f862556f-9ddd-2697-fdf4-bed08ec63aa5";

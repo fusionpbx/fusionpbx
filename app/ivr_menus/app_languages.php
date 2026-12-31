@@ -23,7 +23,7 @@ $text['title-option_edit']['ru-ru'] = "Редактор параметров Г�
 $text['title-option_edit']['sv-se'] = "Ändra knappvalsmeny Val";
 $text['title-option_edit']['uk-ua'] = "Відео Параметри меню Редагування";
 $text['title-option_edit']['tr-tr'] = "IVR Menü Seçeneği Düzenle";
-$text['title-option_edit']['zh-cn'] = "页: 1 Menu Alternative Edit";
+$text['title-option_edit']['zh-cn'] = "编辑 IVR 菜单选项";
 $text['title-option_edit']['ja-jp'] = "IVRについて メニューオプション編集";
 $text['title-option_edit']['ko-kr'] = "아이VR 메뉴 옵션 편집";
 
@@ -50,7 +50,7 @@ $text['title-option_add']['ru-ru'] = "Добавить опции Голосов
 $text['title-option_add']['sv-se'] = "Lägg Till knappvalsmeny Val";
 $text['title-option_add']['uk-ua'] = "Параметри меню IVR Додати";
 $text['title-option_add']['tr-tr'] = "IVR Menü Seçenek Ekle";
-$text['title-option_add']['zh-cn'] = "IVR 菜单选项 添加";
+$text['title-option_add']['zh-cn'] = "添加 IVR 菜单选项";
 $text['title-option_add']['ja-jp'] = "IVR メニュー オプションの追加";
 $text['title-option_add']['ko-kr'] = "IVR 메뉴 옵션 추가";
 
@@ -77,7 +77,7 @@ $text['title-ivr_menus']['ru-ru'] = "Голосовые Меню (IVR)";
 $text['title-ivr_menus']['sv-se'] = "Knappvalsmenyer";
 $text['title-ivr_menus']['uk-ua'] = "Відео Кошик";
 $text['title-ivr_menus']['tr-tr'] = "IVR Menüleri";
-$text['title-ivr_menus']['zh-cn'] = "IVR 菜单";
+$text['title-ivr_menus']['zh-cn'] = "交互式话音应答（IVR）菜单";
 $text['title-ivr_menus']['ja-jp'] = "IVRメニュー";
 $text['title-ivr_menus']['ko-kr'] = "IVR 메뉴";
 
@@ -104,7 +104,7 @@ $text['title-ivr_menu']['ru-ru'] = "Голосовое Меню (IVR)";
 $text['title-ivr_menu']['sv-se'] = "Knappvalsmeny";
 $text['title-ivr_menu']['uk-ua'] = "IVR меню";
 $text['title-ivr_menu']['tr-tr'] = "IVR Menüsü";
-$text['title-ivr_menu']['zh-cn'] = "IVR 菜单";
+$text['title-ivr_menu']['zh-cn'] = "交互式话音应答（IVR）菜单";
 $text['title-ivr_menu']['ja-jp'] = "IVRメニュー";
 $text['title-ivr_menu']['ko-kr'] = "IVR 메뉴";
 
@@ -131,7 +131,7 @@ $text['title-ivr_menus_sub']['ru-ru'] = "Суб-опции Голосового 
 $text['title-ivr_menus_sub']['sv-se'] = "Knappvalsmenyer - Sub";
 $text['title-ivr_menus_sub']['uk-ua'] = "IVR меню - суб";
 $text['title-ivr_menus_sub']['tr-tr'] = "IVR Menüleri - Alt";
-$text['title-ivr_menus_sub']['zh-cn'] = "IVR 菜单 - 子";
+$text['title-ivr_menus_sub']['zh-cn'] = "IVR 子菜单";
 $text['title-ivr_menus_sub']['ja-jp'] = "IVR メニュー - サブ";
 $text['title-ivr_menus_sub']['ko-kr'] = "IVR 메뉴 - 하위";
 
@@ -158,7 +158,7 @@ $text['title-ivr_menus_other']['ru-ru'] = "Суб-опции Голосовог�
 $text['title-ivr_menus_other']['sv-se'] = "Knappvalsmenyer - Other";
 $text['title-ivr_menus_other']['uk-ua'] = "Відео Кошик Інше";
 $text['title-ivr_menus_other']['tr-tr'] = "IVR Menüleri - Diğer";
-$text['title-ivr_menus_other']['zh-cn'] = "IVR 菜单 - 其他";
+$text['title-ivr_menus_other']['zh-cn'] = "其他 IVR 菜单";
 $text['title-ivr_menus_other']['ja-jp'] = "IVR メニュー - その他";
 $text['title-ivr_menus_other']['ko-kr'] = "IVR 메뉴 - 기타";
 
@@ -185,7 +185,7 @@ $text['option-exit']['ru-ru'] = "Выход";
 $text['option-exit']['sv-se'] = "exit";
 $text['option-exit']['uk-ua'] = "Вступ";
 $text['option-exit']['tr-tr'] = "çıkış";
-$text['option-exit']['zh-cn'] = "出口";
+$text['option-exit']['zh-cn'] = "退出菜单";
 $text['option-exit']['ja-jp'] = "出口";
 $text['option-exit']['ko-kr'] = "출구";
 
@@ -212,7 +212,7 @@ $text['option-top']['ru-ru'] = "топ";
 $text['option-top']['sv-se'] = "Topp";
 $text['option-top']['uk-ua'] = "Топ";
 $text['option-top']['tr-tr'] = "Tepe";
-$text['option-top']['zh-cn'] = "顶部";
+$text['option-top']['zh-cn'] = "返回主菜单";
 $text['option-top']['ja-jp'] = "上";
 $text['option-top']['ko-kr'] = "맨 위";
 
@@ -239,7 +239,7 @@ $text['option-back']['ru-ru'] = "Назад";
 $text['option-back']['sv-se'] = "Tillbaka";
 $text['option-back']['uk-ua'] = "Зареєструватися";
 $text['option-back']['tr-tr'] = "Geri";
-$text['option-back']['zh-cn'] = "后退";
+$text['option-back']['zh-cn'] = "返回上级菜单";
 $text['option-back']['ja-jp'] = "戻る";
 $text['option-back']['ko-kr'] = "뒤쪽에";
 
@@ -266,7 +266,7 @@ $text['message-maximum_ivr_menus']['ru-ru'] = "Максимальное Голо
 $text['message-maximum_ivr_menus']['sv-se'] = "Max Antal knappvalsmenyer: ";
 $text['message-maximum_ivr_menus']['uk-ua'] = "Максимальний IVR Меню:";
 $text['message-maximum_ivr_menus']['tr-tr'] = "Maksimum IVR Menüleri:";
-$text['message-maximum_ivr_menus']['zh-cn'] = "最大 IVR 菜单：";
+$text['message-maximum_ivr_menus']['zh-cn'] = "IVR 菜单数量上限：";
 $text['message-maximum_ivr_menus']['ja-jp'] = "最大 IVR メニュー:";
 $text['message-maximum_ivr_menus']['ko-kr'] = "최대 IVR 메뉴:";
 
@@ -293,7 +293,7 @@ $text['message-invalid_option_digits']['ru-ru'] = "Недопустимый кл
 $text['message-invalid_option_digits']['sv-se'] = "Ogiltig nyckel för IVR-menyalternativ. Nyckeln innehåller ogiltiga tecken och sparades inte.";
 $text['message-invalid_option_digits']['uk-ua'] = "Неприпустимий ключ опції голосового меню (IVR). Ключ містить неприпустимі символи і не був збережений.";
 $text['message-invalid_option_digits']['tr-tr'] = "Geçersiz IVR menü seçeneği anahtarı. Anahtar geçersiz karakterler içeriyor ve kaydedilmedi.";
-$text['message-invalid_option_digits']['zh-cn'] = "无效的 IVR 菜单选项密钥。密钥包含无效字符，未保存。";
+$text['message-invalid_option_digits']['zh-cn'] = "IVR 菜单选项的按键包含无效字符，未保存。";
 $text['message-invalid_option_digits']['ja-jp'] = "無効な IVR メニューオプションキーです。キーに無効な文字が含まれているため、保存されませんでした。";
 $text['message-invalid_option_digits']['ko-kr'] = "잘못된 IVR 메뉴 옵션 키입니다. 키에 잘못된 문자가 포함되어 저장되지 않았습니다.";
 
@@ -320,7 +320,7 @@ $text['label-tts_voice']['ru-ru'] = "TTS Голосового Синтезато
 $text['label-tts_voice']['sv-se'] = "TTS Voice";
 $text['label-tts_voice']['uk-ua'] = "ТТС Голосування";
 $text['label-tts_voice']['tr-tr'] = "TTS Sesi";
-$text['label-tts_voice']['zh-cn'] = "文字转语音";
+$text['label-tts_voice']['zh-cn'] = "语音合成音色";
 $text['label-tts_voice']['ja-jp'] = "テキスト読み上げ音声";
 $text['label-tts_voice']['ko-kr'] = "텍스트 음성 변환 음성";
 
@@ -374,7 +374,7 @@ $text['label-timeout']['ru-ru'] = "Тайм-аут";
 $text['label-timeout']['sv-se'] = "Tidsgräns";
 $text['label-timeout']['uk-ua'] = "Розклад";
 $text['label-timeout']['tr-tr'] = "Zaman aşımı";
-$text['label-timeout']['zh-cn'] = "暂停";
+$text['label-timeout']['zh-cn'] = "超时时间";
 $text['label-timeout']['ja-jp'] = "タイムアウト";
 $text['label-timeout']['ko-kr'] = "타임아웃";
 
@@ -401,7 +401,7 @@ $text['label-ring_back']['ru-ru'] = "Контроль посылки вызов�
 $text['label-ring_back']['sv-se'] = "Ring Tillbaka";
 $text['label-ring_back']['uk-ua'] = "Кільце назад";
 $text['label-ring_back']['tr-tr'] = "Geri Çal";
-$text['label-ring_back']['zh-cn'] = "回电";
+$text['label-ring_back']['zh-cn'] = "回铃音";
 $text['label-ring_back']['ja-jp'] = "リングバック";
 $text['label-ring_back']['ko-kr'] = "링백";
 
@@ -455,7 +455,7 @@ $text['label-option']['ru-ru'] = "Опция";
 $text['label-option']['sv-se'] = "Val";
 $text['label-option']['uk-ua'] = "Додатково";
 $text['label-option']['tr-tr'] = "Seçenek";
-$text['label-option']['zh-cn'] = "选项";
+$text['label-option']['zh-cn'] = "按键";
 $text['label-option']['ja-jp'] = "オプション";
 $text['label-option']['ko-kr'] = "옵션";
 
@@ -482,7 +482,7 @@ $text['label-max_timeouts']['ru-ru'] = "Максимальное время ож
 $text['label-max_timeouts']['sv-se'] = "Max Tidsgräns";
 $text['label-max_timeouts']['uk-ua'] = "Макс Часу";
 $text['label-max_timeouts']['tr-tr'] = "Maksimum Zaman Aşımı";
-$text['label-max_timeouts']['zh-cn'] = "最大超时";
+$text['label-max_timeouts']['zh-cn'] = "超时次数上限";
 $text['label-max_timeouts']['ja-jp'] = "最大タイムアウト数";
 $text['label-max_timeouts']['ko-kr'] = "최대 시간 제한";
 
@@ -509,7 +509,7 @@ $text['label-max_failures']['ru-ru'] = "Максимальное количес�
 $text['label-max_failures']['sv-se'] = "Max Fel";
 $text['label-max_failures']['uk-ua'] = "Макс Неспроможність";
 $text['label-max_failures']['tr-tr'] = "Maksimum Arıza";
-$text['label-max_failures']['zh-cn'] = "最大失败";
+$text['label-max_failures']['zh-cn'] = "失败次数上限";
 $text['label-max_failures']['ja-jp'] = "最大失敗数";
 $text['label-max_failures']['ko-kr'] = "최대 실패";
 
@@ -536,7 +536,7 @@ $text['label-invalid_sound']['ru-ru'] = "Недопустимые парамет
 $text['label-invalid_sound']['sv-se'] = "Fel Ljud";
 $text['label-invalid_sound']['uk-ua'] = "Інвалідний звук";
 $text['label-invalid_sound']['tr-tr'] = "Geçersiz Ses";
-$text['label-invalid_sound']['zh-cn'] = "无效的声音";
+$text['label-invalid_sound']['zh-cn'] = "无效输入提示音";
 $text['label-invalid_sound']['ja-jp'] = "無効なサウンド";
 $text['label-invalid_sound']['ko-kr'] = "잘못된 소리";
 
@@ -563,7 +563,7 @@ $text['label-inter-digit_timeout']['ru-ru'] = "Тайм-аут между наб
 $text['label-inter-digit_timeout']['sv-se'] = "Inter-Digit Tidsgräns";
 $text['label-inter-digit_timeout']['uk-ua'] = "Інтер-Digit";
 $text['label-inter-digit_timeout']['tr-tr'] = "Rakamlar Arası Zaman Aşımı";
-$text['label-inter-digit_timeout']['zh-cn'] = "位间超时";
+$text['label-inter-digit_timeout']['zh-cn'] = "按键间隔超时";
 $text['label-inter-digit_timeout']['ja-jp'] = "桁間タイムアウト";
 $text['label-inter-digit_timeout']['ko-kr'] = "숫자 간 시간 초과";
 
@@ -590,7 +590,7 @@ $text['label-greet_short']['ru-ru'] = "Короткое Приветствие";
 $text['label-greet_short']['sv-se'] = "Kort Hälsning";
 $text['label-greet_short']['uk-ua'] = "Сірий";
 $text['label-greet_short']['tr-tr'] = "Kısa Selam";
-$text['label-greet_short']['zh-cn'] = "问候短";
+$text['label-greet_short']['zh-cn'] = "简短问候语";
 $text['label-greet_short']['ja-jp'] = "短い挨拶";
 $text['label-greet_short']['ko-kr'] = "짧은 인사";
 
@@ -617,7 +617,7 @@ $text['label-greet_long']['ru-ru'] = "Полное Приветствие";
 $text['label-greet_long']['sv-se'] = "Lång Hälsning";
 $text['label-greet_long']['uk-ua'] = "Грейт Довгий";
 $text['label-greet_long']['tr-tr'] = "Uzun Selam";
-$text['label-greet_long']['zh-cn'] = "问候龙";
+$text['label-greet_long']['zh-cn'] = "完整问候语";
 $text['label-greet_long']['ja-jp'] = "長い挨拶";
 $text['label-greet_long']['ko-kr'] = "긴 인사";
 
@@ -644,7 +644,7 @@ $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Продовжити";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -671,7 +671,7 @@ $text['label-ivr_menu_parent_uuid']['ru-ru'] = "Родительское мен�
 $text['label-ivr_menu_parent_uuid']['sv-se'] = "Överordnad Meny";
 $text['label-ivr_menu_parent_uuid']['uk-ua'] = "Батьківське меню";
 $text['label-ivr_menu_parent_uuid']['tr-tr'] = "Ebeveyn Menüsü";
-$text['label-ivr_menu_parent_uuid']['zh-cn'] = "父菜单";
+$text['label-ivr_menu_parent_uuid']['zh-cn'] = "上级菜单";
 $text['label-ivr_menu_parent_uuid']['ja-jp'] = "親メニュー";
 $text['label-ivr_menu_parent_uuid']['ko-kr'] = "학부모 메뉴";
 
@@ -698,7 +698,7 @@ $text['label-exit_sound']['ru-ru'] = "Выход звука";
 $text['label-exit_sound']['sv-se'] = "Avslutningsljud";
 $text['label-exit_sound']['uk-ua'] = "Звуковий";
 $text['label-exit_sound']['tr-tr'] = "Sesten Çık";
-$text['label-exit_sound']['zh-cn'] = "退出声音";
+$text['label-exit_sound']['zh-cn'] = "退出提示音";
 $text['label-exit_sound']['ja-jp'] = "終了音";
 $text['label-exit_sound']['ko-kr'] = "종료음";
 
@@ -725,7 +725,7 @@ $text['label-exit_action']['ru-ru'] = "Активизация Выхода";
 $text['label-exit_action']['sv-se'] = "Avslutningsaktion";
 $text['label-exit_action']['uk-ua'] = "Вийти з дії";
 $text['label-exit_action']['tr-tr'] = "İşlemden Çık";
-$text['label-exit_action']['zh-cn'] = "退出动作";
+$text['label-exit_action']['zh-cn'] = "退出操作";
 $text['label-exit_action']['ja-jp'] = "終了アクション";
 $text['label-exit_action']['ko-kr'] = "종료 작업";
 
@@ -752,7 +752,7 @@ $text['label-direct_dial']['ru-ru'] = "Прямой набор";
 $text['label-direct_dial']['sv-se'] = "Direkt Ringning";
 $text['label-direct_dial']['uk-ua'] = "Прямий сигнал";
 $text['label-direct_dial']['tr-tr'] = "Direkt Arama";
-$text['label-direct_dial']['zh-cn'] = "直拨";
+$text['label-direct_dial']['zh-cn'] = "直拨分机";
 $text['label-direct_dial']['ja-jp'] = "直通";
 $text['label-direct_dial']['ko-kr'] = "직통전화";
 
@@ -779,7 +779,7 @@ $text['label-digit_length']['ru-ru'] = "Количество цифр номер
 $text['label-digit_length']['sv-se'] = "Nummerlängd";
 $text['label-digit_length']['uk-ua'] = "Довжина цифр";
 $text['label-digit_length']['tr-tr'] = "Rakam Uzunluğu";
-$text['label-digit_length']['zh-cn'] = "数字长度";
+$text['label-digit_length']['zh-cn'] = "最大输入位数";
 $text['label-digit_length']['ja-jp'] = "桁の長さ";
 $text['label-digit_length']['ko-kr'] = "자릿수 길이";
 
@@ -833,7 +833,7 @@ $text['label-pin_number']['ru-ru'] = "PIN Номер";
 $text['label-pin_number']['sv-se'] = "Pinkod";
 $text['label-pin_number']['uk-ua'] = "Номер контактний";
 $text['label-pin_number']['tr-tr'] = "PIN numarası";
-$text['label-pin_number']['zh-cn'] = "密码";
+$text['label-pin_number']['zh-cn'] = "PIN 码";
 $text['label-pin_number']['ja-jp'] = "ピン番号";
 $text['label-pin_number']['ko-kr'] = "핀 번호";
 
@@ -914,7 +914,7 @@ $text['label-comfirm_attempts']['ru-ru'] = "Подтвердить попытк�
 $text['label-comfirm_attempts']['sv-se'] = "Bekräfta Försök";
 $text['label-comfirm_attempts']['uk-ua'] = "Підтвердити Attempts";
 $text['label-comfirm_attempts']['tr-tr'] = "Denemeleri Onayla";
-$text['label-comfirm_attempts']['zh-cn'] = "确认尝试";
+$text['label-comfirm_attempts']['zh-cn'] = "确认尝试次数";
 $text['label-comfirm_attempts']['ja-jp'] = "試行の確認";
 $text['label-comfirm_attempts']['ko-kr'] = "시도 확인";
 
@@ -941,7 +941,7 @@ $text['label-caller_id_name_prefix']['ru-ru'] = "Префикс имени (Call
 $text['label-caller_id_name_prefix']['sv-se'] = "Caller ID Namn Prefix";
 $text['label-caller_id_name_prefix']['uk-ua'] = "Ім'я користувача";
 $text['label-caller_id_name_prefix']['tr-tr'] = "Arayanın Kimliği Adı Öneki";
-$text['label-caller_id_name_prefix']['zh-cn'] = "来电显示名称前缀";
+$text['label-caller_id_name_prefix']['zh-cn'] = "主叫名称前缀";
 $text['label-caller_id_name_prefix']['ja-jp'] = "発信者ID名プレフィックス";
 $text['label-caller_id_name_prefix']['ko-kr'] = "발신자 ID 이름 접두사";
 
@@ -995,7 +995,7 @@ $text['label-new']['ru-ru'] = "Новый";
 $text['label-new']['sv-se'] = "Nytt";
 $text['label-new']['uk-ua'] = "Нові";
 $text['label-new']['tr-tr'] = "Yeni";
-$text['label-new']['zh-cn'] = "新的";
+$text['label-new']['zh-cn'] = "新建";
 $text['label-new']['ja-jp'] = "新しい";
 $text['label-new']['ko-kr'] = "새로운";
 
@@ -1022,7 +1022,7 @@ $text['label-text_to_speech']['ru-ru'] = "Синтез речи";
 $text['label-text_to_speech']['sv-se'] = "Text till tal";
 $text['label-text_to_speech']['uk-ua'] = "Синтез мови";
 $text['label-text_to_speech']['tr-tr'] = "Metinden Konuşmaya";
-$text['label-text_to_speech']['zh-cn'] = "文字转语音";
+$text['label-text_to_speech']['zh-cn'] = "语音合成（TTS）";
 $text['label-text_to_speech']['ja-jp'] = "テキスト読み上げ";
 $text['label-text_to_speech']['ko-kr'] = "텍스트 음성 변환";
 
@@ -1048,7 +1048,7 @@ $text['label-message']['ro-ro'] = "Mesaj";
 $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "朗读文本";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -1075,7 +1075,7 @@ $text['label-speed']['ru-ru'] = "Скорость";
 $text['label-speed']['sv-se'] = "Hastighet";
 $text['label-speed']['uk-ua'] = "Швидкість";
 $text['label-speed']['tr-tr'] = "Hız";
-$text['label-speed']['zh-cn'] = "速度";
+$text['label-speed']['zh-cn'] = "语速";
 $text['label-speed']['ja-jp'] = "速度";
 $text['label-speed']['ko-kr'] = "속도";
 
@@ -1102,7 +1102,7 @@ $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
 $text['label-voice']['tr-tr'] = "Ses";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "音色";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -1183,7 +1183,7 @@ $text['header-option_edit']['ru-ru'] = "Редактирование Опций 
 $text['header-option_edit']['sv-se'] = "Ändra knappvalsmeny Val";
 $text['header-option_edit']['uk-ua'] = "Відео Параметри меню Редагування";
 $text['header-option_edit']['tr-tr'] = "IVR Menü Seçeneği Düzenle";
-$text['header-option_edit']['zh-cn'] = "页: 1 Menu Alternative Edit";
+$text['header-option_edit']['zh-cn'] = "编辑 IVR 菜单选项";
 $text['header-option_edit']['ja-jp'] = "IVRについて メニューオプション編集";
 $text['header-option_edit']['ko-kr'] = "아이VR 메뉴 옵션 편집";
 
@@ -1210,7 +1210,7 @@ $text['header-option_add']['ru-ru'] = "Добавление Опций Голо�
 $text['header-option_add']['sv-se'] = "Lägg Till knappvalsmeny Val";
 $text['header-option_add']['uk-ua'] = "Параметри меню IVR Додати";
 $text['header-option_add']['tr-tr'] = "IVR Menü Seçenek Ekle";
-$text['header-option_add']['zh-cn'] = "IVR 菜单选项 添加";
+$text['header-option_add']['zh-cn'] = "添加 IVR 菜单选项";
 $text['header-option_add']['ja-jp'] = "IVR メニュー オプションの追加";
 $text['header-option_add']['ko-kr'] = "IVR 메뉴 옵션 추가";
 
@@ -1237,7 +1237,7 @@ $text['header-ivr_menus']['ru-ru'] = "Голосовых Меню (IVR)";
 $text['header-ivr_menus']['sv-se'] = "Knappvalsmenyer";
 $text['header-ivr_menus']['uk-ua'] = "Відео Кошик";
 $text['header-ivr_menus']['tr-tr'] = "IVR Menüleri";
-$text['header-ivr_menus']['zh-cn'] = "IVR 菜单";
+$text['header-ivr_menus']['zh-cn'] = "交互式话音应答（IVR）菜单";
 $text['header-ivr_menus']['ja-jp'] = "IVRメニュー";
 $text['header-ivr_menus']['ko-kr'] = "IVR 메뉴";
 
@@ -1264,7 +1264,7 @@ $text['header-ivr_menu']['ru-ru'] = "Голосового Меню (IVR)";
 $text['header-ivr_menu']['sv-se'] = "Knappvalsmeny";
 $text['header-ivr_menu']['uk-ua'] = "IVR меню";
 $text['header-ivr_menu']['tr-tr'] = "IVR Menüsü";
-$text['header-ivr_menu']['zh-cn'] = "IVR 菜单";
+$text['header-ivr_menu']['zh-cn'] = "交互式话音应答（IVR）菜单";
 $text['header-ivr_menu']['ja-jp'] = "IVRメニュー";
 $text['header-ivr_menu']['ko-kr'] = "IVR 메뉴";
 
@@ -1291,7 +1291,7 @@ $text['description-tts_voice']['ru-ru'] = "Текст для речи голос
 $text['description-tts_voice']['sv-se'] = "Text till tal röst.";
 $text['description-tts_voice']['uk-ua'] = "Текст до мовного голосу.";
 $text['description-tts_voice']['tr-tr'] = "Metinden konuşma sesine.";
-$text['description-tts_voice']['zh-cn'] = "文本到语音。";
+$text['description-tts_voice']['zh-cn'] = "文本转语音使用的音色。";
 $text['description-tts_voice']['ja-jp'] = "テキスト読み上げ音声。";
 $text['description-tts_voice']['ko-kr'] = "텍스트 음성 변환.";
 
@@ -1318,7 +1318,7 @@ $text['description-tts_engine']['ru-ru'] = "Текст для синтезато
 $text['description-tts_engine']['sv-se'] = "Text till tal 'engine'.";
 $text['description-tts_engine']['uk-ua'] = "Текст до мовного двигуна.";
 $text['description-tts_engine']['tr-tr'] = "Metinden konuşmaya motoru.";
-$text['description-tts_engine']['zh-cn'] = "文本到语音引擎。";
+$text['description-tts_engine']['zh-cn'] = "文本转语音使用的引擎。";
 $text['description-tts_engine']['ja-jp'] = "テキスト読み上げエンジン。";
 $text['description-tts_engine']['ko-kr'] = "텍스트 음성 변환 엔진.";
 
@@ -1345,7 +1345,7 @@ $text['description-timeout']['ru-ru'] = "Количество миллисеку
 $text['description-timeout']['sv-se'] = "Antal millisekunder att vänta efter hälsning eller konfirmera macro.";
 $text['description-timeout']['uk-ua'] = "Кількість мілісекундів, які чекають після відтворення привітання або підтвердження макросу.";
 $text['description-timeout']['tr-tr'] = "Karşılama veya onaylama makrosu oynatıldıktan sonra beklenecek milisaniye sayısı.";
-$text['description-timeout']['zh-cn'] = "播放问候语或确认宏后等待的毫秒数。";
+$text['description-timeout']['zh-cn'] = "播放问候语或执行确认宏后等待输入的时间，单位为毫秒。";
 $text['description-timeout']['ja-jp'] = "挨拶または確認マクロの再生後に待機するミリ秒数。";
 $text['description-timeout']['ko-kr'] = "인사말 또는 확인 매크로를 재생한 후 대기하는 시간(밀리초)입니다.";
 
@@ -1372,7 +1372,7 @@ $text['description-ring_back']['ru-ru'] = "Определяет, что буде
 $text['description-ring_back']['sv-se'] = "Definierar vad inringande kommer att höra under tiden som destinationen rings upp.";
 $text['description-ring_back']['uk-ua'] = "Захищаючи те, що дзвоник почнеться в той час як називається пункт призначення.";
 $text['description-ring_back']['tr-tr'] = "Hedef aranırken arayanın ne duyacağını tanımlar.";
-$text['description-ring_back']['zh-cn'] = "定义呼叫目的地时呼叫者将听到的内容。";
+$text['description-ring_back']['zh-cn'] = "设置等待被叫方应答时主叫方听到的声音。";
 $text['description-ring_back']['ja-jp'] = "宛先への通話中に発信者に聞こえる内容を定義します。";
 $text['description-ring_back']['ko-kr'] = "목적지가 호출되는 동안 발신자가 듣게 될 내용을 정의합니다.";
 
@@ -1399,7 +1399,7 @@ $text['description-order']['ru-ru'] = "Выбрать порядок.";
 $text['description-order']['sv-se'] = "Välj ordning.";
 $text['description-order']['uk-ua'] = "Оберіть порядок.";
 $text['description-order']['tr-tr'] = "Siparişi seçin.";
-$text['description-order']['zh-cn'] = "选择订单。";
+$text['description-order']['zh-cn'] = "选择顺序。";
 $text['description-order']['ja-jp'] = "注文を選択します。";
 $text['description-order']['ko-kr'] = "주문을 선택합니다.";
 
@@ -1426,7 +1426,7 @@ $text['description-options']['ru-ru'] = "Определите параметры
 $text['description-options']['sv-se'] = "Definiera inringandes val i knappvalsmeny.";
 $text['description-options']['uk-ua'] = "Варіанти запобіжника для меню IVR.";
 $text['description-options']['tr-tr'] = "IVR menüsü için arayan seçeneklerini tanımlayın.";
-$text['description-options']['zh-cn'] = "为 IVR 菜单定义呼叫者选项。";
+$text['description-options']['zh-cn'] = "设置主叫方可选择的 IVR 菜单项。";
 $text['description-options']['ja-jp'] = "IVR メニューの発信者オプションを定義します。";
 $text['description-options']['ko-kr'] = "IVR 메뉴에 대한 발신자 옵션을 정의합니다.";
 
@@ -1453,7 +1453,7 @@ $text['description-option_list']['ru-ru'] = "Запись предоставля
 $text['description-option_list']['sv-se'] = "Inspelningen presenterar val för inringande. Valen matchar knapptryckningar (DTMF) från inringande som sedan kopplar inringande till olika destinationer.";
 $text['description-option_list']['uk-ua'] = "Запис подає параметри абонента. Варіанти матчу ключових пресів (DTMF цифр) від абонента, який передає дзвінок в напрямки.";
 $text['description-option_list']['tr-tr'] = "Kayıt, arayana seçenekler sunar. Seçenekler, arayan kişinin aramayı hedeflere yönlendiren tuş basışlarıyla (DTMF rakamları) eşleşir.";
-$text['description-option_list']['zh-cn'] = "录音为呼叫者提供了选项。 选项与呼叫者的按键（DTMF 数字）相匹配，将呼叫定向到目的地。";
+$text['description-option_list']['zh-cn'] = "录音向主叫方播报选项。系统根据主叫方的按键（DTMF 数字）将呼叫送至对应目的地。";
 $text['description-option_list']['ja-jp'] = "録音により、発信者にオプションが表示されます。 オプションは、発信者からのキー押下 (DTMF 数字) を照合して、通話を宛先に転送します。";
 $text['description-option_list']['ko-kr'] = "녹음은 발신자에게 옵션을 제공합니다. 옵션은 통화를 대상으로 보내는 발신자의 키 누름(DTMF 숫자)과 일치합니다.";
 
@@ -1480,7 +1480,7 @@ $text['description-option_add_edit']['ru-ru'] = "Запись предостав
 $text['description-option_add_edit']['sv-se'] = "Inspelningen presenterar val för inringande. Valen matchar knapptryckningar (DTMF) från inringande som sedan kopplar inringande till olika destinationer.";
 $text['description-option_add_edit']['uk-ua'] = "Запис подає параметри абонента. Варіанти матчу ключових пресів (DTMF цифр) від абонента, який передає дзвінок в напрямки.";
 $text['description-option_add_edit']['tr-tr'] = "Kayıt, arayana seçenekler sunar. Seçenekler, arayan kişinin aramayı hedeflere yönlendiren tuş basışlarıyla (DTMF rakamları) eşleşir.";
-$text['description-option_add_edit']['zh-cn'] = "录音为呼叫者提供了选项。 选项与呼叫者的按键（DTMF 数字）相匹配，将呼叫定向到目的地。";
+$text['description-option_add_edit']['zh-cn'] = "录音向主叫方播报选项。系统根据主叫方的按键（DTMF 数字）将呼叫送至对应目的地。";
 $text['description-option_add_edit']['ja-jp'] = "録音により、発信者にオプションが表示されます。 オプションは、発信者からのキー押下 (DTMF 数字) を照合して、通話を宛先に転送します。";
 $text['description-option_add_edit']['ko-kr'] = "녹음은 발신자에게 옵션을 제공합니다. 옵션은 통화를 대상으로 보내는 발신자의 키 누름(DTMF 숫자)과 일치합니다.";
 
@@ -1507,7 +1507,7 @@ $text['description-option']['ru-ru'] = "Любое число от 1 до 5 ци
 $text['description-option']['sv-se'] = "Ett nummer mellan 1-5 siffror eller ett reguljärt uttryck.";
 $text['description-option']['uk-ua'] = "Будь-який номер між цифрами 1-5 або регулярними виразами.";
 $text['description-option']['tr-tr'] = "1-5 basamak arasında herhangi bir sayı veya normal ifadeler.";
-$text['description-option']['zh-cn'] = "1-5 位数字或正则表达式之间的任何数字。";
+$text['description-option']['zh-cn'] = "输入按键序列或正则表达式。默认最多输入 5 位数字。";
 $text['description-option']['ja-jp'] = "1 ～ 5 桁の数値または正規表現。";
 $text['description-option']['ko-kr'] = "1-5자리 숫자 또는 정규식.";
 
@@ -1534,7 +1534,7 @@ $text['description-name']['ru-ru'] = "Введите имя для Голосо�
 $text['description-name']['sv-se'] = "Skriv in namnet på knappvalsmenyn.";
 $text['description-name']['uk-ua'] = "Введіть ім'я для меню IVR.";
 $text['description-name']['tr-tr'] = "IVR menüsü için bir ad girin.";
-$text['description-name']['zh-cn'] = "输入 IVR 菜单的名称。";
+$text['description-name']['zh-cn'] = "输入 IVR 菜单名称。";
 $text['description-name']['ja-jp'] = "IVR メニューの名前を入力します。";
 $text['description-name']['ko-kr'] = "IVR 메뉴의 이름을 입력합니다.";
 
@@ -1561,7 +1561,7 @@ $text['description-max_timeouts']['ru-ru'] = "Максимальное коли�
 $text['description-max_timeouts']['sv-se'] = "Max antal timeout innan slut.";
 $text['description-max_timeouts']['uk-ua'] = "Максимальна кількість маршрутів до виходу.";
 $text['description-max_timeouts']['tr-tr'] = "Çıkıştan önce maksimum zaman aşımı sayısı.";
-$text['description-max_timeouts']['zh-cn'] = "退出前的最大超时次数。";
+$text['description-max_timeouts']['zh-cn'] = "达到此超时次数后退出菜单。";
 $text['description-max_timeouts']['ja-jp'] = "終了するまでのタイムアウトの最大数。";
 $text['description-max_timeouts']['ko-kr'] = "종료 전 최대 제한 시간 수입니다.";
 
@@ -1588,7 +1588,7 @@ $text['description-max_failures']['ru-ru'] = "Максимальное коли�
 $text['description-max_failures']['sv-se'] = "Max antal försök innan slut.";
 $text['description-max_failures']['uk-ua'] = "Максимальна кількість витримок до виходу.";
 $text['description-max_failures']['tr-tr'] = "Çıkıştan önce maksimum yeniden deneme sayısı.";
-$text['description-max_failures']['zh-cn'] = "退出前的最大重试次数。";
+$text['description-max_failures']['zh-cn'] = "达到此重试次数后退出菜单。";
 $text['description-max_failures']['ja-jp'] = "終了するまでの最大再試行回数。";
 $text['description-max_failures']['ko-kr'] = "종료 전 최대 재시도 횟수입니다.";
 
@@ -1615,7 +1615,7 @@ $text['description-ivr_menus']['ru-ru'] = "Голосовые Меню (IVR) в�
 $text['description-ivr_menus']['sv-se'] = "Knappvalsmenyn spelar upp en inspelning eller en fördefinierad fras som ger uppringaren alternativ att välja mellan. Varje val har en motsvarande destination. Destinationerna kan vara anknytningar, röstbrevlåda, andra knappvalsmenyer , samtalsgrupper, FAX anknytningar mm.";
 $text['description-ivr_menus']['uk-ua'] = "Відео Меню грає запис або задану фразу, яка представляє абонент з варіантами, щоб вибрати з. Кожен варіант має відповідне призначення. Напрямки можуть бути розширення, голосова пошта, інші меню IVR, групи дзвінків, розширення FAX і багато іншого.";
 $text['description-ivr_menus']['tr-tr'] = "IVR Menüsü, arayan kişiye aralarından seçim yapabileceği seçenekler sunan bir kaydı veya önceden tanımlanmış bir cümleyi oynatır. Her seçeneğin karşılık gelen bir hedefi vardır. Hedefler dahili hatlar, sesli posta, diğer IVR menüleri, çağrı grupları, FAKS dahili numaraları ve daha fazlası olabilir.";
-$text['description-ivr_menus']['zh-cn'] = "IVR 菜单播放录音或预定义的短语，为呼叫者提供可供选择的选项。 每个选项都有相应的目的地。 目的地可以是分机、语音邮件、其他 IVR 菜单、呼叫组、传真分机等。";
+$text['description-ivr_menus']['zh-cn'] = "IVR 菜单通过录音或预设语音短语向主叫方播报选项。每个选项对应一个目的地，例如分机、话音信箱、其他 IVR 菜单、呼叫组或传真分机。";
 $text['description-ivr_menus']['ja-jp'] = "IVR メニューでは、録音または事前定義されたフレーズが再生され、発信者に選択できるオプションが表示されます。 各オプションには対応する宛先があります。 宛先には、内線、ボイスメール、他の IVR メニュー、通話グループ、FAX 内線などが含まれます。";
 $text['description-ivr_menus']['ko-kr'] = "IVR 메뉴는 발신자에게 선택할 수 있는 옵션을 제공하는 녹음 또는 미리 정의된 문구를 재생합니다. 각 옵션에는 해당 대상이 있습니다. 대상은 내선 번호, 음성 메일, 기타 IVR 메뉴, 통화 그룹, FAX 내선 번호 등이 될 수 있습니다.";
 
@@ -1642,7 +1642,7 @@ $text['description-ivr_menu']['ru-ru'] = "Голосовое Меню (IVR) во
 $text['description-ivr_menu']['sv-se'] = "Knappvalsmenyn spelar upp en inspelning eller en fördefinierad fras som ger uppringaren alternativ att välja mellan. Varje val har en motsvarande destination. Destinationerna kan vara anknytningar, röstbrevlåda, andra knappvalsmenyer , samtalsgrupper, FAX anknytningar mm.";
 $text['description-ivr_menu']['uk-ua'] = "Відео Меню грає запис або задану фразу, яка представляє абонент з варіантами, щоб вибрати з. Кожен варіант має відповідне призначення. Напрямки можуть бути розширення, голосова пошта, інші меню IVR, групи дзвінків, розширення FAX і багато іншого.";
 $text['description-ivr_menu']['tr-tr'] = "";
-$text['description-ivr_menu']['zh-cn'] = "IVR 菜单播放录音或预定义的短语，为呼叫者提供可供选择的选项。 每个选项都有相应的目的地。 目的地可以是分机、语音邮件、其他 IVR 菜单、呼叫组、传真分机等。";
+$text['description-ivr_menu']['zh-cn'] = "IVR 菜单通过录音或预设语音短语向主叫方播报选项。每个选项对应一个目的地，例如分机、话音信箱、其他 IVR 菜单、呼叫组或传真分机。";
 $text['description-ivr_menu']['ja-jp'] = "IVR メニューでは、録音または事前定義されたフレーズが再生され、発信者に選択できるオプションが表示されます。 各オプションには対応する宛先があります。 宛先には、内線、ボイスメール、他の IVR メニュー、通話グループ、FAX 内線などが含まれます。";
 $text['description-ivr_menu']['ko-kr'] = "IVR 메뉴는 발신자에게 선택할 수 있는 옵션을 제공하는 녹음 또는 미리 정의된 문구를 재생합니다. 각 옵션에는 해당 대상이 있습니다. 대상은 내선 번호, 음성 메일, 기타 IVR 메뉴, 통화 그룹, FAX 내선 번호 등이 될 수 있습니다.";
 
@@ -1669,7 +1669,7 @@ $text['description-invalid_sound']['ru-ru'] = "Проиграется, когд�
 $text['description-invalid_sound']['sv-se'] = "Spelas upp när ett ogiltigt val använts.";
 $text['description-invalid_sound']['uk-ua'] = "Зіграно при виборі недійсним варіантом.";
 $text['description-invalid_sound']['tr-tr'] = "Geçersiz seçenek seçildiğinde oynanır.";
-$text['description-invalid_sound']['zh-cn'] = "在选择了无效选项时播放。";
+$text['description-invalid_sound']['zh-cn'] = "选择无效选项时播放的提示音。";
 $text['description-invalid_sound']['ja-jp'] = "無効なオプションが選択された場合に再生されます。";
 $text['description-invalid_sound']['ko-kr'] = "유효하지 않은 옵션이 선택되었을 때 재생됩니다.";
 
@@ -1696,7 +1696,7 @@ $text['description-inter-digit_timeout']['ru-ru'] = "Число миллисек
 $text['description-inter-digit_timeout']['sv-se'] = "Antal millisekunder att vänta mellan siffror.";
 $text['description-inter-digit_timeout']['uk-ua'] = "Кількість мілісекундів для очікування між цифрами.";
 $text['description-inter-digit_timeout']['tr-tr'] = "Rakamlar arasında beklenecek milisaniye sayısı.";
-$text['description-inter-digit_timeout']['zh-cn'] = "数字之间等待的毫秒数。";
+$text['description-inter-digit_timeout']['zh-cn'] = "输入相邻两位数字时允许的最长间隔，单位为毫秒。";
 $text['description-inter-digit_timeout']['ja-jp'] = "桁間で待機するミリ秒数。";
 $text['description-inter-digit_timeout']['ko-kr'] = "숫자 사이에 대기하는 시간(밀리초)입니다.";
 
@@ -1723,7 +1723,7 @@ $text['description-greet_short']['ru-ru'] = "Кратковременное пр
 $text['description-greet_short']['sv-se'] = "Den korta hälsningen spelas upp när man kommer tillbaka till knappvalsmenyn.";
 $text['description-greet_short']['uk-ua'] = "При поверненні в меню коротке привітання.";
 $text['description-greet_short']['tr-tr'] = "Menüye döndüğünüzde kısa bir karşılama sesi duyulur.";
-$text['description-greet_short']['zh-cn'] = "返回菜单时播放简短的问候语。";
+$text['description-greet_short']['zh-cn'] = "返回菜单时播放简短问候语。";
 $text['description-greet_short']['ja-jp'] = "メニューに戻ると短い挨拶が再生されます。";
 $text['description-greet_short']['ko-kr'] = "메뉴로 돌아갈 때 짧은 인사말이 재생됩니다.";
 
@@ -1750,7 +1750,7 @@ $text['description-greet_long']['ru-ru'] = "Длительное приветс�
 $text['description-greet_long']['sv-se'] = "Den långa hälsningen spelas upp när man kommer till knappvalsmenyn.";
 $text['description-greet_long']['uk-ua'] = "При вході в меню відігралось довгого привітання.";
 $text['description-greet_long']['tr-tr'] = "Menüye girerken uzun selamlama çalınır.";
-$text['description-greet_long']['zh-cn'] = "进入菜单时播放长问候语。";
+$text['description-greet_long']['zh-cn'] = "进入菜单时播放完整问候语。";
 $text['description-greet_long']['ja-jp'] = "メニューに入るときに長い挨拶が流れます。";
 $text['description-greet_long']['ko-kr'] = "메뉴 진입 시 긴 인사말이 재생됩니다.";
 
@@ -1777,7 +1777,7 @@ $text['description-extension']['ru-ru'] = "Введите внутреннего
 $text['description-extension']['sv-se'] = "Ange anknytningsnumret.";
 $text['description-extension']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-extension']['tr-tr'] = "Dahili numarayı girin.";
-$text['description-extension']['zh-cn'] = "输入分机号码。";
+$text['description-extension']['zh-cn'] = "输入分机号。";
 $text['description-extension']['ja-jp'] = "内線番号を入力します。";
 $text['description-extension']['ko-kr'] = "내선번호를 입력하세요.";
 
@@ -1804,7 +1804,7 @@ $text['description-exit_sound']['ru-ru'] = "Проиграется при вых
 $text['description-exit_sound']['sv-se'] = "Spelas när man lämnar knappvalsmenyn.";
 $text['description-exit_sound']['uk-ua'] = "Зіграно при виході з меню.";
 $text['description-exit_sound']['tr-tr'] = "Menüden çıkarken oynatılır.";
-$text['description-exit_sound']['zh-cn'] = "离开菜单时播放。";
+$text['description-exit_sound']['zh-cn'] = "离开菜单时播放的提示音。";
 $text['description-exit_sound']['ja-jp'] = "メニューを終了するときに再生されます。";
 $text['description-exit_sound']['ko-kr'] = "메뉴를 나갈 때 재생됩니다.";
 
@@ -1831,7 +1831,7 @@ $text['description-exit_action']['ru-ru'] = "Выберите действие �
 $text['description-exit_action']['sv-se'] = "Välj en åtgärd som skall utföras när knappvalsmenyn är 'slut'";
 $text['description-exit_action']['uk-ua'] = "Виберіть вихідну дію для виконання, якщо виходи IVR.";
 $text['description-exit_action']['tr-tr'] = "IVR'nin çıkması durumunda gerçekleştirilecek çıkış eylemini seçin.";
-$text['description-exit_action']['zh-cn'] = "选择 IVR 退出时要执行的退出操作。";
+$text['description-exit_action']['zh-cn'] = "选择退出 IVR 时执行的操作。";
 $text['description-exit_action']['ja-jp'] = "IVR が終了した場合に実行される終了アクションを選択します。";
 $text['description-exit_action']['ko-kr'] = "IVR 종료 시 수행할 종료 조치를 선택하십시오.";
 
@@ -1858,7 +1858,7 @@ $text['description-enabled']['ru-ru'] = "Установите статус эт�
 $text['description-enabled']['sv-se'] = "Välj status på denna knappvalsmeny.";
 $text['description-enabled']['uk-ua'] = "Встановіть статус цього меню IVR.";
 $text['description-enabled']['tr-tr'] = "Bu IVR Menüsünün durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "设置此 IVR 菜单的状态。";
+$text['description-enabled']['zh-cn'] = "设置此 IVR 菜单的启用状态。";
 $text['description-enabled']['ja-jp'] = "この IVR メニューのステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "이 IVR 메뉴의 상태를 설정합니다.";
 
@@ -1885,7 +1885,7 @@ $text['description-direct_dial']['ru-ru'] = "Определите, могут л
 $text['description-direct_dial']['sv-se'] = "Välj om inringande skall kunna ringa direkt till registrerade anknytningar.";
 $text['description-direct_dial']['uk-ua'] = "Визначте, чи можна використовувати безпосередньо для зареєстрованих розширень.";
 $text['description-direct_dial']['tr-tr'] = "Arayanların doğrudan kayıtlı dahili numaraları arayıp arayamayacağını tanımlayın.";
-$text['description-direct_dial']['zh-cn'] = "定义呼叫者是否可以直接拨打已注册的分机。";
+$text['description-direct_dial']['zh-cn'] = "指定主叫方能否直接拨打已注册的分机。";
 $text['description-direct_dial']['ja-jp'] = "発信者が登録された内線番号に直接ダイヤルできるかどうかを定義します。";
 $text['description-direct_dial']['ko-kr'] = "발신자가 등록된 내선으로 직접 전화를 걸 수 있는지 여부를 정의합니다.";
 
@@ -1912,7 +1912,7 @@ $text['description-digit_length']['ru-ru'] = "Максимальное коли�
 $text['description-digit_length']['sv-se'] = "Max antal siffror som tillåts.";
 $text['description-digit_length']['uk-ua'] = "Допускається максимальна кількість цифр.";
 $text['description-digit_length']['tr-tr'] = "İzin verilen maksimum rakam sayısı.";
-$text['description-digit_length']['zh-cn'] = "允许的最大位数。";
+$text['description-digit_length']['zh-cn'] = "允许输入的最大位数。";
 $text['description-digit_length']['ja-jp'] = "許可される最大桁数。";
 $text['description-digit_length']['ko-kr'] = "허용되는 최대 자릿수입니다.";
 
@@ -1966,7 +1966,7 @@ $text['description-pin_number']['ru-ru'] = "Дополнительный ном�
 $text['description-pin_number']['sv-se'] = "Frivillig pinkod för att säkerställa åtkomst till menyn.";
 $text['description-pin_number']['uk-ua'] = "Додатковий контактний номер для забезпечення доступу до меню.";
 $text['description-pin_number']['tr-tr'] = "Menüye erişimi güvence altına almak için isteğe bağlı pin numarası.";
-$text['description-pin_number']['zh-cn'] = "用于安全访问菜单的可选密码。";
+$text['description-pin_number']['zh-cn'] = "可设置 PIN 码以限制菜单访问。";
 $text['description-pin_number']['ja-jp'] = "メニューへのアクセスを保護するためのオプションの PIN 番号。";
 $text['description-pin_number']['ko-kr'] = "메뉴에 대한 액세스를 보호하기 위한 선택적 핀 번호입니다.";
 
@@ -2047,7 +2047,7 @@ $text['description-comfirm_attempts']['ru-ru'] = "Разрешенное мак�
 $text['description-comfirm_attempts']['sv-se'] = "Max antal bekräftelse försök som tillåts.";
 $text['description-comfirm_attempts']['uk-ua'] = "Допускається максимальна кількість перевірок.";
 $text['description-comfirm_attempts']['tr-tr'] = "İzin verilen maksimum onaylama denemesi sayısı.";
-$text['description-comfirm_attempts']['zh-cn'] = "允许的最大确认尝试次数。";
+$text['description-comfirm_attempts']['zh-cn'] = "允许尝试确认的最多次数。";
 $text['description-comfirm_attempts']['ja-jp'] = "許可される確認試行の最大数。";
 $text['description-comfirm_attempts']['ko-kr'] = "허용되는 최대 확인 시도 횟수입니다.";
 
@@ -2074,7 +2074,7 @@ $text['description-caller_id_name_prefix']['ru-ru'] = "Задайте префи
 $text['description-caller_id_name_prefix']['sv-se'] = "Ange ett prefix för Caller ID namn.";
 $text['description-caller_id_name_prefix']['uk-ua'] = "Встановіть префікс на ім'я ідентифікатора абонента.";
 $text['description-caller_id_name_prefix']['tr-tr'] = "Arayanın kimliği adına bir önek ayarlayın.";
-$text['description-caller_id_name_prefix']['zh-cn'] = "在来电显示名称上设置前缀。";
+$text['description-caller_id_name_prefix']['zh-cn'] = "为主叫名称设置前缀。";
 $text['description-caller_id_name_prefix']['ja-jp'] = "発信者ID名にプレフィックスを設定します。";
 $text['description-caller_id_name_prefix']['ko-kr'] = "발신자 ID 이름에 접두사를 설정합니다.";
 

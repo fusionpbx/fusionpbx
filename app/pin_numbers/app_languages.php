@@ -23,7 +23,7 @@ $text['title-pin_numbers']['ru-ru'] = "PIN Номеров";
 $text['title-pin_numbers']['sv-se'] = "PIN Nummer";
 $text['title-pin_numbers']['uk-ua'] = "PIN Кількість";
 $text['title-pin_numbers']['tr-tr'] = "PIN Numaraları";
-$text['title-pin_numbers']['zh-cn'] = "密码";
+$text['title-pin_numbers']['zh-cn'] = "个人识别号码（PIN）";
 $text['title-pin_numbers']['ja-jp'] = "PIN番号";
 $text['title-pin_numbers']['ko-kr'] = "PIN 번호";
 
@@ -50,7 +50,7 @@ $text['title-pin_number']['ru-ru'] = "PIN Номер";
 $text['title-pin_number']['sv-se'] = "PIN Nummer";
 $text['title-pin_number']['uk-ua'] = "Номер ПІН";
 $text['title-pin_number']['tr-tr'] = "PIN numarası";
-$text['title-pin_number']['zh-cn'] = "密码";
+$text['title-pin_number']['zh-cn'] = "个人识别号码（PIN）";
 $text['title-pin_number']['ja-jp'] = "暗証番号";
 $text['title-pin_number']['ko-kr'] = "핀 번호";
 
@@ -77,7 +77,7 @@ $text['title_description-pin_number']['ru-ru'] = "Список PIN Номеро�
 $text['title_description-pin_number']['sv-se'] = "Lista med PIN Nummer och account codes.";
 $text['title_description-pin_number']['uk-ua'] = "Перелік PIN-кодів та кодів рахунків.";
 $text['title_description-pin_number']['tr-tr'] = "PIN Numaralarının ve hesap kodlarının listesi.";
-$text['title_description-pin_number']['zh-cn'] = "PIN 号码和帐户代码列表。";
+$text['title_description-pin_number']['zh-cn'] = "PIN 码和计费代码列表。";
 $text['title_description-pin_number']['ja-jp'] = "PIN番号とアカウントコードのリスト。";
 $text['title_description-pin_number']['ko-kr'] = "PIN 번호 및 계정 코드 목록.";
 
@@ -104,7 +104,7 @@ $text['label-pin_number']['ru-ru'] = "PIN Номер";
 $text['label-pin_number']['sv-se'] = "PIN Nummer";
 $text['label-pin_number']['uk-ua'] = "Номер ПІН";
 $text['label-pin_number']['tr-tr'] = "PIN numarası";
-$text['label-pin_number']['zh-cn'] = "密码";
+$text['label-pin_number']['zh-cn'] = "个人识别号码（PIN）";
 $text['label-pin_number']['ja-jp'] = "暗証番号";
 $text['label-pin_number']['ko-kr'] = "핀 번호";
 
@@ -158,7 +158,7 @@ $text['label-accountcode']['ru-ru'] = "Код Аккаунта";
 $text['label-accountcode']['sv-se'] = "Accountcode";
 $text['label-accountcode']['uk-ua'] = "Код рахунку";
 $text['label-accountcode']['tr-tr'] = "Hesap kodu";
-$text['label-accountcode']['zh-cn'] = "帐户代码";
+$text['label-accountcode']['zh-cn'] = "计费代码";
 $text['label-accountcode']['ja-jp'] = "口座番号";
 $text['label-accountcode']['ko-kr'] = "계정 코드";
 
@@ -185,7 +185,7 @@ $text['description-accountcode']['ru-ru'] = "Введите код Аккаун�
 $text['description-accountcode']['sv-se'] = "Ange Accountcode";
 $text['description-accountcode']['uk-ua'] = "Введіть код облікового запису.";
 $text['description-accountcode']['tr-tr'] = "Hesap kodunu girin.";
-$text['description-accountcode']['zh-cn'] = "输入帐户代码。";
+$text['description-accountcode']['zh-cn'] = "输入计费代码。";
 $text['description-accountcode']['ja-jp'] = "アカウントコードを入力します。";
 $text['description-accountcode']['ko-kr'] = "계정코드를 입력하세요.";
 
@@ -212,7 +212,7 @@ $text['label-enabled']['ru-ru'] = "Включено";
 $text['label-enabled']['sv-se'] = "Aktiverad";
 $text['label-enabled']['uk-ua'] = "Увімкнути";
 $text['label-enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-enabled']['zh-cn'] = "启用";
+$text['label-enabled']['zh-cn'] = "已启用";
 $text['label-enabled']['ja-jp'] = "有効";
 $text['label-enabled']['ko-kr'] = "사용";
 
@@ -239,7 +239,7 @@ $text['description-enabled']['ru-ru'] = "Включение и отключен�
 $text['description-enabled']['sv-se'] = "Aktivera eller inaktivera PIN Nummer.";
 $text['description-enabled']['uk-ua'] = "Увімкнути або вимкнути номер PIN.";
 $text['description-enabled']['tr-tr'] = "PIN Numarasını Etkinleştirin veya Devre Dışı Bırakın.";
-$text['description-enabled']['zh-cn'] = "启用或禁用 PIN 码。";
+$text['description-enabled']['zh-cn'] = "启用或禁用此 PIN 码。";
 $text['description-enabled']['ja-jp'] = "PIN 番号を有効または無効にします。";
 $text['description-enabled']['ko-kr'] = "PIN 번호를 활성화 또는 비활성화합니다.";
 
@@ -266,7 +266,7 @@ $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['uk-ua'] = "Опис";
 $text['label-description']['tr-tr'] = "Tanım";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -428,7 +428,7 @@ $text['button-save']['ru-ru'] = "Сохранить";
 $text['button-save']['sv-se'] = "Spara";
 $text['button-save']['uk-ua'] = "Зберегти";
 $text['button-save']['tr-tr'] = "Kaydetmek";
-$text['button-save']['zh-cn'] = "节省";
+$text['button-save']['zh-cn'] = "保存";
 $text['button-save']['ja-jp'] = "保存";
 $text['button-save']['ko-kr'] = "구하다";
 
@@ -455,7 +455,7 @@ $text['button-view']['ru-ru'] = "Вид";
 $text['button-view']['sv-se'] = "Visa";
 $text['button-view']['uk-ua'] = "Переглянути";
 $text['button-view']['tr-tr'] = "Görüş";
-$text['button-view']['zh-cn'] = "看法";
+$text['button-view']['zh-cn'] = "查看";
 $text['button-view']['ja-jp'] = "意見";
 $text['button-view']['ko-kr'] = "보다";
 
@@ -482,7 +482,7 @@ $text['button-back']['ru-ru'] = "Назад";
 $text['button-back']['sv-se'] = "Tillbaka";
 $text['button-back']['uk-ua'] = "Зареєструватися";
 $text['button-back']['tr-tr'] = "Geri";
-$text['button-back']['zh-cn'] = "后退";
+$text['button-back']['zh-cn'] = "返回";
 $text['button-back']['ja-jp'] = "戻る";
 $text['button-back']['ko-kr'] = "뒤쪽에";
 
@@ -509,7 +509,7 @@ $text['confirm-delete']['ru-ru'] = "Вы действительно хотите
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно хочете видалити це?";
 $text['confirm-delete']['tr-tr'] = "Bunu gerçekten silmek istiyor musun?";
-$text['confirm-delete']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "本当にこれを削除してもよろしいですか?";
 $text['confirm-delete']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -536,7 +536,7 @@ $text['message-add']['ru-ru'] = "Добавление выполнено";
 $text['message-add']['sv-se'] = "Tillagd";
 $text['message-add']['uk-ua'] = "Додати завершено";
 $text['message-add']['tr-tr'] = "Ekleme Tamamlandı";
-$text['message-add']['zh-cn'] = "添加完成";
+$text['message-add']['zh-cn'] = "已添加";
 $text['message-add']['ja-jp'] = "追加完了";
 $text['message-add']['ko-kr'] = "추가완료";
 
@@ -563,7 +563,7 @@ $text['message-update']['ru-ru'] = "Обновление завершено";
 $text['message-update']['sv-se'] = "Ändring Utförd";
 $text['message-update']['uk-ua'] = "更新完成 завершено";
 $text['message-update']['tr-tr'] = "Güncelleme tamamlandı";
-$text['message-update']['zh-cn'] = "已完成";
+$text['message-update']['zh-cn'] = "已更新";
 $text['message-update']['ja-jp'] = "アップデートが完了しました";
 $text['message-update']['ko-kr'] = "업데이트 완료";
 
@@ -590,7 +590,7 @@ $text['message-delete']['ru-ru'] = "Удаление завершено";
 $text['message-delete']['sv-se'] = "Radering slutförd";
 $text['message-delete']['uk-ua'] = "Видалити завершено";
 $text['message-delete']['tr-tr'] = "Silme Tamamlandı";
-$text['message-delete']['zh-cn'] = "删除完成";
+$text['message-delete']['zh-cn'] = "已删除";
 $text['message-delete']['ja-jp'] = "削除完了";
 $text['message-delete']['ko-kr'] = "삭제 완료";
 
@@ -617,7 +617,7 @@ $text['message-required']['ru-ru'] = "Пожалуйста предоставь�
 $text['message-required']['sv-se'] = "Var god ange: ";
 $text['message-required']['uk-ua'] = "Будь ласка, заповніть: ";
 $text['message-required']['tr-tr'] = "Lütfen temin edin:";
-$text['message-required']['zh-cn'] = "请提供：";
+$text['message-required']['zh-cn'] = "请填写：";
 $text['message-required']['ja-jp'] = "どうか提供してください：";
 $text['message-required']['ko-kr'] = "제공 부탁드립니다:";
 
