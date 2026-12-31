@@ -932,7 +932,7 @@ $text['option-mobile']['ro-ro'] = "Mobil";
 $text['option-mobile']['ru-ru'] = "Мобильний";
 $text['option-mobile']['sv-se'] = "Mobil";
 $text['option-mobile']['uk-ua'] = "Мобільний";
-$text['option-mobile']['zh-cn'] = "移动的";
+$text['option-mobile']['zh-cn'] = "手机";
 $text['option-mobile']['ja-jp'] = "モバイル";
 $text['option-mobile']['ko-kr'] = "이동하는";
 
@@ -1088,7 +1088,7 @@ $text['option-home']['ro-ro'] = "Acasă";
 $text['option-home']['ru-ru'] = "Главная";
 $text['option-home']['sv-se'] = "Hem";
 $text['option-home']['uk-ua'] = "Домашній";
-$text['option-home']['zh-cn'] = "家";
+$text['option-home']['zh-cn'] = "住宅";
 $text['option-home']['ja-jp'] = "家";
 $text['option-home']['ko-kr'] = "집";
 
