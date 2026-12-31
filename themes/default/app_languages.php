@@ -24,7 +24,7 @@ $text['theme-label-logout']['ru-ru'] = "Выйти";
 $text['theme-label-logout']['sv-se'] = "Logga Ut";
 $text['theme-label-logout']['uk-ua'] = "вийти";
 $text['theme-label-logout']['tr-tr'] = "Oturumu Kapat";
-$text['theme-label-logout']['zh-cn'] = "登出";
+$text['theme-label-logout']['zh-cn'] = "退出登录";
 $text['theme-label-logout']['ja-jp'] = "ログアウト";
 $text['theme-label-logout']['ko-kr'] = "로그 아웃";
 
@@ -51,7 +51,7 @@ $text['theme-confirm-logout']['ru-ru'] = "Вы действительно хот
 $text['theme-confirm-logout']['sv-se'] = "Vill du verkligen vill logga ut?";
 $text['theme-confirm-logout']['uk-ua'] = "Ви дійсно хочете вийти?";
 $text['theme-confirm-logout']['tr-tr'] = "Çıkmak istediğinize emin misiniz?";
-$text['theme-confirm-logout']['zh-cn'] = "您真的要注销吗？";
+$text['theme-confirm-logout']['zh-cn'] = "确定要退出登录吗？";
 $text['theme-confirm-logout']['ja-jp'] = "本当にログアウトしますか?";
 $text['theme-confirm-logout']['ko-kr'] = "로그아웃하시겠습니까?";
 
@@ -78,7 +78,7 @@ $text['theme-label-open_selector']['ru-ru'] = "Выбор домена [ESC]";
 $text['theme-label-open_selector']['sv-se'] = "Välj en domän";
 $text['theme-label-open_selector']['uk-ua'] = "Виберіть домен";
 $text['theme-label-open_selector']['tr-tr'] = "Domain Seçici [ESC]";
-$text['theme-label-open_selector']['zh-cn'] = "域选择器 [ESC]";
+$text['theme-label-open_selector']['zh-cn'] = "选择域 [ESC]";
 $text['theme-label-open_selector']['ja-jp'] = "ドメインセレクター [ESC]";
 $text['theme-label-open_selector']['ko-kr'] = "도메인 선택기[ESC]";
 
@@ -105,7 +105,7 @@ $text['theme-title-domains']['ru-ru'] = "Домены";
 $text['theme-title-domains']['sv-se'] = "Domäner";
 $text['theme-title-domains']['uk-ua'] = "Домени";
 $text['theme-title-domains']['tr-tr'] = "Alan Adları";
-$text['theme-title-domains']['zh-cn'] = "域名";
+$text['theme-title-domains']['zh-cn'] = "域";
 $text['theme-title-domains']['ja-jp'] = "ドメイン";
 $text['theme-title-domains']['ko-kr'] = "도메인";
 
@@ -159,7 +159,7 @@ $text['theme-label-search']['ru-ru'] = "Поиск...";
 $text['theme-label-search']['sv-se'] = "Sök...";
 $text['theme-label-search']['uk-ua'] = "Пошук...";
 $text['theme-label-search']['tr-tr'] = "Arama...";
-$text['theme-label-search']['zh-cn'] = "搜索...";
+$text['theme-label-search']['zh-cn'] = "搜索…";
 $text['theme-label-search']['ja-jp'] = "検索...";
 $text['theme-label-search']['ko-kr'] = "찾다...";
 
@@ -186,7 +186,7 @@ $text['theme-label-copyright']['ru-ru'] = "Авторские права";
 $text['theme-label-copyright']['sv-se'] = "upphovsrätt";
 $text['theme-label-copyright']['uk-ua'] = "Авторське право";
 $text['theme-label-copyright']['tr-tr'] = "Telif hakkı";
-$text['theme-label-copyright']['zh-cn'] = "版权";
+$text['theme-label-copyright']['zh-cn'] = "版权所有";
 $text['theme-label-copyright']['ja-jp'] = "著作権";
 $text['theme-label-copyright']['ko-kr'] = "저작권";
 
@@ -213,7 +213,7 @@ $text['theme-label-all_rights_reserved']['ru-ru'] = "Все права защи�
 $text['theme-label-all_rights_reserved']['sv-se'] = "Alla rättigheter förbehållna.";
 $text['theme-label-all_rights_reserved']['uk-ua'] = "Всі права захищені.";
 $text['theme-label-all_rights_reserved']['tr-tr'] = "Tüm hakları saklıdır.";
-$text['theme-label-all_rights_reserved']['zh-cn'] = "版权所有。";
+$text['theme-label-all_rights_reserved']['zh-cn'] = "保留所有权利。";
 $text['theme-label-all_rights_reserved']['ja-jp'] = "全著作権所有。";
 $text['theme-label-all_rights_reserved']['ko-kr'] = "판권 소유.";
 
@@ -267,7 +267,7 @@ $text['theme-label-domain']['ru-ru'] = "Домен";
 $text['theme-label-domain']['sv-se'] = "Domän";
 $text['theme-label-domain']['uk-ua'] = "Домен";
 $text['theme-label-domain']['tr-tr'] = "Alan Adı";
-$text['theme-label-domain']['zh-cn'] = "领域";
+$text['theme-label-domain']['zh-cn'] = "域";
 $text['theme-label-domain']['ja-jp'] = "ドメイン";
 $text['theme-label-domain']['ko-kr'] = "도메인";
 
@@ -321,7 +321,7 @@ $text['theme-label-contract_menu']['ru-ru'] = "Меню контракта";
 $text['theme-label-contract_menu']['sv-se'] = "Kontraktsmeny";
 $text['theme-label-contract_menu']['uk-ua'] = "Контрактне меню";
 $text['theme-label-contract_menu']['tr-tr'] = "Sözleşme Menüsü";
-$text['theme-label-contract_menu']['zh-cn'] = "合同菜单";
+$text['theme-label-contract_menu']['zh-cn'] = "收起菜单";
 $text['theme-label-contract_menu']['ja-jp'] = "契約メニュー";
 $text['theme-label-contract_menu']['ko-kr'] = "계약 메뉴";
 
@@ -348,7 +348,7 @@ $text['theme-label-pin_menu']['ru-ru'] = "Закрепить меню";
 $text['theme-label-pin_menu']['sv-se'] = "Pin-meny";
 $text['theme-label-pin_menu']['uk-ua'] = "Закріпити меню";
 $text['theme-label-pin_menu']['tr-tr'] = "Menüyü Sabitle";
-$text['theme-label-pin_menu']['zh-cn'] = "引脚菜单";
+$text['theme-label-pin_menu']['zh-cn'] = "固定菜单";
 $text['theme-label-pin_menu']['ja-jp'] = "ピンメニュー";
 $text['theme-label-pin_menu']['ko-kr'] = "핀 메뉴";
 
@@ -402,7 +402,7 @@ $text['theme-message-menu_expanded']['ru-ru'] = "Меню закреплено";
 $text['theme-message-menu_expanded']['sv-se'] = "Meny fäst";
 $text['theme-message-menu_expanded']['uk-ua'] = "Меню закріплено";
 $text['theme-message-menu_expanded']['tr-tr'] = "Menü Sabitlendi";
-$text['theme-message-menu_expanded']['zh-cn'] = "菜单固定";
+$text['theme-message-menu_expanded']['zh-cn'] = "菜单已固定";
 $text['theme-message-menu_expanded']['ja-jp'] = "固定されたメニュー";
 $text['theme-message-menu_expanded']['ko-kr'] = "고정된 메뉴";
 
@@ -429,7 +429,7 @@ $text['theme-message-menu_contracted']['ru-ru'] = "Меню не закрепл�
 $text['theme-message-menu_contracted']['sv-se'] = "Meny lossad";
 $text['theme-message-menu_contracted']['uk-ua'] = "Меню відкріплено";
 $text['theme-message-menu_contracted']['tr-tr'] = "Menü Sabitlemeden Kaldırıldı";
-$text['theme-message-menu_contracted']['zh-cn'] = "取消固定菜单";
+$text['theme-message-menu_contracted']['zh-cn'] = "已取消固定菜单";
 $text['theme-message-menu_contracted']['ja-jp'] = "メニューの固定が解除されました";
 $text['theme-message-menu_contracted']['ko-kr'] = "고정 해제된 메뉴";
 
@@ -456,7 +456,7 @@ $text['theme-message-menu_reset']['ru-ru'] = "Сброс состояния ме
 $text['theme-message-menu_reset']['sv-se'] = "Menytillstånd Återställ";
 $text['theme-message-menu_reset']['uk-ua'] = "Скидання стану меню";
 $text['theme-message-menu_reset']['tr-tr'] = "Menü Durumu Sıfırlama";
-$text['theme-message-menu_reset']['zh-cn'] = "菜单状态重置";
+$text['theme-message-menu_reset']['zh-cn'] = "菜单状态已重置";
 $text['theme-message-menu_reset']['ja-jp'] = "メニュー状態のリセット";
 $text['theme-message-menu_reset']['ko-kr'] = "메뉴 상태 재설정";
 
@@ -483,7 +483,7 @@ $text['label-search_domains']['ru-ru'] = "Поиск доменов";
 $text['label-search_domains']['sv-se'] = "Sök efter domäner";
 $text['label-search_domains']['uk-ua'] = "Пошук доменів";
 $text['label-search_domains']['tr-tr'] = "Alan Adlarını Ara";
-$text['label-search_domains']['zh-cn'] = "搜索领域";
+$text['label-search_domains']['zh-cn'] = "搜索域";
 $text['label-search_domains']['ja-jp'] = "ドメインを検索";
 $text['label-search_domains']['ko-kr'] = "도메인 검색";
 
@@ -510,7 +510,7 @@ $text['label-no_matching_domains']['ru-ru'] = "Совпадающих домен
 $text['label-no_matching_domains']['sv-se'] = "Inga matchande domäner hittades";
 $text['label-no_matching_domains']['uk-ua'] = "Відповідних доменів знайдено не було";
 $text['label-no_matching_domains']['tr-tr'] = "Eşleşen etki alanları bulunamadı";
-$text['label-no_matching_domains']['zh-cn'] = "未找到匹配的域名";
+$text['label-no_matching_domains']['zh-cn'] = "没有匹配的域";
 $text['label-no_matching_domains']['ja-jp'] = "一致するドメインが見つかりません";
 $text['label-no_matching_domains']['ko-kr'] = "일치하는 도메인이 없습니다";
 
