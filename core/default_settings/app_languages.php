@@ -1858,3 +1858,7 @@ $text['description-theme']['uk-ua'] = "Оберіть тему.";
 $text['description-theme']['zh-cn'] = "选择主题。";
 $text['description-theme']['ja-jp'] = "テーマを選択してください。";
 $text['description-theme']['ko-kr'] = "테마를 선택하세요.";
+
+$text['message-unsaved_changes']['en-us'] = "Unsaved Changes";
+$text['message-unsaved_changes']['en-gb'] = "Unsaved Changes";
+$text['message-unsaved_changes']['zh-cn'] = "更改尚未保存";

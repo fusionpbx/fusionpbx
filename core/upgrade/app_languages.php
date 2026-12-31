@@ -1756,7 +1756,7 @@ $text['label-main_software']['ja-jp'] = "メインソフトウェア";
 $text['label-main_software']['ko-kr'] = "주요 소프트웨어";
 
 $text['description-main_software']['en-us'] = "Updates the FusionPBX source code from the main repository.";
-$text['description-main_software']['en-gb'] = "Updates all external repositories.";
+$text['description-main_software']['en-gb'] = "Updates the FusionPBX source code from the main repository.";
 $text['description-main_software']['ar-eg'] = "يقوم بتحديث جميع مستودعات خارجية.";
 $text['description-main_software']['de-at'] = "Aktualisiert alle externen Repositorys.";
 $text['description-main_software']['de-ch'] = "Aktualisiert alle externen Repositorys.";
@@ -1997,3 +1997,7 @@ $text['label-not_running_as_root']['tr-tr'] = 'Kök kullanıcı değil - işlem 
 $text['label-not_running_as_root']['zh-cn'] = '当前用户不是 root，已跳过此操作。';
 $text['label-not_running_as_root']['ja-jp'] = 'ルートユーザーではありません - 操作はスキップされました';
 $text['label-not_running_as_root']['ko-kr'] = '루트 사용자가 아닙니다. 작업이 건너뛰어졌습니다.';
+
+$text['header-message']['en-us'] = "Message";
+$text['header-message']['en-gb'] = "Message";
+$text['header-message']['zh-cn'] = "消息";

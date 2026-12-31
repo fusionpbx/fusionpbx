@@ -515,7 +515,7 @@ $text['label-voicemail_password']['ja-jp'] = "パスワード";
 $text['label-voicemail_password']['ko-kr'] = "비밀번호";
 
 $text['label-voicemail_alternate_greet_id']['en-us'] = "Alternate Announcement Number";
-$text['label-voicemail_alternate_greet_id']['en-gb'] = "Alternate Greeting ID";
+$text['label-voicemail_alternate_greet_id']['en-gb'] = "Alternate Announcement Number";
 $text['label-voicemail_alternate_greet_id']['ar-eg'] = "معرف الترحيب البديل";
 $text['label-voicemail_alternate_greet_id']['de-at'] = "ID der alternativen Begrüßung";
 $text['label-voicemail_alternate_greet_id']['de-ch'] = "ID der alternativen Begrüßung";
@@ -1742,7 +1742,7 @@ $text['description-voicemail_message']['ja-jp'] = "録音された音声メッ�
 $text['description-voicemail_message']['ko-kr'] = "메시지가 생성된 시간, 발신자 ID 정보, 길이, 파일 크기 및 메시지 다운로드 또는 삭제를 보여주는 녹음된 음성 메시지 목록입니다.";
 
 $text['description-voicemail_alternate_greet_id']['en-us'] = "Enter the number to announce in place of the mailbox ID in the default greeting.";
-$text['description-voicemail_alternate_greet_id']['en-gb'] = "An alternative greeting ID used in the default greeting.";
+$text['description-voicemail_alternate_greet_id']['en-gb'] = "Enter the number to announce in place of the mailbox ID in the default greeting.";
 $text['description-voicemail_alternate_greet_id']['ar-eg'] = "معرف ترحيب بديل مستخدم في الترحيب الافتراضي.";
 $text['description-voicemail_alternate_greet_id']['de-at'] = "Eine alternative begrüßungs ID, welche in der standard Begrüßung verwendet wird.";
 $text['description-voicemail_alternate_greet_id']['de-ch'] = "Eine alternative begrüßungs ID, welche in der standard Begrüßung verwendet wird.";
@@ -3139,3 +3139,11 @@ $text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
 $text['template-footer']['ek-gr'] = 'This is an automated notification from your phone system.';
+
+$text['label-digits']['en-us'] = "digits";
+$text['label-digits']['en-gb'] = "digits";
+$text['label-digits']['zh-cn'] = "位数字";
+
+$text['label-column_name']['en-us'] = "Column Name";
+$text['label-column_name']['en-gb'] = "Column Name";
+$text['label-column_name']['zh-cn'] = "列名";

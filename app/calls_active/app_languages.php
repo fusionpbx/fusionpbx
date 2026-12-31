@@ -782,7 +782,7 @@ $text['confirm-socket']['ja-jp'] = "イベントソケットへの接続に失�
 $text['confirm-socket']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
 $text['confirm-hangup']['en-us'] = "Do you really want to hang up this call?";
-$text['confirm-hangup']['en-gb'] = "Do you really want to hangup this call?";
+$text['confirm-hangup']['en-gb'] = "Do you really want to hang up this call?";
 $text['confirm-hangup']['ar-eg'] = "هل تريد حقًا إنهاء المكالمة؟";
 $text['confirm-hangup']['de-at'] = "Wollen Sie dieses Gespräch wirklich beenden?";
 $text['confirm-hangup']['de-ch'] = "Wollen Sie dieses Gespräch wirklich beenden?";
@@ -834,7 +834,7 @@ $text['confirm-eavesdrop']['ja-jp'] = "本当にこの通話を盗聴したい�
 $text['confirm-eavesdrop']['ko-kr'] = "정말로 이 통화를 엿듣고 싶으신가요?";
 
 $text['confirm-hangups']['en-us'] = "Do you really want to hang up these calls?";
-$text['confirm-hangups']['en-gb'] = "Do you really want to hangup these calls?";
+$text['confirm-hangups']['en-gb'] = "Do you really want to hang up these calls?";
 $text['confirm-hangups']['ar-eg'] = "هل تريد حقًا إنهاء هذه المكالمات؟";
 $text['confirm-hangups']['de-at'] = "Wollen Sie dieses Gespräch wirklich beenden?";
 $text['confirm-hangups']['de-ch'] = "Wollen Sie dieses Gespräch wirklich beenden?";

@@ -648,3 +648,6 @@ $text['option-ip']['zh-cn'] = "向 IP 地址注册";
 $text['option-ip']['ja-jp'] = "IPアドレス";
 $text['option-ip']['ko-kr'] = "IP 주소";
 
+$text['title-event_guard']['en-us'] = "Event Guard";
+$text['title-event_guard']['en-gb'] = "Event Guard";
+$text['title-event_guard']['zh-cn'] = "注册防护";

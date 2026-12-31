@@ -486,3 +486,10 @@ $text['button-flush_cache']['zh-cn'] = "清除缓存";
 $text['button-flush_cache']['ja-jp'] = "キャッシュのフラッシュ";
 $text['button-flush_cache']['ko-kr'] = "플러시 캐시";
 
+$text['message-profile_not_found']['en-us'] = "SIP Profile Not Found";
+$text['message-profile_not_found']['en-gb'] = "SIP Profile Not Found";
+$text['message-profile_not_found']['zh-cn'] = "未找到 SIP 配置";
+
+$text['message-invalid_profile']['en-us'] = "Invalid SIP Profile Name";
+$text['message-invalid_profile']['en-gb'] = "Invalid SIP Profile Name";
+$text['message-invalid_profile']['zh-cn'] = "SIP 配置名称无效";

@@ -136,7 +136,7 @@ $text['label-email_from']['ja-jp'] = "から";
 $text['label-email_from']['ko-kr'] = "에서";
 
 $text['description-email_from']['en-us'] = "Enter the sender's email address.";
-$text['description-email_from']['en-gb'] = "Enter the email from.";
+$text['description-email_from']['en-gb'] = "Enter the sender's email address.";
 $text['description-email_from']['ar-eg'] = "أدخل الرسالة من";
 $text['description-email_from']['de-at'] = "Geben Sie die E-Mail ein.";
 $text['description-email_from']['de-ch'] = "Geben Sie die E-Mail ein.";
@@ -190,7 +190,7 @@ $text['label-email_to']['ja-jp'] = "に";
 $text['label-email_to']['ko-kr'] = "에게";
 
 $text['description-email_to']['en-us'] = "Enter the recipient's email address.";
-$text['description-email_to']['en-gb'] = "Enter the email to.";
+$text['description-email_to']['en-gb'] = "Enter the recipient's email address.";
 $text['description-email_to']['ar-eg'] = "أدخل البريد الإلكتروني إلى.";
 $text['description-email_to']['de-at'] = "Geben Sie die E-Mail an.";
 $text['description-email_to']['de-ch'] = "Geben Sie die E-Mail an.";
@@ -244,7 +244,7 @@ $text['label-email_cc']['ja-jp'] = "CC";
 $text['label-email_cc']['ko-kr'] = "CC";
 
 $text['description-email_cc']['en-us'] = "Enter the CC email addresses.";
-$text['description-email_cc']['en-gb'] = "Enter the email cc.";
+$text['description-email_cc']['en-gb'] = "Enter the CC email addresses.";
 $text['description-email_cc']['ar-eg'] = "أدخلي البريد الإلكتروني";
 $text['description-email_cc']['de-at'] = "Geben Sie die E-Mail cc.";
 $text['description-email_cc']['de-ch'] = "Geben Sie die E-Mail cc.";
@@ -298,7 +298,7 @@ $text['label-email_bcc']['ja-jp'] = "BCC";
 $text['label-email_bcc']['ko-kr'] = "BCC";
 
 $text['description-email_bcc']['en-us'] = "Enter the BCC email addresses.";
-$text['description-email_bcc']['en-gb'] = "Enter the email bcc.";
+$text['description-email_bcc']['en-gb'] = "Enter the BCC email addresses.";
 $text['description-email_bcc']['ar-eg'] = "أدخلي كاميرا البريد الإلكتروني";
 $text['description-email_bcc']['de-at'] = "Geben Sie die E-Mail bcc ein.";
 $text['description-email_bcc']['de-ch'] = "Geben Sie die E-Mail bcc ein.";
@@ -649,7 +649,7 @@ $text['label-email_retry_count']['ja-jp'] = "リトライ";
 $text['label-email_retry_count']['ko-kr'] = "다시 해 보다";
 
 $text['description-email_retry_count']['en-us'] = "Enter the email retry count.";
-$text['description-email_retry_count']['en-gb'] = "Enter the email retry.";
+$text['description-email_retry_count']['en-gb'] = "Enter the email retry count.";
 $text['description-email_retry_count']['ar-eg'] = "أدخلي إعادة البريد الإلكتروني";
 $text['description-email_retry_count']['de-at'] = "Geben Sie die E-Mail-Retry ein.";
 $text['description-email_retry_count']['de-ch'] = "Geben Sie die E-Mail-Retry ein.";

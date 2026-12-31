@@ -811,7 +811,7 @@ $text['message-copy']['ja-jp'] = "コピーが完了しました";
 $text['message-copy']['ko-kr'] = "복사 완료";
 
 $text['message-cannot_delete_own_account']['en-us'] = "You cannot delete your own user account. Please log in as a different user, then try again.";
-$text['message-cannot_delete_own_account']['en-gb'] = "You cannot delete your own user account. Please login as a different user, then try again.";
+$text['message-cannot_delete_own_account']['en-gb'] = "You cannot delete your own user account. Please log in as a different user, then try again.";
 $text['message-cannot_delete_own_account']['ar-eg'] = "لا يمكنك حذف حساب المستخدم الخاص بك. الرجاء تسجيل الدخول كمستخدم مختلف ، ثم حاول مرة أخرى.";
 $text['message-cannot_delete_own_account']['de-at'] = "Sie können nicht ihren eigenen Benutzer löschen. Bitte melden Sie sich mit einem anderen Benutzer an und versuchen Sie es erneut.";
 $text['message-cannot_delete_own_account']['de-ch'] = "Sie können nicht ihren eigenen Benutzer löschen. Bitte melden Sie sich mit einem anderen Benutzer an und versuchen Sie es erneut.";
@@ -2836,7 +2836,7 @@ $text['description-contact']['ja-jp'] = "このユーザー アカウントに�
 $text['description-contact']['ko-kr'] = "이 사용자 계정에 연락처를 할당합니다.";
 
 $text['description-api_key']['en-us'] = "Enter the API key. The key is often a UUID and should be at least 128 bits long.";
-$text['description-api_key']['en-gb'] = "Enter the API key is often a UUID. The API key should be 128 bit or greater.";
+$text['description-api_key']['en-gb'] = "Enter the API key. The key is often a UUID and should be at least 128 bits long.";
 $text['description-api_key']['ar-eg'] = 'غالبًا ما يكون إدخال مفتاح API عبارة عن UUID. يجب أن يكون مفتاح API 128 بت أو أكبر.';
 $text['description-api_key']['de-at'] = "Geben Sie den API Schlüssel an. Der API Schlüssel sollte mindestens 128 bit oder länger sein.";
 $text['description-api_key']['de-ch'] = "Geben Sie den API Schlüssel an. Der API Schlüssel sollte mindestens 128 bit oder länger sein.";

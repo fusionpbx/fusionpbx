@@ -891,3 +891,6 @@ $text['message-sip_profile_unique']['zh-cn'] = "SIP 配置名称无效，名称�
 $text['message-sip_profile_unique']['ja-jp'] = "無効な SIP プロファイル名 - 一意である必要があります";
 $text['message-sip_profile_unique']['ko-kr'] = "잘못된 SIP 프로필 이름 - 고유해야 함";
 
+$text['message-sip_profile_name_invalid']['en-us'] = "Invalid SIP Profile Name";
+$text['message-sip_profile_name_invalid']['en-gb'] = "Invalid SIP Profile Name";
+$text['message-sip_profile_name_invalid']['zh-cn'] = "SIP 配置名称无效";

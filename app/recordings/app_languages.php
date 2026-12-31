@@ -918,7 +918,7 @@ $text['description-file']['ja-jp'] = "ファイルの名前。 たとえば .wav
 $text['description-file']['ko-kr'] = "파일의 이름입니다. example.wav";
 
 $text['description']['en-us'] = "Dial *732 to create a recording. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
-$text['description']['en-gb'] = "Dial *732 to create a recording, or (for best results) upload a 16bit 8khz/16khz mono WAV file.";
+$text['description']['en-gb'] = "Dial *732 to create a recording. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
 $text['description']['ar-eg'] = "الهاتف *732 لخلق تسجيل، أو (لأفضل النتائج) تحميل 16بتة 8khz/16khz Un wav ملف.";
 $text['description']['de-at'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
 $text['description']['de-ch'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
@@ -945,7 +945,7 @@ $text['description']['ja-jp'] = "*732 にダイヤルして録音を作成する
 $text['description']['ko-kr'] = "*732를 눌러 녹음을 만들거나 (최상의 결과를 위해) 16비트 8khz/16khz 모노 WAV 파일을 업로드하십시오.";
 
 $text['description-with_password']['en-us'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by the recording number. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
-$text['description-with_password']['en-gb'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by a number for the recording to create. Or, for best results, upload a 16bit 8khz/16khz mono WAV file.";
+$text['description-with_password']['en-gb'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by the recording number. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
 $text['description-with_password']['ar-eg'] = "اطلب * 732 وأدخل كلمة المرور || RECORDING_PASSWORD || متبوعًا برقم للتسجيل لإنشائه. أو ، للحصول على أفضل النتائج ، قم بتحميل ملف WAV أحادي 16 بت 8 كيلو هرتز / 16 كيلو هرتز.";
 $text['description-with_password']['de-at'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
 $text['description-with_password']['de-ch'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
@@ -971,3 +971,6 @@ $text['description-with_password']['zh-cn'] = "拨 *732，输入密码 ||RECORDI
 $text['description-with_password']['ja-jp'] = "*732 にダイヤルし、パスワード ||RECORDING_PASSWORD|| を入力し、その後に作成する録音の番号を入力します。 または、最良の結果を得るには、16 ビット 8khz/16khz モノラル WAV ファイルをアップロードします。";
 $text['description-with_password']['ko-kr'] = "*732를 다이얼하고 비밀번호 ||RECORDING_PASSWORD||를 입력한 다음 생성할 녹음 번호를 입력합니다. 또는 최상의 결과를 얻으려면 16비트 8khz/16khz 모노 WAV 파일을 업로드하십시오.";
 
+$text['label-music']['en-us'] = "Audio Source";
+$text['label-music']['en-gb'] = "Audio Source";
+$text['label-music']['zh-cn'] = "音频来源";

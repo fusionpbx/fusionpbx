@@ -131,7 +131,7 @@ $text['label-fax_date']['ja-jp'] = "日にち";
 $text['label-fax_date']['ko-kr'] = "날짜";
 
 $text['description-fax_date']['en-us'] = "Date the fax was added to the queue.";
-$text['description-fax_date']['en-gb'] = "Date of the FAX entered the queue.";
+$text['description-fax_date']['en-gb'] = "Date the fax was added to the queue.";
 $text['description-fax_date']['ar-eg'] = "تاريخ الـ (إف إكس) دخل في الصف";
 $text['description-fax_date']['de-at'] = "Datum des FAX in die Warteschlange eingetragen.";
 $text['description-fax_date']['de-ch'] = "Datum des FAX in die Warteschlange eingetragen.";
@@ -677,7 +677,7 @@ $text['description-fax_retry_date']['ja-jp'] = "ファックスが再試行さ�
 $text['description-fax_retry_date']['ko-kr'] = "팩스를 재시도한 날짜";
 
 $text['description-fax_notify_date']['en-us'] = "Date the fax notification was sent.";
-$text['description-fax_notify_date']['en-gb'] = "Date the fax was notified";
+$text['description-fax_notify_date']['en-gb'] = "Date the fax notification was sent.";
 $text['description-fax_notify_date']['ar-eg'] = "تاريخ الإخطار بالفاكس";
 $text['description-fax_notify_date']['de-at'] = "Datum der Mitteilung";
 $text['description-fax_notify_date']['de-ch'] = "Datum der Mitteilung";
@@ -885,7 +885,7 @@ $text['label-fax_response']['ja-jp'] = "応答";
 $text['label-fax_response']['ko-kr'] = "응답";
 
 $text['description-fax_response']['en-us'] = "Response received after sending the fax.";
-$text['description-fax_response']['en-gb'] = "Response recieved from sending the fax.";
+$text['description-fax_response']['en-gb'] = "Response received after sending the fax.";
 $text['description-fax_response']['ar-eg'] = "تم تلقي الرد من إرسال الفاكس.";
 $text['description-fax_response']['de-at'] = "Vom Senden des Faxes erhaltene Antwort.";
 $text['description-fax_response']['de-ch'] = "Vom Senden des Faxes erhaltene Antwort.";

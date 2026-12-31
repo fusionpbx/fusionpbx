@@ -1377,3 +1377,54 @@ $text['description-domain-add']['zh-cn'] = "在下方输入域的详细信息。
 $text['description-domain-add']['ja-jp'] = "以下にドメインの詳細を入力します。";
 $text['description-domain-add']['ko-kr'] = "아래에 도메인 세부 정보를 입력하십시오.";
 
+$text['label-normal']['en-us'] = "Normal";
+$text['label-normal']['en-gb'] = "Normal";
+$text['label-normal']['zh-cn'] = "标准";
+
+$text['label-fine']['en-us'] = "Fine";
+$text['label-fine']['en-gb'] = "Fine";
+$text['label-fine']['zh-cn'] = "精细";
+
+$text['label-superfine']['en-us'] = "Superfine";
+$text['label-superfine']['en-gb'] = "Superfine";
+$text['label-superfine']['zh-cn'] = "超精细";
+
+$text['label-image_text']['en-us'] = "Image & Text";
+$text['label-image_text']['en-gb'] = "Image & Text";
+$text['label-image_text']['zh-cn'] = "图文";
+
+$text['option-button_icons_auto']['en-us'] = "Automatic";
+$text['option-button_icons_auto']['en-gb'] = "Automatic";
+$text['option-button_icons_auto']['zh-cn'] = "自动";
+
+$text['option-button_icons_only']['en-us'] = "Only";
+$text['option-button_icons_only']['en-gb'] = "Only";
+$text['option-button_icons_only']['zh-cn'] = "仅显示图标";
+
+$text['option-button_icons_always']['en-us'] = "Always";
+$text['option-button_icons_always']['en-gb'] = "Always";
+$text['option-button_icons_always']['zh-cn'] = "始终";
+
+$text['option-button_icons_never']['en-us'] = "Never";
+$text['option-button_icons_never']['en-gb'] = "Never";
+$text['option-button_icons_never']['zh-cn'] = "从不";
+
+$text['option-voicemail_file_listen']['en-us'] = "Listen Link (Login Required)";
+$text['option-voicemail_file_listen']['en-gb'] = "Listen Link (Login Required)";
+$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需登录）";
+
+$text['option-voicemail_file_link']['en-us'] = "Download Link (No Login Required)";
+$text['option-voicemail_file_link']['en-gb'] = "Download Link (No Login Required)";
+$text['option-voicemail_file_link']['zh-cn'] = "下载链接（无需登录）";
+
+$text['option-voicemail_file_attach']['en-us'] = "Audio File Attachment";
+$text['option-voicemail_file_attach']['en-gb'] = "Audio File Attachment";
+$text['option-voicemail_file_attach']['zh-cn'] = "音频文件附件";
+
+$text['label-file']['en-us'] = "File";
+$text['label-file']['en-gb'] = "File";
+$text['label-file']['zh-cn'] = "文件";
+
+$text['label-base64']['en-us'] = "Base64";
+$text['label-base64']['en-gb'] = "Base64";
+$text['label-base64']['zh-cn'] = "Base64";

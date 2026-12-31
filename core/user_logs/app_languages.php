@@ -592,3 +592,10 @@ $text['description-location']['zh-cn'] = "输入位置。";
 $text['description-location']['ja-jp'] = "所在地を入力してください。";
 $text['description-location']['ko-kr'] = "위치를 입력하십시오.";
 
+$text['select-global']['en-us'] = "Global";
+$text['select-global']['en-gb'] = "Global";
+$text['select-global']['zh-cn'] = "全局";
+
+$text['description-domain_uuid']['en-us'] = "Select the Domain";
+$text['description-domain_uuid']['en-gb'] = "Select the Domain";
+$text['description-domain_uuid']['zh-cn'] = "选择域";

@@ -163,7 +163,7 @@ $text['label-number_translation_detail_replace']['ja-jp'] = "交換";
 $text['label-number_translation_detail_replace']['ko-kr'] = "바꾸다";
 
 $text['description-number_translation_detail_replace']['en-us'] = "Enter the replacement string for the number translation rule.";
-$text['description-number_translation_detail_replace']['en-gb'] = "Enter the number translation detail replace.";
+$text['description-number_translation_detail_replace']['en-gb'] = "Enter the replacement string for the number translation rule.";
 $text['description-number_translation_detail_replace']['ar-eg'] = "أدخل رقم ترجمة التفاصيل واستبدل.";
 $text['description-number_translation_detail_replace']['de-at'] = "Geben Sie die Nummer Übersetzungsdetail ersetzen.";
 $text['description-number_translation_detail_replace']['de-ch'] = "Geben Sie die Nummer Übersetzungsdetail ersetzen.";
@@ -379,7 +379,7 @@ $text['label-number_translation_enabled']['ja-jp'] = "有効";
 $text['label-number_translation_enabled']['ko-kr'] = "사용";
 
 $text['description-number_translation_enabled']['en-us'] = "Choose whether to enable this number translation.";
-$text['description-number_translation_enabled']['en-gb'] = "Enter the number translation enabled.";
+$text['description-number_translation_enabled']['en-gb'] = "Choose whether to enable this number translation.";
 $text['description-number_translation_enabled']['ar-eg'] = "أدخل رقم تمكين الترجمة.";
 $text['description-number_translation_enabled']['de-at'] = "Geben Sie die aktivierte Nummernübersetzung ein.";
 $text['description-number_translation_enabled']['de-ch'] = "Geben Sie die aktivierte Nummernübersetzung ein.";

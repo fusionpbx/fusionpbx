@@ -514,7 +514,7 @@ $text['label-calendar']['ja-jp'] = "カレンダー";
 $text['label-calendar']['ko-kr'] = "달력";
 
 $text['label-preset_veterans_day']['en-us'] = "Veterans Day";
-$text['label-preset_veterans_day']['en-gb'] = "Veteran's Day";
+$text['label-preset_veterans_day']['en-gb'] = "Veterans Day";
 $text['label-preset_veterans_day']['ar-eg'] = "يوم المحاربين القدامى";
 $text['label-preset_veterans_day']['de-at'] = "Veteran's Day";
 $text['label-preset_veterans_day']['de-ch'] = "Veteran's Day";
@@ -1351,7 +1351,7 @@ $text['description-time_conditions']['ja-jp'] = "時間条件に基づいて、�
 $text['description-time_conditions']['ko-kr'] = "시간 조건에 따라 IVR 메뉴, 외부 번호, 스크립트 또는 기타 대상으로 통화를 동적으로 라우팅합니다.";
 
 $text['description-template']['en-us'] = "The templates provide a list of preset time conditions.";
-$text['description-template']['en-gb'] = "The templates provides a list of preset time conditions.";
+$text['description-template']['en-gb'] = "The templates provide a list of preset time conditions.";
 $text['description-template']['ar-eg'] = "توفر القوالب قائمة بشروط الوقت المحددة مسبقًا.";
 $text['description-template']['de-at'] = "Die Vorlagen bieten eine Liste von Voreingestellten Zeitschaltungen.";
 $text['description-template']['de-ch'] = "Die Vorlagen bieten eine Liste von Voreingestellten Zeitschaltungen.";
@@ -2241,3 +2241,58 @@ $text['sunday-short']['zh-cn'] = "周日";
 $text['sunday-short']['ja-jp'] = "日";
 $text['sunday-short']['ko-kr'] = "일";
 
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";
+
+$text['label-preset_may_day']['en-us'] = "May Day";
+$text['label-preset_may_day']['en-gb'] = "May Day";
+$text['label-preset_may_day']['zh-cn'] = "五月初银行假日";
+
+$text['label-preset_spring_bank_holiday']['en-us'] = "Spring Bank Holiday";
+$text['label-preset_spring_bank_holiday']['en-gb'] = "Spring Bank Holiday";
+$text['label-preset_spring_bank_holiday']['zh-cn'] = "春季银行假日";
+
+$text['label-preset_august_bank_holiday']['en-us'] = "August Bank Holiday";
+$text['label-preset_august_bank_holiday']['en-gb'] = "August Bank Holiday";
+$text['label-preset_august_bank_holiday']['zh-cn'] = "八月银行假日";
+
+$text['label-preset_christmas_eve']['en-us'] = "Christmas Eve";
+$text['label-preset_christmas_eve']['en-gb'] = "Christmas Eve";
+$text['label-preset_christmas_eve']['zh-cn'] = "平安夜";
+
+$text['label-preset_boxing_day']['en-us'] = "Boxing Day";
+$text['label-preset_boxing_day']['en-gb'] = "Boxing Day";
+$text['label-preset_boxing_day']['zh-cn'] = "节礼日";
+
+$text['label-preset_new_years_eve']['en-us'] = "New Year's Eve";
+$text['label-preset_new_years_eve']['en-gb'] = "New Year's Eve";
+$text['label-preset_new_years_eve']['zh-cn'] = "新年前夜";
+
+$text['label-preset_black_friday']['en-us'] = "Black Friday";
+$text['label-preset_black_friday']['en-gb'] = "Black Friday";
+$text['label-preset_black_friday']['zh-cn'] = "黑色星期五";
+
+$text['label-preset_family_day']['en-us'] = "Family Day";
+$text['label-preset_family_day']['en-gb'] = "Family Day";
+$text['label-preset_family_day']['zh-cn'] = "加拿大家庭日";
+
+$text['label-preset_victoria_day']['en-us'] = "Victoria Day";
+$text['label-preset_victoria_day']['en-gb'] = "Victoria Day";
+$text['label-preset_victoria_day']['zh-cn'] = "维多利亚日";
+
+$text['label-preset_canada_day']['en-us'] = "Canada Day";
+$text['label-preset_canada_day']['en-gb'] = "Canada Day";
+$text['label-preset_canada_day']['zh-cn'] = "加拿大国庆日";
+
+$text['label-preset_bc_day']['en-us'] = "BC Day";
+$text['label-preset_bc_day']['en-gb'] = "BC Day";
+$text['label-preset_bc_day']['zh-cn'] = "不列颠哥伦比亚省日";
+
+$text['label-preset_labour_day']['en-us'] = "Labour Day";
+$text['label-preset_labour_day']['en-gb'] = "Labour Day";
+$text['label-preset_labour_day']['zh-cn'] = "加拿大劳工节";
+
+$text['label-preset_remembrance_day']['en-us'] = "Remembrance Day";
+$text['label-preset_remembrance_day']['en-gb'] = "Remembrance Day";
+$text['label-preset_remembrance_day']['zh-cn'] = "加拿大阵亡将士纪念日";

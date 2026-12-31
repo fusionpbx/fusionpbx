@@ -2673,7 +2673,7 @@ $text['label-caller_destination']['ja-jp'] = "発信者の宛先";
 $text['label-caller_destination']['ko-kr'] = "발신자 대상";
 
 $text['label-call-statistics-description']['en-us'] = "Call detail record statistics summarize call information.";
-$text['label-call-statistics-description']['en-gb'] = "Call Detail Records Statics summarize the call information.";
+$text['label-call-statistics-description']['en-gb'] = "Call detail record statistics summarise call information.";
 $text['label-call-statistics-description']['ar-eg'] = "سجلات تفاصيل المكالمة الإحصائية تلخص معلومات المكالمة.";
 $text['label-call-statistics-description']['de-at'] = "Anruf Statistiken fassen alle Anrufinformationen zusammen.";
 $text['label-call-statistics-description']['de-ch'] = "Anruf Statistiken fassen alle Anrufinformationen zusammen.";
@@ -3698,7 +3698,7 @@ $text['label-call_center_queue']['ja-jp'] = "コールセンターのキュー";
 $text['label-call_center_queue']['ko-kr'] = "콜센터 대기열";
 
 $text['description_search']['en-us'] = "The caller ID name, caller ID number, original called number, and destination fields support an <i>asterisk</i> ('*') as a wildcard.";
-$text['description_search']['en-gb'] = "Destination and Caller ID (CID) Name fields support the use of an <i>asterisk</i> ('*') as a wildcard character.";
+$text['description_search']['en-gb'] = "The caller ID name, caller ID number, original called number, and destination fields support an <i>asterisk</i> ('*') as a wildcard.";
 $text['description_search']['ar-eg'] = "يدعم حقلا الوجهة واسم تعريف المتصل استخدام علامة النجمة كحرف بدل.";
 $text['description_search']['de-at'] = "Info: Ziel und Anruferkennung (CID) Namesfelder unterstützen die Verwendung von Stern ('*') als Wildcard Zeichen.";
 $text['description_search']['de-ch'] = "Info: Ziel und Anruferkennung (CID) Namesfelder unterstützen die Verwendung von Stern ('*') als Wildcard Zeichen.";
@@ -3886,7 +3886,7 @@ $text['description-volume']['ja-jp'] = "着信、発信およびローカル";
 $text['description-volume']['ko-kr'] = "들어오는 것, 나가는 것 및 로컬";
 
 $text['description-calls-per-minute']['en-us'] = "Calls per minute / Answered calls per minute";
-$text['description-calls-per-minute']['en-gb'] = "Average minutes / Calls per minute answered";
+$text['description-calls-per-minute']['en-gb'] = "Calls per minute / Answered calls per minute";
 $text['description-calls-per-minute']['ar-eg'] = "الدقائق المتوسطة / المكالمات المنقولة في الدقيقة";
 $text['description-calls-per-minute']['de-at'] = "Durchschnittliche Minuten / Anrufe pro Minute beantwortet";
 $text['description-calls-per-minute']['de-ch'] = "Durchschnittliche Minuten / Anrufe pro Minute bearbeitet";
@@ -4337,3 +4337,15 @@ $text['label-speaker']['tr-tr'] = "Hoparlör";
 $text['label-speaker']['zh-cn'] = "说话人";
 $text['label-speaker']['ja-jp'] = "スピーカー";
 $text['label-speaker']['ko-kr'] = "스피커";
+
+$text['label-record-not-found']['en-us'] = "Record Not Found";
+$text['label-record-not-found']['en-gb'] = "Record Not Found";
+$text['label-record-not-found']['zh-cn'] = "未找到通话记录";
+
+$text['text-record-not-found']['en-us'] = "The requested call record could not be found, may have been deleted, or you do not have permission to view it in this domain.";
+$text['text-record-not-found']['en-gb'] = "The requested call record could not be found, may have been deleted, or you do not have permission to view it in this domain.";
+$text['text-record-not-found']['zh-cn'] = "未找到请求的通话记录。记录可能已删除，或您无权在此域中查看该记录。";
+
+$text['label-xml-cdr-details']['en-us'] = "Call Details";
+$text['label-xml-cdr-details']['en-gb'] = "Call Details";
+$text['label-xml-cdr-details']['zh-cn'] = "呼叫详情";

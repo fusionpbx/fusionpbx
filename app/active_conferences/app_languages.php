@@ -1431,3 +1431,6 @@ $text['status-connecting']['zh-cn'] = "正在连接";
 $text['status-connecting']['ja-jp'] = "接続中";
 $text['status-connecting']['ko-kr'] = "연결 중";
 
+$text['label-muted']['en-us'] = "Muted";
+$text['label-muted']['en-gb'] = "Muted";
+$text['label-muted']['zh-cn'] = "已静音";

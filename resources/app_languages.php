@@ -2837,7 +2837,7 @@ $text['label-go_to_line']['ko-kr'] = "라인으로 이동";
 
 $text['description-import_data']['en-us'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ka-ge'] = "იმპორტის დასაწყებად დააკოპირეთ და ჩასვით მძიმით გამოყოფილი მონაცემები ტექსტურ ალაგში.";
-$text['description-import_data']['en-gb'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
+$text['description-import_data']['en-gb'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ar-eg'] = "انسخ والصق البيانات المحددة بفاصلة في منطقة النص لبدء الاستيراد.";
 $text['description-import_data']['de-at'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";
 $text['description-import_data']['de-ch'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";
@@ -8328,3 +8328,99 @@ $text['label-no_results']['tr-tr'] = "Eşleşme bulunamadı";
 $text['label-no_results']['zh-cn'] = "未找到匹配项";
 $text['label-no_results']['ja-jp'] = "一致するものが見つかりません";
 $text['label-no_results']['ko-kr'] = "일치하는 항목이 없습니다";
+
+$text['label-au-ring']['en-us'] = "au-ring";
+$text['label-au-ring']['en-gb'] = "au-ring";
+$text['label-au-ring']['zh-cn'] = "澳大利亚回铃音";
+
+$text['label-be-ring']['en-us'] = "be-ring";
+$text['label-be-ring']['en-gb'] = "be-ring";
+$text['label-be-ring']['zh-cn'] = "比利时回铃音";
+
+$text['label-ca-ring']['en-us'] = "ca-ring";
+$text['label-ca-ring']['en-gb'] = "ca-ring";
+$text['label-ca-ring']['zh-cn'] = "加拿大回铃音";
+
+$text['label-cn-ring']['en-us'] = "cn-ring";
+$text['label-cn-ring']['en-gb'] = "cn-ring";
+$text['label-cn-ring']['zh-cn'] = "中国回铃音";
+
+$text['label-cy-ring']['en-us'] = "cy-ring";
+$text['label-cy-ring']['en-gb'] = "cy-ring";
+$text['label-cy-ring']['zh-cn'] = "塞浦路斯回铃音";
+
+$text['label-cz-ring']['en-us'] = "cz-ring";
+$text['label-cz-ring']['en-gb'] = "cz-ring";
+$text['label-cz-ring']['zh-cn'] = "捷克回铃音";
+
+$text['label-de-ring']['en-us'] = "de-ring";
+$text['label-de-ring']['en-gb'] = "de-ring";
+$text['label-de-ring']['zh-cn'] = "德国回铃音";
+
+$text['label-dk-ring']['en-us'] = "dk-ring";
+$text['label-dk-ring']['en-gb'] = "dk-ring";
+$text['label-dk-ring']['zh-cn'] = "丹麦回铃音";
+
+$text['label-dz-ring']['en-us'] = "dz-ring";
+$text['label-dz-ring']['en-gb'] = "dz-ring";
+$text['label-dz-ring']['zh-cn'] = "阿尔及利亚回铃音";
+
+$text['label-eg-ring']['en-us'] = "eg-ring";
+$text['label-eg-ring']['en-gb'] = "eg-ring";
+$text['label-eg-ring']['zh-cn'] = "埃及回铃音";
+
+$text['label-fi-ring']['en-us'] = "fi-ring";
+$text['label-fi-ring']['en-gb'] = "fi-ring";
+$text['label-fi-ring']['zh-cn'] = "芬兰回铃音";
+
+$text['label-hk-ring']['en-us'] = "hk-ring";
+$text['label-hk-ring']['en-gb'] = "hk-ring";
+$text['label-hk-ring']['zh-cn'] = "中国香港回铃音";
+
+$text['label-hu-ring']['en-us'] = "hu-ring";
+$text['label-hu-ring']['en-gb'] = "hu-ring";
+$text['label-hu-ring']['zh-cn'] = "匈牙利回铃音";
+
+$text['label-il-ring']['en-us'] = "il-ring";
+$text['label-il-ring']['en-gb'] = "il-ring";
+$text['label-il-ring']['zh-cn'] = "以色列回铃音";
+
+$text['label-in-ring']['en-us'] = "in-ring";
+$text['label-in-ring']['en-gb'] = "in-ring";
+$text['label-in-ring']['zh-cn'] = "印度回铃音";
+
+$text['label-jp-ring']['en-us'] = "jp-ring";
+$text['label-jp-ring']['en-gb'] = "jp-ring";
+$text['label-jp-ring']['zh-cn'] = "日本回铃音";
+
+$text['label-ko-ring']['en-us'] = "ko-ring";
+$text['label-ko-ring']['en-gb'] = "ko-ring";
+$text['label-ko-ring']['zh-cn'] = "KO 回铃音";
+
+$text['label-pk-ring']['en-us'] = "pk-ring";
+$text['label-pk-ring']['en-gb'] = "pk-ring";
+$text['label-pk-ring']['zh-cn'] = "巴基斯坦回铃音";
+
+$text['label-pl-ring']['en-us'] = "pl-ring";
+$text['label-pl-ring']['en-gb'] = "pl-ring";
+$text['label-pl-ring']['zh-cn'] = "波兰回铃音";
+
+$text['label-ro-ring']['en-us'] = "ro-ring";
+$text['label-ro-ring']['en-gb'] = "ro-ring";
+$text['label-ro-ring']['zh-cn'] = "罗马尼亚回铃音";
+
+$text['label-rs-ring']['en-us'] = "rs-ring";
+$text['label-rs-ring']['en-gb'] = "rs-ring";
+$text['label-rs-ring']['zh-cn'] = "塞尔维亚回铃音";
+
+$text['label-sa-ring']['en-us'] = "sa-ring";
+$text['label-sa-ring']['en-gb'] = "sa-ring";
+$text['label-sa-ring']['zh-cn'] = "沙特阿拉伯回铃音";
+
+$text['label-tr-ring']['en-us'] = "tr-ring";
+$text['label-tr-ring']['en-gb'] = "tr-ring";
+$text['label-tr-ring']['zh-cn'] = "土耳其回铃音";
+
+$text['label-bong-ring']['en-us'] = "bong-ring";
+$text['label-bong-ring']['en-gb'] = "bong-ring";
+$text['label-bong-ring']['zh-cn'] = "Bong 回铃音";

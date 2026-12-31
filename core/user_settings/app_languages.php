@@ -3561,3 +3561,107 @@ $text['label-password_reset']['tr-tr'] = "Şifre Sıfırlama";
 $text['label-password_reset']['zh-cn'] = "密码重置";
 $text['label-password_reset']['ja-jp'] = "パスワードのリセット";
 $text['label-password_reset']['ko-kr'] = "비밀번호 재설정";
+
+$text['label-mount_point']['en-us'] = "Mount Point";
+$text['label-mount_point']['en-gb'] = "Mount Point";
+$text['label-mount_point']['zh-cn'] = "挂载点";
+
+$text['label-available']['en-us'] = "Available";
+$text['label-available']['en-gb'] = "Available";
+$text['label-available']['zh-cn'] = "可用空间";
+
+$text['label-runtime']['en-us'] = "Runtime";
+$text['label-runtime']['en-gb'] = "Runtime";
+$text['label-runtime']['zh-cn'] = "运行时长";
+
+$text['label-24-hour']['en-us'] = "24-Hour";
+$text['label-24-hour']['en-gb'] = "24-Hour";
+$text['label-24-hour']['zh-cn'] = "24 小时制";
+
+$text['label-12-hour']['en-us'] = "12-Hour";
+$text['label-12-hour']['en-gb'] = "12-Hour";
+$text['label-12-hour']['zh-cn'] = "12 小时制";
+
+$text['label-web_fonts']['en-us'] = "Web Fonts";
+$text['label-web_fonts']['en-gb'] = "Web Fonts";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
+
+$text['label-other']['en-us'] = "Other";
+$text['label-other']['en-gb'] = "Other";
+$text['label-other']['zh-cn'] = "其他";
+
+$text['label-normal']['en-us'] = "Normal";
+$text['label-normal']['en-gb'] = "Normal";
+$text['label-normal']['zh-cn'] = "标准";
+
+$text['label-fine']['en-us'] = "Fine";
+$text['label-fine']['en-gb'] = "Fine";
+$text['label-fine']['zh-cn'] = "精细";
+
+$text['label-superfine']['en-us'] = "Superfine";
+$text['label-superfine']['en-gb'] = "Superfine";
+$text['label-superfine']['zh-cn'] = "超精细";
+
+$text['label-image']['en-us'] = "Image";
+$text['label-image']['en-gb'] = "Image";
+$text['label-image']['zh-cn'] = "图片";
+
+$text['label-text']['en-us'] = "Text";
+$text['label-text']['en-gb'] = "Text";
+$text['label-text']['zh-cn'] = "文本";
+
+$text['label-image_text']['en-us'] = "Image & Text";
+$text['label-image_text']['en-gb'] = "Image & Text";
+$text['label-image_text']['zh-cn'] = "图文";
+
+$text['label-fixed']['en-us'] = "Fixed";
+$text['label-fixed']['en-gb'] = "Fixed";
+$text['label-fixed']['zh-cn'] = "固定";
+
+$text['label-static']['en-us'] = "Static";
+$text['label-static']['en-gb'] = "Static";
+$text['label-static']['zh-cn'] = "静态";
+
+$text['label-inline']['en-us'] = "Inline";
+$text['label-inline']['en-gb'] = "Inline";
+$text['label-inline']['zh-cn'] = "行内";
+
+$text['label-reference']['en-us'] = "See";
+$text['label-reference']['en-gb'] = "See";
+$text['label-reference']['zh-cn'] = "参见";
+
+$text['label-system_services']['en-us'] = "System Services";
+$text['label-system_services']['en-gb'] = "System Services";
+$text['label-system_services']['zh-cn'] = "系统服务";
+
+$text['label-busy']['en-us'] = "Busy";
+$text['label-busy']['en-gb'] = "Busy";
+$text['label-busy']['zh-cn'] = "忙";
+
+$text['label-side']['en-us'] = "Side";
+$text['label-side']['en-gb'] = "Side";
+$text['label-side']['zh-cn'] = "侧边";
+
+$text['option-button_icons_auto']['en-us'] = "Automatic";
+$text['option-button_icons_auto']['en-gb'] = "Automatic";
+$text['option-button_icons_auto']['zh-cn'] = "自动";
+
+$text['option-button_icons_only']['en-us'] = "Only";
+$text['option-button_icons_only']['en-gb'] = "Only";
+$text['option-button_icons_only']['zh-cn'] = "仅显示图标";
+
+$text['option-button_icons_always']['en-us'] = "Always";
+$text['option-button_icons_always']['en-gb'] = "Always";
+$text['option-button_icons_always']['zh-cn'] = "始终";
+
+$text['option-button_icons_never']['en-us'] = "Never";
+$text['option-button_icons_never']['en-gb'] = "Never";
+$text['option-button_icons_never']['zh-cn'] = "从不";
+
+$text['label-file']['en-us'] = "File";
+$text['label-file']['en-gb'] = "File";
+$text['label-file']['zh-cn'] = "文件";
+
+$text['label-base64']['en-us'] = "Base64";
+$text['label-base64']['en-gb'] = "Base64";
+$text['label-base64']['zh-cn'] = "Base64";

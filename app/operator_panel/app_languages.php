@@ -597,7 +597,7 @@ $text['button-reject']['en-us'] = "Reject";
 $text['button-reject']['en-gb'] = "Reject";
 $text['button-reject']['zh-cn'] = "拒接";
 $text['button-hangup_caller']['en-us'] = "Hang Up Caller";
-$text['button-hangup_caller']['en-gb'] = "Hangup Caller";
+$text['button-hangup_caller']['en-gb'] = "Hang Up Caller";
 $text['button-hangup_caller']['zh-cn'] = "挂断主叫方通话";
 $text['label-confirm_hangup_caller']['en-us'] = "Hang up the caller?";
 $text['label-confirm_hangup_caller']['en-gb'] = "Hang up the caller?";
@@ -616,14 +616,14 @@ $text['label-blind_transfer_title']['en-us'] = "Blind transfer: immediately conn
 $text['label-blind_transfer_title']['en-gb'] = "Blind transfer: immediately connect the call to the destination";
 $text['label-blind_transfer_title']['zh-cn'] = "盲转：立即将通话接至目的地。";
 $text['label-attended_transfer']['en-us'] = "Attended Transfer";
-$text['label-attended_transfer']['en-gb'] = "Conference";
+$text['label-attended_transfer']['en-gb'] = "Attended Transfer";
 $text['label-attended_transfer']['zh-cn'] = "咨询转接";
 $text['label-attended_transfer_title']['en-us'] = "Attended transfer: call the destination first, then complete or cancel the transfer.";
-$text['label-attended_transfer_title']['en-gb'] = "Conference transfer: destination is called while the caller is still connected; also called a warm transfer";
+$text['label-attended_transfer_title']['en-gb'] = "Attended transfer: call the destination first, then complete or cancel the transfer.";
 $text['label-attended_transfer_title']['zh-cn'] = "咨询转接：先呼叫目的地，再选择完成或取消转接。";
 
 $text['label-consulting_with']['en-us'] = "Consulting with {dest}...";
-$text['label-consulting_with']['en-gb'] = "Consulting with";
+$text['label-consulting_with']['en-gb'] = "Consulting with {dest}...";
 $text['label-consulting_with']['zh-cn'] = "正在咨询 {dest}…";
 $text['message-transfer_completed']['en-us'] = "Transfer completed";
 $text['message-transfer_completed']['en-gb'] = "Transfer completed";
@@ -1858,3 +1858,189 @@ $text['message-permission_denied']['tr-tr'] = "İzin reddedildi";
 $text['message-permission_denied']['zh-cn'] = "权限不足";
 $text['message-permission_denied']['ja-jp'] = "権限が拒否されました";
 $text['message-permission_denied']['ko-kr'] = "권한이 거부되었습니다";
+
+$text['tab-extensions']['en-us'] = "Extensions";
+$text['tab-extensions']['en-gb'] = "Extensions";
+$text['tab-extensions']['zh-cn'] = "分机";
+
+$text['tab-calls'] = $text['label-tab_calls'];
+
+$text['tab-conferences']['en-us'] = "Conferences";
+$text['tab-conferences']['en-gb'] = "Conferences";
+$text['tab-conferences']['zh-cn'] = "电话会议";
+
+$text['tab-agents']['en-us'] = "Agents";
+$text['tab-agents']['en-gb'] = "Agents";
+$text['tab-agents']['zh-cn'] = "座席";
+
+$text['label-connecting']['en-us'] = "Connecting...";
+$text['label-connecting']['en-gb'] = "Connecting...";
+$text['label-connecting']['zh-cn'] = "正在连接…";
+
+$text['button-transfer']['en-us'] = "Transfer";
+$text['button-transfer']['en-gb'] = "Transfer";
+$text['button-transfer']['zh-cn'] = "转接";
+
+$text['label-on_call']['en-us'] = "On Call";
+$text['label-on_call']['en-gb'] = "On Call";
+$text['label-on_call']['zh-cn'] = "通话中";
+
+$text['label-caller_id']['en-us'] = "Caller ID";
+$text['label-caller_id']['en-gb'] = "Caller ID";
+$text['label-caller_id']['zh-cn'] = "主叫标识";
+
+$text['label-duration']['en-us'] = "Duration";
+$text['label-duration']['en-gb'] = "Duration";
+$text['label-duration']['zh-cn'] = "时长";
+
+$text['label-no_calls_active']['en-us'] = "No active calls.";
+$text['label-no_calls_active']['en-gb'] = "No active calls.";
+$text['label-no_calls_active']['zh-cn'] = "当前没有进行中的呼叫";
+
+$text['label-state']['en-us'] = "State";
+$text['label-state']['en-gb'] = "State";
+$text['label-state']['zh-cn'] = "呼叫状态";
+
+$text['button-hangup']['en-us'] = "Hangup";
+$text['button-hangup']['en-gb'] = "Hangup";
+$text['button-hangup']['zh-cn'] = "挂机";
+
+$text['button-eavesdrop']['zh-cn'] = "监听";
+
+$text['button-whisper']['zh-cn'] = "耳语";
+
+$text['button-barge']['zh-cn'] = "强插";
+
+$text['button-record']['en-us'] = "Record";
+$text['button-record']['en-gb'] = "Record";
+$text['button-record']['zh-cn'] = "录音";
+
+$text['label-drag_to_rearrange']['en-us'] = "Drag to rearrange panel";
+$text['label-drag_to_rearrange']['en-gb'] = "Drag to rearrange panel";
+$text['label-drag_to_rearrange']['zh-cn'] = "拖动以调整面板位置";
+
+$text['label-no_conferences_active']['en-us'] = "No active conferences.";
+$text['label-no_conferences_active']['en-gb'] = "No active conferences.";
+$text['label-no_conferences_active']['zh-cn'] = "当前没有正在进行的会议";
+
+$text['label-members']['en-us'] = "members";
+$text['label-members']['en-gb'] = "members";
+$text['label-members']['zh-cn'] = "名与会者";
+
+$text['label-member_id']['en-us'] = "ID";
+$text['label-member_id']['en-gb'] = "ID";
+$text['label-member_id']['zh-cn'] = "成员 ID";
+
+$text['label-flags']['en-us'] = "Flags";
+$text['label-flags']['en-gb'] = "Flags";
+$text['label-flags']['zh-cn'] = "状态标志";
+
+$text['label-talking']['en-us'] = "Talking";
+$text['label-talking']['en-gb'] = "Talking";
+$text['label-talking']['zh-cn'] = "正在发言";
+
+$text['label-muted']['en-us'] = "Muted";
+$text['label-muted']['en-gb'] = "Muted";
+$text['label-muted']['zh-cn'] = "已静音";
+
+$text['label-deaf']['en-us'] = "Deaf";
+$text['label-deaf']['en-gb'] = "Deaf";
+$text['label-deaf']['zh-cn'] = "已禁止收听";
+
+$text['label-floor']['en-us'] = "Floor";
+$text['label-floor']['en-gb'] = "Floor";
+$text['label-floor']['zh-cn'] = "拥有发言权";
+
+$text['label-moderator']['en-us'] = "Moderator";
+$text['label-moderator']['en-gb'] = "Moderator";
+$text['label-moderator']['zh-cn'] = "主持人";
+
+$text['button-unmute']['en-us'] = "Unmute";
+$text['button-unmute']['en-gb'] = "Unmute";
+$text['button-unmute']['zh-cn'] = "取消静音";
+
+$text['button-mute']['en-us'] = "Mute";
+$text['button-mute']['en-gb'] = "Mute";
+$text['button-mute']['zh-cn'] = "静音";
+
+$text['button-undeaf']['en-us'] = "Undeaf";
+$text['button-undeaf']['en-gb'] = "Undeaf";
+$text['button-undeaf']['zh-cn'] = "恢复收听";
+
+$text['button-deaf']['en-us'] = "Deaf";
+$text['button-deaf']['en-gb'] = "Deaf";
+$text['button-deaf']['zh-cn'] = "禁止收听";
+
+$text['label-energy']['en-us'] = "Energy";
+$text['label-energy']['en-gb'] = "Energy";
+$text['label-energy']['zh-cn'] = "音频能量";
+
+$text['label-volume']['en-us'] = "Volume";
+$text['label-volume']['en-gb'] = "Volume";
+$text['label-volume']['zh-cn'] = "音量";
+
+$text['label-gain']['en-us'] = "Gain";
+$text['label-gain']['en-gb'] = "Gain";
+$text['label-gain']['zh-cn'] = "增益";
+
+$text['label-last_call']['en-us'] = "Last Call";
+$text['label-last_call']['en-gb'] = "Last Call";
+$text['label-last_call']['zh-cn'] = "上次通话开始时间";
+
+$text['label-confirm_hangup']['en-us'] = "Hang up this call?";
+$text['label-confirm_hangup']['en-gb'] = "Hang up this call?";
+$text['label-confirm_hangup']['zh-cn'] = "确定要挂断此通话吗？";
+
+$text['label-your_extension']['zh-cn'] = "请输入您的分机号码：";
+
+$text['label-destination_required']['en-us'] = "Please enter a destination.";
+$text['label-destination_required']['en-gb'] = "Please enter a destination.";
+$text['label-destination_required']['zh-cn'] = "请输入目的地。";
+
+$text['label-call_intercepted']['en-us'] = "Call intercepted";
+$text['label-call_intercepted']['en-gb'] = "Call intercepted";
+$text['label-call_intercepted']['zh-cn'] = "已代接呼叫";
+
+$text['message-monitor_extension_on_call']['en-us'] = "Cannot monitor from an extension that is already on this call.";
+$text['message-monitor_extension_on_call']['en-gb'] = "Cannot monitor from an extension that is already on this call.";
+$text['message-monitor_extension_on_call']['zh-cn'] = "该分机已参与此通话，无法用于监听。";
+
+$text['label-do_not_disturb']['en-us'] = "Do Not Disturb";
+$text['label-do_not_disturb']['en-gb'] = "Do Not Disturb";
+$text['label-do_not_disturb']['zh-cn'] = "免打扰";
+
+$text['label-voicemail']['en-us'] = "Voicemail";
+$text['label-voicemail']['en-gb'] = "Voicemail";
+$text['label-voicemail']['zh-cn'] = "话音信箱";
+
+$text['label-from']['en-us'] = "From";
+$text['label-from']['en-gb'] = "From";
+$text['label-from']['zh-cn'] = "来自";
+
+$text['label-ringing']['en-us'] = "Ringing…";
+$text['label-ringing']['en-gb'] = "Ringing…";
+$text['label-ringing']['zh-cn'] = "振铃中…";
+
+$text['label-on_hold']['en-us'] = "On Hold";
+$text['label-on_hold']['en-gb'] = "On Hold";
+$text['label-on_hold']['zh-cn'] = "保持中";
+
+$text['label-status_registered']['en-us'] = "Registered";
+$text['label-status_registered']['en-gb'] = "Registered";
+$text['label-status_registered']['zh-cn'] = "已注册";
+
+$text['label-dial']['en-us'] = "Dial";
+$text['label-dial']['en-gb'] = "Dial";
+$text['label-dial']['zh-cn'] = "拨号";
+
+$text['label-no_extensions']['en-us'] = "No extensions found.";
+$text['label-no_extensions']['en-gb'] = "No extensions found.";
+$text['label-no_extensions']['zh-cn'] = "未找到分机";
+
+$text['label-my_extensions']['en-us'] = "My Extensions";
+$text['label-my_extensions']['en-gb'] = "My Extensions";
+$text['label-my_extensions']['zh-cn'] = "我的分机";
+
+$text['label-extension_unavailable']['en-us'] = "Destination extension is unavailable.";
+$text['label-extension_unavailable']['en-gb'] = "Destination extension is unavailable.";
+$text['label-extension_unavailable']['zh-cn'] = "目的分机不可用。";

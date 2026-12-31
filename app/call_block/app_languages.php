@@ -507,7 +507,7 @@ $text['label-destination']['ja-jp'] = "行き先";
 $text['label-destination']['ko-kr'] = "목적지";
 
 $text['label-edit-note']['en-us'] = "Edit the name and enable or disable call blocking for this number.";
-$text['label-edit-note']['en-gb'] = "Block calls from a number. Edit the name and enable/disable below.";
+$text['label-edit-note']['en-gb'] = "Edit the name and enable or disable call blocking for this number.";
 $text['label-edit-note']['ar-eg'] = "حظر المكالمات من رقم. قم بتحرير الاسم وتمكين / تعطيل أدناه.";
 $text['label-edit-note']['de-at'] = "Anrufe von einer Rufnummer sperren. Bearbeiten Sie den Namen und aktivieren/deaktivieren Sie diesen unten.";
 $text['label-edit-note']['de-ch'] = "Anrufe von einer Rufnummer sperren. Bearbeiten Sie den Namen und aktivieren/deaktivieren Sie diesen unten.";
@@ -696,7 +696,7 @@ $text['label-count']['ja-jp'] = "カウント";
 $text['label-count']['ko-kr'] = "세다";
 
 $text['label-called']['en-us'] = "Call Time";
-$text['label-called']['en-gb'] = "Called";
+$text['label-called']['en-gb'] = "Call Time";
 $text['label-called']['ar-eg'] = "تم الأتصال علي";
 $text['label-called']['de-at'] = "Anruf";
 $text['label-called']['de-ch'] = "Anruf";
@@ -830,7 +830,7 @@ $text['label-voicemail']['ja-jp'] = "ボイスメール";
 $text['label-voicemail']['ko-kr'] = "음성사서함";
 
 $text['label-add-note']['en-us'] = "Select a number from the recent calls list, or enter a number and name and enable call blocking below.";
-$text['label-add-note']['en-gb'] = "Block calls from a number. Either select a number from the list above or enter the number, name and enable below.";
+$text['label-add-note']['en-gb'] = "Select a number from the recent calls list, or enter a number and name and enable call blocking below.";
 $text['label-add-note']['ar-eg'] = "حظر المكالمات من رقم. حدد رقمًا من القائمة أعلاه أو أدخل الرقم والاسم وقم بتمكينه أدناه.";
 $text['label-add-note']['de-at'] = "Anrufe einer Rufnummer sperren. Wählen Sie eine Nummer von der Liste oder geben Sie eine Nummer und einen Name ein. Aktivieren Sie die Sperrliste unten.";
 $text['label-add-note']['de-ch'] = "Anrufe einer Rufnummer sperren. Wählen Sie eine Nummer von der Liste oder geben Sie eine Nummer und einen Name ein. Aktivieren Sie die Sperrliste unten.";
@@ -1017,7 +1017,7 @@ $text['description-country_code']['ja-jp'] = "国コードのプレフィック�
 $text['description-country_code']['ko-kr'] = "국가 코드 프리픽스를 입력합니다.";
 
 $text['description-call_block_number']['en-us'] = "Enter the country calling code and the number to block. Use the calling number for inbound calls and the called number for outbound calls.";
-$text['description-call_block_number']['en-gb'] = "Enter the Country Code and Caller ID Number to block.";
+$text['description-call_block_number']['en-gb'] = "Enter the country calling code and the number to block. Use the calling number for inbound calls and the called number for outbound calls.";
 $text['description-call_block_number']['ar-eg'] = "أدخل رمز البلد ورقم معرف المتصل لحظره.";
 $text['description-call_block_number']['de-at'] = "Geben Sie den zu blockierenden Ländercode und die Anrufer-ID-Nummer ein.";
 $text['description-call_block_number']['de-ch'] = "Geben Sie den zu blockierenden Ländercode und die Anrufer-ID-Nummer ein.";
@@ -1098,7 +1098,7 @@ $text['description-enable']['ja-jp'] = "この番号のコール ブロッキン
 $text['description-enable']['ko-kr'] = "이 번호에 대한 통화 차단을 활성화하려면 true로 설정하십시오.";
 
 $text['description-call-block']['en-us'] = "A list of numbers to block.";
-$text['description-call-block']['en-gb'] = "A list of numbers from which to block calls.";
+$text['description-call-block']['en-gb'] = "A list of numbers to block.";
 $text['description-call-block']['ar-eg'] = "قائمة بالأرقام التي يمكن من خلالها حظر المكالمات.";
 $text['description-call-block']['de-at'] = "Eine Liste von Nummern die gesperrt werden sollen.";
 $text['description-call-block']['de-ch'] = "Eine Liste von Nummern die gesperrt werden sollen.";
@@ -1125,7 +1125,7 @@ $text['description-call-block']['ja-jp'] = "通話をブロックする番号の
 $text['description-call-block']['ko-kr'] = "통화를 차단할 번호 목록입니다.";
 
 $text['description-action']['en-us'] = "Select the action to take when a call matches this number.";
-$text['description-action']['en-gb'] = "Set an action for calls from this number.";
+$text['description-action']['en-gb'] = "Select the action to take when a call matches this number.";
 $text['description-action']['ar-eg'] = "تعيين إجراء للمكالمات من هذا الرقم.";
 $text['description-action']['de-at'] = "Wählen Sie eine Aktion für Anrufe von dieser Nummer.";
 $text['description-action']['de-ch'] = "Wählen Sie eine Aktion für Anrufe von dieser Nummer.";
@@ -1207,3 +1207,6 @@ $text['button-block']['zh-cn'] = "拦截";
 $text['button-block']['ja-jp'] = "ブロック";
 $text['button-block']['ko-kr'] = "차단하다";
 
+$text['label-failed']['en-us'] = "Failed";
+$text['label-failed']['en-gb'] = "Failed";
+$text['label-failed']['zh-cn'] = "失败";

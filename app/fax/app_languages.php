@@ -2080,7 +2080,7 @@ $text['label-fax-cover-sheet']['ja-jp'] = "表紙";
 $text['label-fax-cover-sheet']['ko-kr'] = "표지";
 
 $text['label-fax-attached']['en-us'] = "Total Pages";
-$text['label-fax-attached']['en-gb'] = "Attached";
+$text['label-fax-attached']['en-gb'] = "Total Pages";
 $text['label-fax-attached']['ar-eg'] = "مرفق";
 $text['label-fax-attached']['de-at'] = "im Anhang";
 $text['label-fax-attached']['de-ch'] = "im Anhang";
@@ -4672,7 +4672,7 @@ $text['notice-sending-disabled']['ja-jp'] = "<strong>通知</strong>: Disablednt
 $text['notice-sending-disabled']['ko-kr'] = "<strong>공지</strong>: Disabledntcode 전송.";
 
 $text['description']['en-us'] = "To receive faxes, set up a fax extension and route incoming fax calls to it.";
-$text['description']['en-gb'] = "To receive a FAX setup a fax extension and then direct the incoming to it.";
+$text['description']['en-gb'] = "To receive faxes, set up a fax extension and route incoming fax calls to it.";
 $text['description']['ar-eg'] = "لتلقي إعداد الفاكس ، يمكنك الحصول على ملحق فاكس ثم توجيه الوارد إليه.";
 $text['description']['de-at'] = "Um ein Fax zu empfangen konfigurieren Sie eine Fax Nebenstelle und leiten eingehende Gespräche auf diese Nebenstelle um.";
 $text['description']['de-ch'] = "Um ein Fax zu empfangen konfigurieren Sie eine Fax Nebenstelle und leiten eingehende Gespräche auf diese Nebenstelle um.";
@@ -5944,7 +5944,7 @@ $text['template-subject_relay']['ja-jp'] = 'ファックス受信：${fax_subjec
 $text['template-subject_relay']['ko-kr'] = '팩스 수신: ${fax_subject_tag} ${fax_file_name}';
 
 $text['template-subject_success_default']['en-us'] = 'Fax sent to ${number_dialed}';
-$text['template-subject_success_default']['en-gb'] = 'Fax to: ${number_dialed} SENT';
+$text['template-subject_success_default']['en-gb'] = 'Fax sent to ${number_dialed}';
 $text['template-subject_success_default']['ar-eg'] = 'الموضوع، فاكس إلى: ${number_dialed} مُرسل';
 $text['template-subject_success_default']['de-at'] = 'Betreff, Fax an: ${number_dialed} GESENDET';
 $text['template-subject_success_default']['de-ch'] = 'Betreff, Fax an: ${number_dialed} GESENDET';
@@ -6563,3 +6563,11 @@ $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bild
 $text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
+
+$text['message-download_failed']['en-us'] = "Failed to download the fax attachment.";
+$text['message-download_failed']['en-gb'] = "Failed to download the fax attachment.";
+$text['message-download_failed']['zh-cn'] = "下载传真附件失败。";
+
+$text['title-fax_server']['en-us'] = "Fax Server";
+$text['title-fax_server']['en-gb'] = "Fax Server";
+$text['title-fax_server']['zh-cn'] = "传真服务器";

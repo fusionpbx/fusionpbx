@@ -244,7 +244,7 @@ $text['label-fifo_agent_status']['ja-jp'] = "エージェントステータス";
 $text['label-fifo_agent_status']['ko-kr'] = "에이전트 상태";
 
 $text['description-fifo_agent_status']['en-us'] = "Feature code agents dial to log in to or out of the queue.";
-$text['description-fifo_agent_status']['en-gb'] = "A feature code for the agent to login or logout of the Queue.";
+$text['description-fifo_agent_status']['en-gb'] = "Feature code agents dial to log in to or out of the queue.";
 $text['description-fifo_agent_status']['ar-eg'] = "رمز ميزة للوكيل لتسجيل الدخول أو الخروج من قائمة الانتظار.";
 $text['description-fifo_agent_status']['de-at'] = "Ein Funktionscode für den Agenten zum Anmelden oder Abmelden bei der Warteschlange.";
 $text['description-fifo_agent_status']['de-ch'] = "Ein Funktionscode für den Agenten zum Anmelden oder Abmelden bei der Warteschlange.";
@@ -967,7 +967,7 @@ $text['label-member_simultaneous']['ja-jp'] = "同時";
 $text['label-member_simultaneous']['ko-kr'] = "동시";
 
 $text['description-member_simultaneous']['en-us'] = "Enter the maximum number of simultaneous calls to this member.";
-$text['description-member_simultaneous']['en-gb'] = "Enter the member simultaneous.";
+$text['description-member_simultaneous']['en-gb'] = "Enter the maximum number of simultaneous calls to this member.";
 $text['description-member_simultaneous']['ar-eg'] = "أدخل العضو في وقت واحد.";
 $text['description-member_simultaneous']['de-at'] = "Geben Sie das Mitglied gleichzeitig ein.";
 $text['description-member_simultaneous']['de-ch'] = "Geben Sie das Mitglied gleichzeitig ein.";
@@ -1128,7 +1128,7 @@ $text['label-member_enabled']['ja-jp'] = "有効";
 $text['label-member_enabled']['ko-kr'] = "활성화됨";
 
 $text['description-agents']['en-us'] = "Select an agent, set the call timeout and wrap-up time, and choose whether to enable the agent.";
-$text['description-agents']['en-gb'] = "Select the agent, set the call timeout, wrap up time, and enabled.";
+$text['description-agents']['en-gb'] = "Select an agent, set the call timeout and wrap-up time, and choose whether to enable the agent.";
 $text['description-agents']['ar-eg'] = "حدد وكيل التحول، و 설정 الدخول، و الزمن المحدد، و التفعيل.";
 $text['description-agents']['de-at'] = "Wählen Sie den Agenten, stellen Sie die Anruferwartungszeit, die Abschlusszeit und den Status ein.";
 $text['description-agents']['de-ch'] = "Wählen Sie den Agenten, stellen Sie die Anruferwartungszeit, die Abschlusszeit und den Status ein.";
@@ -1154,3 +1154,10 @@ $text['description-agents']['zh-cn'] = "选择座席，设置呼叫超时时间�
 $text['description-agents']['ja-jp'] = "アーカイブを選択し、待ち時間、終了時間、有効化を設定します。";
 $text['description-agents']['ko-kr'] = "대리자를 선택하고 대기 시간, 종료 시간, 활성화를 설정하세요.";
 
+$text['label-fifo_strategy']['en-us'] = "Strategy";
+$text['label-fifo_strategy']['en-gb'] = "Strategy";
+$text['label-fifo_strategy']['zh-cn'] = "振铃策略";
+
+$text['select-global']['en-us'] = "Global";
+$text['select-global']['en-gb'] = "Global";
+$text['select-global']['zh-cn'] = "全局";

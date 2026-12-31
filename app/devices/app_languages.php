@@ -5175,7 +5175,7 @@ $text['label-enable_account']['ja-jp'] = "SIP アカウントの有効化/無効
 $text['label-enable_account']['ko-kr'] = "SIP 계정 활성화/비활성화";
 
 $text['label-provison_now']['en-us'] = "Auto Provision Now";
-$text['label-provison_now']['en-gb'] = "Auto Provison Now";
+$text['label-provison_now']['en-gb'] = "Auto Provision Now";
 $text['label-provison_now']['ar-eg'] = "مشرف السيارات الآن";
 $text['label-provison_now']['de-at'] = "Jetzt automatisch Bereitstellen";
 $text['label-provison_now']['de-ch'] = "Jetzt automatisch Bereitstellen";
@@ -6297,7 +6297,7 @@ $text['description-server_address']['ja-jp'] = "サーバーアドレスを選�
 $text['description-server_address']['ko-kr'] = "서버 주소를 선택합니다.";
 
 $text['description-register_expires']['en-us'] = "Enter the SIP registration expiration interval.";
-$text['description-register_expires']['en-gb'] = "Enter the expire time for the SIP registration.";
+$text['description-register_expires']['en-gb'] = "Enter the SIP registration expiry interval.";
 $text['description-register_expires']['ar-eg'] = "أدخل وقت صلاحية التسجيل الخاص بالشركة";
 $text['description-register_expires']['de-at'] = "Geben Sie die Ablaufzeit der SIP Registrierung an.";
 $text['description-register_expires']['de-ch'] = "Geben Sie die Ablaufzeit der SIP Registrierung an.";
@@ -6323,7 +6323,7 @@ $text['description-register_expires']['ja-jp'] = "SIP 登録の有効期限を�
 $text['description-register_expires']['ko-kr'] = "SIP 등록 만료 시간을 입력합니다.";
 
 $text['description-device_profiles']['en-us'] = "Define a set of keys as a profile. Changes to the profile affect all devices assigned to it.";
-$text['description-device_profiles']['en-gb'] = "Define a set of keys as a profile.  Any changes to the profile effect all devices assigned to the profile.";
+$text['description-device_profiles']['en-gb'] = "Define a set of keys as a profile. Changes to the profile affect all devices assigned to it.";
 $text['description-device_profiles']['ar-eg'] = "عرّفْ a مجموعة مفاتيحِ كa ملف. أي تغيرات في الصورة العامة تؤثر على جميع الأجهزة الموكلة إلى الملف";
 $text['description-device_profiles']['de-at'] = "Definieren Sie eine Gruppe von Tasten als Profil. Jede Änderung in diesem Profil wirkt sich auf alle Geräte aus denen dieses Profil zugeordnet ist.";
 $text['description-device_profiles']['de-ch'] = "Definieren Sie eine Gruppe von Tasten als Profil. Jede Änderung in diesem Profil wirkt sich auf alle Geräte aus denen dieses Profil zugeordnet ist.";
@@ -7440,3 +7440,39 @@ $text['label-required']['tr-tr'] = "Gerekli";
 $text['label-required']['zh-cn'] = "必填";
 $text['label-required']['ja-jp'] = "必要";
 $text['label-required']['ko-kr'] = "필수의";
+
+$text['description-lines']['en-us'] = "Assign extensions to the lines on this device.";
+$text['description-lines']['en-gb'] = "Assign extensions to the lines on this device.";
+$text['description-lines']['zh-cn'] = "为此设备的各条线路分配分机。";
+
+$text['description-keys']['en-us'] = "Configure the function of each key on this device.";
+$text['description-keys']['en-gb'] = "Configure the function of each key on this device.";
+$text['description-keys']['zh-cn'] = "设置此设备上各个按键的功能。";
+
+$text['description-settings']['en-us'] = "Enter the name and value of each device setting.";
+$text['description-settings']['en-gb'] = "Enter the name and value of each device setting.";
+$text['description-settings']['zh-cn'] = "输入各项设备设置的名称和值。";
+
+$text['description-device_uuid_alternate']['en-us'] = "Provisioning uses settings from the linked device.";
+$text['description-device_uuid_alternate']['en-gb'] = "Provisioning uses settings from the linked device.";
+$text['description-device_uuid_alternate']['zh-cn'] = "自动配置时使用关联设备的设置。";
+
+$text['label-event']['en-us'] = "Event:";
+$text['label-event']['en-gb'] = "Event:";
+$text['label-event']['zh-cn'] = "事件：";
+
+$text['label-autodial']['en-us'] = "Speed Dial";
+$text['label-autodial']['en-gb'] = "Speed Dial";
+$text['label-autodial']['zh-cn'] = "快速拨号";
+
+$text['label-callfwd']['en-us'] = "Call Forward";
+$text['label-callfwd']['en-gb'] = "Call Forward";
+$text['label-callfwd']['zh-cn'] = "呼叫转移";
+
+$text['label-callfwdna']['en-us'] = "Call Forward No Answer";
+$text['label-callfwdna']['en-gb'] = "Call Forward No Answer";
+$text['label-callfwdna']['zh-cn'] = "无应答呼叫转移";
+
+$text['label-callfwdbusy']['en-us'] = "Call Forward Busy";
+$text['label-callfwdbusy']['en-gb'] = "Call Forward Busy";
+$text['label-callfwdbusy']['zh-cn'] = "遇忙呼叫转移";

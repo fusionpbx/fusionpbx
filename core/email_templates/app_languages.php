@@ -620,3 +620,7 @@ $text['button-reset']['tr-tr'] = "Sıfırla";
 $text['button-reset']['zh-cn'] = "重置";
 $text['button-reset']['ja-jp'] = "リセット";
 $text['button-reset']['ko-kr'] = "재설정";
+
+$text['description-domain_uuid']['en-us'] = "Select the Domain";
+$text['description-domain_uuid']['en-gb'] = "Select the Domain";
+$text['description-domain_uuid']['zh-cn'] = "选择域";

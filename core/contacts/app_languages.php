@@ -5563,7 +5563,7 @@ $text['description-import_duplicates']['ja-jp'] = "以前にインポートし�
 $text['description-import_duplicates']['ko-kr'] = "이전에 가져온 연락처를 처리하는 방법을 선택합니다.";
 
 $text['description-import_data']['en-us'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
-$text['description-import_data']['en-gb'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
+$text['description-import_data']['en-gb'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ar-eg'] = "انسخ والصق البيانات المحددة بفاصلة في منطقة النص لبدء الاستيراد.";
 $text['description-import_data']['de-at'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";
 $text['description-import_data']['de-ch'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";

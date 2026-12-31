@@ -497,7 +497,7 @@
 		$text['label-paging_group_mute']['ko-kr'] = '음소거';
 
 		$text['description-paging_group_mute']['en-us'] = 'Choose whether to mute participants when they answer.';
-		$text['description-paging_group_mute']['en-gb'] = 'Use the mute toggle the control mute on answer.';
+		$text['description-paging_group_mute']['en-gb'] = 'Choose whether to mute participants when they answer.';
 		$text['description-paging_group_mute']['ar-eg'] = 'استخدم مفتاح الكتم للتحكم بالكتم عند الإجابة.';
 		$text['description-paging_group_mute']['de-at'] = 'Verwenden Sie den Stummschalten-Schalter, um das Stummschalten bei der Annahme zu steuern.';
 		$text['description-paging_group_mute']['de-ch'] = 'Verwenden Sie den Stummschalten-Schalter, um das Stummschalten bei der Annahme zu steuern.';
@@ -575,7 +575,7 @@
 		$text['description-paging_group_destination_status']['ko-kr'] = '목적지가 활성 통화 중인지 확인하세요.';
 
 		$text['label-paging_group_hangup_all']['en-us'] = 'Hang Up All';
-		$text['label-paging_group_hangup_all']['en-gb'] = 'Hangup All';
+		$text['label-paging_group_hangup_all']['en-gb'] = 'Hang Up All';
 		$text['label-paging_group_hangup_all']['ar-eg'] = 'إنهاء الكل';
 		$text['label-paging_group_hangup_all']['de-at'] = 'Alle Auflegen';
 		$text['label-paging_group_hangup_all']['de-ch'] = 'Alle Auflegen';
@@ -862,7 +862,7 @@
 		$text['label-destination_enabled']['ko-kr'] = '사용';
 
 		$text['description-destination_enabled']['en-us'] = 'Choose whether to enable this destination.';
-		$text['description-destination_enabled']['en-gb'] = 'Enter the destination enabled.';
+		$text['description-destination_enabled']['en-gb'] = 'Choose whether to enable this destination.';
 		$text['description-destination_enabled']['ar-eg'] = 'أدخل حالة تفعيل الوجهة.';
 		$text['description-destination_enabled']['de-at'] = 'Geben Sie das Ziel aktiviert ein.';
 		$text['description-destination_enabled']['de-ch'] = 'Geben Sie das Ziel aktiviert ein.';
@@ -967,7 +967,7 @@
 		$text['label-paging_mode']['ko-kr'] = "Paging 형태";
 
 		$text['description-paging_mode']['en-us'] = "One-way paging mutes recipients when they answer. Two-way intercom lets both parties speak.";
-		$text['description-paging_mode']['en-gb'] = "Choose one-way paging or two-way intercom. Two-way intercom is available after the waiver acknowledgement has been saved.";
+		$text['description-paging_mode']['en-gb'] = "One-way paging mutes recipients when they answer. Two-way intercom lets both parties speak.";
 		$text['description-paging_mode']['ar-eg'] = "اختر طريقة واحدة أو طريق متبادل وتتوفر الاتصالات السلكية واللاسلكية في اتجاهين بعد أن يتم حفظ الاعتراف بالتنازل.";
 		$text['description-paging_mode']['de-at'] = "Wählen Sie Einweg-Paging oder Zwei-Wege-Intercom. Zwei-Wege-Intercom ist verfügbar, nachdem die Verzichtsbestätigung gespeichert wurde.";
 		$text['description-paging_mode']['de-ch'] = "Wählen Sie Einweg-Paging oder Zwei-Wege-Intercom. Zwei-Wege-Intercom ist verfügbar, nachdem die Verzichtsbestätigung gespeichert wurde.";

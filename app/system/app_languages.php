@@ -1178,3 +1178,6 @@ $text['label-system_status']['zh-cn'] = "系统状态";
 $text['label-system_status']['ja-jp'] = "システムステータス";
 $text['label-system_status']['ko-kr'] = "시스템 상태";
 
+$text['label-system_cpu_status']['en-us'] = "System CPU Status";
+$text['label-system_cpu_status']['en-gb'] = "System CPU Status";
+$text['label-system_cpu_status']['zh-cn'] = "系统 CPU 状态";

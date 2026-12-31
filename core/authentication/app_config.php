@@ -9,7 +9,7 @@
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
 		$apps[$x]['description']['en-us'] = "Provides an authentication framework with plugins to check whether a user is authorized to log in.";
-		$apps[$x]['description']['en-gb'] = "Provides an authentication framework with plugins to check if a user is authorized to login.";
+		$apps[$x]['description']['en-gb'] = "Provides an authentication framework with plugins to check whether a user is authorised to log in.";
 		$apps[$x]['description']['ar-eg'] = "يوفر إطارًا للمصادقة مع المكونات الإضافية للتحقق مما إذا كان المستخدم مصرحًا له بتسجيل الدخول.";
 		$apps[$x]['description']['de-at'] = "Stellt ein Authentifizierungs-Framework mit Plugins bereit, um zu prüfen, ob ein Benutzer zur Anmeldung berechtigt ist.";
 		$apps[$x]['description']['de-ch'] = "Stellt ein Authentifizierungs-Framework mit Plugins bereit, um zu prüfen, ob ein Benutzer zur Anmeldung berechtigt ist.";

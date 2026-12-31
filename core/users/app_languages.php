@@ -110,7 +110,7 @@ $text['description-users']['ja-jp'] = "ユーザの追加、編集、削除、�
 $text['description-users']['ko-kr'] = "추가, 편집, 삭제 및 검색 사용자.";
 
 $text['description-user_profile']['en-us'] = "You can update your email address, password, and other settings in your account profile.";
-$text['description-user_profile']['en-gb'] = "You can use your account profile to update your email address, password, or to other profile settings.";
+$text['description-user_profile']['en-gb'] = "You can update your email address, password, and other settings in your account profile.";
 $text['description-user_profile']['ar-eg'] = "يمكنك استخدام ملف الملف الشخصي لحسابك لتعديل عنوان البريد الإلكتروني، كلمة المرور، أو أي إعدادات ملف أخرى.";
 $text['description-user_profile']['de-at'] = "Sie können Ihre Benutzerkonto-Einstellungen verwenden, um Ihre E-Mail-Adresse, Ihr Passwort oder andere Profil-Einstellungen zu aktualisieren.";
 $text['description-user_profile']['de-ch'] = "Sie können Ihre Benutzerkonto-Einstellungen verwenden, um Ihre E-Mail-Adresse, Ihr Passwort oder andere Profil-Einstellungen zu aktualisieren.";
@@ -653,7 +653,7 @@ $text['message-copy']['ja-jp'] = "コピー完了";
 $text['message-copy']['ko-kr'] = "복사 완료";
 
 $text['message-cannot_delete_own_account']['en-us'] = "You cannot delete your own user account. Please log in as a different user, then try again.";
-$text['message-cannot_delete_own_account']['en-gb'] = "You cannot delete your own user account. Please login as a different user, then try again.";
+$text['message-cannot_delete_own_account']['en-gb'] = "You cannot delete your own user account. Please log in as a different user, then try again.";
 $text['message-cannot_delete_own_account']['ar-eg'] = "لا يمكنك حذف حسابك الخاص من فضلك لوجّل كمستعمل مختلف، ثم حاول مرة أخرى.";
 $text['message-cannot_delete_own_account']['de-at'] = "Sie können nicht ihren eigenen Benutzer löschen. Bitte melden Sie sich mit einem anderen Benutzer an und versuchen Sie es erneut.";
 $text['message-cannot_delete_own_account']['de-ch'] = "Sie können nicht ihren eigenen Benutzer löschen. Bitte melden Sie sich mit einem anderen Benutzer an und versuchen Sie es erneut.";
@@ -1733,7 +1733,7 @@ $text['label-website']['ja-jp'] = "ウェブサイト";
 $text['label-website']['ko-kr'] = "웹사이트";
 
 $text['label-characters']['en-us'] = "characters";
-$text['label-characters']['en-gb'] = "Invalid Password Length";
+$text['label-characters']['en-gb'] = "characters";
 $text['label-characters']['ar-eg'] = "الشخصيات";
 $text['label-characters']['de-at'] = "Zeichen";
 $text['label-characters']['de-ch'] = "Zeichen";
@@ -2650,7 +2650,7 @@ $text['label-user_type']['ja-jp'] = "タイプ";
 $text['label-user_type']['ko-kr'] = "유형";
 
 $text['description-user_type']['en-us'] = "Select Default to allow login or Virtual to prevent login.";
-$text['description-user_type']['en-gb'] = "Select Default to enable login or to disable login select Virtual.";
+$text['description-user_type']['en-gb'] = "Select Default to allow login or Virtual to prevent login.";
 $text['description-user_type']['ar-eg'] = "حدد افتراضي لتمكين تسجيل الدخول أو لتعطيل تسجيل الدخول ، حدد افتراضي.";
 $text['description-user_type']['de-at'] = "Wählen Sie „Standard“, um die Anmeldung zu aktivieren, oder wählen Sie „Virtuell“, um die Anmeldung zu deaktivieren.";
 $text['description-user_type']['de-ch'] = "Wählen Sie „Standard“, um die Anmeldung zu aktivieren, oder wählen Sie „Virtuell“, um die Anmeldung zu deaktivieren.";
@@ -2704,7 +2704,7 @@ $text['label-user_totp_secret']['ja-jp'] = "TOTP";
 $text['label-user_totp_secret']['ko-kr'] = "TOTP";
 
 $text['description-user_totp_secret']['en-us'] = "Click Setup to generate a secret key for time-based one-time passwords (TOTP).";
-$text['description-user_totp_secret']['en-gb'] = "Press the Setup button to generate the Time based One Time password.";
+$text['description-user_totp_secret']['en-gb'] = "Click Setup to generate a secret key for time-based one-time passwords (TOTP).";
 $text['description-user_totp_secret']['ar-eg'] = "اضغط على زر الضبط لتوليد كلمة مرور الزمن";
 $text['description-user_totp_secret']['de-at'] = "Drücken Sie die Setup-Taste, um das Time Based One Time Passwort zu generieren.";
 $text['description-user_totp_secret']['de-ch'] = "Drücken Sie die Setup-Taste, um das Time Based One Time Passwort zu generieren.";
@@ -2758,7 +2758,7 @@ $text['description-user_totp_qr_code']['ja-jp'] = "認証アプリで QR コー�
 $text['description-user_totp_qr_code']['ko-kr'] = "OTP 앱으로 QR 코드를 스캔하세요.";
 
 $text['description-user_totp_view']['en-us'] = "Show or hide the QR code. Clicking Disable clears the secret key and turns off TOTP authentication.";
-$text['description-user_totp_view']['en-gb'] = "Show, hide or disable the QR code.";
+$text['description-user_totp_view']['en-gb'] = "Show or hide the QR code. Clicking Disable clears the secret key and turns off TOTP authentication.";
 $text['description-user_totp_view']['ar-eg'] = "اظهروا او اخفيوا او ابطلوا شفرة ار";
 $text['description-user_totp_view']['de-at'] = "Zeigen, verstecken oder deaktivieren Sie den QR-Code.";
 $text['description-user_totp_view']['de-ch'] = "Zeigen, verstecken oder deaktivieren Sie den QR-Code.";

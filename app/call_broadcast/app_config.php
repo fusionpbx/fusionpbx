@@ -9,7 +9,7 @@
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
 		$apps[$x]['description']['en-us'] = "Start a call broadcast immediately or schedule it for later. Connect answered calls to an extension, IVR menu, conference room, or other number.";
-		$apps[$x]['description']['en-gb'] = "Schedule to immediately make multiple calls to the extension, an IVR Menu, Conference Room, or any other number.";
+		$apps[$x]['description']['en-gb'] = "Start a call broadcast immediately or schedule it for later. Connect answered calls to an extension, IVR menu, conference room, or other number.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Methode um sofort mehrere parallele Anrufe an Nebenstellen, Automatische Zentralen, Conferenzräume oder andere Rufnummern zu leiten.";
 		$apps[$x]['description']['de-ch'] = "";

@@ -109,7 +109,7 @@ $text['label-extension_setting_type']['ja-jp'] = "タイプ";
 $text['label-extension_setting_type']['ko-kr'] = "유형";
 
 $text['description-extension_setting_type']['en-us'] = "Select the type of extension setting (parameter or variable).";
-$text['description-extension_setting_type']['en-gb'] = "Enter the extension subcategory.";
+$text['description-extension_setting_type']['en-gb'] = "Select the type of extension setting (parameter or variable).";
 $text['description-extension_setting_type']['ar-eg'] = "أدخلي الفئة الفرعية للتمديد";
 $text['description-extension_setting_type']['de-at'] = "Geben Sie die Unterkategorie Erweiterung ein.";
 $text['description-extension_setting_type']['de-ch'] = "Geben Sie die Unterkategorie Erweiterung ein.";
@@ -215,7 +215,7 @@ $text['label-extension_setting_name']['ja-jp'] = "名前";
 $text['label-extension_setting_name']['ko-kr'] = "이름";
 
 $text['description-extension_setting_name']['en-us'] = "Enter the name of the extension setting.";
-$text['description-extension_setting_name']['en-gb'] = "Enter the extension name.";
+$text['description-extension_setting_name']['en-gb'] = "Enter the name of the extension setting.";
 $text['description-extension_setting_name']['ar-eg'] = "أدخل اسم التمديد";
 $text['description-extension_setting_name']['de-at'] = "Geben Sie den Erweiterungsnamen ein.";
 $text['description-extension_setting_name']['de-ch'] = "Geben Sie den Erweiterungsnamen ein.";
@@ -269,7 +269,7 @@ $text['label-extension_setting_value']['ja-jp'] = "価値";
 $text['label-extension_setting_value']['ko-kr'] = "값";
 
 $text['description-extension_setting_value']['en-us'] = "Enter the value of the extension setting.";
-$text['description-extension_setting_value']['en-gb'] = "Enter the extension value.";
+$text['description-extension_setting_value']['en-gb'] = "Enter the value of the extension setting.";
 $text['description-extension_setting_value']['ar-eg'] = "أدخل قيمة التمديد";
 $text['description-extension_setting_value']['de-at'] = "Geben Sie den Erweiterungswert ein.";
 $text['description-extension_setting_value']['de-ch'] = "Geben Sie den Erweiterungswert ein.";
@@ -323,7 +323,7 @@ $text['label-extension_setting_enabled']['ja-jp'] = "有効";
 $text['label-extension_setting_enabled']['ko-kr'] = "사용";
 
 $text['description-extension_setting_enabled']['en-us'] = "Choose whether to enable this extension setting.";
-$text['description-extension_setting_enabled']['en-gb'] = "Enter the extension enabled.";
+$text['description-extension_setting_enabled']['en-gb'] = "Choose whether to enable this extension setting.";
 $text['description-extension_setting_enabled']['ar-eg'] = "أدخل التمديد تمكين.";
 $text['description-extension_setting_enabled']['de-at'] = "Geben Sie die Erweiterung ein.";
 $text['description-extension_setting_enabled']['de-ch'] = "Geben Sie die Erweiterung ein.";
@@ -377,7 +377,7 @@ $text['label-extension_setting_description']['ja-jp'] = "説明";
 $text['label-extension_setting_description']['ko-kr'] = "설명";
 
 $text['description-extension_setting_description']['en-us'] = "Enter a description of the extension setting.";
-$text['description-extension_setting_description']['en-gb'] = "Enter the extension description.";
+$text['description-extension_setting_description']['en-gb'] = "Enter a description of the extension setting.";
 $text['description-extension_setting_description']['ar-eg'] = "أدخل وصف التمديد";
 $text['description-extension_setting_description']['de-at'] = "Geben Sie die Erweiterungsbeschreibung ein.";
 $text['description-extension_setting_description']['de-ch'] = "Geben Sie die Erweiterungsbeschreibung ein.";

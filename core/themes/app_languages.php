@@ -603,3 +603,75 @@ $text['description-theme_export']['tr-tr'] = "Dışa aktarmaya dahil etmek isted
 $text['description-theme_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-theme_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-theme_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
+
+$text['label-web_fonts']['en-us'] = "Web Fonts";
+$text['label-web_fonts']['en-gb'] = "Web Fonts";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
+
+$text['label-other']['en-us'] = "Other";
+$text['label-other']['en-gb'] = "Other";
+$text['label-other']['zh-cn'] = "其他";
+
+$text['label-image']['en-us'] = "Image";
+$text['label-image']['en-gb'] = "Image";
+$text['label-image']['zh-cn'] = "图片";
+
+$text['label-text']['en-us'] = "Text";
+$text['label-text']['en-gb'] = "Text";
+$text['label-text']['zh-cn'] = "文本";
+
+$text['label-image_text']['en-us'] = "Image & Text";
+$text['label-image_text']['en-gb'] = "Image & Text";
+$text['label-image_text']['zh-cn'] = "图文";
+
+$text['label-fixed']['en-us'] = "Fixed";
+$text['label-fixed']['en-gb'] = "Fixed";
+$text['label-fixed']['zh-cn'] = "固定";
+
+$text['label-static']['en-us'] = "Static";
+$text['label-static']['en-gb'] = "Static";
+$text['label-static']['zh-cn'] = "静态";
+
+$text['label-inline']['en-us'] = "Inline";
+$text['label-inline']['en-gb'] = "Inline";
+$text['label-inline']['zh-cn'] = "行内";
+
+$text['label-side']['en-us'] = "Side";
+$text['label-side']['en-gb'] = "Side";
+$text['label-side']['zh-cn'] = "侧边";
+
+$text['option-button_icons_auto']['en-us'] = "Automatic";
+$text['option-button_icons_auto']['en-gb'] = "Automatic";
+$text['option-button_icons_auto']['zh-cn'] = "自动";
+
+$text['option-button_icons_only']['en-us'] = "Only";
+$text['option-button_icons_only']['en-gb'] = "Only";
+$text['option-button_icons_only']['zh-cn'] = "仅显示图标";
+
+$text['option-button_icons_always']['en-us'] = "Always";
+$text['option-button_icons_always']['en-gb'] = "Always";
+$text['option-button_icons_always']['zh-cn'] = "始终";
+
+$text['option-button_icons_never']['en-us'] = "Never";
+$text['option-button_icons_never']['en-gb'] = "Never";
+$text['option-button_icons_never']['zh-cn'] = "从不";
+
+$text['option-select_box']['en-us'] = "Select Box";
+$text['option-select_box']['en-gb'] = "Select Box";
+$text['option-select_box']['zh-cn'] = "下拉列表";
+
+$text['option-switch_round']['en-us'] = "Round Switch";
+$text['option-switch_round']['en-gb'] = "Round Switch";
+$text['option-switch_round']['zh-cn'] = "圆形开关";
+
+$text['option-switch_square']['en-us'] = "Square Switch";
+$text['option-switch_square']['en-gb'] = "Square Switch";
+$text['option-switch_square']['zh-cn'] = "方形开关";
+
+$text['label-reference']['en-us'] = "See";
+$text['label-reference']['en-gb'] = "See";
+$text['label-reference']['zh-cn'] = "参见";
+
+$text['header-theme_import']['en-us'] = "Theme Import";
+$text['header-theme_import']['en-gb'] = "Theme Import";
+$text['header-theme_import']['zh-cn'] = "导入主题";

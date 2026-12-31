@@ -594,3 +594,6 @@ $text['description-enabled']['zh-cn'] = "设置语音短语的启用状态。";
 $text['description-enabled']['ja-jp'] = "フレーズの状態を設定します。";
 $text['description-enabled']['ko-kr'] = "구문의 상태를 설정합니다.";
 
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";

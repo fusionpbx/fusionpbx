@@ -923,3 +923,55 @@ $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bild
 $text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
+
+$text['label-destination']['en-us'] = "Destination";
+$text['label-destination']['en-gb'] = "Destination";
+$text['label-destination']['zh-cn'] = "目的号码";
+
+$text['label-codecs']['en-us'] = "Codecs";
+$text['label-codecs']['en-gb'] = "Codecs";
+$text['label-codecs']['zh-cn'] = "编解码器";
+
+$text['label-wait']['en-us'] = "Wait";
+$text['label-wait']['en-gb'] = "Wait";
+$text['label-wait']['zh-cn'] = "等候时长";
+
+$text['label-pdd']['en-us'] = "PDD";
+$text['label-pdd']['en-gb'] = "PDD";
+$text['label-pdd']['zh-cn'] = "拨号后时延（PDD）";
+
+$text['label-mos']['en-us'] = "MOS";
+$text['label-mos']['en-gb'] = "MOS";
+$text['label-mos']['zh-cn'] = "平均意见得分（MOS）";
+
+$text['label-duration']['en-us'] = "Duration";
+$text['label-duration']['en-gb'] = "Duration";
+$text['label-duration']['zh-cn'] = "录音时长";
+
+$text['label-answered']['en-us'] = "Answered";
+$text['label-answered']['en-gb'] = "Answered";
+$text['label-answered']['zh-cn'] = "已应答";
+
+$text['label-no_answer']['en-us'] = "No Answer";
+$text['label-no_answer']['en-gb'] = "No Answer";
+$text['label-no_answer']['zh-cn'] = "无应答";
+
+$text['label-missed']['en-us'] = "Missed";
+$text['label-missed']['en-gb'] = "Missed";
+$text['label-missed']['zh-cn'] = "未接";
+
+$text['label-voicemail']['en-us'] = "Voicemail";
+$text['label-voicemail']['en-gb'] = "Voicemail";
+$text['label-voicemail']['zh-cn'] = "转入话音信箱";
+
+$text['label-cancelled']['en-us'] = "Cancelled";
+$text['label-cancelled']['en-gb'] = "Cancelled";
+$text['label-cancelled']['zh-cn'] = "已取消";
+
+$text['label-busy']['en-us'] = "Busy";
+$text['label-busy']['en-gb'] = "Busy";
+$text['label-busy']['zh-cn'] = "忙";
+
+$text['label-failed']['en-us'] = "Failed";
+$text['label-failed']['en-gb'] = "Failed";
+$text['label-failed']['zh-cn'] = "失败";

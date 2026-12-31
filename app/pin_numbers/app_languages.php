@@ -621,3 +621,6 @@ $text['message-required']['zh-cn'] = "请填写：";
 $text['message-required']['ja-jp'] = "どうか提供してください：";
 $text['message-required']['ko-kr'] = "제공 부탁드립니다:";
 
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";

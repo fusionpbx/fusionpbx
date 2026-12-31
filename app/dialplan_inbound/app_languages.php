@@ -433,7 +433,7 @@ $text['label-required-domain_uuid']['ja-jp'] = "入力してください:domain_
 $text['label-required-domain_uuid']['ko-kr'] = "제공하십시오: domain_uuid";
 
 $text['label-required-dialplan_name']['en-us'] = "Please enter an inbound route name.";
-$text['label-required-dialplan_name']['en-gb'] = "Please provide: Extension Name";
+$text['label-required-dialplan_name']['en-gb'] = "Please enter an inbound route name.";
 $text['label-required-dialplan_name']['ar-eg'] = "يرجى تقديم: اسم التمديد";
 $text['label-required-dialplan_name']['de-at'] = "Bitte angeben: Namen der Nebenstelle";
 $text['label-required-dialplan_name']['de-ch'] = "Bitte angeben: Namen der Nebenstelle";
@@ -892,7 +892,7 @@ $text['description-name']['ja-jp'] = "上り路線名を入力してください
 $text['description-name']['ko-kr'] = "인바운드 경로 이름을 입력하십시오.";
 
 $text['description-dialplan-inbound-add']['en-us'] = "The public dialplan routes incoming calls based on the context and one or more conditions. It can send calls to an auto attendant, a hunt group, an extension, an external number, or a script.";
-$text['description-dialplan-inbound-add']['en-gb'] = "The public dialplan is used to route incoming calls to destinations based on one or more conditions and context. It can send incoming calls to an auto attendant, huntgroup, extension, external number, or a script.";
+$text['description-dialplan-inbound-add']['en-gb'] = "The public dialplan routes incoming calls based on the context and one or more conditions. It can send calls to an auto attendant, a hunt group, an extension, an external number, or a script.";
 $text['description-dialplan-inbound-add']['ar-eg'] = "The public dialplan is used to route incoming calls to destinations based on one or more conditions and context. ويمكنها أن ترسل نداءات واردة إلى مضيف آلي أو مجموعة صيد أو تمديد أو رقم خارجي أو نص.";
 $text['description-dialplan-inbound-add']['de-at'] = "Der öffentliche Wählplan wird verwendet, um eingehende Anrufe anhand von einem oder mehrere Bedingungen an bestimmte Ziele weiter zu leiten.";
 $text['description-dialplan-inbound-add']['de-ch'] = "Der öffentliche Wählplan wird verwendet, um eingehende Anrufe anhand von einem oder mehrere Bedingungen an bestimmte Ziele weiter zu leiten.";

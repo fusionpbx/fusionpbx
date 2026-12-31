@@ -352,7 +352,7 @@ $text['header-hostname']['ja-jp'] = "ホスト名";
 $text['header-hostname']['ko-kr'] = "호스트 이름";
 
 $text['description-variables_advanced']['en-us'] = "Define preprocessor variables here. In the XML configuration, use two dollar signs (\$\$) followed by the variable name in braces.";
-$text['description-variables_advanced']['en-gb'] = "Define preprocessor variables here. Can be accessed in the xml configuration with \$.";
+$text['description-variables_advanced']['en-gb'] = "Define preprocessor variables here. In the XML configuration, use two dollar signs (\$\$) followed by the variable name in braces.";
 $text['description-variables_advanced']['ar-eg'] = "حدد متغيرات المعالج المسبق هنا. يمكن الوصول إليه في تكوين xml باستخدام \$.";
 $text['description-variables_advanced']['de-at'] = "Definieren Sie Preprozessor Variablen. Auf diese kann in der XML Konfiguration mittels \$ zugegriffen werden.";
 $text['description-variables_advanced']['de-ch'] = "Definieren Sie Preprozessor Variablen. Auf diese kann in der XML Konfiguration mittels \$ zugegriffen werden.";
@@ -567,3 +567,10 @@ $text['description-description']['zh-cn'] = "输入说明。";
 $text['description-description']['ja-jp'] = "説明を入力します。";
 $text['description-description']['ko-kr'] = "설명을 입력합니다.";
 
+$text['message-name_invalid']['en-us'] = "Invalid Name";
+$text['message-name_invalid']['en-gb'] = "Invalid Name";
+$text['message-name_invalid']['zh-cn'] = "名称无效";
+
+$text['message-command_invalid']['en-us'] = "Invalid Command";
+$text['message-command_invalid']['en-gb'] = "Invalid Command";
+$text['message-command_invalid']['zh-cn'] = "命令无效";

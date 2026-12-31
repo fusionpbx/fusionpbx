@@ -1915,3 +1915,11 @@ $text['message-parent_required']['uk-ua'] = "Виберіть батьківсь
 $text['message-parent_required']['zh-cn'] = "选择上级域。";
 $text['message-parent_required']['ja-jp'] = "親ドメインを選択してください。";
 $text['message-parent_required']['ko-kr'] = "부모 도메인을 선택하세요.";
+
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";
+
+$text['message-unsaved_changes']['en-us'] = "Unsaved Changes";
+$text['message-unsaved_changes']['en-gb'] = "Unsaved Changes";
+$text['message-unsaved_changes']['zh-cn'] = "更改尚未保存";

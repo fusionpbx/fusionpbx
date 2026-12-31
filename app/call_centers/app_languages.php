@@ -2731,7 +2731,7 @@ $text['description-tiers']['ja-jp'] = "ティアは、エージェントをキ�
 $text['description-tiers']['ko-kr'] = "계층은 상담원을 대기열에 할당합니다.";
 
 $text['description-tier_rules_apply']['en-us'] = "Select whether to apply tier rules.";
-$text['description-tier_rules_apply']['en-gb'] = "Set the tier rule rules apply to true or false.";
+$text['description-tier_rules_apply']['en-gb'] = "Select whether to apply tier rules.";
 $text['description-tier_rules_apply']['ar-eg'] = "قم بتعيين قواعد الطبقة التي تنطبق على صواب أو خطأ.";
 $text['description-tier_rules_apply']['de-at'] = "Setzen Sie die Ebenen-Regel. Regeln sind Ein oder Aus";
 $text['description-tier_rules_apply']['de-ch'] = "Setzen Sie die Ebenen-Regel. Regeln sind Ein oder Aus";
@@ -2809,7 +2809,7 @@ $text['description-tier_rule_wait_multiply_level']['ja-jp'] = "層ルールの�
 $text['description-tier_rule_wait_multiply_level']['ko-kr'] = "계층 규칙 대기 배수 수준을 true 또는 false로 설정합니다.";
 
 $text['description-tier_rule_no_agent_no_wait']['en-us'] = "Select whether to skip the wait when no agents are available in the current tier.";
-$text['description-tier_rule_no_agent_no_wait']['en-gb'] = "Enter the tier rule no agent no wait.";
+$text['description-tier_rule_no_agent_no_wait']['en-gb'] = "Select whether to skip the wait when no agents are available in the current tier.";
 $text['description-tier_rule_no_agent_no_wait']['ar-eg'] = "أدخل قاعدة الطبقة لا يوجد وكيل لا ينتظر.";
 $text['description-tier_rule_no_agent_no_wait']['de-at'] = "Geben Sie die Ebenen Regel kein Agent keine Wartezeit ein.";
 $text['description-tier_rule_no_agent_no_wait']['de-ch'] = "Geben Sie die Ebenen Regel kein Agent keine Wartezeit ein.";
@@ -3641,7 +3641,7 @@ $text['description-agent_password']['ja-jp'] = "エージェントのパスワ�
 $text['description-agent_password']['ko-kr'] = "에이전트 비밀번호를 입력합니다.";
 
 $text['description-agent_name']['en-us'] = "Enter the agent name.";
-$text['description-agent_name']['en-gb'] = "Select the agent name.";
+$text['description-agent_name']['en-gb'] = "Enter the agent name.";
 $text['description-agent_name']['ar-eg'] = "حدد اسم الوكيل.";
 $text['description-agent_name']['de-at'] = "Wählen Sie einen Agentennamen.";
 $text['description-agent_name']['de-ch'] = "Wählen Sie einen Agentennamen.";
@@ -3926,3 +3926,14 @@ $text['label-call_center_agents']['zh-cn'] = "呼叫中心队列";
 $text['label-call_center_agents']['ja-jp'] = "コールセンターの待ち行列";
 $text['label-call_center_agents']['ko-kr'] = "콜센터 대기열";
 
+$text['label-agent_type']['en-us'] = "Type";
+$text['label-agent_type']['en-gb'] = "Type";
+$text['label-agent_type']['zh-cn'] = "类型";
+
+$text['label-agent_call_timeout']['en-us'] = "Call Timeout";
+$text['label-agent_call_timeout']['en-gb'] = "Call Timeout";
+$text['label-agent_call_timeout']['zh-cn'] = "呼叫超时时间";
+
+$text['label-agent_contact']['en-us'] = "Contact";
+$text['label-agent_contact']['en-gb'] = "Contact";
+$text['label-agent_contact']['zh-cn'] = "接听号码";

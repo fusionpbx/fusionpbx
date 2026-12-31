@@ -729,3 +729,10 @@ $text['confirm-stop_modules']['zh-cn'] = "确定要停止这些模块吗？";
 $text['confirm-stop_modules']['ja-jp'] = "これらのモジュールを停止してもよろしいですか?";
 $text['confirm-stop_modules']['ko-kr'] = "이 모듈을 중지하시겠습니까?";
 
+$text['message-invalid_module_name']['en-us'] = "Invalid Module Name";
+$text['message-invalid_module_name']['en-gb'] = "Invalid Module Name";
+$text['message-invalid_module_name']['zh-cn'] = "模块名称无效";
+
+$text['message-invalid_module_order']['en-us'] = "Invalid Module Order";
+$text['message-invalid_module_order']['en-gb'] = "Invalid Module Order";
+$text['message-invalid_module_order']['zh-cn'] = "模块顺序无效";

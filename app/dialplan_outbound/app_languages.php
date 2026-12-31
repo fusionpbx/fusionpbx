@@ -1000,7 +1000,7 @@ $text['label-9d']['ja-jp'] = "9桁";
 $text['label-9d']['ko-kr'] = "9자리";
 
 $text['label-911']['en-us'] = "911 Emergency Route (also matches 933)";
-$text['label-911']['en-gb'] = "911 Emergency";
+$text['label-911']['en-gb'] = "911 Emergency Route (also matches 933)";
 $text['label-911']['ar-eg'] = "911 الطوارئ";
 $text['label-911']['de-at'] = "911 Notruf (USA)";
 $text['label-911']['de-ch'] = "911 Notruf (USA)";
@@ -1108,7 +1108,7 @@ $text['label-800']['ja-jp'] = "無料通話";
 $text['label-800']['ko-kr'] = "수신자 부담";
 
 $text['label-inum']['en-us'] = "iNum 0118835100xxxxxxxx";
-$text['label-inum']['en-gb'] = "iNum 0118335100xxxxxxxx";
+$text['label-inum']['en-gb'] = "iNum 0118835100xxxxxxxx";
 $text['label-inum']['ar-eg'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['de-at'] = "iNum 0118335100xxxxxxxx";
 $text['label-inum']['de-ch'] = "iNum 0118335100xxxxxxxx";
@@ -1513,7 +1513,7 @@ $text['description-order']['ja-jp'] = "注文番号を選択してください�
 $text['description-order']['ko-kr'] = "주문번호를 선택하세요. 순서 번호는 아웃바운드 경로가 둘 이상인 경우 순서를 결정합니다.";
 
 $text['description-limit']['en-us'] = "Enter the maximum number of concurrent outbound calls.";
-$text['description-limit']['en-gb'] = "Enter limit to restrict the number of outbound calls.";
+$text['description-limit']['en-gb'] = "Enter the maximum number of concurrent outbound calls.";
 $text['description-limit']['ar-eg'] = "الدخول للحد من عدد المكالمات الخارجية";
 $text['description-limit']['de-at'] = "Geben Sie eine Obergrenze ein, um die Anzahl ausgehender Anrufe zu begrenzen.";
 $text['description-limit']['de-ch'] = "Geben Sie eine Obergrenze ein, um die Anzahl ausgehender Anrufe zu begrenzen.";
@@ -1648,7 +1648,7 @@ $text['description-toll_allow']['ja-jp'] = "通行料許可の名前を設定し
 $text['description-toll_allow']['ko-kr'] = "통행료 허용 이름을 설정하세요.";
 
 $text['description-pin_number']['en-us'] = "If you set a PIN, callers must enter it to use this route.";
-$text['description-pin_number']['en-gb'] = "Require a PIN number.";
+$text['description-pin_number']['en-gb'] = "If you set a PIN, callers must enter it to use this route.";
 $text['description-pin_number']['ar-eg'] = "يطلب رقم PIN.";
 $text['description-pin_number']['de-at'] = "PIN-Nummer erforderlich.";
 $text['description-pin_number']['de-ch'] = "PIN-Nummer erforderlich.";

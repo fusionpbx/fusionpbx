@@ -1623,7 +1623,7 @@ $text['header-destination_export']['ja-jp'] = "宛先エクスポート";
 $text['header-destination_export']['ko-kr'] = "대상 내보내기";
 
 $text['description-destination_import']['en-us'] = "Upload delimited data to add multiple destinations.";
-$text['description-destination_import']['en-gb'] = "Upload delimitted data to add multiple destinations.";
+$text['description-destination_import']['en-gb'] = "Upload delimited data to add multiple destinations.";
 $text['description-destination_import']['ar-eg'] = "تحميل بيانات محدودة لإضافة وجهات متعددة.";
 $text['description-destination_import']['de-at'] = "Laden Sie begrenzte Daten hoch, um mehrere Ziele hinzuzufügen.";
 $text['description-destination_import']['de-ch'] = "Laden Sie begrenzte Daten hoch, um mehrere Ziele hinzuzufügen.";
@@ -1921,7 +1921,7 @@ $text['description-destination_number']['ja-jp'] = "目的地を入力します�
 $text['description-destination_number']['ko-kr'] = "목적지를 입력하세요.";
 
 $text['description-destination_condition_field']['en-us'] = "Enter the name of the field to match against the destination number.";
-$text['description-destination_condition_field']['en-gb'] = "Enter the destination condition.";
+$text['description-destination_condition_field']['en-gb'] = "Enter the name of the field to match against the destination number.";
 $text['description-destination_condition_field']['ar-eg'] = "أدخلي حالة المقصد";
 $text['description-destination_condition_field']['de-at'] = "Geben Sie die Bestimmungsbedingung ein.";
 $text['description-destination_condition_field']['de-ch'] = "Geben Sie die Bestimmungsbedingung ein.";
@@ -2299,7 +2299,7 @@ $text['description-destination_order']['ja-jp'] = "注文を選択します。";
 $text['description-destination_order']['ko-kr'] = "주문을 선택합니다.";
 
 $text['description-carrier']['en-us'] = "Enter the carrier name for billing purposes.";
-$text['description-carrier']['en-gb'] = "Enter the carrier name. This is use to keep track incase billing";
+$text['description-carrier']['en-gb'] = "Enter the carrier name for billing purposes.";
 $text['description-carrier']['ar-eg'] = "أدخل اسم الناقل هذا هو استخدام لتتبع فواتير في حالة";
 $text['description-carrier']['de-at'] = "Geben Sie den Providernamen an. Dies wird für das Abrechnungsmodul verwendet.";
 $text['description-carrier']['de-ch'] = "Geben Sie den Providernamen an. Dies wird für das Abrechnungsmodul verwendet.";
@@ -2488,7 +2488,7 @@ $text['description-usage']['ja-jp'] = "宛先の使用方法を設定します�
 $text['description-usage']['ko-kr'] = "대상이 사용되는 방식을 설정합니다.";
 
 $text['description-destination_email']['en-us'] = "Choose whether to forward SMS and MMS messages to the user's email address.";
-$text['description-destination_email']['en-gb'] = "Choose whether to send SMS and MMS messages to User's email";
+$text['description-destination_email']['en-gb'] = "Choose whether to forward SMS and MMS messages to the user's email address.";
 $text['description-destination_email']['ar-eg'] = "اختر ما إذا كنت ترغب في إرسال رسائل SMS و MMS إلى بريد المستخدم الإلكتروني";
 $text['description-destination_email']['de-at'] = "Wählen Sie, ob SMS- und MMS-Nachrichten an die E-Mail des Benutzers gesendet werden sollen";
 $text['description-destination_email']['de-ch'] = "Wählen Sie, ob SMS- und MMS-Nachrichten an die E-Mail des Benutzers gesendet werden sollen";
@@ -2515,7 +2515,7 @@ $text['description-destination_email']['ja-jp'] = "ユーザーのメールにSM
 $text['description-destination_email']['ko-kr'] = "사용자 이메일로 SMS 및 MMS 메시지를 보낼지 선택하세요";
 
 $text['billing-warning']['en-us'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
-$text['billing-warning']['en-gb'] = "If you are using fusionpbx billing application, make sure to add accountcode and carrier variables.";
+$text['billing-warning']['en-gb'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
 $text['billing-warning']['ar-eg'] = "إذا كنت تستخدم تطبيق فواتير الدمج، تأكد من إضافة رمز الحساب والمتغيرات الناقلة.";
 $text['billing-warning']['de-at'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account-Code und Betreiber-Variablen gesetzt sind.";
 $text['billing-warning']['de-ch'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account-Code und Betreiber-Variablen gesetzt sind.";
@@ -2756,3 +2756,7 @@ $text['option-previous_month']['tr-tr'] = "Önceki Ay";
 $text['option-previous_month']['zh-cn'] = "上月";
 $text['option-previous_month']['ja-jp'] = "先月";
 $text['option-previous_month']['ko-kr'] = "지난 달";
+
+$text['label-number_alias']['en-us'] = "Number Alias";
+$text['label-number_alias']['en-gb'] = "Number Alias";
+$text['label-number_alias']['zh-cn'] = "号码别名";

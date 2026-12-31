@@ -339,7 +339,7 @@ $text['label-dest-num']['ja-jp'] = "宛先番号";
 $text['label-dest-num']['ko-kr'] = "목적지 번호";
 
 $text['desc-dest-num']['en-us'] = "Enter a local extension, another phone number, or a SIP address such as 5551234567@voip.example.com.";
-$text['desc-dest-num']['en-gb'] = "Enter the number to call. This can be an extension on the system, another number, or a sip uri.  Sip URI's are of the form 5551234567@voip.example.com:5080 (5080 for freeswitch, or 5060 for other systems).";
+$text['desc-dest-num']['en-gb'] = "Enter a local extension, another phone number, or a SIP address such as 5551234567@voip.example.com.";
 $text['desc-dest-num']['ar-eg'] = "أدخل الرقم للاتصال. يمكن أن يكون هذا امتدادًا على النظام ، أو رقمًا آخر ، أو sip uri. Sip URI's هي من الشكل 5551234567@voip.example.com: 5080 (5080 لـ freeswitch ، أو 5060 للأنظمة الأخرى).";
 $text['desc-dest-num']['de-at'] = "Geben Sie die Zielnummer ein. Diese kann eine Nebenstelle auf dem System sein, eine andere Rufnummer, oder eine SIP URI. Sip URI's sind wie folgt einzugeben: 5551234567@voip.example.com:5080 (5080 für freeswitch, oder 5060 für andere Systeme).";
 $text['desc-dest-num']['de-ch'] = "Geben Sie die Zielnummer ein. Diese kann eine Nebenstelle auf dem System sein, eine andere Rufnummer, oder eine SIP URI. Sip URI's sind wie folgt einzugeben: 5551234567@voip.example.com:5080 (5080 für freeswitch, oder 5060 für andere Systeme).";
@@ -547,7 +547,7 @@ $text['label-ringback']['ja-jp'] = "リングバック";
 $text['label-ringback']['ko-kr'] = "링백";
 
 $text['desc-ringback']['en-us'] = "Choose what you hear while the destination is ringing. You can select music on hold or a ringback tone.";
-$text['desc-ringback']['en-gb'] = "Defines what you will hear while destination is being called. The choices are music (music on hold) ring (ring tone).";
+$text['desc-ringback']['en-gb'] = "Choose what you hear while the destination is ringing. You can select music on hold or a ringback tone.";
 $text['desc-ringback']['ar-eg'] = "يحدد ما سوف تسمعه أثناء الاتصال بالوجهة. الاختيارات هي رنين الموسيقى (الموسيقى قيد الانتظار) (نغمة الرنين).";
 $text['desc-ringback']['de-at'] = "Geben Sie an, was Sie hören möchten, während die Verbindung aufgebaut wird. Zur Auswahl stehen musik (Wartemusik) oder Rufton";
 $text['desc-ringback']['de-ch'] = "Geben Sie an, was Sie hören möchten, während die Verbindung aufgebaut wird. Zur Auswahl stehen musik (Wartemusik) oder Rufton";

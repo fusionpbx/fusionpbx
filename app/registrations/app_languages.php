@@ -676,7 +676,7 @@ $text['button-single_profile']['ja-jp'] = "単一プロファイル";
 $text['button-single_profile']['ko-kr'] = "단일 프로필";
 
 $text['message-registrations_unregistered']['en-us'] = "Unregistration requested";
-$text['message-registrations_unregistered']['en-gb'] = "Unregistered";
+$text['message-registrations_unregistered']['en-gb'] = "Unregistration requested";
 $text['message-registrations_unregistered']['ar-eg'] = "غير مسجل";
 $text['message-registrations_unregistered']['de-at'] = "Abgemeldet";
 $text['message-registrations_unregistered']['de-ch'] = "Abgemeldet";
@@ -701,7 +701,7 @@ $text['message-registrations_unregistered']['ja-jp'] = "登録解除されまし
 $text['message-registrations_unregistered']['ko-kr'] = "등록 해제됨";
 
 $text['message-registrations_provisioned']['en-us'] = "Configuration sync requested";
-$text['message-registrations_provisioned']['en-gb'] = "Provisioned";
+$text['message-registrations_provisioned']['en-gb'] = "Configuration sync requested";
 $text['message-registrations_provisioned']['ar-eg'] = "مُعد";
 $text['message-registrations_provisioned']['de-at'] = "Bereitgestellt";
 $text['message-registrations_provisioned']['de-ch'] = "Bereitgestellt";
@@ -726,7 +726,7 @@ $text['message-registrations_provisioned']['ja-jp'] = "プロビジョニング�
 $text['message-registrations_provisioned']['ko-kr'] = "프로비저닝됨";
 
 $text['message-registrations_rebooted']['en-us'] = "Reboot requested";
-$text['message-registrations_rebooted']['en-gb'] = "Rebooted";
+$text['message-registrations_rebooted']['en-gb'] = "Reboot requested";
 $text['message-registrations_rebooted']['ar-eg'] = "تم إعادة تشغيله";
 $text['message-registrations_rebooted']['de-at'] = "Neugestartet";
 $text['message-registrations_rebooted']['de-ch'] = "Neugestartet";
@@ -830,3 +830,7 @@ $text['confirm-reboot']['tr-tr'] = "Bunları gerçekten YENİDEN BAŞLATMAK isti
 $text['confirm-reboot']['zh-cn'] = "确定要重启所选设备吗？";
 $text['confirm-reboot']['ja-jp'] = "本当に再起動しますか?";
 $text['confirm-reboot']['ko-kr'] = "정말 재부팅하시겠습니까?";
+
+$text['title-registrations']['en-us'] = "Registrations";
+$text['title-registrations']['en-gb'] = "Registrations";
+$text['title-registrations']['zh-cn'] = "注册信息";

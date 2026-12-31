@@ -2616,3 +2616,6 @@ $text['button-view_all']['zh-cn'] = "查看全部";
 $text['button-view_all']['ja-jp'] = "すべて見る";
 $text['button-view_all']['ko-kr'] = "모두보기";
 
+$text['header-ring_group_forward']['en-us'] = "Ring Group Forward";
+$text['header-ring_group_forward']['en-gb'] = "Ring Group Forward";
+$text['header-ring_group_forward']['zh-cn'] = "振铃组呼叫转移";
