@@ -23,7 +23,7 @@ $text['title-phrases']['ru-ru'] = "Фразы";
 $text['title-phrases']['sv-se'] = "Fraser";
 $text['title-phrases']['uk-ua'] = "Фрази";
 $text['title-phrases']['tr-tr'] = "Cümleler";
-$text['title-phrases']['zh-cn'] = "文学";
+$text['title-phrases']['zh-cn'] = "语音短语";
 $text['title-phrases']['ja-jp'] = "フレーズ";
 $text['title-phrases']['ko-kr'] = "한국어";
 
@@ -50,7 +50,7 @@ $text['title-edit_phrase']['ru-ru'] = "Редактор Фраз";
 $text['title-edit_phrase']['sv-se'] = "Ändra Fras";
 $text['title-edit_phrase']['uk-ua'] = "Редагувати фразу";
 $text['title-edit_phrase']['tr-tr'] = "İfadeyi Düzenle";
-$text['title-edit_phrase']['zh-cn'] = "字句";
+$text['title-edit_phrase']['zh-cn'] = "编辑语音短语";
 $text['title-edit_phrase']['ja-jp'] = "フレーズの編集";
 $text['title-edit_phrase']['ko-kr'] = "Phrase 편집";
 
@@ -77,7 +77,7 @@ $text['title-add_phrase']['ru-ru'] = "Добавить Фразы";
 $text['title-add_phrase']['sv-se'] = "Lägg Till Fras";
 $text['title-add_phrase']['uk-ua'] = "Додати фразу";
 $text['title-add_phrase']['tr-tr'] = "İfade Ekle";
-$text['title-add_phrase']['zh-cn'] = "添加短语";
+$text['title-add_phrase']['zh-cn'] = "添加语音短语";
 $text['title-add_phrase']['ja-jp'] = "フレーズを追加";
 $text['title-add_phrase']['ko-kr'] = "Phrase 추가";
 
@@ -158,7 +158,7 @@ $text['label-sounds']['ru-ru'] = "Звуки";
 $text['label-sounds']['sv-se'] = "Ljud";
 $text['label-sounds']['uk-ua'] = "звуки";
 $text['label-sounds']['tr-tr'] = "Sesler";
-$text['label-sounds']['zh-cn'] = "固体";
+$text['label-sounds']['zh-cn'] = "声音文件";
 $text['label-sounds']['ja-jp'] = "サウンド";
 $text['label-sounds']['ko-kr'] = "언어 선택";
 
@@ -185,7 +185,7 @@ $text['label-say']['ru-ru'] = "Скажите";
 $text['label-say']['sv-se'] = "Säg";
 $text['label-say']['uk-ua'] = "Вимовити";
 $text['label-say']['tr-tr'] = "Söylemek";
-$text['label-say']['zh-cn'] = "说";
+$text['label-say']['zh-cn'] = "朗读";
 $text['label-say']['ja-jp'] = "お問い合わせ";
 $text['label-say']['ko-kr'] = "이름 *";
 
@@ -212,7 +212,7 @@ $text['label-recordings']['ru-ru'] = "Записи";
 $text['label-recordings']['sv-se'] = "Inspelningar";
 $text['label-recordings']['uk-ua'] = "записи";
 $text['label-recordings']['tr-tr'] = "Kayıtlar";
-$text['label-recordings']['zh-cn'] = "记录";
+$text['label-recordings']['zh-cn'] = "录音文件";
 $text['label-recordings']['ja-jp'] = "レコーディング";
 $text['label-recordings']['ko-kr'] = "관련 기사";
 
@@ -239,7 +239,7 @@ $text['label-play']['ru-ru'] = "Проиграть";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "游乐";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "プレイ";
 $text['label-play']['ko-kr'] = "뚱 베어";
 
@@ -266,7 +266,7 @@ $text['label-pause']['ru-ru'] = "Пауза";
 $text['label-pause']['sv-se'] = "Paus";
 $text['label-pause']['uk-ua'] = "Призупинити";
 $text['label-pause']['tr-tr'] = "Duraklat";
-$text['label-pause']['zh-cn'] = "分娩";
+$text['label-pause']['zh-cn'] = "暂停";
 $text['label-pause']['ja-jp'] = "パデュース";
 $text['label-pause']['ko-kr'] = "팟캐스트";
 
@@ -320,7 +320,7 @@ $text['label-function']['ru-ru'] = "Функционал";
 $text['label-function']['sv-se'] = "Funktion";
 $text['label-function']['uk-ua'] = "Функція";
 $text['label-function']['tr-tr'] = "İşlev";
-$text['label-function']['zh-cn'] = "职能";
+$text['label-function']['zh-cn'] = "函数";
 $text['label-function']['ja-jp'] = "関数";
 $text['label-function']['ko-kr'] = "제품정보";
 
@@ -347,7 +347,7 @@ $text['label-execute']['ru-ru'] = "Выполнить";
 $text['label-execute']['sv-se'] = "Utför";
 $text['label-execute']['uk-ua'] = "Виконати";
 $text['label-execute']['tr-tr'] = "Uygulamak";
-$text['label-execute']['zh-cn'] = "概述";
+$text['label-execute']['zh-cn'] = "执行";
 $text['label-execute']['ja-jp'] = "実行する";
 $text['label-execute']['ko-kr'] = "지원하다";
 
@@ -374,7 +374,7 @@ $text['label-action']['ru-ru'] = "Действие";
 $text['label-action']['sv-se'] = "Åtgärd";
 $text['label-action']['uk-ua'] = "Дія";
 $text['label-action']['tr-tr'] = "Aksiyon";
-$text['label-action']['zh-cn'] = "行动";
+$text['label-action']['zh-cn'] = "操作";
 $text['label-action']['ja-jp'] = "アクション";
 $text['label-action']['ko-kr'] = "(주)";
 
@@ -401,7 +401,7 @@ $text['header_phrases']['ru-ru'] = "Фразы";
 $text['header_phrases']['sv-se'] = "Fraser";
 $text['header_phrases']['uk-ua'] = "Фрази";
 $text['header_phrases']['tr-tr'] = "Cümleler";
-$text['header_phrases']['zh-cn'] = "文学";
+$text['header_phrases']['zh-cn'] = "语音短语";
 $text['header_phrases']['ja-jp'] = "フレーズ";
 $text['header_phrases']['ko-kr'] = "한국어";
 
@@ -428,7 +428,7 @@ $text['header-edit_phrase']['ru-ru'] = "Редактировать Фразу";
 $text['header-edit_phrase']['sv-se'] = "Ändra Fras";
 $text['header-edit_phrase']['uk-ua'] = "Редагувати фразу";
 $text['header-edit_phrase']['tr-tr'] = "İfadeyi Düzenle";
-$text['header-edit_phrase']['zh-cn'] = "字句";
+$text['header-edit_phrase']['zh-cn'] = "编辑语音短语";
 $text['header-edit_phrase']['ja-jp'] = "フレーズの編集";
 $text['header-edit_phrase']['ko-kr'] = "Phrase 편집";
 
@@ -455,7 +455,7 @@ $text['header-add_phrase']['ru-ru'] = "Добавить Фразу";
 $text['header-add_phrase']['sv-se'] = "Lägg Till Fras";
 $text['header-add_phrase']['uk-ua'] = "Додати фразу";
 $text['header-add_phrase']['tr-tr'] = "İfade Ekle";
-$text['header-add_phrase']['zh-cn'] = "添加短语";
+$text['header-add_phrase']['zh-cn'] = "添加语音短语";
 $text['header-add_phrase']['ja-jp'] = "フレーズを追加";
 $text['header-add_phrase']['ko-kr'] = "Phrase 추가";
 
@@ -482,7 +482,7 @@ $text['description-structure']['ru-ru'] = "Определите различны
 $text['description-structure']['sv-se'] = "Definera de olika komponenterna som utgör frasen.";
 $text['description-structure']['uk-ua'] = "Вкажіть компоненти з яких складається фраза";
 $text['description-structure']['tr-tr'] = "İfadeyi oluşturan çeşitli bileşenleri tanımlayın.";
-$text['description-structure']['zh-cn'] = "界定构成该短语的各个组成部分。";
+$text['description-structure']['zh-cn'] = "定义构成语音短语的各个部分。";
 $text['description-structure']['ja-jp'] = "フレーズを構成するさまざまなコンポーネントを定義します。";
 $text['description-structure']['ko-kr'] = "문구를 만들 수있는 다양한 구성 요소를 정의합니다.";
 
@@ -509,7 +509,7 @@ $text['description-phrases']['ru-ru'] = "Создание фраз аудиоф�
 $text['description-phrases']['sv-se'] = "Skapa ljudfiler med fraser som skall spelas upp i följd.";
 $text['description-phrases']['uk-ua'] = "Створення фраз з аудіофайлів, які будуть відтворені у послідовності.";
 $text['description-phrases']['tr-tr'] = "Sırayla çalınacak ses dosyalarından cümleler oluşturun.";
-$text['description-phrases']['zh-cn'] = "制作录音文档的短语,按顺序进行。";
+$text['description-phrases']['zh-cn'] = "用按顺序播放的音频文件创建语音短语。";
 $text['description-phrases']['ja-jp'] = "シーケンスで再生されるオーディオファイルのフレーズを作成します。";
 $text['description-phrases']['ko-kr'] = "오디오 파일의 구문을 작성하여 순서대로 재생합니다.";
 
@@ -536,7 +536,7 @@ $text['description-name']['ru-ru'] = "Название фразы (наприм�
 $text['description-name']['sv-se'] = "Namn på frasen (Exempel: 'xyz_audio')";
 $text['description-name']['uk-ua'] = "Назва фрази";
 $text['description-name']['tr-tr'] = "İfadenin adı (Örnek: 'xyz_audio')";
-$text['description-name']['zh-cn'] = "短语名称(实例:`xyz_audio')";
+$text['description-name']['zh-cn'] = "语音短语的名称，例如 xyz_audio。";
 $text['description-name']['ja-jp'] = "フレーズの名前(例:'xyz_audio')";
 $text['description-name']['ko-kr'] = "구문 이름 (예 : 'xyz_audio')";
 
@@ -563,7 +563,7 @@ $text['description-language']['ru-ru'] = "Язык, используемый в�
 $text['description-language']['sv-se'] = "Språk som används i frasen.";
 $text['description-language']['uk-ua'] = "Мова фрази";
 $text['description-language']['tr-tr'] = "Cümlede kullanılan dil.";
-$text['description-language']['zh-cn'] = "用语。";
+$text['description-language']['zh-cn'] = "语音短语使用的语言。";
 $text['description-language']['ja-jp'] = "フレーズで使用される言語。";
 $text['description-language']['ko-kr'] = "구문에 사용되는 언어.";
 
@@ -590,7 +590,7 @@ $text['description-enabled']['ru-ru'] = "Установите статус фр�
 $text['description-enabled']['sv-se'] = "Välj status på frasen.";
 $text['description-enabled']['uk-ua'] = "Вкажіть статус для фрази";
 $text['description-enabled']['tr-tr'] = "İfadenin durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "2. 确定该短语的地位。";
+$text['description-enabled']['zh-cn'] = "设置语音短语的启用状态。";
 $text['description-enabled']['ja-jp'] = "フレーズの状態を設定します。";
 $text['description-enabled']['ko-kr'] = "구문의 상태를 설정합니다.";
 

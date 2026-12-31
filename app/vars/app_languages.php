@@ -23,7 +23,7 @@ $text['title-variables_advanced']['ru-ru'] = "Параметры FreeSwitch: Р�
 $text['title-variables_advanced']['sv-se'] = "Switch Variabler: Avancerat";
 $text['title-variables_advanced']['uk-ua'] = "Задання змінних: Додатково";
 $text['title-variables_advanced']['tr-tr'] = "Değişkenleri Değiştir: Gelişmiş";
-$text['title-variables_advanced']['zh-cn'] = "开关变量：高级";
+$text['title-variables_advanced']['zh-cn'] = "交换机变量（高级）";
 $text['title-variables_advanced']['ja-jp'] = "スイッチ変数: 詳細設定";
 $text['title-variables_advanced']['ko-kr'] = "스위치 변수: 고급";
 
@@ -50,7 +50,7 @@ $text['title-variables']['ru-ru'] = "Параметры FreeSwitch";
 $text['title-variables']['sv-se'] = "Switch Variabler";
 $text['title-variables']['uk-ua'] = "Задання змінних ";
 $text['title-variables']['tr-tr'] = "Değişkenleri Değiştir";
-$text['title-variables']['zh-cn'] = "切换变量";
+$text['title-variables']['zh-cn'] = "交换机变量";
 $text['title-variables']['ja-jp'] = "スイッチ変数";
 $text['title-variables']['ko-kr'] = "변수 전환";
 
@@ -77,7 +77,7 @@ $text['title-variable']['ru-ru'] = "Переменная";
 $text['title-variable']['sv-se'] = "Variabel";
 $text['title-variable']['uk-ua'] = "Змінна";
 $text['title-variable']['tr-tr'] = "Değişken";
-$text['title-variable']['zh-cn'] = "多变的";
+$text['title-variable']['zh-cn'] = "变量";
 $text['title-variable']['ja-jp'] = "変数";
 $text['title-variable']['ko-kr'] = "변하기 쉬운";
 
@@ -131,7 +131,7 @@ $text['option-set']['ru-ru'] = "Набор";
 $text['option-set']['sv-se'] = "Uppsättning";
 $text['option-set']['uk-ua'] = "встановити";
 $text['option-set']['tr-tr'] = "Ayarlamak";
-$text['option-set']['zh-cn'] = "集邮";
+$text['option-set']['zh-cn'] = "设置";
 $text['option-set']['ja-jp'] = "セット";
 $text['option-set']['ko-kr'] = "세트";
 
@@ -158,7 +158,7 @@ $text['option-exec-set']['ru-ru'] = "Выполнить и установить"
 $text['option-exec-set']['sv-se'] = "Kör och ställ in";
 $text['option-exec-set']['uk-ua'] = "Виконати та встановити";
 $text['option-exec-set']['tr-tr'] = "Yürüt ve Ayarla";
-$text['option-exec-set']['zh-cn'] = "执行&设置";
+$text['option-exec-set']['zh-cn'] = "执行并设置";
 $text['option-exec-set']['ja-jp'] = "実行＆設定";
 $text['option-exec-set']['ko-kr'] = "실행 및 설정";
 
@@ -239,7 +239,7 @@ $text['label-other']['ru-ru'] = "Другие";
 $text['label-other']['sv-se'] = "Annat...";
 $text['label-other']['uk-ua'] = "Інше";
 $text['label-other']['tr-tr'] = "Diğer...";
-$text['label-other']['zh-cn'] = "其他";
+$text['label-other']['zh-cn'] = "其他…";
 $text['label-other']['ja-jp'] = "その他";
 $text['label-other']['ko-kr'] = "다른";
 
@@ -266,7 +266,7 @@ $text['header-variables_advanced']['ru-ru'] = "Параметры FreeSwitch: Р
 $text['header-variables_advanced']['sv-se'] = "Switch Variabler: Avancerat";
 $text['header-variables_advanced']['uk-ua'] = "Задання змінних: Додатково";
 $text['header-variables_advanced']['tr-tr'] = "Değişkenleri Değiştir: Gelişmiş";
-$text['header-variables_advanced']['zh-cn'] = "开关变量：高级";
+$text['header-variables_advanced']['zh-cn'] = "交换机变量（高级）";
 $text['header-variables_advanced']['ja-jp'] = "スイッチ変数: 詳細設定";
 $text['header-variables_advanced']['ko-kr'] = "스위치 변수: 고급";
 
@@ -293,7 +293,7 @@ $text['header-variables']['ru-ru'] = "Параметры FreeSwitch";
 $text['header-variables']['sv-se'] = "Switch Variabler";
 $text['header-variables']['uk-ua'] = "Задання змінних";
 $text['header-variables']['tr-tr'] = "Değişkenleri Değiştir";
-$text['header-variables']['zh-cn'] = "切换变量";
+$text['header-variables']['zh-cn'] = "交换机变量";
 $text['header-variables']['ja-jp'] = "スイッチ変数";
 $text['header-variables']['ko-kr'] = "변수 전환";
 
@@ -320,7 +320,7 @@ $text['header-variable']['ru-ru'] = "Переменная";
 $text['header-variable']['sv-se'] = "Variabel";
 $text['header-variable']['uk-ua'] = "Змінна";
 $text['header-variable']['tr-tr'] = "Değişken";
-$text['header-variable']['zh-cn'] = "多变的";
+$text['header-variable']['zh-cn'] = "变量";
 $text['header-variable']['ja-jp'] = "変数";
 $text['header-variable']['ko-kr'] = "변하기 쉬운";
 
@@ -374,7 +374,7 @@ $text['description-variables_advanced']['ru-ru'] = "Определите зде�
 $text['description-variables_advanced']['sv-se'] = "Definiera preprocessor variabler här. Kan nås i xml konfigurationen med \$.";
 $text['description-variables_advanced']['uk-ua'] = "Задайте змінні препроцесора тут. Вони будуть доступними в конфігурації XML з символом \$.";
 $text['description-variables_advanced']['tr-tr'] = "Önişlemci değişkenlerini burada tanımlayın. \$ ile xml konfigürasyonunda erişilebilir.";
-$text['description-variables_advanced']['zh-cn'] = "在这里定义预处理器变量。 可以在xml配置中用\$访问。";
+$text['description-variables_advanced']['zh-cn'] = "在此定义预处理变量。在 XML 配置中引用变量时，先写两个美元符号（\$\$），再用花括号括起变量名。";
 $text['description-variables_advanced']['ja-jp'] = "ここでプリプロセッサ変数を定義します。 XML 設定で \$ を使用してアクセスできます。";
 $text['description-variables_advanced']['ko-kr'] = "여기에서 전처리기 변수를 정의합니다. \$를 사용하여 xml 구성에서 액세스할 수 있습니다.";
 
@@ -401,7 +401,7 @@ $text['description-variables']['ru-ru'] = "Определите здесь па�
 $text['description-variables']['sv-se'] = "Definiera preprocessor variabler här.";
 $text['description-variables']['uk-ua'] = "Задайте змінні препроцесора тут.";
 $text['description-variables']['tr-tr'] = "Önişlemci değişkenlerini burada tanımlayın. Değişikliklerin etkili olması için anahtarın yeniden başlatılması gerekir.";
-$text['description-variables']['zh-cn'] = "在这里定义预处理器变量。 需要重启交换机才能使更改生效。";
+$text['description-variables']['zh-cn'] = "在此定义预处理变量。更改需重启交换机后生效。";
 $text['description-variables']['ja-jp'] = "ここでプリプロセッサ変数を定義します。 変更を有効にするには、スイッチを再起動する必要があります。";
 $text['description-variables']['ko-kr'] = "여기에서 전처리기 변수를 정의합니다. 변경 사항을 적용하려면 스위치를 다시 시작해야 합니다.";
 
@@ -455,7 +455,7 @@ $text['description-name']['ru-ru'] = "Введите имя переменной
 $text['description-name']['sv-se'] = "Skriv in namnet på menyn.";
 $text['description-name']['uk-ua'] = "Введіть назву змінної";
 $text['description-name']['tr-tr'] = "Değişken adını girin.";
-$text['description-name']['zh-cn'] = "输入变量名称。";
+$text['description-name']['zh-cn'] = "输入变量名。";
 $text['description-name']['ja-jp'] = "変数名を入力します。";
 $text['description-name']['ko-kr'] = "변수 이름을 입력합니다.";
 
@@ -482,7 +482,7 @@ $text['description-hostname']['ru-ru'] = "Введите имя хоста / и�
 $text['description-hostname']['sv-se'] = "Fyll i hostname / switchname.";
 $text['description-hostname']['uk-ua'] = "Введіть назву хоста / switchname.";
 $text['description-hostname']['tr-tr'] = "Ana bilgisayar adını / anahtar adını girin.";
-$text['description-hostname']['zh-cn'] = "输入主机名/交换机名。";
+$text['description-hostname']['zh-cn'] = "输入主机名或交换机名称。";
 $text['description-hostname']['ja-jp'] = "ホスト名/スイッチ名を入力します。";
 $text['description-hostname']['ko-kr'] = "호스트 이름/스위치 이름을 입력합니다.";
 

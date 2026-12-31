@@ -23,7 +23,7 @@ $text['title-event_guard_logs']['ru-ru'] = "Защитник событий";
 $text['title-event_guard_logs']['sv-se'] = "Event guard";
 $text['title-event_guard_logs']['uk-ua'] = "Охорона подій";
 $text['title-event_guard_logs']['tr-tr'] = "Etkinlik Muhafızı";
-$text['title-event_guard_logs']['zh-cn'] = "事件守卫";
+$text['title-event_guard_logs']['zh-cn'] = "注册防护";
 $text['title-event_guard_logs']['ja-jp'] = "イベントガード";
 $text['title-event_guard_logs']['ko-kr'] = "이벤트 가드";
 
@@ -50,7 +50,7 @@ $text['message-unblock']['ru-ru'] = "Разблокировка завершен
 $text['message-unblock']['sv-se'] = "Avblockering slutförd";
 $text['message-unblock']['uk-ua'] = "Розблокування завершено";
 $text['message-unblock']['tr-tr'] = "Engel kaldırıldı";
-$text['message-unblock']['zh-cn'] = "取消阻止已完成";
+$text['message-unblock']['zh-cn'] = "已解除封禁";
 $text['message-unblock']['ja-jp'] = "ブロック解除が完了しました";
 $text['message-unblock']['ko-kr'] = "차단 해제 완료";
 
@@ -77,7 +77,7 @@ $text['title-event_guard_log']['ru-ru'] = "Защитник событий";
 $text['title-event_guard_log']['sv-se'] = "Event guard";
 $text['title-event_guard_log']['uk-ua'] = "Охорона подій";
 $text['title-event_guard_log']['tr-tr'] = "Etkinlik Muhafızı";
-$text['title-event_guard_log']['zh-cn'] = "事件守卫";
+$text['title-event_guard_log']['zh-cn'] = "注册防护";
 $text['title-event_guard_log']['ja-jp'] = "イベントガード";
 $text['title-event_guard_log']['ko-kr'] = "이벤트 가드";
 
@@ -104,7 +104,7 @@ $text['title_description-event_guard_logs']['ru-ru'] = "Журнал попыт�
 $text['title_description-event_guard_logs']['sv-se'] = "Registreringsförsök som har blockerats.";
 $text['title_description-event_guard_logs']['uk-ua'] = "Заблоковано реєстрацію.";
 $text['title_description-event_guard_logs']['tr-tr'] = "Engellenen kayıt girişimlerinin günlüğü.";
-$text['title_description-event_guard_logs']['zh-cn'] = "已被阻止的注册尝试日志。";
+$text['title_description-event_guard_logs']['zh-cn'] = "记录系统拦截的注册尝试。";
 $text['title_description-event_guard_logs']['ja-jp'] = "ブロックされた登録試行のログ。";
 $text['title_description-event_guard_logs']['ko-kr'] = "차단된 등록 시도 로그.";
 
@@ -185,7 +185,7 @@ $text['label-log_date']['ru-ru'] = "Дата журнала";
 $text['label-log_date']['sv-se'] = "Logga datum";
 $text['label-log_date']['uk-ua'] = "Дата завантаження";
 $text['label-log_date']['tr-tr'] = "Günlük Tarihi";
-$text['label-log_date']['zh-cn'] = "记录日期";
+$text['label-log_date']['zh-cn'] = "日志日期";
 $text['label-log_date']['ja-jp'] = "ログの日付";
 $text['label-log_date']['ko-kr'] = "로그 날짜";
 
@@ -266,7 +266,7 @@ $text['description-filter']['ru-ru'] = "Введите фильтр.";
 $text['description-filter']['sv-se'] = "Ange filtret.";
 $text['description-filter']['uk-ua'] = "Введіть фільтр.";
 $text['description-filter']['tr-tr'] = "Filtreye girin.";
-$text['description-filter']['zh-cn'] = "输入过滤器。";
+$text['description-filter']['zh-cn'] = "输入筛选条件。";
 $text['description-filter']['ja-jp'] = "フィルターを入力します。";
 $text['description-filter']['ko-kr'] = "필터를 입력합니다.";
 
@@ -293,7 +293,7 @@ $text['label-ip_address']['ru-ru'] = "Адрес";
 $text['label-ip_address']['sv-se'] = "Adress";
 $text['label-ip_address']['uk-ua'] = "Контакти";
 $text['label-ip_address']['tr-tr'] = "Adres";
-$text['label-ip_address']['zh-cn'] = "地址";
+$text['label-ip_address']['zh-cn'] = "IP 地址";
 $text['label-ip_address']['ja-jp'] = "住所";
 $text['label-ip_address']['ko-kr'] = "주소";
 
@@ -320,7 +320,7 @@ $text['description-ip_address']['ru-ru'] = "Введите адрес.";
 $text['description-ip_address']['sv-se'] = "Ange adressen.";
 $text['description-ip_address']['uk-ua'] = "Введіть адресу.";
 $text['description-ip_address']['tr-tr'] = "Adresi girin.";
-$text['description-ip_address']['zh-cn'] = "输入地址。";
+$text['description-ip_address']['zh-cn'] = "输入 IP 地址。";
 $text['description-ip_address']['ja-jp'] = "住所を入力してください。";
 $text['description-ip_address']['ko-kr'] = "주소를 입력하세요.";
 
@@ -347,7 +347,7 @@ $text['label-extension']['ru-ru'] = "Расширение";
 $text['label-extension']['sv-se'] = "Förlängning";
 $text['label-extension']['uk-ua'] = "Продовжити";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -374,7 +374,7 @@ $text['description-extension']['ru-ru'] = "Введите расширение."
 $text['description-extension']['sv-se'] = "Ange förlängningen.";
 $text['description-extension']['uk-ua'] = "Введіть розширення.";
 $text['description-extension']['tr-tr'] = "Uzantıyı girin.";
-$text['description-extension']['zh-cn'] = "输入扩展名。";
+$text['description-extension']['zh-cn'] = "输入分机号。";
 $text['description-extension']['ja-jp'] = "拡張子を入力します。";
 $text['description-extension']['ko-kr'] = "확장자를 입력합니다.";
 
@@ -455,7 +455,7 @@ $text['label-log_status']['ru-ru'] = "Статус";
 $text['label-log_status']['sv-se'] = "status";
 $text['label-log_status']['uk-ua'] = "Статус на сервери";
 $text['label-log_status']['tr-tr'] = "Durum";
-$text['label-log_status']['zh-cn'] = "地位";
+$text['label-log_status']['zh-cn'] = "状态";
 $text['label-log_status']['ja-jp'] = "スターテス";
 $text['label-log_status']['ko-kr'] = "상태";
 
@@ -509,7 +509,7 @@ $text['button-unblock']['ru-ru'] = "Разблокировка";
 $text['button-unblock']['sv-se'] = "Unblock";
 $text['button-unblock']['uk-ua'] = "Розблокувати";
 $text['button-unblock']['tr-tr'] = "engeli kaldırmak";
-$text['button-unblock']['zh-cn'] = "解锁";
+$text['button-unblock']['zh-cn'] = "解除封禁";
 $text['button-unblock']['ja-jp'] = "ブロックを解除する";
 $text['button-unblock']['ko-kr'] = "차단 해제";
 
@@ -536,7 +536,7 @@ $text['label-blocked']['ru-ru'] = "Заблокировано";
 $text['label-blocked']['sv-se'] = "Blockerad";
 $text['label-blocked']['uk-ua'] = "заблоковано";
 $text['label-blocked']['tr-tr'] = "Engellendi";
-$text['label-blocked']['zh-cn'] = "封锁";
+$text['label-blocked']['zh-cn'] = "已封禁";
 $text['label-blocked']['ja-jp'] = "ブロックされました";
 $text['label-blocked']['ko-kr'] = "막힌";
 
@@ -563,7 +563,7 @@ $text['label-unblocked']['ru-ru'] = "Разблокированы";
 $text['label-unblocked']['sv-se'] = "Unblocked";
 $text['label-unblocked']['uk-ua'] = "Розблокування";
 $text['label-unblocked']['tr-tr'] = "Engelleme kaldırıldı";
-$text['label-unblocked']['zh-cn'] = "畅通";
+$text['label-unblocked']['zh-cn'] = "已解除封禁";
 $text['label-unblocked']['ja-jp'] = "ブロック解除されました";
 $text['label-unblocked']['ko-kr'] = "차단 해제됨";
 
@@ -590,7 +590,7 @@ $text['label-pending']['ru-ru'] = "Завершение";
 $text['label-pending']['sv-se'] = "I väntan";
 $text['label-pending']['uk-ua'] = "Закінчення";
 $text['label-pending']['tr-tr'] = "Askıda olması";
-$text['label-pending']['zh-cn'] = "待办的";
+$text['label-pending']['zh-cn'] = "待处理";
 $text['label-pending']['ja-jp'] = "保留中";
 $text['label-pending']['ko-kr'] = "보류 중";
 
@@ -617,7 +617,7 @@ $text['option-authentication']['ru-ru'] = "Аутентификация";
 $text['option-authentication']['sv-se'] = "Autentisering";
 $text['option-authentication']['uk-ua'] = "Аутентифікація";
 $text['option-authentication']['tr-tr'] = "kimlik doğrulama";
-$text['option-authentication']['zh-cn'] = "验证";
+$text['option-authentication']['zh-cn'] = "注册认证失败";
 $text['option-authentication']['ja-jp'] = "認証";
 $text['option-authentication']['ko-kr'] = "입증";
 
@@ -644,7 +644,7 @@ $text['option-ip']['ru-ru'] = "Айпи адрес";
 $text['option-ip']['sv-se'] = "IP-adress";
 $text['option-ip']['uk-ua'] = "IP-адреса";
 $text['option-ip']['tr-tr'] = "IP adresi";
-$text['option-ip']['zh-cn'] = "IP地址";
+$text['option-ip']['zh-cn'] = "向 IP 地址注册";
 $text['option-ip']['ja-jp'] = "IPアドレス";
 $text['option-ip']['ko-kr'] = "IP 주소";
 

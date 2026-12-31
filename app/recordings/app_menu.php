@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Inspelningar";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Записи";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Kayıtlar";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "录音";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "录音文件";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "録音";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "녹음";
 	$apps[$x]['menu'][$y]['uuid'] = "e4290fd2-3ccc-a758-1714-660d38453104";

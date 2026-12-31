@@ -23,7 +23,7 @@ $text['title-voicemails']['ru-ru'] = "Голосовая почта";
 $text['title-voicemails']['sv-se'] = "Röstmeddelande";
 $text['title-voicemails']['uk-ua'] = "Голосова пошта";
 $text['title-voicemails']['tr-tr'] = "Sesli mesajlar";
-$text['title-voicemails']['zh-cn'] = "语音信箱";
+$text['title-voicemails']['zh-cn'] = "话音信箱";
 $text['title-voicemails']['ja-jp'] = "ボイスメール";
 $text['title-voicemails']['ko-kr'] = "음성 메일";
 
@@ -50,7 +50,7 @@ $text['title-voicemail_option']['ru-ru'] = "Опции Голосовой поч
 $text['title-voicemail_option']['sv-se'] = "Röstbrevlåda Inställning";
 $text['title-voicemail_option']['uk-ua'] = "Параметри голосової пошти";
 $text['title-voicemail_option']['tr-tr'] = "Sesli Posta Seçeneği";
-$text['title-voicemail_option']['zh-cn'] = "语音信箱选项";
+$text['title-voicemail_option']['zh-cn'] = "话音信箱选项";
 $text['title-voicemail_option']['ja-jp'] = "ボイスメールオプション";
 $text['title-voicemail_option']['ko-kr'] = "음성 메일 옵션";
 
@@ -77,7 +77,7 @@ $text['title-voicemail_messages']['ru-ru'] = "Сообщения голосов�
 $text['title-voicemail_messages']['sv-se'] = "Röstbrevlåda Meddelanden";
 $text['title-voicemail_messages']['uk-ua'] = "Повідомлення голосової пошти";
 $text['title-voicemail_messages']['tr-tr'] = "Sesli Posta Mesajları";
-$text['title-voicemail_messages']['zh-cn'] = "语音信箱留言";
+$text['title-voicemail_messages']['zh-cn'] = "语音留言";
 $text['title-voicemail_messages']['ja-jp'] = "ボイスメールメッセージ";
 $text['title-voicemail_messages']['ko-kr'] = "음성 메일 메시지";
 
@@ -104,7 +104,7 @@ $text['title-voicemail_message']['ru-ru'] = "Сообщение голосово
 $text['title-voicemail_message']['sv-se'] = "Röstbrevlåda Meddelande";
 $text['title-voicemail_message']['uk-ua'] = "Повідомлення голосової пошти";
 $text['title-voicemail_message']['tr-tr'] = "Sesli Posta Mesajı";
-$text['title-voicemail_message']['zh-cn'] = "语音信箱留言";
+$text['title-voicemail_message']['zh-cn'] = "语音留言";
 $text['title-voicemail_message']['ja-jp'] = "ボイスメールメッセージ";
 $text['title-voicemail_message']['ko-kr'] = "음성 메일 메시지";
 
@@ -131,7 +131,7 @@ $text['title-voicemail']['ru-ru'] = "Голосовая почта";
 $text['title-voicemail']['sv-se'] = "Röstbrevlåda";
 $text['title-voicemail']['uk-ua'] = "Голосова пошта";
 $text['title-voicemail']['tr-tr'] = "Sesli mesaj";
-$text['title-voicemail']['zh-cn'] = "语音信箱";
+$text['title-voicemail']['zh-cn'] = "话音信箱";
 $text['title-voicemail']['ja-jp'] = "ボイスメール";
 $text['title-voicemail']['ko-kr'] = "음성사서함";
 
@@ -158,7 +158,7 @@ $text['title-voicemail_import']['ru-ru'] = "Импорт голосовой по
 $text['title-voicemail_import']['sv-se'] = "Importera röstbrevlåda";
 $text['title-voicemail_import']['uk-ua'] = "Імпорт голосової пошти";
 $text['title-voicemail_import']['tr-tr'] = "Sesli Posta İçe Aktarma";
-$text['title-voicemail_import']['zh-cn'] = "语音信箱导入";
+$text['title-voicemail_import']['zh-cn'] = "导入话音信箱";
 $text['title-voicemail_import']['ja-jp'] = "ボイスメールのインポート";
 $text['title-voicemail_import']['ko-kr'] = "음성 메일 가져오기";
 
@@ -186,7 +186,7 @@ $text['title-voicemail_export']['ru-ru'] = "Экспорт";
 $text['title-voicemail_export']['sv-se'] = "Export";
 $text['title-voicemail_export']['uk-ua'] = "Експортувати";
 $text['title-voicemail_export']['tr-tr'] = "Hedef Dışa Aktarma";
-$text['title-voicemail_export']['zh-cn'] = "目的地出口";
+$text['title-voicemail_export']['zh-cn'] = "导出话音信箱";
 $text['title-voicemail_export']['ja-jp'] = "宛先エクスポート";
 $text['title-voicemail_export']['ko-kr'] = "대상 내보내기";
 
@@ -213,7 +213,7 @@ $text['option-voicemail_file_listen']['ru-ru'] = "Ссылка для просл
 $text['option-voicemail_file_listen']['sv-se'] = "Lyssna-länk (Måste Logga In)";
 $text['option-voicemail_file_listen']['uk-ua'] = "Посилання на прослуховування (Входити обов’язково)";
 $text['option-voicemail_file_listen']['tr-tr'] = "Dinleme Bağlantısı (Giriş Gerekli)";
-$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需要登录）";
+$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需登录）";
 $text['option-voicemail_file_listen']['ja-jp'] = "リッスンリンク (ログインが必要)";
 $text['option-voicemail_file_listen']['ko-kr'] = "듣기 링크(로그인 필요)";
 
@@ -294,7 +294,7 @@ $text['message-toggled']['ru-ru'] = "Переключение выполнено
 $text['message-toggled']['sv-se'] = "Växla Avslutade";
 $text['message-toggled']['uk-ua'] = "переключити Завершений";
 $text['message-toggled']['tr-tr'] = "Geçiş Tamamlandı";
-$text['message-toggled']['zh-cn'] = "切换完成";
+$text['message-toggled']['zh-cn'] = "已切换状态";
 $text['message-toggled']['ja-jp'] = "切り替えが完了しました";
 $text['message-toggled']['ko-kr'] = "토글 완료됨";
 
@@ -321,7 +321,7 @@ $text['message-messages_not_found']['ru-ru'] = "Сообщений не найд
 $text['message-messages_not_found']['sv-se'] = "Inga meddelanden hittades.";
 $text['message-messages_not_found']['uk-ua'] = "Не знайдено повідомлень";
 $text['message-messages_not_found']['tr-tr'] = "Hiçbir mesaj bulunamadı.";
-$text['message-messages_not_found']['zh-cn'] = "找不到消息。";
+$text['message-messages_not_found']['zh-cn'] = "未找到留言。";
 $text['message-messages_not_found']['ja-jp'] = "メッセージが見つかりませんでした。";
 $text['message-messages_not_found']['ko-kr'] = "메시지가 없습니다.";
 
@@ -348,7 +348,7 @@ $text['message-password_blank']['ru-ru'] = "Неверный пароль";
 $text['message-password_blank']['sv-se'] = "Ogiltigt Lösenord";
 $text['message-password_blank']['uk-ua'] = "Неправильний пароль";
 $text['message-password_blank']['tr-tr'] = "geçersiz şifre";
-$text['message-password_blank']['zh-cn'] = "无效的密码";
+$text['message-password_blank']['zh-cn'] = "密码无效";
 $text['message-password_blank']['ja-jp'] = "無効なパスワード";
 $text['message-password_blank']['ko-kr'] = "유효하지 않은 비밀번호";
 
@@ -402,7 +402,7 @@ $text['label-numberic_only']['ru-ru'] = "Разрешены только чис�
 $text['label-numberic_only']['sv-se'] = "Endast siffror tillåtna";
 $text['label-numberic_only']['uk-ua'] = "Дозволені лише числа";
 $text['label-numberic_only']['tr-tr'] = "Yalnızca Numaralara İzin Veriliyor";
-$text['label-numberic_only']['zh-cn'] = "只允许数字";
+$text['label-numberic_only']['zh-cn'] = "只能输入数字";
 $text['label-numberic_only']['ja-jp'] = "数字のみを使用できます";
 $text['label-numberic_only']['ko-kr'] = "숫자만 허용됨";
 
@@ -429,7 +429,7 @@ $text['label-password_repeating']['ru-ru'] = "Слишком много повт
 $text['label-password_repeating']['sv-se'] = "För många återkommande siffror";
 $text['label-password_repeating']['uk-ua'] = "Забагато повторюваних цифр";
 $text['label-password_repeating']['tr-tr'] = "Çok Fazla Tekrarlanan Rakam";
-$text['label-password_repeating']['zh-cn'] = "重复数字太多";
+$text['label-password_repeating']['zh-cn'] = "重复数字过多";
 $text['label-password_repeating']['ja-jp'] = "繰り返しの数字が多すぎます";
 $text['label-password_repeating']['ko-kr'] = "너무 많은 반복 숫자";
 
@@ -456,7 +456,7 @@ $text['label-password_sequential']['ru-ru'] = "Слишком много пос�
 $text['label-password_sequential']['sv-se'] = "För många sekventiella siffror";
 $text['label-password_sequential']['uk-ua'] = "Забагато послідовних цифр";
 $text['label-password_sequential']['tr-tr'] = "Çok Fazla Ardışık Basamak";
-$text['label-password_sequential']['zh-cn'] = "连续数字太多";
+$text['label-password_sequential']['zh-cn'] = "连续数字过多";
 $text['label-password_sequential']['ja-jp'] = "連続する数字が多すぎます";
 $text['label-password_sequential']['ko-kr'] = "연속 숫자가 너무 많음";
 
@@ -483,7 +483,7 @@ $text['label-voicemail_uuid']['ru-ru'] = "UUID Голосовой почты";
 $text['label-voicemail_uuid']['sv-se'] = "Röstbrevlåda UUID";
 $text['label-voicemail_uuid']['uk-ua'] = "UUID голосової пошти";
 $text['label-voicemail_uuid']['tr-tr'] = "Sesli Posta UUID'si";
-$text['label-voicemail_uuid']['zh-cn'] = "语音信箱 UUID";
+$text['label-voicemail_uuid']['zh-cn'] = "话音信箱 UUID";
 $text['label-voicemail_uuid']['ja-jp'] = "ボイスメール UUID";
 $text['label-voicemail_uuid']['ko-kr'] = "음성 메일 UUID";
 
@@ -537,7 +537,7 @@ $text['label-voicemail_alternate_greet_id']['ru-ru'] = "Альтернативн
 $text['label-voicemail_alternate_greet_id']['sv-se'] = "Alternativ Hälsnings ID";
 $text['label-voicemail_alternate_greet_id']['uk-ua'] = "Альтернативний ідентифікатор привітання";
 $text['label-voicemail_alternate_greet_id']['tr-tr'] = "Alternatif Karşılama Kimliği";
-$text['label-voicemail_alternate_greet_id']['zh-cn'] = "备用问候 ID";
+$text['label-voicemail_alternate_greet_id']['zh-cn'] = "替代播报号码";
 $text['label-voicemail_alternate_greet_id']['ja-jp'] = "代替グリート ID";
 $text['label-voicemail_alternate_greet_id']['ko-kr'] = "대체 인사말 ID";
 
@@ -564,7 +564,7 @@ $text['label-voicemail_sms_to']['ru-ru'] = "SMS для";
 $text['label-voicemail_sms_to']['sv-se'] = "SMS Till";
 $text['label-voicemail_sms_to']['uk-ua'] = "SMS-повідомлення на";
 $text['label-voicemail_sms_to']['tr-tr'] = "SMS Gönder";
-$text['label-voicemail_sms_to']['zh-cn'] = "to";
+$text['label-voicemail_sms_to']['zh-cn'] = "短信接收号码";
 $text['label-voicemail_sms_to']['ja-jp'] = "メッセージ お問い合わせ";
 $text['label-voicemail_sms_to']['ko-kr'] = "SMS 메시지 으로";
 
@@ -591,7 +591,7 @@ $text['label-voicemail_transcription_enabled']['ru-ru'] = "Транскрипц�
 $text['label-voicemail_transcription_enabled']['sv-se'] = "Transkribering Aktiverad";
 $text['label-voicemail_transcription_enabled']['uk-ua'] = "Transcrição ativada";
 $text['label-voicemail_transcription_enabled']['tr-tr'] = "Transkripsiyon Etkinleştirildi";
-$text['label-voicemail_transcription_enabled']['zh-cn'] = "短信至";
+$text['label-voicemail_transcription_enabled']['zh-cn'] = "启用转写";
 $text['label-voicemail_transcription_enabled']['ja-jp'] = "SMS 送信先";
 $text['label-voicemail_transcription_enabled']['ko-kr'] = "SMS 대상";
 
@@ -618,7 +618,7 @@ $text['label-voicemail_mail_to']['ru-ru'] = "Почта для";
 $text['label-voicemail_mail_to']['sv-se'] = "E-post Till";
 $text['label-voicemail_mail_to']['uk-ua'] = "Надсилати на";
 $text['label-voicemail_mail_to']['tr-tr'] = "Posta Gönder";
-$text['label-voicemail_mail_to']['zh-cn'] = "邮寄至";
+$text['label-voicemail_mail_to']['zh-cn'] = "邮件接收地址";
 $text['label-voicemail_mail_to']['ja-jp'] = "メールアドレス";
 $text['label-voicemail_mail_to']['ko-kr'] = "메일 수신";
 
@@ -645,7 +645,7 @@ $text['label-voicemail_local_after_email']['ru-ru'] = "Оставлять лок
 $text['label-voicemail_local_after_email']['sv-se'] = "Behåll Lokalt";
 $text['label-voicemail_local_after_email']['uk-ua'] = "Залишати локально";
 $text['label-voicemail_local_after_email']['tr-tr'] = "Yereli Koruyun";
-$text['label-voicemail_local_after_email']['zh-cn'] = "保持本地";
+$text['label-voicemail_local_after_email']['zh-cn'] = "发送邮件后保留本地留言";
 $text['label-voicemail_local_after_email']['ja-jp'] = "ローカルに保つ";
 $text['label-voicemail_local_after_email']['ko-kr'] = "로컬 유지";
 
@@ -672,7 +672,7 @@ $text['label-voicemail_transcribe_enabled']['ru-ru'] = "транскрибиро
 $text['label-voicemail_transcribe_enabled']['sv-se'] = "transkribera";
 $text['label-voicemail_transcribe_enabled']['uk-ua'] = "переписати";
 $text['label-voicemail_transcribe_enabled']['tr-tr'] = "Uyarlamak";
-$text['label-voicemail_transcribe_enabled']['zh-cn'] = "录制";
+$text['label-voicemail_transcribe_enabled']['zh-cn'] = "转写";
 $text['label-voicemail_transcribe_enabled']['ja-jp'] = "転写する";
 $text['label-voicemail_transcribe_enabled']['ko-kr'] = "고쳐 쓰다";
 
@@ -699,7 +699,7 @@ $text['label-voicemail_id']['ru-ru'] = "ID голосовой почты";
 $text['label-voicemail_id']['sv-se'] = "Röstbrevlåda ID";
 $text['label-voicemail_id']['uk-ua'] = "ID голосової пошти";
 $text['label-voicemail_id']['tr-tr'] = "Sesli Posta Kimliği";
-$text['label-voicemail_id']['zh-cn'] = "语音信箱号码";
+$text['label-voicemail_id']['zh-cn'] = "话音信箱 ID";
 $text['label-voicemail_id']['ja-jp'] = "ボイスメールID";
 $text['label-voicemail_id']['ko-kr'] = "음성사서함 ID";
 
@@ -726,7 +726,7 @@ $text['label-voicemail_file_attached']['ru-ru'] = "Прикреплено";
 $text['label-voicemail_file_attached']['sv-se'] = "Bifogat";
 $text['label-voicemail_file_attached']['uk-ua'] = "Прикріплено";
 $text['label-voicemail_file_attached']['tr-tr'] = "Ekli";
-$text['label-voicemail_file_attached']['zh-cn'] = "随附的";
+$text['label-voicemail_file_attached']['zh-cn'] = "附带录音";
 $text['label-voicemail_file_attached']['ja-jp'] = "添付";
 $text['label-voicemail_file_attached']['ko-kr'] = "첨부된";
 
@@ -753,7 +753,7 @@ $text['label-voicemail_file']['ru-ru'] = "Файл Голосового сооб
 $text['label-voicemail_file']['sv-se'] = "Röstbrevlåda Fil";
 $text['label-voicemail_file']['uk-ua'] = "Файл повідомлення";
 $text['label-voicemail_file']['tr-tr'] = "Sesli Posta Dosyası";
-$text['label-voicemail_file']['zh-cn'] = "语音信箱文件";
+$text['label-voicemail_file']['zh-cn'] = "留言文件";
 $text['label-voicemail_file']['ja-jp'] = "ボイスメールファイル";
 $text['label-voicemail_file']['ko-kr'] = "음성 메일 파일";
 
@@ -780,7 +780,7 @@ $text['label-voicemail_enabled']['ru-ru'] = "Включено";
 $text['label-voicemail_enabled']['sv-se'] = "Aktiverad";
 $text['label-voicemail_enabled']['uk-ua'] = "Включено";
 $text['label-voicemail_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-voicemail_enabled']['zh-cn'] = "启用";
+$text['label-voicemail_enabled']['zh-cn'] = "已启用";
 $text['label-voicemail_enabled']['ja-jp'] = "有効";
 $text['label-voicemail_enabled']['ko-kr'] = "사용";
 
@@ -807,7 +807,7 @@ $text['label-voicemail_description']['ru-ru'] = "Описание";
 $text['label-voicemail_description']['sv-se'] = "Beskrivning";
 $text['label-voicemail_description']['uk-ua'] = "Опис";
 $text['label-voicemail_description']['tr-tr'] = "Tanım";
-$text['label-voicemail_description']['zh-cn'] = "描述";
+$text['label-voicemail_description']['zh-cn'] = "说明";
 $text['label-voicemail_description']['ja-jp'] = "説明";
 $text['label-voicemail_description']['ko-kr'] = "설명";
 
@@ -834,7 +834,7 @@ $text['label-voicemail_tutorial']['ru-ru'] = "Воспроизвести уче�
 $text['label-voicemail_tutorial']['sv-se'] = "Spela Upp Introduktion";
 $text['label-voicemail_tutorial']['uk-ua'] = "Грати в підручник";
 $text['label-voicemail_tutorial']['tr-tr'] = "Eğiticiyi Oynat";
-$text['label-voicemail_tutorial']['zh-cn'] = "播放教程";
+$text['label-voicemail_tutorial']['zh-cn'] = "播放使用指南";
 $text['label-voicemail_tutorial']['ja-jp'] = "チュートリアルをプレイする";
 $text['label-voicemail_tutorial']['ko-kr'] = "플레이 튜토리얼";
 
@@ -888,7 +888,7 @@ $text['label-read_epoch']['ru-ru'] = "Читать";
 $text['label-read_epoch']['sv-se'] = "Läs";
 $text['label-read_epoch']['uk-ua'] = "Читати";
 $text['label-read_epoch']['tr-tr'] = "Okumak";
-$text['label-read_epoch']['zh-cn'] = "读";
+$text['label-read_epoch']['zh-cn'] = "读取时间";
 $text['label-read_epoch']['ja-jp'] = "読む";
 $text['label-read_epoch']['ko-kr'] = "읽다";
 
@@ -915,7 +915,7 @@ $text['label-play']['ru-ru'] = "Играть";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -996,7 +996,7 @@ $text['label-option']['ru-ru'] = "Опция";
 $text['label-option']['sv-se'] = "Val";
 $text['label-option']['uk-ua'] = "Параметр";
 $text['label-option']['tr-tr'] = "Seçenek";
-$text['label-option']['zh-cn'] = "选项";
+$text['label-option']['zh-cn'] = "按键";
 $text['label-option']['ja-jp'] = "オプション";
 $text['label-option']['ko-kr'] = "옵션";
 
@@ -1023,7 +1023,7 @@ $text['label-messages']['ru-ru'] = "Сообщения";
 $text['label-messages']['sv-se'] = "Meddelanden";
 $text['label-messages']['uk-ua'] = "повідомлення";
 $text['label-messages']['tr-tr'] = "Mesajlar";
-$text['label-messages']['zh-cn'] = "讯息";
+$text['label-messages']['zh-cn'] = "留言";
 $text['label-messages']['ja-jp'] = "メッセージ";
 $text['label-messages']['ko-kr'] = "메시지";
 
@@ -1050,7 +1050,7 @@ $text['label-message_status']['ru-ru'] = "Статус";
 $text['label-message_status']['sv-se'] = "Status";
 $text['label-message_status']['uk-ua'] = "Статус";
 $text['label-message_status']['tr-tr'] = "Durum";
-$text['label-message_status']['zh-cn'] = "地位";
+$text['label-message_status']['zh-cn'] = "状态";
 $text['label-message_status']['ja-jp'] = "スターテス";
 $text['label-message_status']['ko-kr'] = "상태";
 
@@ -1077,7 +1077,7 @@ $text['label-message_size']['ru-ru'] = "Размер";
 $text['label-message_size']['sv-se'] = "Storlek";
 $text['label-message_size']['uk-ua'] = "Розмір";
 $text['label-message_size']['tr-tr'] = "Boyut";
-$text['label-message_size']['zh-cn'] = "尺寸";
+$text['label-message_size']['zh-cn'] = "大小";
 $text['label-message_size']['ja-jp'] = "サイズ";
 $text['label-message_size']['ko-kr'] = "크기";
 
@@ -1104,7 +1104,7 @@ $text['label-transcription']['ru-ru'] = "Транскрипция";
 $text['label-transcription']['sv-se'] = "Transcription";
 $text['label-transcription']['uk-ua'] = "Транскрипція";
 $text['label-transcription']['tr-tr'] = "Transkripsiyon";
-$text['label-transcription']['zh-cn'] = "转录";
+$text['label-transcription']['zh-cn'] = "转写文本";
 $text['label-transcription']['ja-jp'] = "転写";
 $text['label-transcription']['ko-kr'] = "전사";
 
@@ -1131,7 +1131,7 @@ $text['label-message_priority']['ru-ru'] = "Приоритет";
 $text['label-message_priority']['sv-se'] = "Prioritet";
 $text['label-message_priority']['uk-ua'] = "Пріоритет";
 $text['label-message_priority']['tr-tr'] = "Öncelik";
-$text['label-message_priority']['zh-cn'] = "优先事项";
+$text['label-message_priority']['zh-cn'] = "优先级";
 $text['label-message_priority']['ja-jp'] = "優先順位";
 $text['label-message_priority']['ko-kr'] = "우선 사항";
 
@@ -1158,7 +1158,7 @@ $text['label-message_length']['ru-ru'] = "Длина";
 $text['label-message_length']['sv-se'] = "Längd";
 $text['label-message_length']['uk-ua'] = "Довжина";
 $text['label-message_length']['tr-tr'] = "Uzunluk";
-$text['label-message_length']['zh-cn'] = "长度";
+$text['label-message_length']['zh-cn'] = "时长";
 $text['label-message_length']['ja-jp'] = "長さ";
 $text['label-message_length']['ko-kr'] = "길이";
 
@@ -1185,7 +1185,7 @@ $text['label-mailbox']['ru-ru'] = "Почтовый ящик";
 $text['label-mailbox']['sv-se'] = "Röstbrevlåda";
 $text['label-mailbox']['uk-ua'] = "Поштова скринька";
 $text['label-mailbox']['tr-tr'] = "Posta kutusu";
-$text['label-mailbox']['zh-cn'] = "邮箱";
+$text['label-mailbox']['zh-cn'] = "信箱";
 $text['label-mailbox']['ja-jp'] = "メールボックス";
 $text['label-mailbox']['ko-kr'] = "사서함";
 
@@ -1212,7 +1212,7 @@ $text['label-greetings']['ru-ru'] = "Приветствия";
 $text['label-greetings']['sv-se'] = "Hälsningar";
 $text['label-greetings']['uk-ua'] = "Привітання";
 $text['label-greetings']['tr-tr'] = "Selamlar";
-$text['label-greetings']['zh-cn'] = "问候";
+$text['label-greetings']['zh-cn'] = "问候语";
 $text['label-greetings']['ja-jp'] = "ご挨拶";
 $text['label-greetings']['ko-kr'] = "인사말";
 
@@ -1266,7 +1266,7 @@ $text['label-recording_instructions']['ru-ru'] = "Инструкции по за
 $text['label-recording_instructions']['sv-se'] = "Inspelningsinstruktioner";
 $text['label-recording_instructions']['uk-ua'] = "Інструкції щодо запису";
 $text['label-recording_instructions']['tr-tr'] = "Kayıt Talimatları";
-$text['label-recording_instructions']['zh-cn'] = "錄音說明";
+$text['label-recording_instructions']['zh-cn'] = "录音说明";
 $text['label-recording_instructions']['ja-jp'] = "録音手順";
 $text['label-recording_instructions']['ko-kr'] = "녹음 지침";
 
@@ -1293,7 +1293,7 @@ $text['label-recording_options']['ru-ru'] = "Параметры записи";
 $text['label-recording_options']['sv-se'] = "Inspelningsalternativ";
 $text['label-recording_options']['uk-ua'] = "Параметри запису";
 $text['label-recording_options']['tr-tr'] = "Kayıt Seçenekleri";
-$text['label-recording_options']['zh-cn'] = "錄音選項";
+$text['label-recording_options']['zh-cn'] = "录音选项";
 $text['label-recording_options']['ja-jp'] = "録音オプション";
 $text['label-recording_options']['ko-kr'] = "녹음 옵션";
 
@@ -1347,7 +1347,7 @@ $text['label-download']['ru-ru'] = "Загрузка";
 $text['label-download']['sv-se'] = "Ladda Ned";
 $text['label-download']['uk-ua'] = "Завантажини";
 $text['label-download']['tr-tr'] = "İndirmek";
-$text['label-download']['zh-cn'] = "下载";
+$text['label-download']['zh-cn'] = "下载留言";
 $text['label-download']['ja-jp'] = "ダウンロード";
 $text['label-download']['ko-kr'] = "다운로드";
 
@@ -1401,7 +1401,7 @@ $text['label-received']['ru-ru'] = "Создано";
 $text['label-received']['sv-se'] = "Skapad";
 $text['label-received']['uk-ua'] = "Створено";
 $text['label-received']['tr-tr'] = "Kabul edilmiş";
-$text['label-received']['zh-cn'] = "已收到";
+$text['label-received']['zh-cn'] = "接收时间";
 $text['label-received']['ja-jp'] = "受け取った";
 $text['label-received']['ko-kr'] = "받았다";
 
@@ -1428,7 +1428,7 @@ $text['label-count']['ru-ru'] = "Подсчет";
 $text['label-count']['sv-se'] = "Räkna";
 $text['label-count']['uk-ua'] = "Кількість";
 $text['label-count']['tr-tr'] = "Saymak";
-$text['label-count']['zh-cn'] = "数数";
+$text['label-count']['zh-cn'] = "数量";
 $text['label-count']['ja-jp'] = "カウント";
 $text['label-count']['ko-kr'] = "세다";
 
@@ -1455,7 +1455,7 @@ $text['label-caller_id_number']['ru-ru'] = "Caller ID Номера";
 $text['label-caller_id_number']['sv-se'] = "Nummerpresentation";
 $text['label-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['label-caller_id_number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['label-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['label-caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -1482,7 +1482,7 @@ $text['label-caller_id_name']['ru-ru'] = "Caller ID Имя";
 $text['label-caller_id_name']['sv-se'] = "Namnpresentation";
 $text['label-caller_id_name']['uk-ua'] = "Caller ID Ім’я";
 $text['label-caller_id_name']['tr-tr'] = "Arayanın Kimliği Adı";
-$text['label-caller_id_name']['zh-cn'] = "来电显示名称";
+$text['label-caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -1507,7 +1507,7 @@ $text['label-recorded_name']['ro-ro'] = "Nume";
 $text['label-recorded_name']['ru-ru'] = "Имя";
 $text['label-recorded_name']['sv-se'] = "Namn";
 $text['label-recorded_name']['uk-ua'] = "Назва";
-$text['label-recorded_name']['zh-cn'] = "姓名";
+$text['label-recorded_name']['zh-cn'] = "姓名录音";
 $text['label-recorded_name']['ja-jp'] = "名前";
 $text['label-recorded_name']['ko-kr'] = "이름";
 
@@ -1534,7 +1534,7 @@ $text['header-voicemail_import']['ru-ru'] = "Импорт голосовой п�
 $text['header-voicemail_import']['sv-se'] = "Importera röstbrevlåda";
 $text['header-voicemail_import']['uk-ua'] = "Імпорт голосової пошти";
 $text['header-voicemail_import']['tr-tr'] = "Sesli Posta İçe Aktarma";
-$text['header-voicemail_import']['zh-cn'] = "语音信箱导入";
+$text['header-voicemail_import']['zh-cn'] = "导入话音信箱";
 $text['header-voicemail_import']['ja-jp'] = "ボイスメールのインポート";
 $text['header-voicemail_import']['ko-kr'] = "음성 메일 가져오기";
 
@@ -1562,7 +1562,7 @@ $text['header-voicemail_export']['ru-ru'] = "Экспорт";
 $text['header-voicemail_export']['sv-se'] = "Export";
 $text['header-voicemail_export']['uk-ua'] = "Експортувати";
 $text['header-voicemail_export']['tr-tr'] = "Hedef Dışa Aktarma";
-$text['header-voicemail_export']['zh-cn'] = "目的地出口";
+$text['header-voicemail_export']['zh-cn'] = "导出话音信箱";
 $text['header-voicemail_export']['ja-jp'] = "宛先エクスポート";
 $text['header-voicemail_export']['ko-kr'] = "대상 내보내기";
 
@@ -1589,7 +1589,7 @@ $text['header-voicemail_option']['ru-ru'] = "Параметры Голосово
 $text['header-voicemail_option']['sv-se'] = "Röstbrevlåda Inställning";
 $text['header-voicemail_option']['uk-ua'] = "Параметри голосової пошти";
 $text['header-voicemail_option']['tr-tr'] = "Sesli Posta Seçeneği";
-$text['header-voicemail_option']['zh-cn'] = "语音信箱选项";
+$text['header-voicemail_option']['zh-cn'] = "话音信箱选项";
 $text['header-voicemail_option']['ja-jp'] = "ボイスメールオプション";
 $text['header-voicemail_option']['ko-kr'] = "음성 메일 옵션";
 
@@ -1616,7 +1616,7 @@ $text['description-voicemail_uuid']['ru-ru'] = "UUID Голосовой почт
 $text['description-voicemail_uuid']['sv-se'] = "Röstbrevlåda UUID";
 $text['description-voicemail_uuid']['uk-ua'] = "UUID голосової пошти";
 $text['description-voicemail_uuid']['tr-tr'] = "Sesli Posta UUID'si";
-$text['description-voicemail_uuid']['zh-cn'] = "语音信箱 UUID";
+$text['description-voicemail_uuid']['zh-cn'] = "话音信箱 UUID";
 $text['description-voicemail_uuid']['ja-jp'] = "ボイスメール UUID";
 $text['description-voicemail_uuid']['ko-kr'] = "음성 메일 UUID";
 
@@ -1643,7 +1643,7 @@ $text['description-voicemail_password']['ru-ru'] = "Введите пароль"
 $text['description-voicemail_password']['sv-se'] = "Ange lösenordet.";
 $text['description-voicemail_password']['uk-ua'] = "Введіть пароль";
 $text['description-voicemail_password']['tr-tr'] = "Şifreyi gir";
-$text['description-voicemail_password']['zh-cn'] = "输入密码";
+$text['description-voicemail_password']['zh-cn'] = "输入密码。";
 $text['description-voicemail_password']['ja-jp'] = "パスワードを入力してください";
 $text['description-voicemail_password']['ko-kr'] = "비밀번호를 입력하세요";
 
@@ -1670,7 +1670,7 @@ $text['description-voicemail_sms_to']['ru-ru'] = "Введите номер SMS,
 $text['description-voicemail_sms_to']['sv-se'] = "Ange numret SMS för att skicka röstmeddelanden anmälan till. ";
 $text['description-voicemail_sms_to']['uk-ua'] = "Введіть номер SMS відправити повідомлення голосової пошти.";
 $text['description-voicemail_sms_to']['tr-tr'] = "Enter the Phone Number to send voicemail SMS notification to.";
-$text['description-voicemail_sms_to']['zh-cn'] = "输入要向其发送语音邮件 SMS 通知的电话号码。";
+$text['description-voicemail_sms_to']['zh-cn'] = "输入接收留言短信通知的电话号码。";
 $text['description-voicemail_sms_to']['ja-jp'] = "ボイスメール SMS 通知の送信先の電話番号を入力します。";
 $text['description-voicemail_sms_to']['ko-kr'] = "음성 메일 SMS 알림을 보낼 전화번호를 입력합니다.";
 
@@ -1697,18 +1697,22 @@ $text['description-voicemail_transcription_enabled']['ru-ru'] = "Выберит�
 $text['description-voicemail_transcription_enabled']['sv-se'] = "Välj om transkribering är aktiverat för denna anknytning ";
 $text['description-voicemail_transcription_enabled']['uk-ua'] = "Виберіть, чи ввімкнено транскрипцію голосової пошти для цього розширення.";
 $text['description-voicemail_transcription_enabled']['tr-tr'] = "Bu uzantı için sesli posta transkripsiyonunun etkin olup olmadığını seçin.";
-$text['description-voicemail_transcription_enabled']['zh-cn'] = "选择是否为此分机启用语音邮件转录。";
+$text['description-voicemail_transcription_enabled']['zh-cn'] = "选择是否为此分机启用留言转写。";
 $text['description-voicemail_transcription_enabled']['ja-jp'] = "この内線番号に対してボイスメールの文字起こしを有効にするかどうかを選択します。";
 $text['description-voicemail_transcription_enabled']['ko-kr'] = "이 확장 프로그램에 음성 메일 전사가 활성화되어 있는지 선택하십시오.";
 
 $text['label-voicemail_transcription_prompt_enabled']['en-us'] = "Custom Prompt Processing";
 $text['label-voicemail_transcription_prompt_enabled']['en-gb'] = "Custom Prompt Processing";
+$text['label-voicemail_transcription_prompt_enabled']['zh-cn'] = "使用自定义提示词处理";
 $text['description-voicemail_transcription_prompt_enabled']['en-us'] = "When enabled, the transcription is sent to the configured AI provider with a custom prompt before being included in the voicemail email.";
 $text['description-voicemail_transcription_prompt_enabled']['en-gb'] = "When enabled, the transcription is sent to the configured AI provider with a custom prompt before being included in the voicemail email.";
+$text['description-voicemail_transcription_prompt_enabled']['zh-cn'] = "启用后，系统会将转写文本和自定义提示词发送给已配置的 AI 服务提供商，再将处理结果写入留言邮件。";
 $text['label-voicemail_transcription_prompt']['en-us'] = "Transcription Prompt";
 $text['label-voicemail_transcription_prompt']['en-gb'] = "Transcription Prompt";
+$text['label-voicemail_transcription_prompt']['zh-cn'] = "转写提示词";
 $text['description-voicemail_transcription_prompt']['en-us'] = "Enter the prompt template. Use \${transcription} as a placeholder for the raw transcription text. If omitted, the transcription is appended after the prompt.";
 $text['description-voicemail_transcription_prompt']['en-gb'] = "Enter the prompt template. Use \${transcription} as a placeholder for the raw transcription text. If omitted, the transcription is appended after the prompt.";
+$text['description-voicemail_transcription_prompt']['zh-cn'] = "输入提示词模板。用 \${transcription} 表示原始转写文本。若省略此占位符，系统将把原始转写文本附在提示词后。";
 
 $text['description-voicemail_message']['en-us'] = "A list of recorded voice messages which shows when the message was created, caller ID information, length, file size and download or delete the message.";
 $text['description-voicemail_message']['en-gb'] = "A list of recorded voice messages which shows when the message was created, caller ID information, length, file size and download or delete the message.";
@@ -1733,7 +1737,7 @@ $text['description-voicemail_message']['ru-ru'] = "Список записанн
 $text['description-voicemail_message']['sv-se'] = "En lista med inspelade röstmeddelanden som visar när meddelandet skapades, nummerpresentationen, längd, filstorlek och möjlighet att hämta eller radera meddelandet.";
 $text['description-voicemail_message']['uk-ua'] = "Список записаних голосових повідомлень, який відображає, коли повідомлення було створено, інформація про абонента, довжина, розмір файлу і завантаження або видалення повідомлення.";
 $text['description-voicemail_message']['tr-tr'] = "A list of recorded voice messages which shows when the message was created, caller ID information, length, file size and download or delete the message.";
-$text['description-voicemail_message']['zh-cn'] = "录制的语音消息列表，显示消息的创建时间、来电显示信息、长度、文件大小以及下载或删除消息。";
+$text['description-voicemail_message']['zh-cn'] = "查看留言的录制时间、主叫信息、时长和文件大小，也可下载或删除留言。";
 $text['description-voicemail_message']['ja-jp'] = "録音された音声メッセージのリストには、メッセージの作成日、発信者 ID 情報、長さ、ファイル サイズ、メッセージのダウンロードまたは削除が表示されます。";
 $text['description-voicemail_message']['ko-kr'] = "메시지가 생성된 시간, 발신자 ID 정보, 길이, 파일 크기 및 메시지 다운로드 또는 삭제를 보여주는 녹음된 음성 메시지 목록입니다.";
 
@@ -1760,7 +1764,7 @@ $text['description-voicemail_alternate_greet_id']['ru-ru'] = "Альтернат
 $text['description-voicemail_alternate_greet_id']['sv-se'] = "Ett alternativt hälsnings id som används under default settings.";
 $text['description-voicemail_alternate_greet_id']['uk-ua'] = "Альтернативний ідентифікатор привітання, який використовується у привітанні за умовчанням.";
 $text['description-voicemail_alternate_greet_id']['tr-tr'] = "Varsayılan karşılamada kullanılan alternatif bir karşılama kimliği.";
-$text['description-voicemail_alternate_greet_id']['zh-cn'] = "默认问候语中使用的替代问候语 ID。";
+$text['description-voicemail_alternate_greet_id']['zh-cn'] = "输入要在默认问候语中播报的号码，用于替代信箱号码。";
 $text['description-voicemail_alternate_greet_id']['ja-jp'] = "デフォルトのグリーティングで使用される代替グリーティング ID。";
 $text['description-voicemail_alternate_greet_id']['ko-kr'] = "기본 인사말에 사용되는 대체 인사말 ID입니다.";
 
@@ -1787,7 +1791,7 @@ $text['description-voicemail_mail_to']['ru-ru'] = "Введите адрес э�
 $text['description-voicemail_mail_to']['sv-se'] = "Ange e-postadressen som röstbrevet ska skickas till (valfritt). Flera adresser kan separeras med kommatecken.";
 $text['description-voicemail_mail_to']['uk-ua'] = "Введіть адресу електронної пошти для надсилання голосової пошти (необов’язково). Декілька адрес можна розділити комами.";
 $text['description-voicemail_mail_to']['tr-tr'] = "Sesli mesajın gönderileceği e-posta adresini girin (isteğe bağlı). Birden fazla adres virgülle ayrılabilir.";
-$text['description-voicemail_mail_to']['zh-cn'] = "输入要发送语音邮件的电子邮件地址（可选）。多个地址可用逗号分隔。";
+$text['description-voicemail_mail_to']['zh-cn'] = "输入接收留言的邮箱地址（选填）。多个地址用英文逗号分隔。";
 $text['description-voicemail_mail_to']['ja-jp'] = "ボイスメールを送信するメールアドレスを入力してください（オプション）。複数のアドレスはコンマで区切ることができます。";
 $text['description-voicemail_mail_to']['ko-kr'] = "보이스메일을 보낼 이메일 주소를 입력하세요(선택 사항). 여러 개의 주소는 쉼표로 구분할 수 있습니다.";
 
@@ -1814,7 +1818,7 @@ $text['description-voicemail_local_after_email']['ru-ru'] = "Выберите, �
 $text['description-voicemail_local_after_email']['sv-se'] = "Välj om du vill behålla röstmeddelande i systemet efter att e-postmeddelandet skickats.";
 $text['description-voicemail_local_after_email']['uk-ua'] = "Виберіть, чи слід зберегти голосове повідомлення в системі після його відправлення на електронну пошту.";
 $text['description-voicemail_local_after_email']['tr-tr'] = "E-posta bildirimini gönderdikten sonra sesli postanın sistemde tutulup tutulmayacağını seçin.";
-$text['description-voicemail_local_after_email']['zh-cn'] = "选择发送电子邮件通知后是否将语音邮件保留在系统中。";
+$text['description-voicemail_local_after_email']['zh-cn'] = "选择发送邮件通知后是否在系统中保留留言。";
 $text['description-voicemail_local_after_email']['ja-jp'] = "電子メール通知の送信後にボイスメールをシステムに保持するかどうかを選択します。";
 $text['description-voicemail_local_after_email']['ko-kr'] = "이메일 알림을 보낸 후 시스템에 음성 메일을 유지할지 여부를 선택합니다.";
 
@@ -1841,7 +1845,7 @@ $text['description-voicemail_id']['ru-ru'] = "Введите идентифик�
 $text['description-voicemail_id']['sv-se'] = "Ange Röstbrevlåda ID";
 $text['description-voicemail_id']['uk-ua'] = "Введіть ID голосової пошти";
 $text['description-voicemail_id']['tr-tr'] = "Sesli Posta Kimliğini girin";
-$text['description-voicemail_id']['zh-cn'] = "输入语音信箱 ID";
+$text['description-voicemail_id']['zh-cn'] = "输入话音信箱 ID。";
 $text['description-voicemail_id']['ja-jp'] = "ボイスメールIDを入力してください";
 $text['description-voicemail_id']['ko-kr'] = "음성사서함 ID를 입력하세요.";
 
@@ -1868,7 +1872,7 @@ $text['description-voicemail_file']['ru-ru'] = "Выберите вариант 
 $text['description-voicemail_file']['sv-se'] = "Välj ett alternativ för avlyssning i e-postmeddelandet.";
 $text['description-voicemail_file']['uk-ua'] = "Виберіть опцію прослуховування включити з поштовим повідомленням.";
 $text['description-voicemail_file']['tr-tr'] = "E-posta bildirimine dahil edilecek bir dinleme seçeneği seçin.";
-$text['description-voicemail_file']['zh-cn'] = "选择要包含在电子邮件通知中的收听选项。";
+$text['description-voicemail_file']['zh-cn'] = "选择邮件通知中提供的留言收听方式。";
 $text['description-voicemail_file']['ja-jp'] = "電子メール通知に含めるリスニング オプションを選択します。";
 $text['description-voicemail_file']['ko-kr'] = "이메일 알림에 포함할 청취 옵션을 선택합니다.";
 
@@ -1895,7 +1899,7 @@ $text['description-voicemail_enabled']['ru-ru'] = "Выберите, чтобы 
 $text['description-voicemail_enabled']['sv-se'] = "Aktivera/Inaktivera röstbrevlåda.";
 $text['description-voicemail_enabled']['uk-ua'] = "Виберіть, щоб включити або відключити це голосове повідомлення.";
 $text['description-voicemail_enabled']['tr-tr'] = "Bu sesli mesajı etkinleştirmek veya devre dışı bırakmak için seçin.";
-$text['description-voicemail_enabled']['zh-cn'] = "选择启用或禁用此语音邮件。";
+$text['description-voicemail_enabled']['zh-cn'] = "选择是否启用此话音信箱。";
 $text['description-voicemail_enabled']['ja-jp'] = "このボイスメールを有効にするか無効にするかを選択します。";
 $text['description-voicemail_enabled']['ko-kr'] = "이 음성 메일을 활성화 또는 비활성화하려면 선택합니다.";
 
@@ -1949,7 +1953,7 @@ $text['description-voicemail']['ru-ru'] = "Настройки голосовой
 $text['description-voicemail']['sv-se'] = "Röstbrevlåda Inställningar.";
 $text['description-voicemail']['uk-ua'] = "Налаштування голосової пошти";
 $text['description-voicemail']['tr-tr'] = "Sesli posta ayarları.";
-$text['description-voicemail']['zh-cn'] = "语音信箱设置。";
+$text['description-voicemail']['zh-cn'] = "话音信箱设置。";
 $text['description-voicemail']['ja-jp'] = "ボイスメールの設定。";
 $text['description-voicemail']['ko-kr'] = "음성사서함 설정.";
 
@@ -1977,7 +1981,7 @@ $text['description-voicemail_export']['ru-ru'] = "Выберите поля, к�
 $text['description-voicemail_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-voicemail_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-voicemail_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-voicemail_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-voicemail_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-voicemail_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-voicemail_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
 
@@ -2004,7 +2008,7 @@ $text['description-read_epoch']['ru-ru'] = "Читать";
 $text['description-read_epoch']['sv-se'] = "Läs";
 $text['description-read_epoch']['uk-ua'] = "Читати";
 $text['description-read_epoch']['tr-tr'] = "Okumak";
-$text['description-read_epoch']['zh-cn'] = "读";
+$text['description-read_epoch']['zh-cn'] = "读取时间";
 $text['description-read_epoch']['ja-jp'] = "読む";
 $text['description-read_epoch']['ko-kr'] = "읽다";
 
@@ -2031,7 +2035,7 @@ $text['description-options']['ru-ru'] = "Определите параметры
 $text['description-options']['sv-se'] = "Definiera val för inringande till röstbrevlådan.";
 $text['description-options']['uk-ua'] = "Задайте параметри абонента для привітання голосової пошти";
 $text['description-options']['tr-tr'] = "Sesli posta karşılaması için arayan seçeneklerini tanımlayın.";
-$text['description-options']['zh-cn'] = "定义语音信箱问候语的来电者选项。";
+$text['description-options']['zh-cn'] = "设置播放信箱问候语时主叫方可选择的操作。";
 $text['description-options']['ja-jp'] = "ボイスメール応答の発信者オプションを定義します。";
 $text['description-options']['ko-kr'] = "음성 메일 인사말에 대한 발신자 옵션을 정의합니다.";
 
@@ -2058,7 +2062,7 @@ $text['description-message_status']['ru-ru'] = "Статус";
 $text['description-message_status']['sv-se'] = "Status";
 $text['description-message_status']['uk-ua'] = "Статус";
 $text['description-message_status']['tr-tr'] = "Durum";
-$text['description-message_status']['zh-cn'] = "地位";
+$text['description-message_status']['zh-cn'] = "状态";
 $text['description-message_status']['ja-jp'] = "スターテス";
 $text['description-message_status']['ko-kr'] = "상태";
 
@@ -2085,7 +2089,7 @@ $text['description-message_priority']['ru-ru'] = "Приоритет";
 $text['description-message_priority']['sv-se'] = "Prioritet";
 $text['description-message_priority']['uk-ua'] = "Пріоритет";
 $text['description-message_priority']['tr-tr'] = "Öncelik";
-$text['description-message_priority']['zh-cn'] = "优先事项";
+$text['description-message_priority']['zh-cn'] = "优先级";
 $text['description-message_priority']['ja-jp'] = "優先順位";
 $text['description-message_priority']['ko-kr'] = "우선 사항";
 
@@ -2112,7 +2116,7 @@ $text['description-message_length']['ru-ru'] = "Длинна";
 $text['description-message_length']['sv-se'] = "Längd";
 $text['description-message_length']['uk-ua'] = "Довжина";
 $text['description-message_length']['tr-tr'] = "Uzunluk";
-$text['description-message_length']['zh-cn'] = "长度";
+$text['description-message_length']['zh-cn'] = "时长";
 $text['description-message_length']['ja-jp'] = "長さ";
 $text['description-message_length']['ko-kr'] = "길이";
 
@@ -2139,7 +2143,7 @@ $text['description-greeting']['ru-ru'] = "Выберите желаемое пр
 $text['description-greeting']['sv-se'] = "Ange Hälsningens ID";
 $text['description-greeting']['uk-ua'] = "Введіть ID привітання";
 $text['description-greeting']['tr-tr'] = "İstediğiniz Selamlamayı seçin.";
-$text['description-greeting']['zh-cn'] = "选择所需的问候语。";
+$text['description-greeting']['zh-cn'] = "选择要使用的问候语。";
 $text['description-greeting']['ja-jp'] = "目的の挨拶を選択します。";
 $text['description-greeting']['ko-kr'] = "원하는 인사말을 선택하세요.";
 
@@ -2166,7 +2170,7 @@ $text['description-forward_destinations']['ru-ru'] = "Пересылать со�
 $text['description-forward_destinations']['sv-se'] = "Vidarekoppla röstmeddelanden till ytterligare destinationer.";
 $text['description-forward_destinations']['uk-ua'] = "Направити повідомлення голосової пошти на додаткові місця призначення.";
 $text['description-forward_destinations']['tr-tr'] = "Sesli posta mesajlarını ek hedeflere iletin.";
-$text['description-forward_destinations']['zh-cn'] = "将语音邮件转发到其他目的地。";
+$text['description-forward_destinations']['zh-cn'] = "将留言转发到其他目的地。";
 $text['description-forward_destinations']['ja-jp'] = "ボイスメール メッセージを追加の宛先に転送します。";
 $text['description-forward_destinations']['ko-kr'] = "음성 메일 메시지를 추가 대상으로 전달합니다.";
 
@@ -2193,7 +2197,7 @@ $text['description-created_epoch']['ru-ru'] = "Создано";
 $text['description-created_epoch']['sv-se'] = "SKapad";
 $text['description-created_epoch']['uk-ua'] = "Створено";
 $text['description-created_epoch']['tr-tr'] = "Oluşturuldu";
-$text['description-created_epoch']['zh-cn'] = "已创建";
+$text['description-created_epoch']['zh-cn'] = "创建时间";
 $text['description-created_epoch']['ja-jp'] = "作成した";
 $text['description-created_epoch']['ko-kr'] = "만들어진";
 
@@ -2220,7 +2224,7 @@ $text['description-caller_id_number']['ru-ru'] = "Caller ID Номера";
 $text['description-caller_id_number']['sv-se'] = "Nummerpresentation";
 $text['description-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['description-caller_id_number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['description-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['description-caller_id_number']['zh-cn'] = "主叫号码";
 $text['description-caller_id_number']['ja-jp'] = "発信者番号";
 $text['description-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -2247,7 +2251,7 @@ $text['description-caller_id_name']['ru-ru'] = "Caller ID Имя";
 $text['description-caller_id_name']['sv-se'] = "Namnpresentation";
 $text['description-caller_id_name']['uk-ua'] = "Caller ID Ім’я";
 $text['description-caller_id_name']['tr-tr'] = "Arayanın Kimliği Adı";
-$text['description-caller_id_name']['zh-cn'] = "来电显示名称";
+$text['description-caller_id_name']['zh-cn'] = "主叫名称";
 $text['description-caller_id_name']['ja-jp'] = "発信者ID名";
 $text['description-caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -2274,7 +2278,7 @@ $text['description-voicemail_tutorial']['ru-ru'] = "Воспроизведите
 $text['description-voicemail_tutorial']['sv-se'] = "Spela upp röstbrevlåda beskrivningen efter nästa inloggning i röstbrevlåda.";
 $text['description-voicemail_tutorial']['uk-ua'] = "Відтворіть підручник із голосової пошти після наступного входу в систему голосової пошти.";
 $text['description-voicemail_tutorial']['tr-tr'] = "Bir sonraki sesli posta oturum açma işleminden sonra sesli posta eğitimini oynatın.";
-$text['description-voicemail_tutorial']['zh-cn'] = "下次语音信箱登录后播放语音信箱教程。";
+$text['description-voicemail_tutorial']['zh-cn'] = "下次登录话音信箱后播放使用指南。";
 $text['description-voicemail_tutorial']['ja-jp'] = "次回ボイスメールにログインした後、ボイスメール チュートリアルを再生します。";
 $text['description-voicemail_tutorial']['ko-kr'] = "다음 음성 메일 로그인 후 음성 메일 자습서를 재생합니다.";
 
@@ -2301,7 +2305,7 @@ $text['description-recording_instructions']['ru-ru'] = "Воспроизведи
 $text['description-recording_instructions']['sv-se'] = "Spela upp instruktionerna för röstmeddelandeinspelning.";
 $text['description-recording_instructions']['uk-ua'] = "Відтворіть інструкції щодо запису голосової пошти.";
 $text['description-recording_instructions']['tr-tr'] = "Talimatları kayıttan <strong>önce</strong> oynatın.";
-$text['description-recording_instructions']['zh-cn'] = "播放語音郵件錄音說明。";
+$text['description-recording_instructions']['zh-cn'] = "在录音<strong>前</strong>播放操作说明。";
 $text['description-recording_instructions']['ja-jp'] = "ボイスメールの録音手順を再生します。";
 $text['description-recording_instructions']['ko-kr'] = "음성 메일 녹음 지침을 재생합니다.";
 
@@ -2328,7 +2332,7 @@ $text['description-recording_options']['ru-ru'] = "Воспроизведите 
 $text['description-recording_options']['sv-se'] = "Spela upp inspelningsalternativen.";
 $text['description-recording_options']['uk-ua'] = "Відтворіть параметри запису.";
 $text['description-recording_options']['tr-tr'] = "Kayıttan <strong>sonra</strong> seçenekleri oynatın.";
-$text['description-recording_options']['zh-cn'] = "播放錄音選項。";
+$text['description-recording_options']['zh-cn'] = "在录音<strong>后</strong>播放可选操作。";
 $text['description-recording_options']['ja-jp'] = "録音オプションを再生します。";
 $text['description-recording_options']['ko-kr'] = "녹음 옵션을 재생합니다.";
 
@@ -2353,7 +2357,7 @@ $text['description-recorded_name']['ro-ro'] = "Gestionați numele înregistrat a
 $text['description-recorded_name']['ru-ru'] = "Управляйте записанным именем расширения в каталоге компании.";
 $text['description-recorded_name']['sv-se'] = "Hantera tilläggets registrerade namn i företagskatalogen.";
 $text['description-recorded_name']['uk-ua'] = "Керуйте іменем розширення, записаним у довіднику компанії.";
-$text['description-recorded_name']['zh-cn'] = "管理公司目录中分机的记录名称。";
+$text['description-recorded_name']['zh-cn'] = "管理企业电话簿中此分机的姓名录音。";
 $text['description-recorded_name']['ja-jp'] = "社内ディレクトリで内線番号の録音名を管理します。";
 $text['description-recorded_name']['ko-kr'] = "회사 디렉토리에서 확장 프로그램의 기록된 이름을 관리합니다.";
 
@@ -2380,7 +2384,7 @@ $text['button-toggle']['ru-ru'] = "Переключить";
 $text['button-toggle']['sv-se'] = "Toggle";
 $text['button-toggle']['uk-ua'] = "тумблер";
 $text['button-toggle']['tr-tr'] = "Değiştir";
-$text['button-toggle']['zh-cn'] = "切换";
+$text['button-toggle']['zh-cn'] = "切换状态";
 $text['button-toggle']['ja-jp'] = "トグル";
 $text['button-toggle']['ko-kr'] = "비녀장";
 
@@ -2407,7 +2411,7 @@ $text['button-resend']['ru-ru'] = "Отправить";
 $text['button-resend']['sv-se'] = "Skicka igen";
 $text['button-resend']['uk-ua'] = "Надіслати повторно";
 $text['button-resend']['tr-tr'] = "Yeniden gönder";
-$text['button-resend']['zh-cn'] = "重发";
+$text['button-resend']['zh-cn'] = "重新发送";
 $text['button-resend']['ja-jp'] = "再送信";
 $text['button-resend']['ko-kr'] = "재전송";
 
@@ -2461,7 +2465,7 @@ $text['button-greetings']['ru-ru'] = "Приветствия";
 $text['button-greetings']['sv-se'] = "Hälsning";
 $text['button-greetings']['uk-ua'] = "Привітання";
 $text['button-greetings']['tr-tr'] = "Selamlar";
-$text['button-greetings']['zh-cn'] = "问候";
+$text['button-greetings']['zh-cn'] = "问候语";
 $text['button-greetings']['ja-jp'] = "ご挨拶";
 $text['button-greetings']['ko-kr'] = "인사말";
 
@@ -2488,7 +2492,7 @@ $text['modal_title-resend']['ru-ru'] = "Отправить письмо повт
 $text['modal_title-resend']['sv-se'] = "Skicka email igen";
 $text['modal_title-resend']['uk-ua'] = "Повторно надіслати електронний лист";
 $text['modal_title-resend']['tr-tr'] = "Elektronik postayı tekrar gönder";
-$text['modal_title-resend']['zh-cn'] = "重发电子邮件";
+$text['modal_title-resend']['zh-cn'] = "重新发送邮件";
 $text['modal_title-resend']['ja-jp'] = "メールを再送";
 $text['modal_title-resend']['ko-kr'] = "이메일 재전송";
 
@@ -2515,7 +2519,7 @@ $text['modal_message-resend']['ru-ru'] = "Вы собираетесь повто
 $text['modal_message-resend']['sv-se'] = "Du är på väg att skicka e-postmeddelanden igen för de valda röstmeddelandena.";
 $text['modal_message-resend']['uk-ua'] = "Ви збираєтеся повторно надіслати сповіщення електронною поштою для вибраних повідомлень голосової пошти.";
 $text['modal_message-resend']['tr-tr'] = "Seçilen sesli posta mesajları için e-posta bildirimlerini yeniden göndermek üzeresiniz.";
-$text['modal_message-resend']['zh-cn'] = "您即将重新发送所选语音邮件的电子邮件通知。";
+$text['modal_message-resend']['zh-cn'] = "即将重新发送所选留言的邮件通知。";
 $text['modal_message-resend']['ja-jp'] = "選択したボイスメール メッセージの電子メール通知を再送信しようとしています。";
 $text['modal_message-resend']['ko-kr'] = "선택한 음성 메일 메시지에 대한 이메일 알림을 다시 보내려고 합니다.";
 
@@ -2542,7 +2546,7 @@ $text['label-voicemail_from']['ru-ru'] = "Голосовая почта -";
 $text['label-voicemail_from']['sv-se'] = "Röstbrevlåda -";
 $text['label-voicemail_from']['uk-ua'] = "Голосова пошта -";
 $text['label-voicemail_from']['tr-tr'] = "Sesli mesaj -";
-$text['label-voicemail_from']['zh-cn'] = "语音信箱 -";
+$text['label-voicemail_from']['zh-cn'] = "留言来自";
 $text['label-voicemail_from']['ja-jp'] = "ボイスメール -";
 $text['label-voicemail_from']['ko-kr'] = "음성사서함 -";
 
@@ -2569,7 +2573,7 @@ $text['label-attached']['ru-ru'] = "Прикрепил";
 $text['label-attached']['sv-se'] = "Bifogad";
 $text['label-attached']['uk-ua'] = "Додається";
 $text['label-attached']['tr-tr'] = "Ekli";
-$text['label-attached']['zh-cn'] = "随附的";
+$text['label-attached']['zh-cn'] = "录音见附件";
 $text['label-attached']['ja-jp'] = "添付";
 $text['label-attached']['ko-kr'] = "첨부된";
 
@@ -2596,7 +2600,7 @@ $text['label-listen']['ru-ru'] = "Слушать";
 $text['label-listen']['sv-se'] = "Lyssna";
 $text['label-listen']['uk-ua'] = "Слухай";
 $text['label-listen']['tr-tr'] = "Dinlemek";
-$text['label-listen']['zh-cn'] = "听";
+$text['label-listen']['zh-cn'] = "收听留言";
 $text['label-listen']['ja-jp'] = "聞く";
 $text['label-listen']['ko-kr'] = "듣다";
 
@@ -2623,7 +2627,7 @@ $text['label-introduction']['ru-ru'] = "Введение";
 $text['label-introduction']['sv-se'] = "Introduktion";
 $text['label-introduction']['uk-ua'] = "вступ";
 $text['label-introduction']['tr-tr'] = "giriiş";
-$text['label-introduction']['zh-cn'] = "介绍";
+$text['label-introduction']['zh-cn'] = "转发附言";
 $text['label-introduction']['ja-jp'] = "導入";
 $text['label-introduction']['ko-kr'] = "소개";
 
@@ -2650,7 +2654,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "留言";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -2677,15 +2681,17 @@ $text['message-emails_resent']['ru-ru'] = "Письма повторно отп�
 $text['message-emails_resent']['sv-se'] = "E-postmeddelanden har skickats på nytt";
 $text['message-emails_resent']['uk-ua'] = "Листи повторно надіслано";
 $text['message-emails_resent']['tr-tr'] = "E-postalar Yeniden Gönderildi";
-$text['message-emails_resent']['zh-cn'] = "电子邮件已重新发送";
+$text['message-emails_resent']['zh-cn'] = "邮件已重新发送";
 $text['message-emails_resent']['ja-jp'] = "再送信メール";
 $text['message-emails_resent']['ko-kr'] = "이메일 재전송";
 
 $text['label-alternate_voicemail']['en-us'] = "Alternate Voicemail Location";
 $text['label-alternate_voicemail']['en-gb'] = "Alternate Voicemail Location";
+$text['label-alternate_voicemail']['zh-cn'] = "信箱来电转移目的地";
 
 $text['description-alternate_voicemail']['en-us'] = "When enabled, callers reaching this voicemail box are routed to this destination instead of leaving a message. The original Caller ID is preserved.";
 $text['description-alternate_voicemail']['en-gb'] = "When enabled, callers reaching this voicemail box are routed to this destination instead of leaving a message. The original Caller ID is preserved.";
+$text['description-alternate_voicemail']['zh-cn'] = "启用后，呼入此信箱的来电将转至指定目的地，不再进入留言流程。原主叫标识保持不变。";
 
 //email template labels: voicemail/default
 
@@ -2712,7 +2718,7 @@ $text['template-subject_default']['ru-ru'] = 'Голосовая почта от
 $text['template-subject_default']['sv-se'] = 'Röstmeddelande från ${caller_id_name} <${caller_id_number}> ${message_duration}';
 $text['template-subject_default']['uk-ua'] = 'Голосова пошта від ${caller_id_name} <${caller_id_number}> ${message_duration}';
 $text['template-subject_default']['tr-tr'] = '${caller_id_name} <${caller_id_number}> gönderen sesli mesaj ${message_duration}';
-$text['template-subject_default']['zh-cn'] = '来自 ${caller_id_name} <${caller_id_number}> 的语音留言 ${message_duration}';
+$text['template-subject_default']['zh-cn'] = '语音留言：${caller_id_name} <${caller_id_number}> 时长 ${message_duration}';
 $text['template-subject_default']['ja-jp'] = '${caller_id_name} <${caller_id_number}> からのボイスメール ${message_duration}';
 $text['template-subject_default']['ko-kr'] = '${caller_id_name} <${caller_id_number}> 님의 음성 사서함 ${message_duration}';
 $text['template-subject_default']['ek-gr'] = 'Voicemail from ${caller_id_name} <${caller_id_number}> ${message_duration}';
@@ -2740,7 +2746,7 @@ $text['template-subject_transcription']['ru-ru'] = 'Голосовая почт�
 $text['template-subject_transcription']['sv-se'] = 'Röstmeddelande från ${caller_id_name} <${caller_id_number}> ${message_duration}';
 $text['template-subject_transcription']['uk-ua'] = 'Голосова пошта від ${caller_id_name} <${caller_id_number}> ${message_duration}';
 $text['template-subject_transcription']['tr-tr'] = '${caller_id_name} <${caller_id_number}> gönderen sesli mesaj ${message_duration}';
-$text['template-subject_transcription']['zh-cn'] = '来自 ${caller_id_name} <${caller_id_number}> 的语音留言 ${message_duration}';
+$text['template-subject_transcription']['zh-cn'] = '语音留言：${caller_id_name} <${caller_id_number}> 时长 ${message_duration}';
 $text['template-subject_transcription']['ja-jp'] = '${caller_id_name} <${caller_id_number}> からのボイスメール ${message_duration}';
 $text['template-subject_transcription']['ko-kr'] = '${caller_id_name} <${caller_id_number}> 님의 음성 사서함 ${message_duration}';
 $text['template-subject_transcription']['ek-gr'] = 'Voicemail from ${caller_id_name} <${caller_id_number}> ${message_duration}';
@@ -2796,7 +2802,7 @@ $text['template-default_intro']['ru-ru'] = 'Вы получили новое г�
 $text['template-default_intro']['sv-se'] = 'Du har tagit emot ett nytt röstmeddelande.';
 $text['template-default_intro']['uk-ua'] = 'Ви отримали нове голосове повідомлення.';
 $text['template-default_intro']['tr-tr'] = 'Yeni bir sesli mesaj aldınız.';
-$text['template-default_intro']['zh-cn'] = '您收到一条新的语音留言。';
+$text['template-default_intro']['zh-cn'] = '您收到了一条新的语音留言。';
 $text['template-default_intro']['ja-jp'] = '新しいボイスメールを受信しました。';
 $text['template-default_intro']['ko-kr'] = '새 음성 메시지를 수신했습니다.';
 $text['template-default_intro']['ek-gr'] = 'You have received a new voicemail message.';
@@ -2824,7 +2830,7 @@ $text['template-default_from']['ru-ru'] = 'Отправитель';
 $text['template-default_from']['sv-se'] = 'Avsändare';
 $text['template-default_from']['uk-ua'] = 'Відправник';
 $text['template-default_from']['tr-tr'] = 'Gönderen';
-$text['template-default_from']['zh-cn'] = '发件人';
+$text['template-default_from']['zh-cn'] = '留言人';
 $text['template-default_from']['ja-jp'] = '差出人';
 $text['template-default_from']['ko-kr'] = '보낸 사람';
 $text['template-default_from']['ek-gr'] = 'From';
@@ -2852,7 +2858,7 @@ $text['template-default_to']['ru-ru'] = 'Кому';
 $text['template-default_to']['sv-se'] = 'Till';
 $text['template-default_to']['uk-ua'] = 'Кому';
 $text['template-default_to']['tr-tr'] = 'Kime';
-$text['template-default_to']['zh-cn'] = '发送至';
+$text['template-default_to']['zh-cn'] = '收件信箱';
 $text['template-default_to']['ja-jp'] = '宛先';
 $text['template-default_to']['ko-kr'] = '수신자';
 $text['template-default_to']['ek-gr'] = 'To';
@@ -2936,7 +2942,7 @@ $text['template-default_message']['ru-ru'] = 'Сообщение';
 $text['template-default_message']['sv-se'] = 'Meddelande';
 $text['template-default_message']['uk-ua'] = 'Повідомлення';
 $text['template-default_message']['tr-tr'] = 'Mesaj';
-$text['template-default_message']['zh-cn'] = '消息';
+$text['template-default_message']['zh-cn'] = '留言';
 $text['template-default_message']['ja-jp'] = 'メッセージ';
 $text['template-default_message']['ko-kr'] = '메시지';
 $text['template-default_message']['ek-gr'] = 'Message';
@@ -2964,7 +2970,7 @@ $text['template-default_txt_from']['ru-ru'] = 'Голосовая почта о�
 $text['template-default_txt_from']['sv-se'] = 'Röstmeddelande från';
 $text['template-default_txt_from']['uk-ua'] = 'Голосова пошта від';
 $text['template-default_txt_from']['tr-tr'] = 'Sesli mesaj gönderen';
-$text['template-default_txt_from']['zh-cn'] = '语音留言来自';
+$text['template-default_txt_from']['zh-cn'] = '留言来自';
 $text['template-default_txt_from']['ja-jp'] = 'ボイスメール送信者';
 $text['template-default_txt_from']['ko-kr'] = '음성 사서함 발신인';
 $text['template-default_txt_from']['ek-gr'] = 'Voicemail from';
@@ -2992,7 +2998,7 @@ $text['template-default_txt_to']['ru-ru'] = 'Кому';
 $text['template-default_txt_to']['sv-se'] = 'Till';
 $text['template-default_txt_to']['uk-ua'] = 'Кому';
 $text['template-default_txt_to']['tr-tr'] = 'Kime';
-$text['template-default_txt_to']['zh-cn'] = '发送至';
+$text['template-default_txt_to']['zh-cn'] = '收件信箱';
 $text['template-default_txt_to']['ja-jp'] = '宛先';
 $text['template-default_txt_to']['ko-kr'] = '수신자';
 $text['template-default_txt_to']['ek-gr'] = 'To';
@@ -3076,7 +3082,7 @@ $text['template-transcription']['ru-ru'] = 'Расшифровка';
 $text['template-transcription']['sv-se'] = 'Transkription';
 $text['template-transcription']['uk-ua'] = 'Розшифровка';
 $text['template-transcription']['tr-tr'] = 'Transkripsiyon';
-$text['template-transcription']['zh-cn'] = '转录';
+$text['template-transcription']['zh-cn'] = '转写文本';
 $text['template-transcription']['ja-jp'] = '文字起こし';
 $text['template-transcription']['ko-kr'] = '전사';
 
@@ -3103,7 +3109,7 @@ $text['template-default_txt_message']['ru-ru'] = 'Сообщение';
 $text['template-default_txt_message']['sv-se'] = 'Meddelande';
 $text['template-default_txt_message']['uk-ua'] = 'Повідомлення';
 $text['template-default_txt_message']['tr-tr'] = 'Mesaj';
-$text['template-default_txt_message']['zh-cn'] = '消息';
+$text['template-default_txt_message']['zh-cn'] = '留言';
 $text['template-default_txt_message']['ja-jp'] = 'メッセージ';
 $text['template-default_txt_message']['ko-kr'] = '메시지';
 $text['template-footer']['en-us'] = 'This is an automated notification from your phone system.';
@@ -3129,7 +3135,7 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
 $text['template-footer']['ek-gr'] = 'This is an automated notification from your phone system.';

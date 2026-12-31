@@ -23,7 +23,7 @@ $text['title-tones']['ru-ru'] = "Тон";
 $text['title-tones']['sv-se'] = "Toner";
 $text['title-tones']['uk-ua'] = "Тон";
 $text['title-tones']['tr-tr'] = "Tonlar";
-$text['title-tones']['zh-cn'] = "音调";
+$text['title-tones']['zh-cn'] = "信号音";
 $text['title-tones']['ja-jp'] = "トーン";
 $text['title-tones']['ko-kr'] = "톤";
 
@@ -50,7 +50,7 @@ $text['label-tone']['ru-ru'] = "Тон";
 $text['label-tone']['sv-se'] = "Ton";
 $text['label-tone']['uk-ua'] = "Тон";
 $text['label-tone']['tr-tr'] = "Ton";
-$text['label-tone']['zh-cn'] = "语气";
+$text['label-tone']['zh-cn'] = "信号音";
 $text['label-tone']['ja-jp'] = "調子";
 $text['label-tone']['ko-kr'] = "음정";
 
@@ -77,7 +77,7 @@ $text['label-tones']['ru-ru'] = "Тон";
 $text['label-tones']['sv-se'] = "Toner";
 $text['label-tones']['uk-ua'] = "Тон";
 $text['label-tones']['tr-tr'] = "Tonlar";
-$text['label-tones']['zh-cn'] = "音调";
+$text['label-tones']['zh-cn'] = "信号音";
 $text['label-tones']['ja-jp'] = "トーン";
 $text['label-tones']['ko-kr'] = "톤";
 

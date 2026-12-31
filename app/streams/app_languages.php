@@ -23,7 +23,7 @@ $text['title-streams']['ru-ru'] = "Потоки";
 $text['title-streams']['sv-se'] = "Strömmar";
 $text['title-streams']['uk-ua'] = "Потоки";
 $text['title-streams']['tr-tr'] = "Canlı Yayınlar";
-$text['title-streams']['zh-cn'] = "溪流";
+$text['title-streams']['zh-cn'] = "音频流";
 $text['title-streams']['ja-jp'] = "ストリーム";
 $text['title-streams']['ko-kr'] = "스트림";
 
@@ -50,7 +50,7 @@ $text['title-stream']['ru-ru'] = "Транслировать";
 $text['title-stream']['sv-se'] = "Ström";
 $text['title-stream']['uk-ua'] = "Потік";
 $text['title-stream']['tr-tr'] = "Aktarım";
-$text['title-stream']['zh-cn'] = "溪流";
+$text['title-stream']['zh-cn'] = "音频流";
 $text['title-stream']['ja-jp'] = "ストリーム";
 $text['title-stream']['ko-kr'] = "스트림";
 
@@ -77,7 +77,7 @@ $text['title_description-stream']['ru-ru'] = "Определите детали 
 $text['title_description-stream']['sv-se'] = "Definiera detaljer för strömmande ljud.";
 $text['title_description-stream']['uk-ua'] = "Визначте деталі потокового аудіо.";
 $text['title_description-stream']['tr-tr'] = "Ses akışına ilişkin ayrıntıları tanımlayın.";
-$text['title_description-stream']['zh-cn'] = "界定播音的详细内容。";
+$text['title_description-stream']['zh-cn'] = "设置流式音频的详细信息。";
 $text['title_description-stream']['ja-jp'] = "ストリーミングオーディオの詳細を定義します。";
 $text['title_description-stream']['ko-kr'] = "스트리밍 오디오에 대한 세부 사항 정의.";
 
@@ -104,7 +104,7 @@ $text['label-stream_name']['ru-ru'] = "Имя";
 $text['label-stream_name']['sv-se'] = "namn";
 $text['label-stream_name']['uk-ua'] = "Ім'я";
 $text['label-stream_name']['tr-tr'] = "İsim";
-$text['label-stream_name']['zh-cn'] = "姓名";
+$text['label-stream_name']['zh-cn'] = "名称";
 $text['label-stream_name']['ja-jp'] = "お名前";
 $text['label-stream_name']['ko-kr'] = "이름";
 
@@ -131,7 +131,7 @@ $text['description-stream_name']['ru-ru'] = "Введите имя.";
 $text['description-stream_name']['sv-se'] = "Ange namnet.";
 $text['description-stream_name']['uk-ua'] = "Введіть назву.";
 $text['description-stream_name']['tr-tr'] = "Adı girin.";
-$text['description-stream_name']['zh-cn'] = "填写姓名。";
+$text['description-stream_name']['zh-cn'] = "输入名称。";
 $text['description-stream_name']['ja-jp'] = "お名前を入力してください。";
 $text['description-stream_name']['ko-kr'] = "이름 입력";
 
@@ -158,7 +158,7 @@ $text['label-stream_location']['ru-ru'] = "Расположение";
 $text['label-stream_location']['sv-se'] = "Plats";
 $text['label-stream_location']['uk-ua'] = "Місцезнаходження";
 $text['label-stream_location']['tr-tr'] = "Konum";
-$text['label-stream_location']['zh-cn'] = "地点";
+$text['label-stream_location']['zh-cn'] = "音频流地址";
 $text['label-stream_location']['ja-jp'] = "位置";
 $text['label-stream_location']['ko-kr'] = "위치";
 
@@ -185,7 +185,7 @@ $text['description-stream_location']['ru-ru'] = "Введите местопол
 $text['description-stream_location']['sv-se'] = "Ange platsen.";
 $text['description-stream_location']['uk-ua'] = "Введіть місце розташування.";
 $text['description-stream_location']['tr-tr'] = "Konumu girin.";
-$text['description-stream_location']['zh-cn'] = "进入地点。";
+$text['description-stream_location']['zh-cn'] = "输入音频流地址。";
 $text['description-stream_location']['ja-jp'] = "所在地を入力してください。";
 $text['description-stream_location']['ko-kr'] = "위치를 입력합니다.";
 
@@ -212,7 +212,7 @@ $text['label-stream_enabled']['ru-ru'] = "Включено";
 $text['label-stream_enabled']['sv-se'] = "Aktiverad";
 $text['label-stream_enabled']['uk-ua'] = "Увімкнено";
 $text['label-stream_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-stream_enabled']['zh-cn'] = "启用";
+$text['label-stream_enabled']['zh-cn'] = "已启用";
 $text['label-stream_enabled']['ja-jp'] = "启用";
 $text['label-stream_enabled']['ko-kr'] = "사용";
 
@@ -239,7 +239,7 @@ $text['description-stream_enabled']['ru-ru'] = "Включите или откл
 $text['description-stream_enabled']['sv-se'] = "Aktivera eller inaktivera denna stream.";
 $text['description-stream_enabled']['uk-ua'] = "Увімкніть або вимкніть цей потік.";
 $text['description-stream_enabled']['tr-tr'] = "Bu akışı etkinleştirin veya devre dışı bırakın.";
-$text['description-stream_enabled']['zh-cn'] = "启用或禁用此流。";
+$text['description-stream_enabled']['zh-cn'] = "启用或禁用此音频流。";
 $text['description-stream_enabled']['ja-jp'] = "このストリームを有効にまたは無効にします。";
 $text['description-stream_enabled']['ko-kr'] = "이 스트림을 활성화하거나 비활성화합니다.";
 
@@ -266,7 +266,7 @@ $text['label-stream_description']['ru-ru'] = "Описание";
 $text['label-stream_description']['sv-se'] = "Beskrivning";
 $text['label-stream_description']['uk-ua'] = "опис";
 $text['label-stream_description']['tr-tr'] = "Tanım";
-$text['label-stream_description']['zh-cn'] = "描述";
+$text['label-stream_description']['zh-cn'] = "说明";
 $text['label-stream_description']['ja-jp'] = "説明";
 $text['label-stream_description']['ko-kr'] = "설명";
 
@@ -319,7 +319,7 @@ $text['title-stream_map']['ru-ru'] = 'Карта потоков';
 $text['title-stream_map']['sv-se'] = 'Flödeskarta';
 $text['title-stream_map']['uk-ua'] = 'Карта потоків';
 $text['title-stream_map']['tr-tr'] = 'Akış Haritası';
-$text['title-stream_map']['zh-cn'] = '流程图';
+$text['title-stream_map']['zh-cn'] = '音频流使用情况';
 $text['title-stream_map']['ja-jp'] = 'ストリームマップ';
 $text['title-stream_map']['ko-kr'] = '스트림 맵';
 
@@ -345,7 +345,7 @@ $text['title_description-stream_map']['ru-ru'] = 'Карта стримов — 
 $text['title_description-stream_map']['sv-se'] = 'Streamkartan är en sökbar katalog över alla platser där streams används. Den förenklar underhållet genom att erbjuda en centraliserad vy av dessa platser för att uppdatera dem vid behov.';
 $text['title_description-stream_map']['uk-ua'] = 'Карта стрімів — це пошуковий довідник усіх місць, де використовуються стріми. Вона спрощує обслуговування, надаючи централізований огляд цих місць для їх оновлення за необхідності.';
 $text['title_description-stream_map']['tr-tr'] = 'Akış haritası, akışların kullanıldığı tüm konumların aranabilir bir rehberidir. Bu konumların ihtiyaç duyulduğunda güncellenebilmesi için merkezi bir görünüm sunarak bakım işlemlerini basitleştirir.';
-$text['title_description-stream_map']['zh-cn'] = '流媒体地图是一个可搜索的目录，包含所有使用流媒体的位置。它通过提供这些位置的集中视图来简化维护，以便根据需要更新它们。';
+$text['title_description-stream_map']['zh-cn'] = '在此集中查看和搜索使用音频流的所有位置，并按需更新设置。';
 $text['title_description-stream_map']['ja-jp'] = 'ストリームマップは、ストリームが使用されているすべての場所の検索可能なディレクトリです。これらの場所を必要に応じて更新するために、中央集権的なビューを提供することで、メンテナンスを簡素化します。';
 $text['title_description-stream_map']['ko-kr'] = '스트림 맵은 스트림이 사용되는 모든 위치의 검색 가능한 디렉토리입니다. 이 위치들을 필요에 따라 업데이트할 수 있도록 중앙 집중식 뷰를 제공하여 유지 보수를 간소화합니다.';
 
@@ -371,7 +371,7 @@ $text['label-stream']['ru-ru'] = 'Трансляция';
 $text['label-stream']['sv-se'] = 'Stream';
 $text['label-stream']['uk-ua'] = 'Трансляція';
 $text['label-stream']['tr-tr'] = 'Yayın';
-$text['label-stream']['zh-cn'] = '直播';
+$text['label-stream']['zh-cn'] = '音频流';
 $text['label-stream']['ja-jp'] = 'ストリーミング';
 $text['label-stream']['ko-kr'] = '스트리밍';
 

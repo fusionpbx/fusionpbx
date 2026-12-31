@@ -104,7 +104,7 @@ $text['label-open_file']['ru-ru'] = "Открытие всего файла";
 $text['label-open_file']['sv-se'] = "Öppnar hela filen";
 $text['label-open_file']['uk-ua'] = "відкрито весь файл";
 $text['label-open_file']['tr-tr'] = "tüm dosyayı açma";
-$text['label-open_file']['zh-cn'] = "打开整个文件";
+$text['label-open_file']['zh-cn'] = "正在打开整个文件";
 $text['label-open_file']['ja-jp'] = "ファイル全体を開く";
 $text['label-open_file']['ko-kr'] = "전체 파일 열기";
 
@@ -131,7 +131,7 @@ $text['label-open_at']['ru-ru'] = "Открытие на";
 $text['label-open_at']['sv-se'] = "Öppnar vid";
 $text['label-open_at']['uk-ua'] = "відкрито о";
 $text['label-open_at']['tr-tr'] = "açılış saati";
-$text['label-open_at']['zh-cn'] = "开幕于";
+$text['label-open_at']['zh-cn'] = "起始字节位置：";
 $text['label-open_at']['ja-jp'] = "開店時間";
 $text['label-open_at']['ko-kr'] = "개장";
 
@@ -212,7 +212,7 @@ $text['label-max']['ru-ru'] = "Макс";
 $text['label-max']['sv-se'] = "Max";
 $text['label-max']['uk-ua'] = "Макс";
 $text['label-max']['tr-tr'] = "Maksimum";
-$text['label-max']['zh-cn'] = "最大";
+$text['label-max']['zh-cn'] = "最大值";
 $text['label-max']['ja-jp'] = "最大";
 $text['label-max']['ko-kr'] = "최대";
 
@@ -293,7 +293,7 @@ $text['label-displaying']['ru-ru'] = "Отображение последнег�
 $text['label-displaying']['sv-se'] = "Visar den sista";
 $text['label-displaying']['uk-ua'] = "Показувати останні";
 $text['label-displaying']['tr-tr'] = "Sonuncusu gösteriliyor";
-$text['label-displaying']['zh-cn'] = "显示最后一个";
+$text['label-displaying']['zh-cn'] = "显示文件末尾的";
 $text['label-displaying']['ja-jp'] = "最後を表示する";
 $text['label-displaying']['ko-kr'] = "마지막 표시";
 
@@ -374,7 +374,7 @@ $text['description-filter']['ru-ru'] = "Фильтрация журнала с �
 $text['description-filter']['sv-se'] = "Filtrerar loggen med texten:";
 $text['description-filter']['uk-ua'] = "Фільтрування логів по тексту";
 $text['description-filter']['tr-tr'] = "Günlüğün metinle filtrelenmesi:";
-$text['description-filter']['zh-cn'] = "使用文本过滤日志：";
+$text['description-filter']['zh-cn'] = "按以下文本筛选日志：";
 $text['description-filter']['ja-jp'] = "テキストを使用してログをフィルタリングします。";
 $text['description-filter']['ko-kr'] = "다음 텍스트로 로그 필터링:";
 
@@ -401,7 +401,7 @@ $text['label-display']['ru-ru'] = "Отображать";
 $text['label-display']['sv-se'] = "Visa";
 $text['label-display']['uk-ua'] = "Дисплей";
 $text['label-display']['tr-tr'] = "Görüntülemek";
-$text['label-display']['zh-cn'] = "展示";
+$text['label-display']['zh-cn'] = "显示";
 $text['label-display']['ja-jp'] = "画面";
 $text['label-display']['ko-kr'] = "표시하다";
 

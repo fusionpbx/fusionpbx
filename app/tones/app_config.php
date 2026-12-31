@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Менеджер Тонов";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "管理信号音";
 
 	//destination details
 		$y=0;

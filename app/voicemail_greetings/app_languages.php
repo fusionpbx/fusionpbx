@@ -23,7 +23,7 @@ $text['title']['ru-ru'] = "Приветствия голосовой почты"
 $text['title']['sv-se'] = "Röstbrevlåda Hälsningar";
 $text['title']['uk-ua'] = "Привітання";
 $text['title']['tr-tr'] = "Sesli Mesaj Selamları";
-$text['title']['zh-cn'] = "语音信箱问候语";
+$text['title']['zh-cn'] = "话音信箱问候语";
 $text['title']['ja-jp'] = "ボイスメールの挨拶";
 $text['title']['ko-kr'] = "음성 메일 인사말";
 
@@ -50,7 +50,7 @@ $text['label-size']['ru-ru'] = "Размер";
 $text['label-size']['sv-se'] = "Storlek";
 $text['label-size']['uk-ua'] = "Розмір";
 $text['label-size']['tr-tr'] = "Boyut";
-$text['label-size']['zh-cn'] = "尺寸";
+$text['label-size']['zh-cn'] = "大小";
 $text['label-size']['ja-jp'] = "サイズ";
 $text['label-size']['ko-kr'] = "크기";
 
@@ -77,7 +77,7 @@ $text['label-number']['ru-ru'] = "#";
 $text['label-number']['sv-se'] = "#";
 $text['label-number']['uk-ua'] = "кількість";
 $text['label-number']['tr-tr'] = "#";
-$text['label-number']['zh-cn'] = "#";
+$text['label-number']['zh-cn'] = "编号";
 $text['label-number']['ja-jp'] = "#";
 $text['label-number']['ko-kr'] = "#";
 
@@ -104,7 +104,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -131,7 +131,7 @@ $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['uk-ua'] = "Опис";
 $text['label-description']['tr-tr'] = "Tanım";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -212,7 +212,7 @@ $text['message-greeting_created']['ru-ru'] = "Приветствие созда�
 $text['message-greeting_created']['sv-se'] = "Hälsning skapad";
 $text['message-greeting_created']['uk-ua'] = "Вітання створено";
 $text['message-greeting_created']['tr-tr'] = "Hoş geldiniz oluşturuldu";
-$text['message-greeting_created']['zh-cn'] = "问候已创建";
+$text['message-greeting_created']['zh-cn'] = "已创建问候语";
 $text['message-greeting_created']['ja-jp'] = "挨拶が作成されました";
 $text['message-greeting_created']['ko-kr'] = "인사말이 생성되었습니다";
 
@@ -239,7 +239,7 @@ $text['message-maximum_voicemail_greetings']['ru-ru'] = "Максимально�
 $text['message-maximum_voicemail_greetings']['sv-se'] = "Maximalt antal hälsningsmeddelanden för röstbrevlåda:";
 $text['message-maximum_voicemail_greetings']['uk-ua'] = "Максимальна кількість привітань голосової пошти:";
 $text['message-maximum_voicemail_greetings']['tr-tr'] = "Maksimum Sesli Mesaj Selamlamaları:";
-$text['message-maximum_voicemail_greetings']['zh-cn'] = "最大语音留言问候数:";
+$text['message-maximum_voicemail_greetings']['zh-cn'] = "问候语数量上限：";
 $text['message-maximum_voicemail_greetings']['ja-jp'] = "ボイスメールの最大挨拶数:";
 $text['message-maximum_voicemail_greetings']['ko-kr'] = "최대 음성메일 인사말 수:";
 
@@ -293,7 +293,7 @@ $text['label-select_a_file']['ru-ru'] = "Выберите файл...";
 $text['label-select_a_file']['sv-se'] = "Välj en fil ...";
 $text['label-select_a_file']['uk-ua'] = "Виберіть файл ...";
 $text['label-select_a_file']['tr-tr'] = "Bir dosya seçin...";
-$text['label-select_a_file']['zh-cn'] = "选择一个文件...";
+$text['label-select_a_file']['zh-cn'] = "选择文件…";
 $text['label-select_a_file']['ja-jp'] = "ファイルを選択してください...";
 $text['label-select_a_file']['ko-kr'] = "파일 선택...";
 
@@ -320,7 +320,7 @@ $text['label-play']['ru-ru'] = "Играть";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -536,7 +536,7 @@ $text['label-selected']['ru-ru'] = "Выбор";
 $text['label-selected']['sv-se'] = "Valt";
 $text['label-selected']['uk-ua'] = "Вибране";
 $text['label-selected']['tr-tr'] = "Seçildi";
-$text['label-selected']['zh-cn'] = "已选";
+$text['label-selected']['zh-cn'] = "已选中";
 $text['label-selected']['ja-jp'] = "選択済み";
 $text['label-selected']['ko-kr'] = "선택된";
 
@@ -563,7 +563,7 @@ $text['description-name']['ru-ru'] = "Имя для приветствия (не
 $text['description-name']['sv-se'] = "Ett namn för hälsningen.";
 $text['description-name']['uk-ua'] = "Введіть назву привітання";
 $text['description-name']['tr-tr'] = "Selamlamanın adı (ayrıştırılmamış).";
-$text['description-name']['zh-cn'] = "问候语的名称（未解析）。";
+$text['description-name']['zh-cn'] = "问候语名称（不作解析）。";
 $text['description-name']['ja-jp'] = "グリーティングの名前 (解析されません)。";
 $text['description-name']['ko-kr'] = "인사말의 이름(구문 분석되지 않음).";
 
@@ -590,7 +590,7 @@ $text['description-info']['ru-ru'] = "Вы можете ввести здесь 
 $text['description-info']['sv-se'] = "Du kan ange en beskrivning här som din egna referens.";
 $text['description-info']['uk-ua'] = "Ви можете ввести тут опис для довідки (без аналізу).";
 $text['description-info']['tr-tr'] = "Referans olması için buraya bir açıklama girebilirsiniz (ayrıştırılmamış).";
-$text['description-info']['zh-cn'] = "您可以在此处输入描述以供参考（未解析）。";
+$text['description-info']['zh-cn'] = "可在此输入说明供参考（不作解析）。";
 $text['description-info']['ja-jp'] = "あ参照用にここに説明を入力できます (解析されません)。";
 $text['description-info']['ko-kr'] = "참조용으로 여기에 설명을 입력할 수 있습니다(파싱되지 않음).";
 
@@ -617,7 +617,7 @@ $text['description']['ru-ru'] = "Выберите активное привет�
 $text['description']['sv-se'] = "Välj hälsning att som skall användas för anknytning:";
 $text['description']['uk-ua'] = "Виберіть активне привітання для розширення";
 $text['description']['tr-tr'] = "Uzantı için oynatılacak aktif karşılama mesajını seçin:";
-$text['description']['zh-cn'] = "选择要为分机播放的活动问候语：";
+$text['description']['zh-cn'] = "为以下分机选择当前播放的问候语：";
 $text['description']['ja-jp'] = "内線で再生するアクティブなグリーティング メッセージを選択します。";
 $text['description']['ko-kr'] = "확장을 위해 재생할 활성 인사말 메시지를 선택하십시오.";
 
@@ -644,7 +644,7 @@ $text['confirm-name']['ru-ru'] = "Пожалуйста, укажите: Имя �
 $text['confirm-name']['sv-se'] = "Var god ange: Hälsningsnamn";
 $text['confirm-name']['uk-ua'] = "Введіть назву привітання";
 $text['confirm-name']['tr-tr'] = "Lütfen belirtin: Selamlama Adı";
-$text['confirm-name']['zh-cn'] = "请提供：问候姓名";
+$text['confirm-name']['zh-cn'] = "请输入问候语名称。";
 $text['confirm-name']['ja-jp'] = "入力してください: 挨拶の名前";
 $text['confirm-name']['ko-kr'] = "제공하십시오: 인사말 이름";
 
@@ -671,7 +671,7 @@ $text['confirm-filename']['ru-ru'] = "Укажите: Имя файла прив
 $text['confirm-filename']['sv-se'] = "Var god ange: Hälsnings Filnamn";
 $text['confirm-filename']['uk-ua'] = "Будь ласка, надайте: Привітання файлу";
 $text['confirm-filename']['tr-tr'] = "Lütfen şunu sağlayın: Tebrik Dosya Adı";
-$text['confirm-filename']['zh-cn'] = "请提供：问候文件名";
+$text['confirm-filename']['zh-cn'] = "请输入问候语文件名。";
 $text['confirm-filename']['ja-jp'] = "入力してください: 挨拶ファイル名";
 $text['confirm-filename']['ko-kr'] = "제공하십시오: 인사말 파일 이름";
 
@@ -698,7 +698,7 @@ $text['label-model']['ru-ru'] = "Модель";
 $text['label-model']['sv-se'] = "Modell";
 $text['label-model']['uk-ua'] = "Модель";
 $text['label-model']['tr-tr'] = "Modeli";
-$text['label-model']['zh-cn'] = "模型";
+$text['label-model']['zh-cn'] = "语音模型";
 $text['label-model']['ja-jp'] = "モデル";
 $text['label-model']['ko-kr'] = "모델";
 
@@ -725,7 +725,7 @@ $text['description-model']['ru-ru'] = "Выберите модель, котор
 $text['description-model']['sv-se'] = "Välj den modell som används för att göra inspelningen.";
 $text['description-model']['uk-ua'] = "Виберіть модель, яка використовується для запису.";
 $text['description-model']['tr-tr'] = "Kaydı yapmak için kullanılan modeli seçin.";
-$text['description-model']['zh-cn'] = "选择用于进行录制的型号。";
+$text['description-model']['zh-cn'] = "选择生成录音所用的模型。";
 $text['description-model']['ja-jp'] = "録音に使用したモデルを選択します。";
 $text['description-model']['ko-kr'] = "녹음에 사용되는 모델을 선택합니다.";
 
@@ -752,7 +752,7 @@ $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
 $text['label-voice']['tr-tr'] = "Ses";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "音色";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -779,7 +779,7 @@ $text['description-voice']['ru-ru'] = "Выберите голос, которы
 $text['description-voice']['sv-se'] = "Välj rösten som används för att göra inspelningen.";
 $text['description-voice']['uk-ua'] = "Виберіть голос, який використовується для запису.";
 $text['description-voice']['tr-tr'] = "Kaydı yapmak için kullanılan sesi seçin.";
-$text['description-voice']['zh-cn'] = "选择用于录音的声音。";
+$text['description-voice']['zh-cn'] = "选择生成录音所用的音色。";
 $text['description-voice']['ja-jp'] = "録音に使用する音声を選択します。";
 $text['description-voice']['ko-kr'] = "녹음에 사용되는 음성을 선택합니다.";
 
@@ -806,7 +806,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "朗读文本";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -833,7 +833,7 @@ $text['description-message']['ru-ru'] = "Сообщение о записи.";
 $text['description-message']['sv-se'] = "Inspelningsmeddelandet.";
 $text['description-message']['uk-ua'] = "Запис повідомлення.";
 $text['description-message']['tr-tr'] = "Kayıt mesajı.";
-$text['description-message']['zh-cn'] = "录音消息。";
+$text['description-message']['zh-cn'] = "要录制的文本。";
 $text['description-message']['ja-jp'] = "録音メッセージ。";
 $text['description-message']['ko-kr'] = "녹음 메시지입니다.";
 
@@ -860,7 +860,7 @@ $text['label-update_greeting']['ru-ru'] = "Обновлять";
 $text['label-update_greeting']['sv-se'] = "Uppdatera";
 $text['label-update_greeting']['uk-ua'] = "Оновлення";
 $text['label-update_greeting']['tr-tr'] = "Güncelleme";
-$text['label-update_greeting']['zh-cn'] = "更新";
+$text['label-update_greeting']['zh-cn'] = "重新生成问候语";
 $text['label-update_greeting']['ja-jp'] = "アップデート";
 $text['label-update_greeting']['ko-kr'] = "업데이트";
 
@@ -887,6 +887,6 @@ $text['description-update_greeting']['ru-ru'] = "При включении бу�
 $text['description-update_greeting']['sv-se'] = "När det är aktiverat, skapas ett hälsningsmeddelande för att ersätta det tidigare.";
 $text['description-update_greeting']['uk-ua'] = "При увімкненні буде створено вітання, щоб замінювати попереднє.";
 $text['description-update_greeting']['tr-tr'] = "Etkinleştirildiğinde, öncekiyi değiştirmek için bir selam oluşturulur.";
-$text['description-update_greeting']['zh-cn'] = "启用时，将创建一个问候来替换之前的问候。";
+$text['description-update_greeting']['zh-cn'] = "启用后，新生成的问候语将替换原问候语。";
 $text['description-update_greeting']['ja-jp'] = "有効にすると、前のものを置き換える挨拶が作成されます。";
 $text['description-update_greeting']['ko-kr'] = "활성화되면 이전 것을 대체하는 인사 메시지가 생성됩니다.";
