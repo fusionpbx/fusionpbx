@@ -1,0 +1,251 @@
+/*!
+ * datepicker
+ *
+ * styles for the FusionPBX datepicker widget (resources/datepicker/datepicker.js).
+ * the picker is appended to the document body, its position is set by the script.
+ *
+ * theme integration: colors, fonts and metrics are read from the --datepicker-*
+ * custom properties defined by the theme (see the :root block in
+ * themes/default/css.php). every property carries a light theme fallback, so the
+ * widget still renders correctly on pages without the theme stylesheet. the
+ * widget never defines the variables itself, so the theme values always win.
+ */
+
+/* wrapper: keeps the input aligned with its label */
+.datepicker-wrapper {
+	position: relative;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+/* the picker popup */
+.datepicker-picker {
+	position: absolute;
+	z-index: 1080;
+	display: none;
+	min-width: 232px;
+	background-color: var(--datepicker-background, #fff);
+	border: var(--datepicker-border-size, 1px) var(--datepicker-border-style, solid) var(--datepicker-border, #ccc);
+	border-radius: 4px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+	color: var(--datepicker-text, #333);
+	font-family: var(--datepicker-font, inherit);
+	font-size: var(--datepicker-font-size, 13px);
+	line-height: 1.4;
+	text-align: left;
+}
+
+/* header: navigation and month title */
+.datepicker-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 6px 8px;
+	border-bottom: var(--datepicker-border-size, 1px) var(--datepicker-border-style, solid) var(--datepicker-border, #ccc);
+}
+
+.datepicker-title {
+	padding: 0 8px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+/* reset the widget buttons */
+.datepicker-nav,
+.datepicker-day,
+.datepicker-meridiem,
+.datepicker-footer button {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+/* month / year navigation */
+.datepicker-nav {
+	width: 26px;
+	height: 26px;
+	border-radius: 3px;
+	color: var(--datepicker-text, #555);
+	font-size: 15px;
+	line-height: 26px;
+	text-align: center;
+}
+
+.datepicker-nav:hover {
+	background-color: var(--datepicker-hover, rgba(0, 0, 0, 0.07));
+}
+
+/* weekday header row */
+.datepicker-weekdays {
+	display: grid;
+	grid-template-columns: repeat(7, 30px);
+	justify-content: center;
+	padding: 6px 8px 0 8px;
+	color: var(--datepicker-text, #888);
+	font-size: 11px;
+	opacity: 0.65;
+	text-align: center;
+}
+
+/* day grid */
+.datepicker-days {
+	display: grid;
+	grid-template-columns: repeat(7, 30px);
+	justify-content: center;
+	padding: 4px 8px 8px 8px;
+}
+
+.datepicker-day {
+	width: 28px;
+	height: 26px;
+	margin: 1px;
+	border-radius: 3px;
+	color: var(--datepicker-text, #333);
+	text-align: center;
+}
+
+/* the selected day keeps its background while hovered */
+.datepicker-day:hover:not(:disabled):not(.datepicker-day-selected) {
+	background-color: var(--datepicker-hover, rgba(0, 0, 0, 0.07));
+}
+
+/* days of the adjacent months */
+.datepicker-day-other {
+	opacity: 0.45;
+}
+
+/* today */
+.datepicker-day-today {
+	font-weight: 700;
+	box-shadow: inset 0 0 0 1px var(--datepicker-selected-background, #0d6efd);
+}
+
+/* the selected day */
+.datepicker-day-selected {
+	background-color: var(--datepicker-selected-background, #0d6efd);
+	color: var(--datepicker-selected-text, #fff);
+}
+
+/* days outside the min / max range */
+.datepicker-day:disabled {
+	opacity: 0.3;
+	cursor: not-allowed;
+}
+
+/* time section: hour / minute / second select lists */
+.datepicker-time {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	padding: 8px;
+	border-top: var(--datepicker-border-size, 1px) var(--datepicker-border-style, solid) var(--datepicker-border, #ccc);
+}
+
+/* the time section starts hidden; the clock button reveals it. the explicit
+   rule is required because the display: flex above would override the user
+   agent [hidden] style */
+.datepicker-time[hidden] {
+	display: none;
+}
+
+.datepicker-time-select {
+	height: var(--datepicker-height, 26px);
+	padding: 0 2px;
+	background-color: var(--datepicker-background, #fff);
+	color: var(--datepicker-text, #333);
+	border: 1px solid var(--datepicker-border, #ccc);
+	border-radius: 3px;
+	font: inherit;
+	cursor: pointer;
+}
+
+.datepicker-time-sep {
+	color: var(--datepicker-text, #333);
+}
+
+/* am / pm toggle (12 hour time format only) */
+.datepicker-meridiem {
+	min-width: 44px;
+	height: var(--datepicker-height, 28px);
+	border: 1px solid var(--datepicker-border, #ccc);
+	border-radius: 3px;
+	color: var(--datepicker-text, #333);
+	font-weight: 600;
+	text-align: center;
+}
+
+.datepicker-meridiem:hover {
+	background-color: var(--datepicker-hover, rgba(0, 0, 0, 0.07));
+}
+
+/* footer: time toggle / today / clear / close */
+.datepicker-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 6px 8px;
+	border-top: var(--datepicker-border-size, 1px) var(--datepicker-border-style, solid) var(--datepicker-border, #ccc);
+}
+
+.datepicker-footer button {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 4px 13px;
+	border: 1px solid var(--datepicker-border, #ccc);
+	border-radius: 3px;
+	color: var(--datepicker-text, #333);
+}
+
+.datepicker-footer button i {
+	font-size: 1.15em;
+	line-height: 1;
+}
+
+.datepicker-footer button:hover {
+	background-color: var(--datepicker-hover, rgba(0, 0, 0, 0.07));
+}
+
+/* the clock button stays highlighted while the time section is shown */
+.datepicker-footer button[aria-expanded='true'] {
+	background-color: var(--datepicker-hover, rgba(0, 0, 0, 0.07));
+	border-color: var(--datepicker-selected-background, #0d6efd);
+	color: var(--datepicker-selected-background, #0d6efd);
+}
+
+/* tooltip: the button label, shown when the button is hovered or focused.
+   the colors are inverted from the popup so the tooltip reads on any theme */
+.datepicker-footer button::after {
+	content: attr(data-label);
+	position: absolute;
+	bottom: 100%;
+	left: 50%;
+	transform: translateX(-50%);
+	margin-bottom: 6px;
+	padding: 3px 8px;
+	background-color: var(--datepicker-text, #333);
+	color: var(--datepicker-background, #fff);
+	border-radius: 3px;
+	font-size: 0.9em;
+	line-height: 1.4;
+	white-space: nowrap;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 120ms ease;
+}
+
+/* note: the focus rule is kept separate so that browsers without
+   :focus-visible support still get the hover tooltip */
+.datepicker-footer button:hover::after {
+	opacity: 1;
+}
+
+.datepicker-footer button:focus-visible::after {
+	opacity: 1;
+}

@@ -504,6 +504,21 @@ else { //default: white
 
 ?>
 
+	/* datepicker widget theme variables (resources/datepicker/datepicker.css) */
+	:root {
+		--datepicker-background: <?=$input_background_color?>;
+		--datepicker-text: <?=$input_text_color?>;
+		--datepicker-border: <?=$input_border_color?>;
+		--datepicker-border-size: <?=$input_border_size?>;
+		--datepicker-border-style: <?=$input_border_style?>;
+		--datepicker-hover: <?=$table_row_background_color_hover ?? 'rgba(0, 0, 0, 0.07)'?>;
+		--datepicker-selected-background: <?=$button_background_color?>;
+		--datepicker-selected-text: <?=$button_text_color?>;
+		--datepicker-font: <?=$input_text_font?>;
+		--datepicker-font-size: <?=$input_text_size?>;
+		--datepicker-height: <?=$input_height?>;
+	}
+
 	html {
 		height: 100%;
 		width: 100%;
