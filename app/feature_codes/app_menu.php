@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Funktionskoder Rapport";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Звіт про коди функцій";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Özellik Kodları Raporu";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "功能代码报告";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "功能码";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "機能コードレポート";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "기능 코드 보고서";
 	$apps[$x]['menu'][$y]['uuid'] = "249d45a0-d414-4fe7-b652-d3f8834024b1";

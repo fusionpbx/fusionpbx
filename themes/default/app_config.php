@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "默认主题";
 
 	//default settings
 		$y=0;

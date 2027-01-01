@@ -23,7 +23,7 @@ $text['title-dialplan_manager']['ru-ru'] = "Управление Планом Н
 $text['title-dialplan_manager']['sv-se'] = "Inställningar för nummerplan";
 $text['title-dialplan_manager']['uk-ua'] = "Керування маршрутизацією";
 $text['title-dialplan_manager']['tr-tr'] = "Arama Planı Yöneticisi";
-$text['title-dialplan_manager']['zh-cn'] = "拨号方案管理器";
+$text['title-dialplan_manager']['zh-cn'] = "拨号计划管理";
 $text['title-dialplan_manager']['ja-jp'] = "ダイヤルプランマネージャー";
 $text['title-dialplan_manager']['ko-kr'] = "다이얼플랜 관리자";
 
@@ -50,7 +50,7 @@ $text['title-dialplan_edit']['ru-ru'] = "План Нумерации";
 $text['title-dialplan_edit']['sv-se'] = "Nummerplan";
 $text['title-dialplan_edit']['uk-ua'] = "Маршрутизація";
 $text['title-dialplan_edit']['tr-tr'] = "Kadro";
-$text['title-dialplan_edit']['zh-cn'] = "拨号方案";
+$text['title-dialplan_edit']['zh-cn'] = "拨号计划";
 $text['title-dialplan_edit']['ja-jp'] = "ダイヤルプラン";
 $text['title-dialplan_edit']['ko-kr'] = "다이얼플랜";
 
@@ -77,7 +77,7 @@ $text['title-dialplan_detail']['ru-ru'] = "Подробная информаци
 $text['title-dialplan_detail']['sv-se'] = "Nummerplan Detaljer";
 $text['title-dialplan_detail']['uk-ua'] = "Деталі маршрутизації";
 $text['title-dialplan_detail']['tr-tr'] = "Arama planı detayı";
-$text['title-dialplan_detail']['zh-cn'] = "拨号方案详细信息";
+$text['title-dialplan_detail']['zh-cn'] = "拨号计划明细";
 $text['title-dialplan_detail']['ja-jp'] = "ダイヤルプランの詳細";
 $text['title-dialplan_detail']['ko-kr'] = "다이얼플랜 세부 정보";
 
@@ -104,7 +104,7 @@ $text['title-dialplan_add']['ru-ru'] = "План Нумерации";
 $text['title-dialplan_add']['sv-se'] = "Nummerplan";
 $text['title-dialplan_add']['uk-ua'] = "Маршрутизація";
 $text['title-dialplan_add']['tr-tr'] = "Arama planı";
-$text['title-dialplan_add']['zh-cn'] = "拨号方案";
+$text['title-dialplan_add']['zh-cn'] = "拨号计划";
 $text['title-dialplan_add']['ja-jp'] = "ダイヤルプラン";
 $text['title-dialplan_add']['ko-kr'] = "다이얼플랜";
 
@@ -131,7 +131,7 @@ $text['title-dialplans']['ru-ru'] = "План Нумерации";
 $text['title-dialplans']['sv-se'] = "Nummerplan";
 $text['title-dialplans']['uk-ua'] = "Маршрутизація";
 $text['title-dialplans']['tr-tr'] = "Arama planları";
-$text['title-dialplans']['zh-cn'] = "拨号方案";
+$text['title-dialplans']['zh-cn'] = "拨号计划";
 $text['title-dialplans']['ja-jp'] = "ダイヤルプラン";
 $text['title-dialplans']['ko-kr'] = "다이얼 플랜";
 
@@ -158,7 +158,7 @@ $text['title-default_dialplan']['ru-ru'] = "План Нумерации по у�
 $text['title-default_dialplan']['sv-se'] = "Standard Nummerplan";
 $text['title-default_dialplan']['uk-ua'] = "Маршрутизація за замовчуванням";
 $text['title-default_dialplan']['tr-tr'] = "Varsayılan Arama Planı";
-$text['title-default_dialplan']['zh-cn'] = "默认拨号方案";
+$text['title-default_dialplan']['zh-cn'] = "默认拨号计划";
 $text['title-default_dialplan']['ja-jp'] = "デフォルトのダイヤルプラン";
 $text['title-default_dialplan']['ko-kr'] = "기본 다이얼플랜";
 
@@ -212,7 +212,7 @@ $text['title-outbound_routes']['ru-ru'] = "Исходящие маршруты";
 $text['title-outbound_routes']['sv-se'] = "Utgående rutter";
 $text['title-outbound_routes']['uk-ua'] = "Маршрути вихідних дзвінків";
 $text['title-outbound_routes']['tr-tr'] = "Giden Rotalar";
-$text['title-outbound_routes']['zh-cn'] = "出境航线";
+$text['title-outbound_routes']['zh-cn'] = "呼出路由";
 $text['title-outbound_routes']['ja-jp'] = "往路";
 $text['title-outbound_routes']['ko-kr'] = "아웃바운드 경로";
 
@@ -239,7 +239,7 @@ $text['title-inbound_routes']['ru-ru'] = "Входящие маршруты";
 $text['title-inbound_routes']['sv-se'] = "Inkommande rutter";
 $text['title-inbound_routes']['uk-ua'] = "Маршрути вхідних дзвінків";
 $text['title-inbound_routes']['tr-tr'] = "Gelen Rotalar";
-$text['title-inbound_routes']['zh-cn'] = "入境航线";
+$text['title-inbound_routes']['zh-cn'] = "呼入路由";
 $text['title-inbound_routes']['ja-jp'] = "復路";
 $text['title-inbound_routes']['ko-kr'] = "인바운드 경로";
 
@@ -266,7 +266,7 @@ $text['title-queues']['ru-ru'] = "Очереди";
 $text['title-queues']['sv-se'] = "Köer";
 $text['title-queues']['uk-ua'] = "Черги";
 $text['title-queues']['tr-tr'] = "Kuyruklar";
-$text['title-queues']['zh-cn'] = "尾巴";
+$text['title-queues']['zh-cn'] = "队列";
 $text['title-queues']['ja-jp'] = "テイルス";
 $text['title-queues']['ko-kr'] = "꼬리";
 
@@ -320,7 +320,7 @@ $text['option-check_voicemail']['ru-ru'] = "Проверить Голосову�
 $text['option-check_voicemail']['sv-se'] = "Kontrollera röstbrevlådan";
 $text['option-check_voicemail']['uk-ua'] = "Перевірте голосову пошту";
 $text['option-check_voicemail']['tr-tr'] = "Sesli Mesajı Kontrol Et";
-$text['option-check_voicemail']['zh-cn'] = "检查语音信箱";
+$text['option-check_voicemail']['zh-cn'] = "收听留言";
 $text['option-check_voicemail']['ja-jp'] = "ボイスメールを確認する";
 $text['option-check_voicemail']['ko-kr'] = "음성사서함 확인";
 
@@ -347,7 +347,7 @@ $text['option-company_directory']['ru-ru'] = "Каталог компаний";
 $text['option-company_directory']['sv-se'] = "Företagskatalog";
 $text['option-company_directory']['uk-ua'] = "Каталог компаній";
 $text['option-company_directory']['tr-tr'] = "Şirket Rehberi";
-$text['option-company_directory']['zh-cn'] = "公司目录";
+$text['option-company_directory']['zh-cn'] = "企业电话簿";
 $text['option-company_directory']['ja-jp'] = "会社ディレクトリ";
 $text['option-company_directory']['ko-kr'] = "회사 디렉토리";
 
@@ -374,7 +374,7 @@ $text['option-hangup']['ru-ru'] = "Отбой";
 $text['option-hangup']['sv-se'] = "Lägg på";
 $text['option-hangup']['uk-ua'] = "роз'єднання";
 $text['option-hangup']['tr-tr'] = "Telefonu kapatmak";
-$text['option-hangup']['zh-cn'] = "不挂断";
+$text['option-hangup']['zh-cn'] = "挂机";
 $text['option-hangup']['ja-jp'] = "ちょっとまって";
 $text['option-hangup']['ko-kr'] = "잠깐만";
 
@@ -401,7 +401,7 @@ $text['option-record']['ru-ru'] = "Запись";
 $text['option-record']['sv-se'] = "Spela";
 $text['option-record']['uk-ua'] = "Запис";
 $text['option-record']['tr-tr'] = "Kayıt";
-$text['option-record']['zh-cn'] = "记录";
+$text['option-record']['zh-cn'] = "录音";
 $text['option-record']['ja-jp'] = "記録";
 $text['option-record']['ko-kr'] = "기록";
 
@@ -428,7 +428,7 @@ $text['select-global']['ru-ru'] = "Глобальный";
 $text['select-global']['sv-se'] = "Global";
 $text['select-global']['uk-ua'] = "Глобальний";
 $text['select-global']['tr-tr'] = "Küresel";
-$text['select-global']['zh-cn'] = "全球的";
+$text['select-global']['zh-cn'] = "全局";
 $text['select-global']['ja-jp'] = "グローバル";
 $text['select-global']['ko-kr'] = "글로벌";
 
@@ -482,7 +482,7 @@ $text['option-week_of_month']['ru-ru'] = "Неделя месяца";
 $text['option-week_of_month']['sv-se'] = "Vecka i Månad";
 $text['option-week_of_month']['uk-ua'] = "Тиждень місяця";
 $text['option-week_of_month']['tr-tr'] = "Ayın Haftası";
-$text['option-week_of_month']['zh-cn'] = "每月的第几周";
+$text['option-week_of_month']['zh-cn'] = "当月第几周";
 $text['option-week_of_month']['ja-jp'] = "月の週";
 $text['option-week_of_month']['ko-kr'] = "월의 주";
 
@@ -509,7 +509,7 @@ $text['option-week']['ru-ru'] = "Неделя";
 $text['option-week']['sv-se'] = "Vecka";
 $text['option-week']['uk-ua'] = "Тиждень";
 $text['option-week']['tr-tr'] = "Hafta";
-$text['option-week']['zh-cn'] = "星期";
+$text['option-week']['zh-cn'] = "周";
 $text['option-week']['ja-jp'] = "週";
 $text['option-week']['ko-kr'] = "주";
 
@@ -590,7 +590,7 @@ $text['option-true']['ru-ru'] = "Да";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "Так";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -671,7 +671,7 @@ $text['option-rdnis']['ru-ru'] = "RDNIS";
 $text['option-rdnis']['sv-se'] = "RDNIS";
 $text['option-rdnis']['uk-ua'] = "RDNIS";
 $text['option-rdnis']['tr-tr'] = "RDNIS";
-$text['option-rdnis']['zh-cn'] = "RDNIS";
+$text['option-rdnis']['zh-cn'] = "改向号码识别（RDNIS）";
 $text['option-rdnis']['ja-jp'] = "RDNIS";
 $text['option-rdnis']['ko-kr'] = "RDNIS";
 
@@ -698,7 +698,7 @@ $text['option-public']['ru-ru'] = "Публичный";
 $text['option-public']['sv-se'] = "Publik";
 $text['option-public']['uk-ua'] = "Публічний";
 $text['option-public']['tr-tr'] = "Halk";
-$text['option-public']['zh-cn'] = "民众";
+$text['option-public']['zh-cn'] = "公共";
 $text['option-public']['ja-jp'] = "公共";
 $text['option-public']['ko-kr'] = "공공의";
 
@@ -725,7 +725,7 @@ $text['option-on_true']['ru-ru'] = "Если Да";
 $text['option-on_true']['sv-se'] = "Om Sann";
 $text['option-on_true']['uk-ua'] = "Якщо так";
 $text['option-on_true']['tr-tr'] = "Gerçekte";
-$text['option-on_true']['zh-cn'] = "真实的";
+$text['option-on_true']['zh-cn'] = "条件成立时";
 $text['option-on_true']['ja-jp'] = "オン・トゥルー";
 $text['option-on_true']['ko-kr'] = "참에";
 
@@ -752,7 +752,7 @@ $text['option-on_false']['ru-ru'] = "Если Нет";
 $text['option-on_false']['sv-se'] = "Om Falsk";
 $text['option-on_false']['uk-ua'] = "Якщо ні";
 $text['option-on_false']['tr-tr'] = "Yanlış Üzerine";
-$text['option-on_false']['zh-cn'] = "错误";
+$text['option-on_false']['zh-cn'] = "条件不成立时";
 $text['option-on_false']['ja-jp'] = "偽の場合";
 $text['option-on_false']['ko-kr'] = "거짓";
 
@@ -779,7 +779,7 @@ $text['option-never']['ru-ru'] = "Никогда";
 $text['option-never']['sv-se'] = "Aldrig";
 $text['option-never']['uk-ua'] = "Ніколи";
 $text['option-never']['tr-tr'] = "Asla";
-$text['option-never']['zh-cn'] = "绝不";
+$text['option-never']['zh-cn'] = "从不";
 $text['option-never']['ja-jp'] = "一度もない";
 $text['option-never']['ko-kr'] = "절대";
 
@@ -860,7 +860,7 @@ $text['option-minute_of_day']['ru-ru'] = "Минута Дня";
 $text['option-minute_of_day']['sv-se'] = "Minut på Dagen";
 $text['option-minute_of_day']['uk-ua'] = "Хвилина дня";
 $text['option-minute_of_day']['tr-tr'] = "Günün Dakikası";
-$text['option-minute_of_day']['zh-cn'] = "一天中的一分钟";
+$text['option-minute_of_day']['zh-cn'] = "当天第几分钟";
 $text['option-minute_of_day']['ja-jp'] = "分 その日の";
 $text['option-minute_of_day']['ko-kr'] = "분 오늘의";
 
@@ -941,7 +941,7 @@ $text['option-false']['ru-ru'] = "Нет";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "Неправда";
 $text['option-false']['tr-tr'] = "YANLIŞ";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -968,7 +968,7 @@ $text['option-dialplan']['ru-ru'] = "План Нумерации";
 $text['option-dialplan']['sv-se'] = "Nummerplan";
 $text['option-dialplan']['uk-ua'] = "Маршрутизація";
 $text['option-dialplan']['tr-tr'] = "Arama planı";
-$text['option-dialplan']['zh-cn'] = "拨号方案";
+$text['option-dialplan']['zh-cn'] = "拨号计划";
 $text['option-dialplan']['ja-jp'] = "ダイヤルプラン";
 $text['option-dialplan']['ko-kr'] = "다이얼플랜";
 
@@ -995,7 +995,7 @@ $text['option-destination_number']['ru-ru'] = "Целевой номер";
 $text['option-destination_number']['sv-se'] = "Detsinations Nummer";
 $text['option-destination_number']['uk-ua'] = "Номер призначення";
 $text['option-destination_number']['tr-tr'] = "Hedef Numarası";
-$text['option-destination_number']['zh-cn'] = "目的地号码";
+$text['option-destination_number']['zh-cn'] = "目的号码";
 $text['option-destination_number']['ja-jp'] = "宛先番号";
 $text['option-destination_number']['ko-kr'] = "목적지 번호";
 
@@ -1022,7 +1022,7 @@ $text['option-day_of_year']['ru-ru'] = "День Года";
 $text['option-day_of_year']['sv-se'] = "Dag på Året";
 $text['option-day_of_year']['uk-ua'] = "День року";
 $text['option-day_of_year']['tr-tr'] = "Yılın Günü";
-$text['option-day_of_year']['zh-cn'] = "一年中的某一天";
+$text['option-day_of_year']['zh-cn'] = "当年第几天";
 $text['option-day_of_year']['ja-jp'] = "年間の日";
 $text['option-day_of_year']['ko-kr'] = "올해의 날";
 
@@ -1076,7 +1076,7 @@ $text['option-day_of_month']['ru-ru'] = "День Месяца";
 $text['option-day_of_month']['sv-se'] = "Dag i Månad";
 $text['option-day_of_month']['uk-ua'] = "День місяця";
 $text['option-day_of_month']['tr-tr'] = "Ayın Günü";
-$text['option-day_of_month']['zh-cn'] = "月中日";
+$text['option-day_of_month']['zh-cn'] = "当月第几天";
 $text['option-day_of_month']['ja-jp'] = "月の日";
 $text['option-day_of_month']['ko-kr'] = "날짜";
 
@@ -1103,7 +1103,7 @@ $text['option-context']['ru-ru'] = "Контекст";
 $text['option-context']['sv-se'] = "Sammanhang";
 $text['option-context']['uk-ua'] = "Контекст";
 $text['option-context']['tr-tr'] = "Bağlam";
-$text['option-context']['zh-cn'] = "语境";
+$text['option-context']['zh-cn'] = "上下文";
 $text['option-context']['ja-jp'] = "コンテクスト";
 $text['option-context']['ko-kr'] = "문맥";
 
@@ -1130,7 +1130,7 @@ $text['option-condition']['ru-ru'] = "Состояние";
 $text['option-condition']['sv-se'] = "Tillstånd";
 $text['option-condition']['uk-ua'] = "Умова";
 $text['option-condition']['tr-tr'] = "Durum";
-$text['option-condition']['zh-cn'] = "健康）状况";
+$text['option-condition']['zh-cn'] = "条件";
 $text['option-condition']['ja-jp'] = "状態";
 $text['option-condition']['ko-kr'] = "상태";
 
@@ -1157,7 +1157,7 @@ $text['option-chan_name']['ru-ru'] = "Имя Канала";
 $text['option-chan_name']['sv-se'] = "Namn på Kanal";
 $text['option-chan_name']['uk-ua'] = "Назва каналу";
 $text['option-chan_name']['tr-tr'] = "Kanal Adı";
-$text['option-chan_name']['zh-cn'] = "频道名称";
+$text['option-chan_name']['zh-cn'] = "通道名称";
 $text['option-chan_name']['ja-jp'] = "チャンネル名";
 $text['option-chan_name']['ko-kr'] = "채널 이름";
 
@@ -1184,7 +1184,7 @@ $text['option-caller_id_number']['ru-ru'] = "Идентификационный 
 $text['option-caller_id_number']['sv-se'] = "Caller ID Nummer";
 $text['option-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['option-caller_id_number']['tr-tr'] = "Arayan Kimliği Numarası";
-$text['option-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['option-caller_id_number']['zh-cn'] = "主叫号码";
 $text['option-caller_id_number']['ja-jp'] = "発信者番号";
 $text['option-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -1211,7 +1211,7 @@ $text['option-caller_id_name']['ru-ru'] = "Имя идентификатора �
 $text['option-caller_id_name']['sv-se'] = "Nummerpresentationsnamn";
 $text['option-caller_id_name']['uk-ua'] = "Ім'я ідентифікатора абонента";
 $text['option-caller_id_name']['tr-tr'] = "Arayan Kimliği Adı";
-$text['option-caller_id_name']['zh-cn'] = "来电显示名称";
+$text['option-caller_id_name']['zh-cn'] = "主叫名称";
 $text['option-caller_id_name']['ja-jp'] = "発信者ID名";
 $text['option-caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -1238,7 +1238,7 @@ $text['option-anti-action']['ru-ru'] = "Противодействие";
 $text['option-anti-action']['sv-se'] = "Anti-Aktion";
 $text['option-anti-action']['uk-ua'] = "Анти-дія";
 $text['option-anti-action']['tr-tr'] = "Anti-Eylem";
-$text['option-anti-action']['zh-cn'] = "反动作";
+$text['option-anti-action']['zh-cn'] = "条件不成立时的操作";
 $text['option-anti-action']['ja-jp'] = "アンチアクション";
 $text['option-anti-action']['ko-kr'] = "안티 액션";
 
@@ -1265,7 +1265,7 @@ $text['option-ani2']['ru-ru'] = "ANI2";
 $text['option-ani2']['sv-se'] = "ANI2";
 $text['option-ani2']['uk-ua'] = "ANI2";
 $text['option-ani2']['tr-tr'] = "ANI2";
-$text['option-ani2']['zh-cn'] = "ANI2";
+$text['option-ani2']['zh-cn'] = "主叫类别信息（ANI2）";
 $text['option-ani2']['ja-jp'] = "ANI2";
 $text['option-ani2']['ko-kr'] = "ANI2";
 
@@ -1292,7 +1292,7 @@ $text['option-ani']['ru-ru'] = "ANI";
 $text['option-ani']['sv-se'] = "ANI";
 $text['option-ani']['uk-ua'] = "ANI";
 $text['option-ani']['tr-tr'] = "ANI";
-$text['option-ani']['zh-cn'] = "ANI";
+$text['option-ani']['zh-cn'] = "自动号码识别（ANI）";
 $text['option-ani']['ja-jp'] = "ANI";
 $text['option-ani']['ko-kr'] = "ANI";
 
@@ -1319,7 +1319,7 @@ $text['option-always']['ru-ru'] = "Всегда";
 $text['option-always']['sv-se'] = "Alltid";
 $text['option-always']['uk-ua'] = "Завжди";
 $text['option-always']['tr-tr'] = "Her zaman";
-$text['option-always']['zh-cn'] = "总是";
+$text['option-always']['zh-cn'] = "始终";
 $text['option-always']['ja-jp'] = "いつも";
 $text['option-always']['ko-kr'] = "언제나";
 
@@ -1346,7 +1346,7 @@ $text['option-action']['ru-ru'] = "Действие";
 $text['option-action']['sv-se'] = "Aktion";
 $text['option-action']['uk-ua'] = "Дія";
 $text['option-action']['tr-tr'] = "Aksiyon";
-$text['option-action']['zh-cn'] = "行动";
+$text['option-action']['zh-cn'] = "操作";
 $text['option-action']['ja-jp'] = "アクション";
 $text['option-action']['ko-kr'] = "행동";
 
@@ -1481,7 +1481,7 @@ $text['label-number']['ru-ru'] = "Номер";
 $text['label-number']['sv-se'] = "Nummer";
 $text['label-number']['uk-ua'] = "Номер";
 $text['label-number']['tr-tr'] = "Sayı";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "号码";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -1508,7 +1508,7 @@ $text['label-inline']['ru-ru'] = "В соответствии";
 $text['label-inline']['sv-se'] = "I kö";
 $text['label-inline']['uk-ua'] = "В лінію";
 $text['label-inline']['tr-tr'] = "Çizgide";
-$text['label-inline']['zh-cn'] = "排队";
+$text['label-inline']['zh-cn'] = "内联执行";
 $text['label-inline']['ja-jp'] = "列をなして";
 $text['label-inline']['ko-kr'] = "인라인";
 
@@ -1535,7 +1535,7 @@ $text['label-group']['ru-ru'] = "Группа";
 $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
 $text['label-group']['tr-tr'] = "Grup";
-$text['label-group']['zh-cn'] = "团体";
+$text['label-group']['zh-cn'] = "分组号";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -1562,7 +1562,7 @@ $text['label-field']['ru-ru'] = "Поле";
 $text['label-field']['sv-se'] = "Fält";
 $text['label-field']['uk-ua'] = "Поле";
 $text['label-field']['tr-tr'] = "Alan";
-$text['label-field']['zh-cn'] = "场地";
+$text['label-field']['zh-cn'] = "字段";
 $text['label-field']['ja-jp'] = "分野";
 $text['label-field']['ko-kr'] = "필드";
 
@@ -1589,7 +1589,7 @@ $text['label-expression']['ru-ru'] = "Выражение";
 $text['label-expression']['sv-se'] = "Uttryck";
 $text['label-expression']['uk-ua'] = "Вираз";
 $text['label-expression']['tr-tr'] = "İfade";
-$text['label-expression']['zh-cn'] = "表达";
+$text['label-expression']['zh-cn'] = "表达式";
 $text['label-expression']['ja-jp'] = "表現";
 $text['label-expression']['ko-kr'] = "표현";
 
@@ -1616,7 +1616,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1643,7 +1643,7 @@ $text['label-dialplan_detail']['ru-ru'] = "Подробности плана н�
 $text['label-dialplan_detail']['sv-se'] = "Nummerplan Detaljer";
 $text['label-dialplan_detail']['uk-ua'] = "Деталі маршрутизації";
 $text['label-dialplan_detail']['tr-tr'] = "Arama Planı Ayrıntıları";
-$text['label-dialplan_detail']['zh-cn'] = "拨号方案详细信息";
+$text['label-dialplan_detail']['zh-cn'] = "拨号计划明细";
 $text['label-dialplan_detail']['ja-jp'] = "ダイヤルプランの詳細";
 $text['label-dialplan_detail']['ko-kr'] = "다이얼플랜 세부 정보";
 
@@ -1724,7 +1724,7 @@ $text['label-continue']['ru-ru'] = "Продолжить";
 $text['label-continue']['sv-se'] = "Fortsätt";
 $text['label-continue']['uk-ua'] = "Продовжити";
 $text['label-continue']['tr-tr'] = "Devam etmek";
-$text['label-continue']['zh-cn'] = "继续";
+$text['label-continue']['zh-cn'] = "继续匹配";
 $text['label-continue']['ja-jp'] = "続く";
 $text['label-continue']['ko-kr'] = "계속하다";
 
@@ -1751,7 +1751,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Sammanhang";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -1778,7 +1778,7 @@ $text['label-condition_2']['ru-ru'] = "Условие 2";
 $text['label-condition_2']['sv-se'] = "Tillstånd 2";
 $text['label-condition_2']['uk-ua'] = "Умова 2";
 $text['label-condition_2']['tr-tr'] = "Durum 2";
-$text['label-condition_2']['zh-cn'] = "条件二";
+$text['label-condition_2']['zh-cn'] = "条件 2";
 $text['label-condition_2']['ja-jp'] = "条件2";
 $text['label-condition_2']['ko-kr'] = "조건 2";
 
@@ -1805,7 +1805,7 @@ $text['label-condition_1']['ru-ru'] = "Условие 1";
 $text['label-condition_1']['sv-se'] = "Tillstånd 1";
 $text['label-condition_1']['uk-ua'] = "Умова 1";
 $text['label-condition_1']['tr-tr'] = "Koşul 1";
-$text['label-condition_1']['zh-cn'] = "条件一";
+$text['label-condition_1']['zh-cn'] = "条件 1";
 $text['label-condition_1']['ja-jp'] = "条件1";
 $text['label-condition_1']['ko-kr'] = "조건 1";
 
@@ -1832,7 +1832,7 @@ $text['label-break']['ru-ru'] = "Перерыв";
 $text['label-break']['sv-se'] = "Paus";
 $text['label-break']['uk-ua'] = "Перервати";
 $text['label-break']['tr-tr'] = "Kırmak";
-$text['label-break']['zh-cn'] = "休息";
+$text['label-break']['zh-cn'] = "停止匹配";
 $text['label-break']['ja-jp'] = "壊す";
 $text['label-break']['ko-kr'] = "부서지다";
 
@@ -1859,7 +1859,7 @@ $text['label-action_2']['ru-ru'] = "Действие 2";
 $text['label-action_2']['sv-se'] = "Aktion 2";
 $text['label-action_2']['uk-ua'] = "Дія 2";
 $text['label-action_2']['tr-tr'] = "Eylem 2";
-$text['label-action_2']['zh-cn'] = "行动二";
+$text['label-action_2']['zh-cn'] = "操作 2";
 $text['label-action_2']['ja-jp'] = "アクション2";
 $text['label-action_2']['ko-kr'] = "활동 2";
 
@@ -1886,7 +1886,7 @@ $text['label-action_1']['ru-ru'] = "Действие 1";
 $text['label-action_1']['sv-se'] = "Aktion 1";
 $text['label-action_1']['uk-ua'] = "Дія 1";
 $text['label-action_1']['tr-tr'] = "Eylem 1";
-$text['label-action_1']['zh-cn'] = "行动一";
+$text['label-action_1']['zh-cn'] = "操作 1";
 $text['label-action_1']['ja-jp'] = "アクション1";
 $text['label-action_1']['ko-kr'] = "활동 1";
 
@@ -1940,7 +1940,7 @@ $text['header-queues']['ru-ru'] = "Очереди";
 $text['header-queues']['sv-se'] = "Köer";
 $text['header-queues']['uk-ua'] = "Черги";
 $text['header-queues']['tr-tr'] = "Kuyruklar";
-$text['header-queues']['zh-cn'] = "尾巴";
+$text['header-queues']['zh-cn'] = "队列";
 $text['header-queues']['ja-jp'] = "テイルス";
 $text['header-queues']['ko-kr'] = "꼬리";
 
@@ -1967,7 +1967,7 @@ $text['header-outbound_routes']['ru-ru'] = "Исходящий Маршрут";
 $text['header-outbound_routes']['sv-se'] = "Utgående rutter";
 $text['header-outbound_routes']['uk-ua'] = "Вихідні маршрути";
 $text['header-outbound_routes']['tr-tr'] = "Giden Rotalar";
-$text['header-outbound_routes']['zh-cn'] = "出境航线";
+$text['header-outbound_routes']['zh-cn'] = "呼出路由";
 $text['header-outbound_routes']['ja-jp'] = "往路";
 $text['header-outbound_routes']['ko-kr'] = "아웃바운드 경로";
 
@@ -1994,7 +1994,7 @@ $text['header-inbound_routes']['ru-ru'] = "Входящий Маршрут";
 $text['header-inbound_routes']['sv-se'] = "Inkommande rutter";
 $text['header-inbound_routes']['uk-ua'] = "Маршрути вхідних дзвінків";
 $text['header-inbound_routes']['tr-tr'] = "Gelen Rotalar";
-$text['header-inbound_routes']['zh-cn'] = "入境航线";
+$text['header-inbound_routes']['zh-cn'] = "呼入路由";
 $text['header-inbound_routes']['ja-jp'] = "復路";
 $text['header-inbound_routes']['ko-kr'] = "인바운드 경로";
 
@@ -2021,7 +2021,7 @@ $text['header-dialplan_manager']['ru-ru'] = "Управление Планом �
 $text['header-dialplan_manager']['sv-se'] = "Inställningar för nummerplan";
 $text['header-dialplan_manager']['uk-ua'] = "Керування маршрутизацією";
 $text['header-dialplan_manager']['tr-tr'] = "Dialplan Yöneticisi";
-$text['header-dialplan_manager']['zh-cn'] = "拨号方案管理器";
+$text['header-dialplan_manager']['zh-cn'] = "拨号计划管理";
 $text['header-dialplan_manager']['ja-jp'] = "ダイヤルプランマネージャー";
 $text['header-dialplan_manager']['ko-kr'] = "다이얼플랜 관리자";
 
@@ -2048,7 +2048,7 @@ $text['header-dialplan_detail']['ru-ru'] = "Подробности плана н
 $text['header-dialplan_detail']['sv-se'] = "Nummerplan Detaljer";
 $text['header-dialplan_detail']['uk-ua'] = "Деталі маршрутизації";
 $text['header-dialplan_detail']['tr-tr'] = "Arama Planı Detayı";
-$text['header-dialplan_detail']['zh-cn'] = "拨号方案详细信息";
+$text['header-dialplan_detail']['zh-cn'] = "拨号计划明细";
 $text['header-dialplan_detail']['ja-jp'] = "ダイヤルプランの詳細";
 $text['header-dialplan_detail']['ko-kr'] = "다이얼플랜 세부 정보";
 
@@ -2075,7 +2075,7 @@ $text['header-dialplan-edit']['ru-ru'] = "План Нумерации";
 $text['header-dialplan-edit']['sv-se'] = "Nummerplan";
 $text['header-dialplan-edit']['uk-ua'] = "Маршрутизація";
 $text['header-dialplan-edit']['tr-tr'] = "Arama planı";
-$text['header-dialplan-edit']['zh-cn'] = "拨号方案";
+$text['header-dialplan-edit']['zh-cn'] = "拨号计划";
 $text['header-dialplan-edit']['ja-jp'] = "ダイヤルプラン";
 $text['header-dialplan-edit']['ko-kr'] = "다이얼플랜";
 
@@ -2102,7 +2102,7 @@ $text['header-dialplan-add']['ru-ru'] = "План Нумерации";
 $text['header-dialplan-add']['sv-se'] = "Nummerplan";
 $text['header-dialplan-add']['uk-ua'] = "Маршрутизація";
 $text['header-dialplan-add']['tr-tr'] = "Arama planı";
-$text['header-dialplan-add']['zh-cn'] = "拨号方案";
+$text['header-dialplan-add']['zh-cn'] = "拨号计划";
 $text['header-dialplan-add']['ja-jp'] = "ダイヤルプラン";
 $text['header-dialplan-add']['ko-kr'] = "다이얼플랜";
 
@@ -2129,7 +2129,7 @@ $text['header-default_dialplan']['ru-ru'] = "Стандартный План Н�
 $text['header-default_dialplan']['sv-se'] = "Standard Nummerplan";
 $text['header-default_dialplan']['uk-ua'] = "Маршрутизація за замовчуванням";
 $text['header-default_dialplan']['tr-tr'] = "Varsayılan Arama Planı";
-$text['header-default_dialplan']['zh-cn'] = "默认拨号方案";
+$text['header-default_dialplan']['zh-cn'] = "默认拨号计划";
 $text['header-default_dialplan']['ja-jp'] = "デフォルトのダイヤルプラン";
 $text['header-default_dialplan']['ko-kr'] = "기본 다이얼플랜";
 
@@ -2156,7 +2156,7 @@ $text['header-conditions_and_actions']['ru-ru'] = "Условия и дейст�
 $text['header-conditions_and_actions']['sv-se'] = "Tillstånd och Aktioner";
 $text['header-conditions_and_actions']['uk-ua'] = "Умови та дії";
 $text['header-conditions_and_actions']['tr-tr'] = "Koşullar ve Eylemler";
-$text['header-conditions_and_actions']['zh-cn'] = "条件和行动";
+$text['header-conditions_and_actions']['zh-cn'] = "条件和操作";
 $text['header-conditions_and_actions']['ja-jp'] = "条件とアクション";
 $text['header-conditions_and_actions']['ko-kr'] = "조건 및 조치";
 
@@ -2183,12 +2183,12 @@ $text['description-time_conditions']['ru-ru'] = "Временные услови
 $text['description-time_conditions']['sv-se'] = "Tidsvillkor styr samtal baserat på tidsvillkor. Du kan använda Tidsvillkor för att skicka samtal till knappvalsmeny, Externa nummer, Script eller andra destinationer.";
 $text['description-time_conditions']['uk-ua'] = "Маршрут дзвінків буде залежати від часу. Можна використовувати для переадресації на голосове меню (IVR), на зовнішні номери, сценарії, або інші напрямки.";
 $text['description-time_conditions']['tr-tr'] = "Zaman koşulları, aramaları zaman koşullarına göre yönlendirir. Aramaları bir IVR Menüsüne, Harici numaralara, Komut Dosyalarına veya diğer hedeflere göndermek için zaman koşullarını kullanabilirsiniz.";
-$text['description-time_conditions']['zh-cn'] = "时间条件根据时间条件路由呼叫。 您可以使用时间条件将呼叫发送到 IVR 菜单、外部号码、脚本或其他目的地。";
+$text['description-time_conditions']['zh-cn'] = "根据时间条件，将呼叫送至 IVR 菜单、外部号码、脚本或其他目的地。";
 $text['description-time_conditions']['ja-jp'] = "時間条件は、時間条件に基づいて通話をルーティングします。 時間条件を使用して、IVR メニュー、外線番号、スクリプト、またはその他の宛先にコールを送信できます。";
 $text['description-time_conditions']['ko-kr'] = "시간 조건은 시간 조건에 따라 통화를 라우팅합니다. 시간 조건을 사용하여 IVR 메뉴, 외부 번호, 스크립트 또는 기타 대상으로 통화를 보낼 수 있습니다.";
 
-$text['description-queues']['en-us'] = "Queues are used to setup waiting lines for callers. Also known as FIFO Queues.";
-$text['description-queues']['en-gb'] = "Queues are used to setup waiting lines for callers. Also known as FIFO Queues.";
+$text['description-queues']['en-us'] = "Callers wait in a queue in the order in which their calls arrive. These queues are also known as first-in, first-out (FIFO) queues.";
+$text['description-queues']['en-gb'] = "Callers wait in a queue in the order in which their calls arrive. These queues are also known as first-in, first-out (FIFO) queues.";
 $text['description-queues']['ar-eg'] = "وتستخدم كويس لوضع خطوط انتظار للمتصلين. (يُعرف أيضاً باسم (فيفو كويس";
 $text['description-queues']['de-at'] = "Warteschlangen werden benutzt um Anrufer zu reihen. Auch als FIFO Warteschlangen bekannt.";
 $text['description-queues']['de-ch'] = "Warteschlangen werden benutzt um Anrufer zu reihen. Auch als FIFO Warteschlangen bekannt.";
@@ -2210,12 +2210,12 @@ $text['description-queues']['ru-ru'] = "Очереди используются 
 $text['description-queues']['sv-se'] = "Köer används för att hantera inkommande samtal. Även känd som FIFO (First In First Out) Kö.";
 $text['description-queues']['uk-ua'] = "Черги використовуються для встановлення очікування на лінії для тих, хто дзвонить. Також відомо як черги FIFO. ";
 $text['description-queues']['tr-tr'] = "Kuyruklar, arayanlar için bekleme sıraları oluşturmak için kullanılır. FIFO Kuyrukları olarak da bilinir.";
-$text['description-queues']['zh-cn'] = "队列用于为呼叫者设置等候线。 也称为 FIFO 队列。";
+$text['description-queues']['zh-cn'] = "来电按到达顺序排队等候接听，这类队列也称为先进先出（FIFO）队列。";
 $text['description-queues']['ja-jp'] = "キューは、発信者の待機ラインを設定するために使用されます。 FIFO キューとも呼ばれます。";
 $text['description-queues']['ko-kr'] = "대기열은 발신자를 위한 대기 라인을 설정하는 데 사용됩니다. FIFO 대기열이라고도 합니다.";
 
-$text['description-outbound_routes']['en-us'] = "Route outbound calls to gateways, tdm, enum and more. When a call matches the conditions the call to outbound routes.";
-$text['description-outbound_routes']['en-gb'] = "Route outbound calls to gateways, tdm, enum and more. When a call matches the conditions the call to outbound routes.";
+$text['description-outbound_routes']['en-us'] = "When a call matches the conditions, the outbound route directs it to a gateway, a TDM line, ENUM, or another destination.";
+$text['description-outbound_routes']['en-gb'] = "When a call matches the conditions, the outbound route directs it to a gateway, a TDM line, ENUM, or another destination.";
 $text['description-outbound_routes']['ar-eg'] = "طريق نداءات متجهة إلى البوابات، التدمير، الصعود، أكثر. عندما يطابق الإتصال الظروف التي تتطلبها المكالمات";
 $text['description-outbound_routes']['de-at'] = "Ausgehende Anrufe zu Gateways, TDM, ENUM und andere weiterleiten, wenn der Anruf die Bedingungen für die ausgehenden Routen erfüllt.";
 $text['description-outbound_routes']['de-ch'] = "Ausgehende Anrufe zu Gateways, TDM, ENUM und andere weiterleiten, wenn der Anruf die Bedingungen für die ausgehenden Routen erfüllt.";
@@ -2237,12 +2237,12 @@ $text['description-outbound_routes']['ru-ru'] = "Маршрутизация ис
 $text['description-outbound_routes']['sv-se'] = "Styr utgående samtal till Gateways, tdm, enum mm. När ett samtal matchar villkoren så styrs samtalet till utgående route.";
 $text['description-outbound_routes']['uk-ua'] = "Спрямовує вихідні дзвінки на шлюзи, TDM, ENUM на інше, якщо дзвінок відповідає умовам вихідної маршрутизації.";
 $text['description-outbound_routes']['tr-tr'] = "Giden aramaları ağ geçitlerine, tdm'ye, enum'a ve daha fazlasına yönlendirin. Bir arama koşullarla eşleştiğinde arama giden rotalara yönlendirilir.";
-$text['description-outbound_routes']['zh-cn'] = "将出站呼叫路由到网关、tdm、枚举等。 当呼叫符合条件时呼叫出站路由。";
+$text['description-outbound_routes']['zh-cn'] = "呼叫满足条件时，通过呼出路由送至网关、时分复用（TDM）线路或 ENUM 等目的地。";
 $text['description-outbound_routes']['ja-jp'] = "発信通話をゲートウェイ、tdm、enum などにルーティングします。 コールが条件に一致すると、コールは発信ルートに転送されます。";
 $text['description-outbound_routes']['ko-kr'] = "아웃바운드 통화를 게이트웨이, tdm, enum 등으로 라우팅합니다. 통화가 아웃바운드 경로에 대한 통화 조건과 일치하는 경우.";
 
-$text['description-inbound_routes']['en-us'] = "Route incoming calls to destinations based on one or more conditions. It can send incoming calls to an IVR Menu, Call Group, Extension, External Number, Script. Order is important when an anti-action is used or when there are multiple conditions that match.";
-$text['description-inbound_routes']['en-gb'] = "Route incoming calls to destinations based on one or more conditions. It can send incoming calls to an IVR Menu, Call Group, Extension, External Number, Script. Order is important when an anti-action is used or when there are multiple conditions that match.";
+$text['description-inbound_routes']['en-us'] = "Inbound routes direct calls to destinations based on one or more conditions. Destinations can include IVR menus, call groups, extensions, external numbers, and scripts. The order matters when you use an anti-action or when multiple conditions match.";
+$text['description-inbound_routes']['en-gb'] = "Inbound routes direct calls to destinations based on one or more conditions. Destinations can include IVR menus, call groups, extensions, external numbers, and scripts. The order matters when you use an anti-action or when multiple conditions match.";
 $text['description-inbound_routes']['ar-eg'] = "المكالمات الواردة إلى الوجهات بناء على شرط أو أكثر. ويمكنها أن ترسل نداءات واردة إلى شركة &quot; IVR Menu &quot; ، فريق الاتصال، الإرشاد، العدد الخارجي، النصر. ويكتسي النظام أهمية عندما يُستخدم مضاد للفعل أو عندما تكون هناك ظروف متعددة تتطابق.";
 $text['description-inbound_routes']['de-at'] = "Eingehende Anrufe anhand Bedingungen routen. Anrufe können an IVR Menüs, Rufgruppen, Nebenstellen, externe Nummern oder Skripte weitergeleitet werden. Die Reihenfolge ist entscheidend, wenn eine Anti-Aktion gesetzt ist oder wenn mehrere Bedingungen angelegt wurden.";
 $text['description-inbound_routes']['de-ch'] = "Eingehende Anrufe anhand Bedingungen routen. Anrufe können an IVR Menüs, Rufgruppen, Nebenstellen, externe Nummern oder Skripte weitergeleitet werden. Die Reihenfolge ist entscheidend, wenn eine Anti-Aktion gesetzt ist oder wenn mehrere Bedingungen angelegt wurden.";
@@ -2264,12 +2264,12 @@ $text['description-inbound_routes']['ru-ru'] = "Маршрутизация вх�
 $text['description-inbound_routes']['sv-se'] = "Styr inkommande samtal till destinationer baserat på ett eller fler villkor. Den kan styra samtal till knappvalsmeny, Ring Grupp, Anknytning, Externt Nummer, Script. Ordningen är viktig när en anti-aktion används eller när flera villkor matchar.";
 $text['description-inbound_routes']['uk-ua'] = "Направляє вхідні дзвінки відповідно до умов. Можна спрямувати вхідні дзвінки на голосове меню (IVR), групу, розширення, зовнішній номер, сценарій. Порядок важливий якщо використовується анти-дія або за наявності декількох умов, які співпадають.";
 $text['description-inbound_routes']['tr-tr'] = "Gelen çağrıları bir veya daha fazla koşula göre hedeflere yönlendirin. Gelen çağrıları bir IVR Menüsüne, Çağrı Grubuna, Dahili Numaraya, Harici Numaraya, Komut Dosyasına gönderebilir. Bir anti-eylem kullanıldığında veya eşleşen birden fazla koşul olduğunda sıra önemlidir.";
-$text['description-inbound_routes']['zh-cn'] = "根据一个或多个条件将传入呼叫路由到目的地。 它可以将来电发送到 IVR 菜单、呼叫组、分机、外部号码、脚本。 当使用反操作或有多个条件匹配时，顺序很重要。";
+$text['description-inbound_routes']['zh-cn'] = "根据一个或多个条件，将来电送至 IVR 菜单、呼叫组、分机、外部号码或脚本。若设有条件不成立时的操作，或有多个条件同时匹配，请注意匹配顺序。";
 $text['description-inbound_routes']['ja-jp'] = "1 つ以上の条件に基づいて着信通話を宛先にルーティングします。 着信通話を IVR メニュー、通話グループ、内線番号、外線番号、スクリプトに送信できます。 アンチアクションが使用される場合、または一致する条件が複数ある場合は、順序が重要です。";
 $text['description-inbound_routes']['ko-kr'] = "하나 이상의 조건에 따라 수신 통화를 대상으로 라우팅합니다. IVR 메뉴, 통화 그룹, 내선 번호, 외부 번호, 스크립트로 수신 통화를 보낼 수 있습니다. 안티 액션을 사용하거나 일치하는 조건이 여러 개인 경우 순서가 중요합니다.";
 
-$text['description-dialplan_manager-superadmin']['en-us'] = "The dialplan is used to setup call destinations based on conditions and context. You can use the dialplan to send calls to gateways, auto attendants, external numbers, to scripts, or any destination.";
-$text['description-dialplan_manager-superadmin']['en-gb'] = "The dialplan is used to setup call destinations based on conditions and context. You can use the dialplan to send calls to gateways, auto attendants, external numbers, to scripts, or any destination.";
+$text['description-dialplan_manager-superadmin']['en-us'] = "The dialplan routes calls based on conditions and context. It can send calls to gateways, auto attendants, external numbers, scripts, or other destinations.";
+$text['description-dialplan_manager-superadmin']['en-gb'] = "The dialplan routes calls based on conditions and context. It can send calls to gateways, auto attendants, external numbers, scripts, or other destinations.";
 $text['description-dialplan_manager-superadmin']['ar-eg'] = "وتُستخدم هذه الخطة في تحديد وجهات الاتصال على أساس الظروف والسياق. يمكنك استخدام الهاتف لإرسال نداءات إلى البوابات، مضيفات السيارات، الأرقام الخارجية، إلى النصوص، أو أي وجهة.";
 $text['description-dialplan_manager-superadmin']['de-at'] = "Der Wählplan wird für die Anrufsteuerung basierend auf Bedingungen und Kontext benutzt. Sie können den Wählplan dazu benutzen um Anrufe an Gateways, automatische Vermittlungen, externe Nummern, Skripte oder andere Anwendungen zu routen.";
 $text['description-dialplan_manager-superadmin']['de-ch'] = "Der Wählplan wird für die Anrufsteuerung basierend auf Bedingungen und Kontext benutzt. Sie können den Wählplan dazu benutzen um Anrufe an Gateways, automatische Vermittlungen, externe Nummern, Skripte oder andere Anwendungen zu routen.";
@@ -2291,7 +2291,7 @@ $text['description-dialplan_manager-superadmin']['ru-ru'] = "План Нумер
 $text['description-dialplan_manager-superadmin']['sv-se'] = "Nummerplanen används för att koppla samtal baserat på villkor och Context. Du kan använda nummerplanen för att skicka samtal till Gateways, IVR, Externa Nummer, Script eller andra destinationer.";
 $text['description-dialplan_manager-superadmin']['uk-ua'] = "Маршрутизація використовується для визначення напрямку дзвінка відповідно до умов і контексту. Можна спрямувати виклики на шлюзи, автоматичне обслуговування, зовнішні номери, сценарії або інші напрямки. ";
 $text['description-dialplan_manager-superadmin']['tr-tr'] = "Arama planı, koşullara ve bağlama göre çağrı hedeflerini ayarlamak için kullanılır. Arama planını, aramaları ağ geçitlerine, otomatik operatörlere, harici numaralara, betiklere veya herhangi bir hedefe göndermek için kullanabilirsiniz.";
-$text['description-dialplan_manager-superadmin']['zh-cn'] = "拨号方案用于根据条件和上下文设置呼叫目的地。 您可以使用拨号方案将呼叫发送到网关、自动助理、外部号码、脚本或任何目的地。";
+$text['description-dialplan_manager-superadmin']['zh-cn'] = "拨号计划根据条件和上下文设置呼叫目的地，可将呼叫送至网关、自动总机、外部号码、脚本等。";
 $text['description-dialplan_manager-superadmin']['ja-jp'] = "ダイヤルプランは、条件とコンテキストに基づいて通話の宛先を設定するために使用されます。 ダイヤルプランを使用すると、ゲートウェイ、自動応答、外線番号、スクリプト、または任意の宛先に通話を送信できます。";
 $text['description-dialplan_manager-superadmin']['ko-kr'] = "다이얼플랜은 조건 및 컨텍스트에 따라 통화 대상을 설정하는 데 사용됩니다. 다이얼 플랜을 사용하여 게이트웨이, 자동 전화 교환, 외부 번호, 스크립트 또는 모든 대상으로 통화를 보낼 수 있습니다.";
 
@@ -2318,12 +2318,12 @@ $text['description-dialplan_manager']['ru-ru'] = "В Плане Нумераци
 $text['description-dialplan_manager']['sv-se'] = "Nummerplanen ger en vy över några av funktionskoderna samt knappvalsmeny, Konferenser, Kö:er och andra destinationer.";
 $text['description-dialplan_manager']['uk-ua'] = "В маршрутизації можна побачити деякі особливості, такі як голосові меню (IVR), конференції, черги і інші напрямки.";
 $text['description-dialplan_manager']['tr-tr'] = "Arama planı, bazı özellik kodlarının yanı sıra IVR Menüsü, Konferanslar, Kuyruklar ve diğer hedeflerin görünümünü sağlar.";
-$text['description-dialplan_manager']['zh-cn'] = "拨号方案提供了一些功能代码的视图，以及 IVR 菜单、会议、队列和其他目的地。";
+$text['description-dialplan_manager']['zh-cn'] = "在拨号计划中可查看部分功能码，以及 IVR 菜单、电话会议、队列等目的地。";
 $text['description-dialplan_manager']['ja-jp'] = "ダイヤルプランでは、一部の機能コードのほか、IVR メニュー、会議、キュー、その他の宛先のビューが提供されます。";
 $text['description-dialplan_manager']['ko-kr'] = "다이얼플랜은 IVR 메뉴, 회의, 대기열 및 기타 대상뿐만 아니라 일부 기능 코드의 보기를 제공합니다.";
 
-$text['description-dialplan-edit']['en-us'] = "Dialplan include general settings.";
-$text['description-dialplan-edit']['en-gb'] = "Dialplan include general settings.";
+$text['description-dialplan-edit']['en-us'] = "General dialplan settings.";
+$text['description-dialplan-edit']['en-gb'] = "General dialplan settings.";
 $text['description-dialplan-edit']['ar-eg'] = "وتشمل خطة الطعام البيئات العامة.";
 $text['description-dialplan-edit']['de-at'] = "Wählplan umfasst Standardeinstellungen";
 $text['description-dialplan-edit']['de-ch'] = "Wählplan umfasst Standardeinstellungen";
@@ -2345,12 +2345,12 @@ $text['description-dialplan-edit']['ru-ru'] = "В План Нумерации в
 $text['description-dialplan-edit']['sv-se'] = "Nummerplan inkluderar allmänna inställningar.";
 $text['description-dialplan-edit']['uk-ua'] = "Маршрутизація має загальні налаштування";
 $text['description-dialplan-edit']['tr-tr'] = "Dialplan genel ayarları içerir.";
-$text['description-dialplan-edit']['zh-cn'] = "拨号方案包括一般设置。";
+$text['description-dialplan-edit']['zh-cn'] = "拨号计划的常规设置。";
 $text['description-dialplan-edit']['ja-jp'] = "ダイヤルプランには一般的な設定が含まれています。";
 $text['description-dialplan-edit']['ko-kr'] = "다이얼플랜에는 일반 설정이 포함됩니다.";
 
-$text['description-default_dialplan']['en-us'] = "The default dialplan is used to setup call destinations based on conditions and context. You can use the dialplan to send calls to gateways, auto attendants, external numbers, to scripts, or any destination.";
-$text['description-default_dialplan']['en-gb'] = "The default dialplan is used to setup call destinations based on conditions and context. You can use the dialplan to send calls to gateways, auto attendants, external numbers, to scripts, or any destination.";
+$text['description-default_dialplan']['en-us'] = "The default dialplan routes calls based on conditions and context. It can send calls to gateways, auto attendants, external numbers, scripts, or other destinations.";
+$text['description-default_dialplan']['en-gb'] = "The default dialplan routes calls based on conditions and context. It can send calls to gateways, auto attendants, external numbers, scripts, or other destinations.";
 $text['description-default_dialplan']['ar-eg'] = "وتُستخدَم غلاف الهاتف الافتراضي في تحديد وجهات الاتصال على أساس الظروف والسياق. يمكنك استخدام الهاتف لإرسال نداءات إلى البوابات، مضيفات السيارات، الأرقام الخارجية، إلى النصوص، أو أي وجهة.";
 $text['description-default_dialplan']['de-at'] = "Der Standard Wählplan wird für Anruf-Ziele basierend auf Bedingungen und Kontext verwendet. Sie können den Wählplan dazu benutzen um Anrufe an Gateways, Automatische Vermittlungen, externe Nummern, Skripte oder andere Anwendungen zu routen.";
 $text['description-default_dialplan']['de-ch'] = "Der Standard Wählplan wird für Anruf-Ziele basierend auf Bedingungen und Kontext verwendet. Sie können den Wählplan dazu benutzen um Anrufe an Gateways, Automatische Vermittlungen, externe Nummern, Skripte oder andere Anwendungen zu routen.";
@@ -2372,12 +2372,12 @@ $text['description-default_dialplan']['ru-ru'] = "Стандартный Пла�
 $text['description-default_dialplan']['sv-se'] = "Standard Nummerplanen används för att koppla samtal baserat på villkor och Context. Du kan använda nummerplanen för att skicka samtal till Gateways, IVR, Externa Nummer, Script eller andra destinationer.";
 $text['description-default_dialplan']['uk-ua'] = "Маршрутизація за замовчуванням використовується для визначення напрямку дзвінка відповідно до умов і контексту. Можна спрямувати виклики на шлюзи, автоматичне обслуговування, зовнішні номери, сценарії або інші напрямки. ";
 $text['description-default_dialplan']['tr-tr'] = "Varsayılan arama planı, koşullara ve bağlama göre arama hedeflerini ayarlamak için kullanılır. Arama planını, aramaları ağ geçitlerine, otomatik operatörlere, harici numaralara, betiklere veya herhangi bir hedefe göndermek için kullanabilirsiniz.";
-$text['description-default_dialplan']['zh-cn'] = "默认拨号方案用于根据条件和上下文设置呼叫目的地。 您可以使用拨号方案将呼叫发送到网关、自动助理、外部号码、脚本或任何目的地。";
+$text['description-default_dialplan']['zh-cn'] = "默认拨号计划根据条件和上下文设置呼叫目的地，可将呼叫送至网关、自动总机、外部号码、脚本等。";
 $text['description-default_dialplan']['ja-jp'] = "デフォルトのダイヤルプランは、条件とコンテキストに基づいて通話の宛先を設定するために使用されます。 ダイヤルプランを使用すると、ゲートウェイ、自動応答、外線番号、スクリプト、または任意の宛先に通話を送信できます。";
 $text['description-default_dialplan']['ko-kr'] = "기본 다이얼 플랜은 조건 및 컨텍스트에 따라 통화 대상을 설정하는 데 사용됩니다. 다이얼 플랜을 사용하여 게이트웨이, 자동 전화 교환, 외부 번호, 스크립트 또는 모든 대상으로 통화를 보낼 수 있습니다.";
 
-$text['description-conditions_and_actions']['en-us'] = "The following conditions, actions and anti-actions are used in the dialplan to direct call flow. Each is processed in order that it is given. Use as many conditions, actions or anti-actions as needed.";
-$text['description-conditions_and_actions']['en-gb'] = "The following conditions, actions and anti-actions are used in the dialplan to direct call flow. Each is processed in order that it is given. Use as many conditions, actions or anti-actions as needed.";
+$text['description-conditions_and_actions']['en-us'] = "The dialplan processes the following conditions, actions, and anti-actions in the order shown to control call flow. Add as many as needed.";
+$text['description-conditions_and_actions']['en-gb'] = "The dialplan processes the following conditions, actions, and anti-actions in the order shown to control call flow. Add as many as needed.";
 $text['description-conditions_and_actions']['ar-eg'] = "تُستخدم الشروط والإجراءات والإجراءات المضادة التالية في خطة الاتصال لتوجيه تدفق المكالمات. تتم معالجة كل منها بالترتيب الذي يتم تقديمه به. استخدم أكبر عدد ممكن من الشروط والإجراءات والإجراءات المضادة حسب الحاجة.";
 $text['description-conditions_and_actions']['de-at'] = "Die folgenden Bedingungen, Aktionen und Anti-Aktionen werden im Wählplan für direkte Anruf-Steuerung benutzt. Diese werden in der angegebenen Reihenfolge abgearbeitet. Verwenden Sie so viele Bedingungen, Aktionen und Anti-aktionen wie Sie benötigen.";
 $text['description-conditions_and_actions']['de-ch'] = "Die folgenden Bedingungen, Aktionen und Anti-Aktionen werden im Wählplan für direkte Anruf-Steuerung benutzt. Diese werden in der angegebenen Reihenfolge abgearbeitet. Verwenden Sie so viele Bedingungen, Aktionen und Anti-aktionen wie Sie benötigen.";
@@ -2399,12 +2399,12 @@ $text['description-conditions_and_actions']['ru-ru'] = "Следующие ус�
 $text['description-conditions_and_actions']['sv-se'] = "Följande villkor, aktioner och anti-aktioner används i nummerplanen för samtalsflöden. Varje utförs i ordning. Använd så många villkor, aktioner eller anti-aktioner som behövs.";
 $text['description-conditions_and_actions']['uk-ua'] = "Наступні умови, дії і анти-дії в маршрутизації направляють потік дзвінка. Вони обробляються в заданому порядку. Використовуйте їх як завгодно.";
 $text['description-conditions_and_actions']['tr-tr'] = "Arama akışını yönlendirmek için dialplan'da aşağıdaki koşullar, eylemler ve karşı eylemler kullanılır. Her biri verildiği sırayla işlenir. Gerektiği kadar koşul, eylem veya karşı eylem kullanın.";
-$text['description-conditions_and_actions']['zh-cn'] = "拨号计划中使用以下条件、操作和反操作来引导呼叫流程。 每个都按照给出的顺序进行处理。 根据需要使用尽可能多的条件、操作或反操作。";
+$text['description-conditions_and_actions']['zh-cn'] = "拨号计划按顺序处理以下条件及条件成立或不成立时的操作，以控制呼叫流程。可按需添加多项条件和操作。";
 $text['description-conditions_and_actions']['ja-jp'] = "次の条件、アクション、およびアンチアクションは、コール フローを指示するためにダイヤルプランで使用されます。 それぞれは与えられた順に処理されます。 条件、アクション、またはアンチアクションを必要なだけ使用します。";
 $text['description-conditions_and_actions']['ko-kr'] = "통화 흐름을 지시하기 위해 다이얼플랜에서 다음 조건, 작업 및 방지 작업이 사용됩니다. 각각은 주어진 순서대로 처리됩니다. 필요에 따라 많은 조건, 조치 또는 반조치를 사용하십시오.";
 
-$text['billing-warning']['en-us'] = "If you are using fusionpbx billing application, make sure to add accountcode and carrier variables.";
-$text['billing-warning']['en-gb'] = "If you are using fusionpbx billing application, make sure to add accountcode and carrier variables.";
+$text['billing-warning']['en-us'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
+$text['billing-warning']['en-gb'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
 $text['billing-warning']['ar-eg'] = "إذا كنت تستخدم تطبيق فواتير الدمج، تأكد من إضافة رمز الحساب والمتغيرات الناقلة.";
 $text['billing-warning']['de-at'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account Code und Betreiber Variablen gesetzt sind.";
 $text['billing-warning']['de-ch'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account Code und Betreiber Variablen gesetzt sind.";
@@ -2426,7 +2426,7 @@ $text['billing-warning']['ru-ru'] = "Если вы используете при
 $text['billing-warning']['sv-se'] = "Om du använder fusionpbx fakturering program, se till att lägga till 'account code' och operatör variabler";
 $text['billing-warning']['uk-ua'] = "Якщо ви користуєтеся додатком для тарифікації в fusionpbx, то переконайтеся, щоб додано змінні код облікового запису і оператора. ";
 $text['billing-warning']['tr-tr'] = "Eğer fusionpbx faturalama uygulamasını kullanıyorsanız accountcode ve carrier değişkenlerini eklediğinizden emin olun.";
-$text['billing-warning']['zh-cn'] = "如果您使用的是 fusionpbx 计费应用程序，请确保添加帐户代码和运营商变量。";
+$text['billing-warning']['zh-cn'] = "如果使用 FusionPBX 计费应用，请务必添加 accountcode 和 carrier 变量。";
 $text['billing-warning']['ja-jp'] = "fusionpbx 請求アプリケーションを使用している場合は、必ずアカウントコードとキャリア変数を追加してください。";
 $text['billing-warning']['ko-kr'] = "fusionpbx 결제 애플리케이션을 사용하는 경우 계정 코드 및 이동통신사 변수를 추가해야 합니다.";
 
@@ -2457,8 +2457,8 @@ $text['label-dialplan_speed_dial']['zh-cn'] = "快速拨号";
 $text['label-dialplan_speed_dial']['ja-jp'] = "スピードダイヤル";
 $text['label-dialplan_speed_dial']['ko-kr'] = "단축 다이얼";
 
-$text['description-dialplan_speed_dial']['en-us'] = "Dial \${number} and speed dial number to speed dial the extension set in contacts application.";
-$text['description-dialplan_speed_dial']['en-gb'] = "Dial \${number} and speed dial number to speed dial the extension set in contacts application.";
+$text['description-dialplan_speed_dial']['en-us'] = "Dial \${number}, replacing [ext] with the speed dial code for the phone number in Contacts.";
+$text['description-dialplan_speed_dial']['en-gb'] = "Dial \${number}, replacing [ext] with the speed dial code for the phone number in Contacts.";
 $text['description-dialplan_speed_dial']['ar-eg'] = "اتصل بـ \${number} ورقم الاتصال السريع لإجراء اتصال سريع بالرقم الداخلي المحدد في تطبيق جهات الاتصال.";
 $text['description-dialplan_speed_dial']['de-at'] = "Wählen Sie \${number} und die Kurzwahlnummer, um die in der Kontaktanwendung eingestellte Nebenstelle anzurufen.";
 $text['description-dialplan_speed_dial']['de-ch'] = "Wählen Sie \${number} und die Kurzwahlnummer, um die in der Kontaktanwendung eingestellte Nebenstelle anzurufen.";
@@ -2480,7 +2480,7 @@ $text['description-dialplan_speed_dial']['ru-ru'] = "Наберите \${number}
 $text['description-dialplan_speed_dial']['sv-se'] = "Ring \${number} och snabbvalsnumret för att snabbslå anknytningen som är inställd i kontaktapplikationen.";
 $text['description-dialplan_speed_dial']['uk-ua'] = "Наберіть \${number} і номер швидкого набору, щоб швидко набрати внутрішній номер, встановлений у додатку контактів.";
 $text['description-dialplan_speed_dial']['tr-tr'] = "Kişiler uygulamasında ayarlanan dahili numarayı hızlı aramak için \${number} ve hızlı arama numarasını tuşlayın.";
-$text['description-dialplan_speed_dial']['zh-cn'] = "拨打 \${number} 和快速拨号号码，快速拨打联系人应用程序中设置的分机。";
+$text['description-dialplan_speed_dial']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为快速拨号代码，即可呼叫“联系人”中设置的相应号码。";
 $text['description-dialplan_speed_dial']['ja-jp'] = "\${number} とスピードダイヤル番号をダイヤルして、連絡先アプリケーションで設定された内線にスピードダイヤルします。";
 $text['description-dialplan_speed_dial']['ko-kr'] = "\${number} 및 단축 다이얼 번호를 눌러 연락처 애플리케이션에 설정된 내선으로 빠르게 전화하세요.";
 
@@ -2507,7 +2507,7 @@ $text['label-dialplan_follow_me']['ru-ru'] = "Следуй За Мной";
 $text['label-dialplan_follow_me']['sv-se'] = "Följ Mig";
 $text['label-dialplan_follow_me']['uk-ua'] = "Слідуй За Мною";
 $text['label-dialplan_follow_me']['tr-tr'] = "Beni Takip Et";
-$text['label-dialplan_follow_me']['zh-cn'] = "跟随我";
+$text['label-dialplan_follow_me']['zh-cn'] = "呼叫跟随";
 $text['label-dialplan_follow_me']['ja-jp'] = "フォローミー";
 $text['label-dialplan_follow_me']['ko-kr'] = "팔로우 미";
 
@@ -2534,7 +2534,7 @@ $text['description-dialplan_follow_me']['ru-ru'] = "Наберите \${number},
 $text['description-dialplan_follow_me']['sv-se'] = "Ring \${number} för att aktivera vidarekoppling till flera destinationer, även känt som följ mig.";
 $text['description-dialplan_follow_me']['uk-ua'] = "Наберіть \${number}, щоб увімкнути переадресацію дзвінків на кілька адрес, також відому як слідуй за мною.";
 $text['description-dialplan_follow_me']['tr-tr'] = "Çoklu hedefe çağrı yönlendirmeyi etkinleştirmek için \${number} tuşlayın, bu özellik beni takip et olarak da bilinir.";
-$text['description-dialplan_follow_me']['zh-cn'] = "拨打 \${number} 启用呼叫转移到多个目的地，也称为跟随我。";
+$text['description-dialplan_follow_me']['zh-cn'] = "拨 \${number} 启用呼叫跟随，将来电转移到多个目的地。";
 $text['description-dialplan_follow_me']['ja-jp'] = "\${number} をダイヤルして、フォローミーとも呼ばれる複数の宛先への通話転送を有効にします。";
 $text['description-dialplan_follow_me']['ko-kr'] = "\${number}를 눌러 팔로우 미라고도 하는 여러 대상으로의 착신 전환을 활성화하세요.";
 
@@ -2561,7 +2561,7 @@ $text['label-dialplan_agent_status']['ru-ru'] = "Статус Агента";
 $text['label-dialplan_agent_status']['sv-se'] = "Agentstatus";
 $text['label-dialplan_agent_status']['uk-ua'] = "Статус Агента";
 $text['label-dialplan_agent_status']['tr-tr'] = "Temsilci Durumu";
-$text['label-dialplan_agent_status']['zh-cn'] = "坐席状态";
+$text['label-dialplan_agent_status']['zh-cn'] = "座席状态";
 $text['label-dialplan_agent_status']['ja-jp'] = "エージェントステータス";
 $text['label-dialplan_agent_status']['ko-kr'] = "상담원 상태";
 
@@ -2588,7 +2588,7 @@ $text['description-dialplan_agent_status']['ru-ru'] = "Наберите \${numbe
 $text['description-dialplan_agent_status']['sv-se'] = "Ring \${number} för att växla agentstatusen i respektive callcenter.";
 $text['description-dialplan_agent_status']['uk-ua'] = "Наберіть \${number}, щоб переключити статус агента у відповідному колл-центрі.";
 $text['description-dialplan_agent_status']['tr-tr'] = "İlgili çağrı merkezindeki temsilci durumunu değiştirmek için \${number} tuşlayın.";
-$text['description-dialplan_agent_status']['zh-cn'] = "拨打 \${number} 切换坐席在其所属呼叫中心的状态。";
+$text['description-dialplan_agent_status']['zh-cn'] = "拨 \${number} 切换座席在所属呼叫中心的状态。";
 $text['description-dialplan_agent_status']['ja-jp'] = "\${number} をダイヤルして、それぞれのコールセンターでエージェントのステータスを切り替えます。";
 $text['description-dialplan_agent_status']['ko-kr'] = "\${number}를 눌러 해당 콜센터에서 상담원 상태를 전환하세요.";
 
@@ -2615,7 +2615,7 @@ $text['label-dialplan_call_center_callback']['ru-ru'] = "Обратный Зво
 $text['label-dialplan_call_center_callback']['sv-se'] = "Callcenter Återuppringning";
 $text['label-dialplan_call_center_callback']['uk-ua'] = "Зворотній Дзвінок Колл-Центру";
 $text['label-dialplan_call_center_callback']['tr-tr'] = "Çağrı Merkezi Geri Arama";
-$text['label-dialplan_call_center_callback']['zh-cn'] = "呼叫中心回拨";
+$text['label-dialplan_call_center_callback']['zh-cn'] = "呼叫中心回呼";
 $text['label-dialplan_call_center_callback']['ja-jp'] = "コールセンターコールバック";
 $text['label-dialplan_call_center_callback']['ko-kr'] = "콜센터 콜백";
 
@@ -2642,12 +2642,12 @@ $text['description-dialplan_call_center_callback']['ru-ru'] = "Функция о
 $text['description-dialplan_call_center_callback']['sv-se'] = "Återuppringningsfunktion för callcenter.";
 $text['description-dialplan_call_center_callback']['uk-ua'] = "Функція зворотного дзвінка для колл-центру.";
 $text['description-dialplan_call_center_callback']['tr-tr'] = "Çağrı merkezi için geri arama özelliği.";
-$text['description-dialplan_call_center_callback']['zh-cn'] = "呼叫中心的回拨功能。";
+$text['description-dialplan_call_center_callback']['zh-cn'] = "呼叫中心的回呼功能。";
 $text['description-dialplan_call_center_callback']['ja-jp'] = "コールセンターのコールバック機能。";
 $text['description-dialplan_call_center_callback']['ko-kr'] = "콜센터의 콜백 기능입니다.";
 
-$text['label-dialplan_agent_status_id']['en-us'] = "Agent Status ID";
-$text['label-dialplan_agent_status_id']['en-gb'] = "Agent Status ID";
+$text['label-dialplan_agent_status_id']['en-us'] = "Set Agent Status by Agent ID";
+$text['label-dialplan_agent_status_id']['en-gb'] = "Set Agent Status by Agent ID";
 $text['label-dialplan_agent_status_id']['ar-eg'] = "معرف حالة الوكيل";
 $text['label-dialplan_agent_status_id']['de-at'] = "Agentenstatus-ID";
 $text['label-dialplan_agent_status_id']['de-ch'] = "Agentenstatus-ID";
@@ -2669,12 +2669,12 @@ $text['label-dialplan_agent_status_id']['ru-ru'] = "ID Статуса Агент
 $text['label-dialplan_agent_status_id']['sv-se'] = "Agentstatus-ID";
 $text['label-dialplan_agent_status_id']['uk-ua'] = "ID Статусу Агента";
 $text['label-dialplan_agent_status_id']['tr-tr'] = "Temsilci Durum Kimliği";
-$text['label-dialplan_agent_status_id']['zh-cn'] = "坐席状态ID";
+$text['label-dialplan_agent_status_id']['zh-cn'] = "按座席 ID 设置状态";
 $text['label-dialplan_agent_status_id']['ja-jp'] = "エージェントステータスID";
 $text['label-dialplan_agent_status_id']['ko-kr'] = "상담원 상태 ID";
 
-$text['description-dialplan_agent_status_id']['en-us'] = "Dial \${number} to set the agent status.";
-$text['description-dialplan_agent_status_id']['en-gb'] = "Dial \${number} to set the agent status.";
+$text['description-dialplan_agent_status_id']['en-us'] = "Dial \${number} and enter your agent ID when prompted to set your status.";
+$text['description-dialplan_agent_status_id']['en-gb'] = "Dial \${number} and enter your agent ID when prompted to set your status.";
 $text['description-dialplan_agent_status_id']['ar-eg'] = "اتصل بـ \${number} لتعيين حالة الوكيل.";
 $text['description-dialplan_agent_status_id']['de-at'] = "Wählen Sie \${number}, um den Agentenstatus festzulegen.";
 $text['description-dialplan_agent_status_id']['de-ch'] = "Wählen Sie \${number}, um den Agentenstatus festzulegen.";
@@ -2696,7 +2696,7 @@ $text['description-dialplan_agent_status_id']['ru-ru'] = "Наберите \${nu
 $text['description-dialplan_agent_status_id']['sv-se'] = "Ring \${number} för att ställa in agentstatusen.";
 $text['description-dialplan_agent_status_id']['uk-ua'] = "Наберіть \${number}, щоб встановити статус агента.";
 $text['description-dialplan_agent_status_id']['tr-tr'] = "Temsilci durumunu ayarlamak için \${number} tuşlayın.";
-$text['description-dialplan_agent_status_id']['zh-cn'] = "拨打 \${number} 设置坐席状态。";
+$text['description-dialplan_agent_status_id']['zh-cn'] = "拨 \${number}，按提示输入座席 ID 并设置座席状态。";
 $text['description-dialplan_agent_status_id']['ja-jp'] = "\${number} をダイヤルしてエージェントのステータスを設定します。";
 $text['description-dialplan_agent_status_id']['ko-kr'] = "\${number}를 눌러 상담원 상태를 설정하세요.";
 $text['description-dialplan_agent_status_id']['ko-kr'] = "";
@@ -2724,7 +2724,7 @@ $text['label-dialplan_agent_status_break']['ru-ru'] = "Перерыв Стату
 $text['label-dialplan_agent_status_break']['sv-se'] = "Agentstatus Paus";
 $text['label-dialplan_agent_status_break']['uk-ua'] = "Перерва Статусу Агента";
 $text['label-dialplan_agent_status_break']['tr-tr'] = "Temsilci Durum Molası";
-$text['label-dialplan_agent_status_break']['zh-cn'] = "坐席状态休息";
+$text['label-dialplan_agent_status_break']['zh-cn'] = "座席小休状态";
 $text['label-dialplan_agent_status_break']['ja-jp'] = "エージェントステータス休憩";
 $text['label-dialplan_agent_status_break']['ko-kr'] = "상담원 상태 휴식";
 
@@ -2751,7 +2751,7 @@ $text['description-dialplan_agent_status_break']['ru-ru'] = "Наберите \$
 $text['description-dialplan_agent_status_break']['sv-se'] = "Ring \${number} för att växla agentens pausstatus.";
 $text['description-dialplan_agent_status_break']['uk-ua'] = "Наберіть \${number}, щоб переключити статус перерви агента.";
 $text['description-dialplan_agent_status_break']['tr-tr'] = "Temsilci mola durumunu değiştirmek için \${number} tuşlayın.";
-$text['description-dialplan_agent_status_break']['zh-cn'] = "拨打 \${number} 切换坐席休息状态。";
+$text['description-dialplan_agent_status_break']['zh-cn'] = "拨 \${number} 开始或结束座席小休。";
 $text['description-dialplan_agent_status_break']['ja-jp'] = "\${number} をダイヤルしてエージェントの休憩ステータスを切り替えます。";
 $text['description-dialplan_agent_status_break']['ko-kr'] = "\${number}를 눌러 상담원 휴식 상태를 전환하세요.";
 
@@ -2778,7 +2778,7 @@ $text['label-dialplan_call_center_login']['ru-ru'] = "Вход в Колл-Це�
 $text['label-dialplan_call_center_login']['sv-se'] = "Callcenter Inloggning";
 $text['label-dialplan_call_center_login']['uk-ua'] = "Вхід до Колл-Центру";
 $text['label-dialplan_call_center_login']['tr-tr'] = "Çağrı Merkezi Girişi";
-$text['label-dialplan_call_center_login']['zh-cn'] = "呼叫中心登录";
+$text['label-dialplan_call_center_login']['zh-cn'] = "呼叫中心签入";
 $text['label-dialplan_call_center_login']['ja-jp'] = "コールセンターログイン";
 $text['label-dialplan_call_center_login']['ko-kr'] = "콜센터 로그인";
 
@@ -2805,7 +2805,7 @@ $text['description-dialplan_call_center_login']['ru-ru'] = "Функция вх�
 $text['description-dialplan_call_center_login']['sv-se'] = "Inloggningsfunktion för callcenter.";
 $text['description-dialplan_call_center_login']['uk-ua'] = "Функція входу для колл-центру.";
 $text['description-dialplan_call_center_login']['tr-tr'] = "Çağrı merkezi için giriş özelliği.";
-$text['description-dialplan_call_center_login']['zh-cn'] = "呼叫中心的登录功能。";
+$text['description-dialplan_call_center_login']['zh-cn'] = "呼叫中心的座席签入功能。";
 $text['description-dialplan_call_center_login']['ja-jp'] = "コールセンターのログイン機能。";
 $text['description-dialplan_call_center_login']['ko-kr'] = "콜센터의 로그인 기능입니다.";
 
@@ -2836,8 +2836,8 @@ $text['label-dialplan_eavesdrop']['zh-cn'] = "监听";
 $text['label-dialplan_eavesdrop']['ja-jp'] = "盗聴";
 $text['label-dialplan_eavesdrop']['ko-kr'] = "도첨";
 
-$text['description-dialplan_eavesdrop']['en-us'] = "Dial \${number} followed by the extension number to eavesdrop on that extension. You will be prompted for a PIN before eavesdrop is established.";
-$text['description-dialplan_eavesdrop']['en-gb'] = "Dial \${number} followed by the extension number to eavesdrop on that extension. You will be prompted for a PIN before eavesdrop is established.";
+$text['description-dialplan_eavesdrop']['en-us'] = "Dial \${number}, replacing [ext] with the extension to monitor. You will be prompted for a PIN before monitoring begins.";
+$text['description-dialplan_eavesdrop']['en-gb'] = "Dial \${number}, replacing [ext] with the extension to monitor. You will be prompted for a PIN before monitoring begins.";
 $text['description-dialplan_eavesdrop']['ar-eg'] = "اتصل بـ \${number} متبوعًا برقم التحويلة للتنصت على ذلك التحويلة. ستتم مطالبتك بإدخال رمز PIN قبل إنشاء التنصت.";
 $text['description-dialplan_eavesdrop']['de-at'] = "Wählen Sie \${number} gefolgt von der Nebenstellennummer, um diese Nebenstelle abzuhören. Sie werden vor dem Mithören zur Eingabe einer PIN aufgefordert.";
 $text['description-dialplan_eavesdrop']['de-ch'] = "Wählen Sie \${number} gefolgt von der Nebenstellennummer, um diese Nebenstelle abzuhören. Sie werden vor dem Mithören zur Eingabe einer PIN aufgefordert.";
@@ -2859,7 +2859,7 @@ $text['description-dialplan_eavesdrop']['ru-ru'] = "Наберите \${number},
 $text['description-dialplan_eavesdrop']['sv-se'] = "Ring \${number} följt av anknytningsnumret för att avlyssna den anknytningen. Du kommer att uppmanas att ange en PIN innan avlyssningen startar.";
 $text['description-dialplan_eavesdrop']['uk-ua'] = "Наберіть \${number}, потім номер внутрішнього, щоб прослуховувати цей внутрішній. Перед початком прослуховування вас попросять ввести PIN.";
 $text['description-dialplan_eavesdrop']['tr-tr'] = "Bu dahili numarayı dinlemek için \${number} ve ardından dahili numarasını tuşlayın. Dinleme başlamadan önce PIN girmeniz istenecektir.";
-$text['description-dialplan_eavesdrop']['zh-cn'] = "拨打 \${number} 然后拨打分机号码来监听该分机。在建立监听之前，您将被要求输入 PIN。";
+$text['description-dialplan_eavesdrop']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为要监听的分机号。开始监听前，系统会提示输入 PIN 码。";
 $text['description-dialplan_eavesdrop']['ja-jp'] = "\${number} に続いて内線番号をダイヤルして、その内線を盗聴します。盗聴を開始する前に PIN の入力を求められます。";
 $text['description-dialplan_eavesdrop']['ko-kr'] = "\${number}를 누른 후 내선 번호를 눌러 해당 내선을 도첨하세요. 도첨이 설정되기 전에 PIN을 입력하라는 메시지가 표시됩니다.";
 
@@ -2886,12 +2886,12 @@ $text['label-dialplan_disa']['ru-ru'] = "DISA";
 $text['label-dialplan_disa']['sv-se'] = "DISA";
 $text['label-dialplan_disa']['uk-ua'] = "DISA";
 $text['label-dialplan_disa']['tr-tr'] = "DISA";
-$text['label-dialplan_disa']['zh-cn'] = "DISA";
+$text['label-dialplan_disa']['zh-cn'] = "直接接入系统（DISA）";
 $text['label-dialplan_disa']['ja-jp'] = "DISA";
 $text['label-dialplan_disa']['ko-kr'] = "DISA";
 
-$text['description-dialplan_disa']['en-us'] = "Dialing \${number} allows remote caller with the correct PIN number to make calls.";
-$text['description-dialplan_disa']['en-gb'] = "Dialing \${number} allows remote caller with the correct PIN number to make calls.";
+$text['description-dialplan_disa']['en-us'] = "Remote callers can dial \${number} and enter the correct PIN to make calls through the system.";
+$text['description-dialplan_disa']['en-gb'] = "Remote callers can dial \${number} and enter the correct PIN to make calls through the system.";
 $text['description-dialplan_disa']['ar-eg'] = "يتيح الاتصال بـ \${number} للمتصل عن بُعد مع رقم PIN الصحيح إجراء مكالمات.";
 $text['description-dialplan_disa']['de-at'] = "Durch Wählen von \${number} kann ein externer Anrufer mit der richtigen PIN Anrufe tätigen.";
 $text['description-dialplan_disa']['de-ch'] = "Durch Wählen von \${number} kann ein externer Anrufer mit der richtigen PIN Anrufe tätigen.";
@@ -2913,7 +2913,7 @@ $text['description-dialplan_disa']['ru-ru'] = "Набор \${number} позво�
 $text['description-dialplan_disa']['sv-se'] = "Att ringa \${number} tillåter en fjärranropare med rätt PIN-kod att ringa samtal.";
 $text['description-dialplan_disa']['uk-ua'] = "Набір \${number} дозволяє віддаленому абоненту з правильним PIN-кодом здійснювати дзвінки.";
 $text['description-dialplan_disa']['tr-tr'] = "\${number} tuşlamak, doğru PIN numarasına sahip uzak arayanların arama yapmasına izin verir.";
-$text['description-dialplan_disa']['zh-cn'] = "拨打 \${number} 允许具有正确 PIN 号码的远程呼叫者拨打电话。";
+$text['description-dialplan_disa']['zh-cn'] = "外部主叫方拨 \${number} 并输入正确的 PIN 码后，即可通过本系统拨打电话。";
 $text['description-dialplan_disa']['ja-jp'] = "\${number} をダイヤルすると、正しい PIN 番号を持つリモート発信者が通話できます。";
 $text['description-dialplan_disa']['ko-kr'] = "\${number}를 누르면 올바른 PIN 번호를 가진 원격 발신자가 전화를 걸 수 있습니다.";
 
@@ -2940,7 +2940,7 @@ $text['label-dialplan_directory']['ru-ru'] = "Справочник";
 $text['label-dialplan_directory']['sv-se'] = "Katalog";
 $text['label-dialplan_directory']['uk-ua'] = "Довідник";
 $text['label-dialplan_directory']['tr-tr'] = "Rehber";
-$text['label-dialplan_directory']['zh-cn'] = "目录";
+$text['label-dialplan_directory']['zh-cn'] = "企业电话簿";
 $text['label-dialplan_directory']['ja-jp'] = "ディレクトリ";
 $text['label-dialplan_directory']['ko-kr'] = "디렉토리";
 
@@ -2967,7 +2967,7 @@ $text['description-dialplan_directory']['ru-ru'] = "Наберите \${number},
 $text['description-dialplan_directory']['sv-se'] = "Ring \${number} för att använda företagskatalogen.";
 $text['description-dialplan_directory']['uk-ua'] = "Наберіть \${number}, щоб скористатися довідником компанії.";
 $text['description-dialplan_directory']['tr-tr'] = "Şirket rehberini kullanmak için \${number} tuşlayın.";
-$text['description-dialplan_directory']['zh-cn'] = "拨打 \${number} 使用公司目录。";
+$text['description-dialplan_directory']['zh-cn'] = "拨 \${number} 使用企业电话簿。";
 $text['description-dialplan_directory']['ja-jp'] = "\${number} をダイヤルして会社のディレクトリを使用します。";
 $text['description-dialplan_directory']['ko-kr'] = "\${number}를 눌러 회사 디렉토리를 사용하세요.";
 
@@ -2994,12 +2994,12 @@ $text['label-dialplan_call_privacy']['ru-ru'] = "Конфиденциально�
 $text['label-dialplan_call_privacy']['sv-se'] = "Samtals Sekretess";
 $text['label-dialplan_call_privacy']['uk-ua'] = "Конфіденційність Дзвінка";
 $text['label-dialplan_call_privacy']['tr-tr'] = "Çağrı Gizliliği";
-$text['label-dialplan_call_privacy']['zh-cn'] = "呼叫隐私";
+$text['label-dialplan_call_privacy']['zh-cn'] = "主叫号码保密";
 $text['label-dialplan_call_privacy']['ja-jp'] = "通話プライバシー";
 $text['label-dialplan_call_privacy']['ko-kr'] = "통화 개인정보 보호";
 
-$text['description-dialplan_call_privacy']['en-us'] = "Dial \${number} followed by the number you wish to dial out to enable caller ID privacy mode.";
-$text['description-dialplan_call_privacy']['en-gb'] = "Dial \${number} followed by the number you wish to dial out to enable caller ID privacy mode.";
+$text['description-dialplan_call_privacy']['en-us'] = "Dial \${number}, replacing [d+] with the destination number, to hide your caller ID.";
+$text['description-dialplan_call_privacy']['en-gb'] = "Dial \${number}, replacing [d+] with the destination number, to hide your caller ID.";
 $text['description-dialplan_call_privacy']['ar-eg'] = "اتصل بـ \${number} متبوعًا بالرقم الذي تريد الاتصال به لتمكين وضع خصوصية هوية المتصل.";
 $text['description-dialplan_call_privacy']['de-at'] = "Wählen Sie \${number} gefolgt von der Nummer, um den Anrufer-ID-Datenschutzmodus zu aktivieren.";
 $text['description-dialplan_call_privacy']['de-ch'] = "Wählen Sie \${number} gefolgt von der Nummer, um den Anrufer-ID-Datenschutzmodus zu aktivieren.";
@@ -3021,7 +3021,7 @@ $text['description-dialplan_call_privacy']['ru-ru'] = "Наберите \${numbe
 $text['description-dialplan_call_privacy']['sv-se'] = "Ring \${number} följt av numret du vill ringa för att aktivera sekretess för uppringnings-ID.";
 $text['description-dialplan_call_privacy']['uk-ua'] = "Наберіть \${number}, потім номер, який хочете набрати, щоб увімкнути режим конфіденційності ідентифікатора абонента.";
 $text['description-dialplan_call_privacy']['tr-tr'] = "Arayan kimliği gizlilik modunu etkinleştirmek için \${number} ve ardından aramak istediğiniz numarayı tuşlayın.";
-$text['description-dialplan_call_privacy']['zh-cn'] = "拨打 \${number} 然后拨打您想要拨出的号码，以启用来电显示隐私模式。";
+$text['description-dialplan_call_privacy']['zh-cn'] = "按 \${number} 的格式拨号，将 [d+] 替换为被叫号码，即可隐藏主叫号码。";
 $text['description-dialplan_call_privacy']['ja-jp'] = "\${number} に続いて発信したい番号をダイヤルして、発信者IDプライバシーモードを有効にします。";
 $text['description-dialplan_call_privacy']['ko-kr'] = "\${number}를 누른 후 전화하려는 번호를 눌러 발신자 ID 개인정보 보호 모드를 활성화하세요.";
 
@@ -3052,8 +3052,8 @@ $text['label-dialplan_call_return']['zh-cn'] = "回拨";
 $text['label-dialplan_call_return']['ja-jp'] = "コールバック";
 $text['label-dialplan_call_return']['ko-kr'] = "통화 반환";
 
-$text['description-dialplan_call_return']['en-us'] = "Dial \${number} to call the last caller in to your PBX.";
-$text['description-dialplan_call_return']['en-gb'] = "Dial \${number} to call the last caller in to your PBX.";
+$text['description-dialplan_call_return']['en-us'] = "Dial \${number} to call back the last person who called your extension.";
+$text['description-dialplan_call_return']['en-gb'] = "Dial \${number} to call back the last person who called your extension.";
 $text['description-dialplan_call_return']['ar-eg'] = "اتصل بـ \${number} للاتصال بآخر متصل إلى نظام PBX الخاص بك.";
 $text['description-dialplan_call_return']['de-at'] = "Wählen Sie \${number}, um den letzten Anrufer an Ihre Telefonanlage zurückzurufen.";
 $text['description-dialplan_call_return']['de-ch'] = "Wählen Sie \${number}, um den letzten Anrufer an Ihre Telefonanlage zurückzurufen.";
@@ -3075,7 +3075,7 @@ $text['description-dialplan_call_return']['ru-ru'] = "Наберите \${number
 $text['description-dialplan_call_return']['sv-se'] = "Ring \${number} för att ringa tillbaka den senaste uppringaren till din PBX.";
 $text['description-dialplan_call_return']['uk-ua'] = "Наберіть \${number}, щоб передзвонити останньому абоненту, що дзвонив на вашу АТС.";
 $text['description-dialplan_call_return']['tr-tr'] = "PBX'inize son arayanı aramak için \${number} tuşlayın.";
-$text['description-dialplan_call_return']['zh-cn'] = "拨打 \${number} 回拨最后一个呼入您 PBX 的来电者。";
+$text['description-dialplan_call_return']['zh-cn'] = "拨 \${number} 回拨最近一次呼入本分机的号码。";
 $text['description-dialplan_call_return']['ja-jp'] = "\${number} をダイヤルして、PBXへの最後の発信者にコールバックします。";
 $text['description-dialplan_call_return']['ko-kr'] = "\${number}를 눌러 PBX에 마지막으로 전화한 발신자에게 다시 전화하세요.";
 
@@ -3106,8 +3106,8 @@ $text['label-dialplan_call_forward']['zh-cn'] = "呼叫转移";
 $text['label-dialplan_call_forward']['ja-jp'] = "転送";
 $text['label-dialplan_call_forward']['ko-kr'] = "전화 전환";
 
-$text['description-dialplan_call_forward']['en-us'] = "Dial *72 to toggle call forwarding on your extension. If you have not set a number you will be prompted for the number. Dial *73 to disable call forwarding for your extension. Dial *74 to set a new call forwarding number. You will be prompted to dial the number you wish to forward to. If call forwarding is already enabled, call forwarding will be cancelled.";
-$text['description-dialplan_call_forward']['en-gb'] = "Dial *72 to toggle call forwarding on your extension. If you have not set a number you will be prompted for the number. Dial *73 to disable call forwarding for your extension. Dial *74 to set a new call forwarding number. You will be prompted to dial the number you wish to forward to. If call forwarding is already enabled, call forwarding will be cancelled.";
+$text['description-dialplan_call_forward']['en-us'] = "Dial *72 to enable call forwarding on your extension. Enter the forwarding number when prompted. Dial *73 to disable forwarding or *74 to toggle it on or off.";
+$text['description-dialplan_call_forward']['en-gb'] = "Dial *72 to enable call forwarding on your extension. Enter the forwarding number when prompted. Dial *73 to disable forwarding or *74 to toggle it on or off.";
 $text['description-dialplan_call_forward']['ar-eg'] = "اتصل بـ *72 لتبديل تحويل المكالمات على رقمك الداخلي. إذا لم تقم بتعيين رقم، فسيُطلب منك إدخال الرقم. اتصل بـ *73 لتعطيل تحويل المكالمات. اتصل بـ *74 لتعيين رقم تحويل جديد.";
 $text['description-dialplan_call_forward']['de-at'] = "Wählen Sie *72, um die Anrufweiterleitung für Ihre Nebenstelle umzuschalten. Wenn Sie keine Nummer festgelegt haben, werden Sie zur Eingabe aufgefordert. Wählen Sie *73, um die Anrufweiterleitung zu deaktivieren. Wählen Sie *74, um eine neue Weiterleitungsnummer festzulegen.";
 $text['description-dialplan_call_forward']['de-ch'] = "Wählen Sie *72, um die Anrufweiterleitung für Ihre Nebenstelle umzuschalten. Wenn Sie keine Nummer festgelegt haben, werden Sie zur Eingabe aufgefordert. Wählen Sie *73, um die Anrufweiterleitung zu deaktivieren. Wählen Sie *74, um eine neue Weiterleitungsnummer festzulegen.";
@@ -3129,7 +3129,7 @@ $text['description-dialplan_call_forward']['ru-ru'] = "Наберите *72 дл
 $text['description-dialplan_call_forward']['sv-se'] = "Ring *72 för att aktivera/inaktivera vidarekoppling. Ring *73 för att inaktivera. Ring *74 för att ställa in ett nytt vidarekopplingsnummer.";
 $text['description-dialplan_call_forward']['uk-ua'] = "Наберіть *72 для вмикання/вимикання переадресації. Наберіть *73 для вимикання. Наберіть *74 для встановлення нового номера переадресації.";
 $text['description-dialplan_call_forward']['tr-tr'] = "Çağrı yönlendirmeyi açmak/kapatmak için *72'yi tuşlayın. Kapatmak için *73'u tuşlayın. Yeni bir yönlendirme numarası ayarlamak için *74'ü tuşlayın.";
-$text['description-dialplan_call_forward']['zh-cn'] = "拨打 *72 切换呼叫转移。拨打 *73 禁用呼叫转移。拨打 *74 设置新的转移号码。";
+$text['description-dialplan_call_forward']['zh-cn'] = "拨 *72 开启本分机的呼叫转移，按提示输入转移号码。拨 *73 关闭呼叫转移。拨 *74 切换呼叫转移的开关状态。";
 $text['description-dialplan_call_forward']['ja-jp'] = "*72 をダイヤルして転送を切り替えます。*73 で無効化。*74 で新しい転送番号を設定します。";
 $text['description-dialplan_call_forward']['ko-kr'] = "*72를 눌러 전화 전환을 전환합니다. *73을 눌러 비활성화합니다. *74를 눌러 새 전환 번호를 설정합니다.";
 
@@ -3156,7 +3156,7 @@ $text['label-dialplan_recordings']['ru-ru'] = "Записи";
 $text['label-dialplan_recordings']['sv-se'] = "Inspelningar";
 $text['label-dialplan_recordings']['uk-ua'] = "Записи";
 $text['label-dialplan_recordings']['tr-tr'] = "Kayıtlar";
-$text['label-dialplan_recordings']['zh-cn'] = "录音";
+$text['label-dialplan_recordings']['zh-cn'] = "录音文件";
 $text['label-dialplan_recordings']['ja-jp'] = "録音";
 $text['label-dialplan_recordings']['ko-kr'] = "녹음";
 
@@ -3183,7 +3183,7 @@ $text['description-dialplan_recordings']['ru-ru'] = "Наберите \${number}
 $text['description-dialplan_recordings']['sv-se'] = "Ring \${number} för att skapa inspelningar från din anknytning. Du kan bli ombedd att ange en PIN.";
 $text['description-dialplan_recordings']['uk-ua'] = "Наберіть \${number}, щоб створити записи з вашого внутрішнього. Можливо, знадобиться ввести PIN.";
 $text['description-dialplan_recordings']['tr-tr'] = "Dahili numaranızdan kayıtlar oluşturmak için \${number} tuşlayın. PIN girmeniz istenebilir.";
-$text['description-dialplan_recordings']['zh-cn'] = "拨打 \${number} 从您的分机创建录音。可能会提示您输入 PIN。";
+$text['description-dialplan_recordings']['zh-cn'] = "拨 \${number}，通过分机创建录音文件。系统可能会提示输入 PIN 码。";
 $text['description-dialplan_recordings']['ja-jp'] = "\${number} をダイヤルして内線から録音を作成します。PINの入力を求められる場合があります。";
 $text['description-dialplan_recordings']['ko-kr'] = "\${number}를 눌러 내선에서 녹음을 생성하세요. PIN을 입력하라는 메시지가 표시될 수 있습니다.";
 
@@ -3210,7 +3210,7 @@ $text['label-dialplan_ring_group_forward']['ru-ru'] = "Переадресаци�
 $text['label-dialplan_ring_group_forward']['sv-se'] = "Ringgruppvidarekoppling";
 $text['label-dialplan_ring_group_forward']['uk-ua'] = "Переадресація Групи Дзвінків";
 $text['label-dialplan_ring_group_forward']['tr-tr'] = "Çalma Grubu Yönlendirme";
-$text['label-dialplan_ring_group_forward']['zh-cn'] = "振铃组转移";
+$text['label-dialplan_ring_group_forward']['zh-cn'] = "振铃组呼叫转移";
 $text['label-dialplan_ring_group_forward']['ja-jp'] = "リンググループ転送";
 $text['label-dialplan_ring_group_forward']['ko-kr'] = "링 그룹 전환";
 
@@ -3237,7 +3237,7 @@ $text['description-dialplan_ring_group_forward']['ru-ru'] = "";
 $text['description-dialplan_ring_group_forward']['sv-se'] = "";
 $text['description-dialplan_ring_group_forward']['uk-ua'] = "";
 $text['description-dialplan_ring_group_forward']['tr-tr'] = "";
-$text['description-dialplan_ring_group_forward']['zh-cn'] = "";
+$text['description-dialplan_ring_group_forward']['zh-cn'] = "拨 \${number} 开启或关闭振铃组呼叫转移。";
 $text['description-dialplan_ring_group_forward']['ja-jp'] = "";
 $text['description-dialplan_ring_group_forward']['ko-kr'] = "";
 
@@ -3291,7 +3291,7 @@ $text['description-dialplan_do_not_disturb']['ru-ru'] = "";
 $text['description-dialplan_do_not_disturb']['sv-se'] = "";
 $text['description-dialplan_do_not_disturb']['uk-ua'] = "";
 $text['description-dialplan_do_not_disturb']['tr-tr'] = "";
-$text['description-dialplan_do_not_disturb']['zh-cn'] = "";
+$text['description-dialplan_do_not_disturb']['zh-cn'] = "拨 *77 切换免打扰状态，拨 *78 开启免打扰，拨 *79 关闭免打扰。";
 $text['description-dialplan_do_not_disturb']['ja-jp'] = "";
 $text['description-dialplan_do_not_disturb']['ko-kr'] = "";
 
@@ -3318,12 +3318,12 @@ $text['label-dialplan_group_intercept']['ru-ru'] = "Перехват Групп�
 $text['label-dialplan_group_intercept']['sv-se'] = "Gruppavlyssning";
 $text['label-dialplan_group_intercept']['uk-ua'] = "Перехоплення Групи";
 $text['label-dialplan_group_intercept']['tr-tr'] = "Grup Yakalama";
-$text['label-dialplan_group_intercept']['zh-cn'] = "组截排";
+$text['label-dialplan_group_intercept']['zh-cn'] = "组内代接";
 $text['label-dialplan_group_intercept']['ja-jp'] = "グループピックアップ";
 $text['label-dialplan_group_intercept']['ko-kr'] = "그룹 가로채기";
 
-$text['description-dialplan_group_intercept']['en-us'] = "Dial \${number} to intercept a call group. You may be prompted for a PIN to complete the intercept.";
-$text['description-dialplan_group_intercept']['en-gb'] = "Dial \${number} to intercept a call group. You may be prompted for a PIN to complete the intercept.";
+$text['description-dialplan_group_intercept']['en-us'] = "Dial \${number} to pick up a ringing call in your call group. You may be prompted for a PIN.";
+$text['description-dialplan_group_intercept']['en-gb'] = "Dial \${number} to pick up a ringing call in your call group. You may be prompted for a PIN.";
 $text['description-dialplan_group_intercept']['ar-eg'] = "";
 $text['description-dialplan_group_intercept']['de-at'] = "";
 $text['description-dialplan_group_intercept']['de-ch'] = "";
@@ -3345,7 +3345,7 @@ $text['description-dialplan_group_intercept']['ru-ru'] = "Наберите \${nu
 $text['description-dialplan_group_intercept']['sv-se'] = "Ring \${number} för att fanga (svara på) samtal som ringer på andra anknytningar.";
 $text['description-dialplan_group_intercept']['uk-ua'] = "Наберіть \${number}, щоб перехопити (прийняти) дзвінки, що надходять на інші внутрішні.";
 $text['description-dialplan_group_intercept']['tr-tr'] = "Diğer dahili numaralara gelen çağrıları yakalamak (cevaplamak) için \${number} tuşlayın.";
-$text['description-dialplan_group_intercept']['zh-cn'] = "拨打 \${number} 截排（接听）振铃到其他分机的电话。";
+$text['description-dialplan_group_intercept']['zh-cn'] = "拨 \${number} 代接呼叫组内的来电。系统可能会提示输入 PIN 码。";
 $text['description-dialplan_group_intercept']['ja-jp'] = "\${number} をダイヤルして他の内線にかかってきている通話をピックアップします。";
 $text['description-dialplan_group_intercept']['ko-kr'] = "\${number}를 눌러 다른 내선에서 울리는 전화를 가로채기(받기)하세요.";
 
@@ -3399,7 +3399,7 @@ $text['description-dialplan_redial']['ru-ru'] = "Наберите \${number}, ч
 $text['description-dialplan_redial']['sv-se'] = "Ring \${number} för att ringa upp det senast uppringda numret.";
 $text['description-dialplan_redial']['uk-ua'] = "Наберіть \${number}, щоб передзвонити на останній набраний номер.";
 $text['description-dialplan_redial']['tr-tr'] = "Son aranan numarayı tekrar aramak için \${number} tuşlayın.";
-$text['description-dialplan_redial']['zh-cn'] = "拨打 \${number} 重拨最后拨打的号码。";
+$text['description-dialplan_redial']['zh-cn'] = "拨 \${number} 重拨上次拨出的号码。";
 $text['description-dialplan_redial']['ja-jp'] = "\${number} をダイヤルして最後にかけた番号にリダイヤルします。";
 $text['description-dialplan_redial']['ko-kr'] = "\${number}를 눌러 마지막으로 건 번호로 다시 겁니다.";
 
@@ -3426,12 +3426,12 @@ $text['label-dialplan_page_extension']['ru-ru'] = "Вызов Добавочно
 $text['label-dialplan_page_extension']['sv-se'] = "Personsök Anknytning";
 $text['label-dialplan_page_extension']['uk-ua'] = "Виклик Внутрішнього";
 $text['label-dialplan_page_extension']['tr-tr'] = "Dahiliyi Çağır";
-$text['label-dialplan_page_extension']['zh-cn'] = "呼叫分机";
+$text['label-dialplan_page_extension']['zh-cn'] = "分机广播";
 $text['label-dialplan_page_extension']['ja-jp'] = "内線ページング";
 $text['label-dialplan_page_extension']['ko-kr'] = "내선 페이지";
 
-$text['description-dialplan_page_extension']['en-us'] = "Dial \${number} followed by the extension to page a single extension.";
-$text['description-dialplan_page_extension']['en-gb'] = "Dial \${number} followed by the extension to page a single extension.";
+$text['description-dialplan_page_extension']['en-us'] = "Dial \${number}, replacing [ext] with the extension to page.";
+$text['description-dialplan_page_extension']['en-gb'] = "Dial \${number}, replacing [ext] with the extension to page.";
 $text['description-dialplan_page_extension']['ar-eg'] = "اتصل بـ \${number} متبوعًا بالرقم الداخلي لنداء رقم داخلي واحد.";
 $text['description-dialplan_page_extension']['de-at'] = "Wählen Sie \${number} gefolgt von der Nebenstelle, um eine Durchsage an eine einzelne Nebenstelle zu machen.";
 $text['description-dialplan_page_extension']['de-ch'] = "Wählen Sie \${number} gefolgt von der Nebenstelle, um eine Durchsage an eine einzelne Nebenstelle zu machen.";
@@ -3453,7 +3453,7 @@ $text['description-dialplan_page_extension']['ru-ru'] = "Наберите \${num
 $text['description-dialplan_page_extension']['sv-se'] = "Ring \${number} följt av anknytningen för att personsöka en enda anknytning.";
 $text['description-dialplan_page_extension']['uk-ua'] = "Наберіть \${number}, потім внутрішній номер для виклику одного внутрішнього.";
 $text['description-dialplan_page_extension']['tr-tr'] = "Tek bir dahiliyi çağırmak için \${number}'ı ve ardından dahili numarayı tuşlayın.";
-$text['description-dialplan_page_extension']['zh-cn'] = "拨打 \${number} 加分机号呼叫单个分机。";
+$text['description-dialplan_page_extension']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为目标分机号，即可向该分机广播。";
 $text['description-dialplan_page_extension']['ja-jp'] = "\${number} に続けて内線番号をダイヤルして単一の内線をページングします。";
 $text['description-dialplan_page_extension']['ko-kr'] = "\${number}를 누르고 내선 번호를 눌러 단일 내선을 페이지합니다.";
 
@@ -3480,7 +3480,7 @@ $text['label-dialplan_emergency_recent_calls']['ru-ru'] = "Последние Э
 $text['label-dialplan_emergency_recent_calls']['sv-se'] = "Senaste Nödsamtal";
 $text['label-dialplan_emergency_recent_calls']['uk-ua'] = "Останні Екстрені Дзвінки";
 $text['label-dialplan_emergency_recent_calls']['tr-tr'] = "Son Acil Aramalar";
-$text['label-dialplan_emergency_recent_calls']['zh-cn'] = "最近紧急呼叫";
+$text['label-dialplan_emergency_recent_calls']['zh-cn'] = "近期紧急呼叫";
 $text['label-dialplan_emergency_recent_calls']['ja-jp'] = "最近の緊急通話";
 $text['label-dialplan_emergency_recent_calls']['ko-kr'] = "최근 긴급 통화";
 
@@ -3507,7 +3507,7 @@ $text['description-dialplan_emergency_recent_calls']['ru-ru'] = "Наберит�
 $text['description-dialplan_emergency_recent_calls']['sv-se'] = "Ring \${number} för att lyssna på de anknytningar som har ringt larmnumret.";
 $text['description-dialplan_emergency_recent_calls']['uk-ua'] = "Наберіть \${number}, щоб прослухати внутрішні, які дзвонили на екстрений номер.";
 $text['description-dialplan_emergency_recent_calls']['tr-tr'] = "Acil numarayı arayan dahili numaraları dinlemek için \${number} tuşlayın.";
-$text['description-dialplan_emergency_recent_calls']['zh-cn'] = "拨打 \${number} 收听已拨打紧急号码的分机。";
+$text['description-dialplan_emergency_recent_calls']['zh-cn'] = "拨 \${number} 收听最近拨打紧急号码的分机号和拨打时间。";
 $text['description-dialplan_emergency_recent_calls']['ja-jp'] = "\${number} をダイヤルして緊急番号にかけた内線を確認します。";
 $text['description-dialplan_emergency_recent_calls']['ko-kr'] = "\${number}를 눌러 긴급 번호로 전화한 내선을 들으세요.";
 
@@ -3534,7 +3534,7 @@ $text['label-dialplan_talking_clock_time']['ru-ru'] = "Говорящие Час
 $text['label-dialplan_talking_clock_time']['sv-se'] = "Talande Klocka - Tid";
 $text['label-dialplan_talking_clock_time']['uk-ua'] = "Говорящий Годинник - Час";
 $text['label-dialplan_talking_clock_time']['tr-tr'] = "Konuşan Saat - Zaman";
-$text['label-dialplan_talking_clock_time']['zh-cn'] = "语音报时 - 时间";
+$text['label-dialplan_talking_clock_time']['zh-cn'] = "语音报时";
 $text['label-dialplan_talking_clock_time']['ja-jp'] = "時報 - 時刻";
 $text['label-dialplan_talking_clock_time']['ko-kr'] = "음성 시계 - 시간";
 
@@ -3561,7 +3561,7 @@ $text['description-dialplan_talking_clock_time']['ru-ru'] = "Наберите \$
 $text['description-dialplan_talking_clock_time']['sv-se'] = "Ring \${number} för att höra aktuell tid.";
 $text['description-dialplan_talking_clock_time']['uk-ua'] = "Наберіть \${number}, щоб почути поточний час.";
 $text['description-dialplan_talking_clock_time']['tr-tr'] = "Geçerli saati duymak için \${number} tuşlayın.";
-$text['description-dialplan_talking_clock_time']['zh-cn'] = "拨打 \${number} 收听当前时间。";
+$text['description-dialplan_talking_clock_time']['zh-cn'] = "拨 \${number} 收听当前时间。";
 $text['description-dialplan_talking_clock_time']['ja-jp'] = "\${number} をダイヤルして現在の時刻を確認します。";
 $text['description-dialplan_talking_clock_time']['ko-kr'] = "\${number}를 눌러 현재 시간을 들으세요.";
 
@@ -3588,7 +3588,7 @@ $text['label-dialplan_talking_clock_date']['ru-ru'] = "Говорящие Час
 $text['label-dialplan_talking_clock_date']['sv-se'] = "Talande Klocka - Datum";
 $text['label-dialplan_talking_clock_date']['uk-ua'] = "Говорящий Годинник - Дата";
 $text['label-dialplan_talking_clock_date']['tr-tr'] = "Konuşan Saat - Tarih";
-$text['label-dialplan_talking_clock_date']['zh-cn'] = "语音报时 - 日期";
+$text['label-dialplan_talking_clock_date']['zh-cn'] = "语音播报日期";
 $text['label-dialplan_talking_clock_date']['ja-jp'] = "時報 - 日付";
 $text['label-dialplan_talking_clock_date']['ko-kr'] = "음성 시계 - 날짜";
 
@@ -3615,7 +3615,7 @@ $text['description-dialplan_talking_clock_date']['ru-ru'] = "Наберите \$
 $text['description-dialplan_talking_clock_date']['sv-se'] = "Ring \${number} för att höra aktuellt datum.";
 $text['description-dialplan_talking_clock_date']['uk-ua'] = "Наберіть \${number}, щоб почути поточну дату.";
 $text['description-dialplan_talking_clock_date']['tr-tr'] = "Geçerli tarihi duymak için \${number} tuşlayın.";
-$text['description-dialplan_talking_clock_date']['zh-cn'] = "拨打 \${number} 收听当前日期。";
+$text['description-dialplan_talking_clock_date']['zh-cn'] = "拨 \${number} 收听当前日期。";
 $text['description-dialplan_talking_clock_date']['ja-jp'] = "\${number} をダイヤルして現在の日付を確認します。";
 $text['description-dialplan_talking_clock_date']['ko-kr'] = "\${number}를 눌러 현재 날짜를 들으세요.";
 
@@ -3642,7 +3642,7 @@ $text['label-dialplan_talking_clock_date_and_time']['ru-ru'] = "Говорящи
 $text['label-dialplan_talking_clock_date_and_time']['sv-se'] = "Talande Klocka - Datum och Tid";
 $text['label-dialplan_talking_clock_date_and_time']['uk-ua'] = "Говорящий Годинник - Дата і Час";
 $text['label-dialplan_talking_clock_date_and_time']['tr-tr'] = "Konuşan Saat - Tarih ve Zaman";
-$text['label-dialplan_talking_clock_date_and_time']['zh-cn'] = "语音报时 - 日期和时间";
+$text['label-dialplan_talking_clock_date_and_time']['zh-cn'] = "语音播报日期和时间";
 $text['label-dialplan_talking_clock_date_and_time']['ja-jp'] = "時報 - 日付と時刻";
 $text['label-dialplan_talking_clock_date_and_time']['ko-kr'] = "음성 시계 - 날짜 및 시간";
 
@@ -3669,7 +3669,7 @@ $text['description-dialplan_talking_clock_date_and_time']['ru-ru'] = "Набер
 $text['description-dialplan_talking_clock_date_and_time']['sv-se'] = "Ring \${number} för att höra aktuellt datum och tid.";
 $text['description-dialplan_talking_clock_date_and_time']['uk-ua'] = "Наберіть \${number}, щоб почути поточну дату і час.";
 $text['description-dialplan_talking_clock_date_and_time']['tr-tr'] = "Geçerli tarih ve saati duymak için \${number} tuşlayın.";
-$text['description-dialplan_talking_clock_date_and_time']['zh-cn'] = "拨打 \${number} 收听当前日期和时间。";
+$text['description-dialplan_talking_clock_date_and_time']['zh-cn'] = "拨 \${number} 收听当前日期和时间。";
 $text['description-dialplan_talking_clock_date_and_time']['ja-jp'] = "\${number} をダイヤルして現在の日付と時刻を確認します。";
 $text['description-dialplan_talking_clock_date_and_time']['ko-kr'] = "\${number}를 눌러 현재 날짜와 시간을 들으세요.";
 
@@ -3696,7 +3696,7 @@ $text['label-dialplan_delay_echo']['ru-ru'] = "Задержанное Эхо";
 $text['label-dialplan_delay_echo']['sv-se'] = "Fördröjt Eko";
 $text['label-dialplan_delay_echo']['uk-ua'] = "Затримане Ехо";
 $text['label-dialplan_delay_echo']['tr-tr'] = "Gecikmeli Yankı";
-$text['label-dialplan_delay_echo']['zh-cn'] = "延迟回声";
+$text['label-dialplan_delay_echo']['zh-cn'] = "延时回声测试";
 $text['label-dialplan_delay_echo']['ja-jp'] = "遅延エコー";
 $text['label-dialplan_delay_echo']['ko-kr'] = "지연 에코";
 
@@ -3723,7 +3723,7 @@ $text['description-dialplan_delay_echo']['ru-ru'] = "Наберите \${number}
 $text['description-dialplan_delay_echo']['sv-se'] = "Ring \${number} för att testa ljud med fördröjd uppspelning.";
 $text['description-dialplan_delay_echo']['uk-ua'] = "Наберіть \${number}, щоб перевірити аудіо із затриманим відтворенням.";
 $text['description-dialplan_delay_echo']['tr-tr'] = "Gecikmeli oynatma ile sesi test etmek için \${number} tuşlayın.";
-$text['description-dialplan_delay_echo']['zh-cn'] = "拨打 \${number} 测试延迟播放的音频。";
+$text['description-dialplan_delay_echo']['zh-cn'] = "拨 \${number} 通过延时回放测试音频。";
 $text['description-dialplan_delay_echo']['ja-jp'] = "\${number} をダイヤルして遅延再生でオーディオをテストします。";
 $text['description-dialplan_delay_echo']['ko-kr'] = "\${number}를 눌러 지연 재생으로 오디오를 테스트하세요.";
 
@@ -3750,7 +3750,7 @@ $text['label-dialplan_echo']['ru-ru'] = "Эхо";
 $text['label-dialplan_echo']['sv-se'] = "Eko";
 $text['label-dialplan_echo']['uk-ua'] = "Ехо";
 $text['label-dialplan_echo']['tr-tr'] = "Yankı";
-$text['label-dialplan_echo']['zh-cn'] = "回声";
+$text['label-dialplan_echo']['zh-cn'] = "回声测试";
 $text['label-dialplan_echo']['ja-jp'] = "エコー";
 $text['label-dialplan_echo']['ko-kr'] = "에코";
 
@@ -3777,7 +3777,7 @@ $text['description-dialplan_echo']['ru-ru'] = "Наберите \${number}, чт
 $text['description-dialplan_echo']['sv-se'] = "Ring \${number} för att få tillbaka ditt ljud omedelbart. Användbart för att testa fördröjning mellan din anknytning och servern.";
 $text['description-dialplan_echo']['uk-ua'] = "Наберіть \${number}, щоб негайно почути ехо. Корисно для тестування затримки між вашим внутрішнім і сервером.";
 $text['description-dialplan_echo']['tr-tr'] = "Sesinizi hemen geri almak için \${number} tuşlayın. Dahili numaranız ile sunucu arasındaki gecikmeyi test etmek için kullanışlıdır.";
-$text['description-dialplan_echo']['zh-cn'] = "拨打 \${number} 立即得到您的音频回声。这对测试您的分机与服务器之间的延迟很有用。";
+$text['description-dialplan_echo']['zh-cn'] = "拨 \${number} 即时回放您的声音，可用于测试分机与服务器之间的时延。";
 $text['description-dialplan_echo']['ja-jp'] = "\${number} をダイヤルしてすぐにオーディオをエコーバックします。内線とサーバー間の遅延をテストするのに役立ちます。";
 $text['description-dialplan_echo']['ko-kr'] = "\${number}를 눌러 오디오를 즉시 들으세요. 내선과 서버 간의 지연을 테스트하는 데 유용합니다.";
 
@@ -3804,12 +3804,12 @@ $text['label-dialplan_milliwatt']['ru-ru'] = "Милливатт";
 $text['label-dialplan_milliwatt']['sv-se'] = "Milliwatt";
 $text['label-dialplan_milliwatt']['uk-ua'] = "Міліват";
 $text['label-dialplan_milliwatt']['tr-tr'] = "Miliwatt";
-$text['label-dialplan_milliwatt']['zh-cn'] = "毫瓦";
+$text['label-dialplan_milliwatt']['zh-cn'] = "毫瓦测试音";
 $text['label-dialplan_milliwatt']['ja-jp'] = "ミリワット";
 $text['label-dialplan_milliwatt']['ko-kr'] = "밀리와트";
 
-$text['description-dialplan_milliwatt']['en-us'] = "Dial \${number} to receive a test tone from the phone system. This is useful to test if the phone system can generate tones for touch-tone dialing.";
-$text['description-dialplan_milliwatt']['en-gb'] = "Dial \${number} to receive a test tone from the phone system. This is useful to test if the phone system can generate tones for touch-tone dialing.";
+$text['description-dialplan_milliwatt']['en-us'] = "Dial \${number} to hear a test tone and verify that the phone system can generate audio tones.";
+$text['description-dialplan_milliwatt']['en-gb'] = "Dial \${number} to hear a test tone and verify that the phone system can generate audio tones.";
 $text['description-dialplan_milliwatt']['ar-eg'] = "";
 $text['description-dialplan_milliwatt']['de-at'] = "";
 $text['description-dialplan_milliwatt']['de-ch'] = "Wählen Sie \${number}, um einen Testton vom Telefonsystem zu empfangen. Dies ist nützlich, um zu testen, ob das System Töne für Tonwahl erzeugen kann.";
@@ -3831,7 +3831,7 @@ $text['description-dialplan_milliwatt']['ru-ru'] = "Наберите \${number},
 $text['description-dialplan_milliwatt']['sv-se'] = "Ring \${number} för att ta emot en testton från telefonsystemet. Användbart för att testa tongenerering.";
 $text['description-dialplan_milliwatt']['uk-ua'] = "Наберіть \${number}, щоб отримати тестовий сигнал від телефонної системи. Корисно для перевірки генерації тонів.";
 $text['description-dialplan_milliwatt']['tr-tr'] = "Telefon sisteminden bir test tonu almak için \${number} tuşlayın. Ton üretimini test etmek için kullanışlıdır.";
-$text['description-dialplan_milliwatt']['zh-cn'] = "拨打 \${number} 从电话系统接收测试音。用于测试系统是否可以生成音频。";
+$text['description-dialplan_milliwatt']['zh-cn'] = "拨 \${number} 收听测试音，检查电话系统能否正常生成信号音。";
 $text['description-dialplan_milliwatt']['ja-jp'] = "\${number} をダイヤルして電話システムからテストトーンを受信します。トーン生成のテストに役立ちます。";
 $text['description-dialplan_milliwatt']['ko-kr'] = "\${number}를 눌러 전화 시스템에서 테스트 톤을 받으세요. 톤 생성을 테스트하는 데 유용합니다.";
 
@@ -3858,7 +3858,7 @@ $text['label-dialplan_tone_stream']['ru-ru'] = "Поток Тонов";
 $text['label-dialplan_tone_stream']['sv-se'] = "Tonström";
 $text['label-dialplan_tone_stream']['uk-ua'] = "Потік Тонів";
 $text['label-dialplan_tone_stream']['tr-tr'] = "Ton Akışı";
-$text['label-dialplan_tone_stream']['zh-cn'] = "音频流";
+$text['label-dialplan_tone_stream']['zh-cn'] = "信号音流";
 $text['label-dialplan_tone_stream']['ja-jp'] = "トーンストリーム";
 $text['label-dialplan_tone_stream']['ko-kr'] = "톤 스트림";
 
@@ -3885,7 +3885,7 @@ $text['description-dialplan_tone_stream']['ru-ru'] = "Наберите \${number
 $text['description-dialplan_tone_stream']['sv-se'] = "Ring \${number} för att testa generering av flera toner.";
 $text['description-dialplan_tone_stream']['uk-ua'] = "Наберіть \${number}, щоб перевірити генерацію багатотонових сигналів.";
 $text['description-dialplan_tone_stream']['tr-tr'] = "Çoklu ton üretimini test etmek için \${number} tuşlayın.";
-$text['description-dialplan_tone_stream']['zh-cn'] = "拨打 \${number} 测试多音生成。";
+$text['description-dialplan_tone_stream']['zh-cn'] = "拨 \${number} 测试多频信号音的生成。";
 $text['description-dialplan_tone_stream']['ja-jp'] = "\${number} をダイヤルしてマルチトーン生成をテストします。";
 $text['description-dialplan_tone_stream']['ko-kr'] = "\${number}를 눌러 다중 톤 생성을 테스트하세요.";
 
@@ -3912,7 +3912,7 @@ $text['label-dialplan_wake_up']['ru-ru'] = "Побудка";
 $text['label-dialplan_wake_up']['sv-se'] = "Väckning";
 $text['label-dialplan_wake_up']['uk-ua'] = "Побудка";
 $text['label-dialplan_wake_up']['tr-tr'] = "Uyandırma";
-$text['label-dialplan_wake_up']['zh-cn'] = "叫醒";
+$text['label-dialplan_wake_up']['zh-cn'] = "叫醒服务";
 $text['label-dialplan_wake_up']['ja-jp'] = "ウェイクアップ";
 $text['label-dialplan_wake_up']['ko-kr'] = "웨이크업 콜";
 
@@ -3939,7 +3939,7 @@ $text['description-dialplan_wake_up']['ru-ru'] = "Наберите \${number}, �
 $text['description-dialplan_wake_up']['sv-se'] = "Ring \${number} för att ta emot ett väckningssamtal.";
 $text['description-dialplan_wake_up']['uk-ua'] = "Наберіть \${number}, щоб отримати дзвінок-побудку.";
 $text['description-dialplan_wake_up']['tr-tr'] = "Uyandırma araması almak için \${number} tuşlayın.";
-$text['description-dialplan_wake_up']['zh-cn'] = "拨打 \${number} 接收叫醒电话。";
+$text['description-dialplan_wake_up']['zh-cn'] = "拨 \${number} 预约叫醒电话。";
 $text['description-dialplan_wake_up']['ja-jp'] = "\${number} をダイヤルしてウェイクアップコールを受信します。";
 $text['description-dialplan_wake_up']['ko-kr'] = "\${number}를 눌러 웨이크업 콜을 받으세요.";
 
@@ -3966,7 +3966,7 @@ $text['label-dialplan_hold_music']['ru-ru'] = "Музыка Ожидания";
 $text['label-dialplan_hold_music']['sv-se'] = "Väntemusik";
 $text['label-dialplan_hold_music']['uk-ua'] = "Музика Очікування";
 $text['label-dialplan_hold_music']['tr-tr'] = "Bekleme Müziği";
-$text['label-dialplan_hold_music']['zh-cn'] = "等候音乐";
+$text['label-dialplan_hold_music']['zh-cn'] = "保持音乐";
 $text['label-dialplan_hold_music']['ja-jp'] = "保留音楽";
 $text['label-dialplan_hold_music']['ko-kr'] = "대기 음악";
 
@@ -3993,7 +3993,7 @@ $text['description-dialplan_hold_music']['ru-ru'] = "Наберите \${number}
 $text['description-dialplan_hold_music']['sv-se'] = "Ring \${number} för att spela väntemusik.";
 $text['description-dialplan_hold_music']['uk-ua'] = "Наберіть \${number}, щоб відтворити музику очікування.";
 $text['description-dialplan_hold_music']['tr-tr'] = "Bekleme müziğini çalmak için \${number} tuşlayın.";
-$text['description-dialplan_hold_music']['zh-cn'] = "拨打 \${number} 播放等候音乐。";
+$text['description-dialplan_hold_music']['zh-cn'] = "拨 \${number} 收听保持音乐。";
 $text['description-dialplan_hold_music']['ja-jp'] = "\${number} をダイヤルして保留音楽を再生します。";
 $text['description-dialplan_hold_music']['ko-kr'] = "\${number}를 눌러 대기 음악을 재생하세요.";
 
@@ -4020,7 +4020,7 @@ $text['label-dialplan_vmain_user']['ru-ru'] = "Голосовая Почта П�
 $text['label-dialplan_vmain_user']['sv-se'] = "Röstbrevlåda Användare";
 $text['label-dialplan_vmain_user']['uk-ua'] = "Голосова Пошта Користувача";
 $text['label-dialplan_vmain_user']['tr-tr'] = "Sesli Mesaj Ana Kullanıcı";
-$text['label-dialplan_vmain_user']['zh-cn'] = "用户语音信箱";
+$text['label-dialplan_vmain_user']['zh-cn'] = "本人话音信箱";
 $text['label-dialplan_vmain_user']['ja-jp'] = "ボイスメールメインユーザー";
 $text['label-dialplan_vmain_user']['ko-kr'] = "음성 사서함 주 사용자";
 
@@ -4047,7 +4047,7 @@ $text['description-dialplan_vmain_user']['ru-ru'] = "Наберите \${number}
 $text['description-dialplan_vmain_user']['sv-se'] = "Ring \${number} för att komma åt din röstbrevlåda. Du kan bli ombedd att ange en PIN.";
 $text['description-dialplan_vmain_user']['uk-ua'] = "Наберіть \${number}, щоб отримати доступ до голосової пошти. Можливо, знадобиться ввести PIN.";
 $text['description-dialplan_vmain_user']['tr-tr'] = "Sesli mesajınıza erişmek için \${number} tuşlayın. PIN girmeniz istenebilir.";
-$text['description-dialplan_vmain_user']['zh-cn'] = "拨打 \${number} 访问您的语音信箱。可能会提示您输入 PIN。";
+$text['description-dialplan_vmain_user']['zh-cn'] = "拨 \${number} 进入本人的话音信箱。系统可能会提示输入 PIN 码。";
 $text['description-dialplan_vmain_user']['ja-jp'] = "\${number} をダイヤルしてボイスメールにアクセスします。PINの入力を求められる場合があります。";
 $text['description-dialplan_vmain_user']['ko-kr'] = "\${number}를 눌러 음성 사서함에 액세스하세요. PIN을 입력하라는 메시지가 표시될 수 있습니다.";
 
@@ -4074,7 +4074,7 @@ $text['label-dialplan_vmain']['ru-ru'] = "Голосовая Почта Глав
 $text['label-dialplan_vmain']['sv-se'] = "Röstbrevlåda Huvudmeny";
 $text['label-dialplan_vmain']['uk-ua'] = "Головне Меню Голосової Пошти";
 $text['label-dialplan_vmain']['tr-tr'] = "Ana Sesli Mesaj";
-$text['label-dialplan_vmain']['zh-cn'] = "语音信箱主菜单";
+$text['label-dialplan_vmain']['zh-cn'] = "话音信箱主菜单";
 $text['label-dialplan_vmain']['ja-jp'] = "ボイスメールメイン";
 $text['label-dialplan_vmain']['ko-kr'] = "음성 사서함 메인";
 
@@ -4101,7 +4101,7 @@ $text['description-dialplan_vmain']['ru-ru'] = "Наберите \${number}, з�
 $text['description-dialplan_vmain']['sv-se'] = "Ring \${number} och ange sedan röstbrevlåde-ID för att kontrollera röstmeddelanden för valfri brevlåda.";
 $text['description-dialplan_vmain']['uk-ua'] = "Наберіть \${number}, потім введіть ID голосової пошти для перевірки повідомлень будь-якої скриньки.";
 $text['description-dialplan_vmain']['tr-tr'] = "\${number} tuşlayın ve herhangi bir posta kutusu için sesli mesajı kontrol etmek üzere sesli mesaj kimliğini girin.";
-$text['description-dialplan_vmain']['zh-cn'] = "拨打 \${number}，然后输入语音信箱 ID 来检查任何信箱的语音邮件。";
+$text['description-dialplan_vmain']['zh-cn'] = "拨 \${number}，再按提示输入信箱 ID，即可收听指定信箱中的留言。";
 $text['description-dialplan_vmain']['ja-jp'] = "\${number} をダイヤルし、ボイスメールIDを入力して任意のメールボックスを確認します。";
 $text['description-dialplan_vmain']['ko-kr'] = "\${number}를 누르고 음성 사서함 ID를 입력하여 모든 사서함의 음성 메시지를 확인하세요.";
 
@@ -4128,12 +4128,12 @@ $text['label-dialplan_send_to_voicemail']['ru-ru'] = "Отправить на Г
 $text['label-dialplan_send_to_voicemail']['sv-se'] = "Skicka till Röstbrevlåda";
 $text['label-dialplan_send_to_voicemail']['uk-ua'] = "Надіслати на Голосову Пошту";
 $text['label-dialplan_send_to_voicemail']['tr-tr'] = "Sesli Mesaja Gönder";
-$text['label-dialplan_send_to_voicemail']['zh-cn'] = "发送到语音信箱";
+$text['label-dialplan_send_to_voicemail']['zh-cn'] = "转入话音信箱";
 $text['label-dialplan_send_to_voicemail']['ja-jp'] = "ボイスメールに送信";
 $text['label-dialplan_send_to_voicemail']['ko-kr'] = "음성 사서함으로 보내기";
 
-$text['description-dialplan_send_to_voicemail']['en-us'] = "Dial \${number} followed by the extension number to send your current call to the voicemail of the extension dialed.";
-$text['description-dialplan_send_to_voicemail']['en-gb'] = "Dial \${number} followed by the extension number to send your current call to the voicemail of the extension dialed.";
+$text['description-dialplan_send_to_voicemail']['en-us'] = "Dial \${number}, replacing [ext] with the destination extension, to send the current call to that extension's voicemail.";
+$text['description-dialplan_send_to_voicemail']['en-gb'] = "Dial \${number}, replacing [ext] with the destination extension, to send the current call to that extension's voicemail.";
 $text['description-dialplan_send_to_voicemail']['ar-eg'] = "اتصل بـ \${number} متبوعًا بالرقم الداخلي لإرسال مكالمتك الحالية إلى البريد الصوتي للرقم المطلوب.";
 $text['description-dialplan_send_to_voicemail']['de-at'] = "Wählen Sie \${number} gefolgt von der Nebenstelle, um den aktuellen Anruf an die Voicemail der gewählten Nebenstelle weiterzuleiten.";
 $text['description-dialplan_send_to_voicemail']['de-ch'] = "Wählen Sie \${number} gefolgt von der Nebenstelle, um den aktuellen Anruf an die Voicemail der gewählten Nebenstelle weiterzuleiten.";
@@ -4155,7 +4155,7 @@ $text['description-dialplan_send_to_voicemail']['ru-ru'] = "Наберите \${
 $text['description-dialplan_send_to_voicemail']['sv-se'] = "Ring \${number} följt av anknytningsnumret för att skicka ditt aktuella samtal till anknytningens röstbrevlåda.";
 $text['description-dialplan_send_to_voicemail']['uk-ua'] = "Наберіть \${number}, потім номер внутрішнього, щоб надіслати поточний дзвінок на голосову пошту цього внутрішнього.";
 $text['description-dialplan_send_to_voicemail']['tr-tr'] = "Mevcut aramanızı aranan dahilinin sesli mesajına göndermek için \${number} ve ardından dahili numarayı tuşlayın.";
-$text['description-dialplan_send_to_voicemail']['zh-cn'] = "拨打 \${number} 加分机号将当前通话发送到该分机的语音信箱。";
+$text['description-dialplan_send_to_voicemail']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为目标分机号，即可将当前通话转入该分机的话音信箱。";
 $text['description-dialplan_send_to_voicemail']['ja-jp'] = "\${number} に続いて内線番号をダイヤルして現在の通話をその内線のボイスメールに送信します。";
 $text['description-dialplan_send_to_voicemail']['ko-kr'] = "\${number}를 누르고 내선 번호를 눌러 현재 통화를 해당 내선의 음성 사서함으로 보내세요.";
 
@@ -4182,12 +4182,12 @@ $text['label-dialplan_intercept_ext']['ru-ru'] = "Перехват Добаво�
 $text['label-dialplan_intercept_ext']['sv-se'] = "Avlyssna Anknytning";
 $text['label-dialplan_intercept_ext']['uk-ua'] = "Перехоплення Внутрішнього";
 $text['label-dialplan_intercept_ext']['tr-tr'] = "Dahiliyi Yakala";
-$text['label-dialplan_intercept_ext']['zh-cn'] = "截排分机";
+$text['label-dialplan_intercept_ext']['zh-cn'] = "指定分机代接";
 $text['label-dialplan_intercept_ext']['ja-jp'] = "内線ピックアップ";
 $text['label-dialplan_intercept_ext']['ko-kr'] = "내선 가로채기";
 
-$text['description-dialplan_intercept_ext']['en-us'] = "Dial ** and extension number to intercept a ringing call.";
-$text['description-dialplan_intercept_ext']['en-gb'] = "Dial ** and extension number to intercept a ringing call.";
+$text['description-dialplan_intercept_ext']['en-us'] = "Dial ** followed by the extension number to pick up a ringing call.";
+$text['description-dialplan_intercept_ext']['en-gb'] = "Dial ** followed by the extension number to pick up a ringing call.";
 $text['description-dialplan_intercept_ext']['ar-eg'] = "اتصل بـ ** متبوعًا بالرقم الداخلي لاعتراض مكالمة رنانة.";
 $text['description-dialplan_intercept_ext']['de-at'] = "Wählen Sie ** und die Nebenstelle, um einen klingelnden Anruf abzufangen.";
 $text['description-dialplan_intercept_ext']['de-ch'] = "Wählen Sie ** und die Nebenstelle, um einen klingelnden Anruf abzufangen.";
@@ -4209,7 +4209,110 @@ $text['description-dialplan_intercept_ext']['ru-ru'] = "Наберите ** и �
 $text['description-dialplan_intercept_ext']['sv-se'] = "Ring ** och anknytningsnumret för att fanga ett ringande samtal.";
 $text['description-dialplan_intercept_ext']['uk-ua'] = "Наберіть ** і номер внутрішнього, щоб перехопити дзвінок, що дзвонить.";
 $text['description-dialplan_intercept_ext']['tr-tr'] = "Çalan bir çağrıyı yakalamak için ** ve dahili numarayı tuşlayın.";
-$text['description-dialplan_intercept_ext']['zh-cn'] = "拨打 ** 加分机号截排正在振铃的电话。";
+$text['description-dialplan_intercept_ext']['zh-cn'] = "先拨 **，再拨分机号，即可代接该分机正在振铃的来电。";
 $text['description-dialplan_intercept_ext']['ja-jp'] = "** に続けて内線番号をダイヤルして鳴っている通話をピックアップします。";
 $text['description-dialplan_intercept_ext']['ko-kr'] = "**을 누르고 내선 번호를 눌러 울리는 전화를 가로채기하세요.";
 
+$text['description-dialplan_agent-status-break']['en-us'] = "Dial \${number} to toggle the agent break status.";
+$text['description-dialplan_agent-status-break']['en-gb'] = "Dial \${number} to toggle the agent break status.";
+$text['description-dialplan_agent-status-break']['zh-cn'] = "拨 \${number} 开始或结束座席小休。";
+
+$text['description-dialplan_group-intercept']['en-us'] = "Dial \${number} to pick up a ringing call in your call group. You may be prompted for a PIN.";
+$text['description-dialplan_group-intercept']['en-gb'] = "Dial \${number} to pick up a ringing call in your call group. You may be prompted for a PIN.";
+$text['description-dialplan_group-intercept']['zh-cn'] = "拨 \${number} 代接呼叫组内的来电。系统可能会提示输入 PIN 码。";
+
+$text['description-dialplan_page-extension']['en-us'] = "Dial \${number}, replacing [ext] with the extension to page.";
+$text['description-dialplan_page-extension']['en-gb'] = "Dial \${number}, replacing [ext] with the extension to page.";
+$text['description-dialplan_page-extension']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为目标分机号，即可向该分机广播。";
+
+$text['description-dialplan_intercept-ext']['en-us'] = "Dial ** followed by the extension number to pick up a ringing call.";
+$text['description-dialplan_intercept-ext']['en-gb'] = "Dial ** followed by the extension number to pick up a ringing call.";
+$text['description-dialplan_intercept-ext']['zh-cn'] = "先拨 **，再拨分机号，即可代接该分机正在振铃的来电。";
+
+$text['description-dialplan_wake-up']['en-us'] = "Dial \${number} to receive a wake up call.";
+$text['description-dialplan_wake-up']['en-gb'] = "Dial \${number} to receive a wake up call.";
+$text['description-dialplan_wake-up']['zh-cn'] = "拨 \${number} 预约叫醒电话。";
+
+$text['description-dialplan_do-not-disturb']['en-us'] = "Dial *77 to toggle do not disturb. Dial *78 to enable do not disturb. Dial *79 to disable do not disturb.";
+$text['description-dialplan_do-not-disturb']['en-gb'] = "Dial *77 to toggle do not disturb. Dial *78 to enable do not disturb. Dial *79 to disable do not disturb.";
+$text['description-dialplan_do-not-disturb']['zh-cn'] = "拨 *77 切换免打扰状态，拨 *78 开启免打扰，拨 *79 关闭免打扰。";
+
+$text['description-dialplan_ring-group-forward']['en-us'] = "Dial \${number} to toggle ring group forwarding.";
+$text['description-dialplan_ring-group-forward']['en-gb'] = "Dial \${number} to toggle ring group forwarding.";
+$text['description-dialplan_ring-group-forward']['zh-cn'] = "拨 \${number} 开启或关闭振铃组呼叫转移。";
+
+$text['description-dialplan_call-forward']['en-us'] = "Dial *72 to enable call forwarding on your extension. Enter the forwarding number when prompted. Dial *73 to disable forwarding or *74 to toggle it on or off.";
+$text['description-dialplan_call-forward']['en-gb'] = "Dial *72 to enable call forwarding on your extension. Enter the forwarding number when prompted. Dial *73 to disable forwarding or *74 to toggle it on or off.";
+$text['description-dialplan_call-forward']['zh-cn'] = "拨 *72 开启本分机的呼叫转移，按提示输入转移号码。拨 *73 关闭呼叫转移。拨 *74 切换呼叫转移的开关状态。";
+
+$text['description-dialplan_follow-me']['en-us'] = "Dial \${number} to enable call forwarding to multiple destinations also known as follow me.";
+$text['description-dialplan_follow-me']['en-gb'] = "Dial \${number} to enable call forwarding to multiple destinations also known as follow me.";
+$text['description-dialplan_follow-me']['zh-cn'] = "拨 \${number} 启用呼叫跟随，将来电转移到多个目的地。";
+
+$text['description-dialplan_talking clock date and time']['en-us'] = "Dial \${number} to hear the current date and time.";
+$text['description-dialplan_talking clock date and time']['en-gb'] = "Dial \${number} to hear the current date and time.";
+$text['description-dialplan_talking clock date and time']['zh-cn'] = "拨 \${number} 收听当前日期和时间。";
+
+$text['description-dialplan_talking clock time']['en-us'] = "Dial \${number} to hear the current time.";
+$text['description-dialplan_talking clock time']['en-gb'] = "Dial \${number} to hear the current time.";
+$text['description-dialplan_talking clock time']['zh-cn'] = "拨 \${number} 收听当前时间。";
+
+$text['description-dialplan_talking clock date']['en-us'] = "Dial \${number} to hear the current date.";
+$text['description-dialplan_talking clock date']['en-gb'] = "Dial \${number} to hear the current date.";
+$text['description-dialplan_talking clock date']['zh-cn'] = "拨 \${number} 收听当前日期。";
+
+$text['label-dialplan_intercept_ext_polycom']['en-us'] = "Intercept Extension (Polycom)";
+$text['label-dialplan_intercept_ext_polycom']['en-gb'] = "Intercept Extension (Polycom)";
+$text['label-dialplan_intercept_ext_polycom']['zh-cn'] = "指定分机代接（Polycom）";
+
+$text['description-dialplan_intercept_ext_polycom']['en-us'] = "Dial \${number}, replacing [ext] with the ringing extension number, to pick up the call.";
+$text['description-dialplan_intercept_ext_polycom']['en-gb'] = "Dial \${number}, replacing [ext] with the ringing extension number, to pick up the call.";
+$text['description-dialplan_intercept_ext_polycom']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为正在振铃的分机号，即可代接来电。";
+
+$text['description-dialplan_intercept-ext-polycom']['en-us'] = "Dial \${number}, replacing [ext] with the ringing extension number, to pick up the call.";
+$text['description-dialplan_intercept-ext-polycom']['en-gb'] = "Dial \${number}, replacing [ext] with the ringing extension number, to pick up the call.";
+$text['description-dialplan_intercept-ext-polycom']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为正在振铃的分机号，即可代接来电。";
+
+$text['label-dialplan_number_queue']['en-us'] = "Number Queue";
+$text['label-dialplan_number_queue']['en-gb'] = "Number Queue";
+$text['label-dialplan_number_queue']['zh-cn'] = "分机队列";
+
+$text['description-dialplan_number_queue']['en-us'] = "Dial \${number}, replacing [ext] with the extension number, to join the queue for that extension.";
+$text['description-dialplan_number_queue']['en-gb'] = "Dial \${number}, replacing [ext] with the extension number, to join the queue for that extension.";
+$text['description-dialplan_number_queue']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为分机号，即可进入该分机的等候队列。";
+
+$text['label-dialplan_provision']['en-us'] = "Provision";
+$text['label-dialplan_provision']['en-gb'] = "Provision";
+$text['label-dialplan_provision']['zh-cn'] = "话机登录与退出";
+
+$text['description-dialplan_provision']['en-us'] = "Dial *11 to log in on this phone or *12 to log out.";
+$text['description-dialplan_provision']['en-gb'] = "Dial *11 to log in on this phone or *12 to log out.";
+$text['description-dialplan_provision']['zh-cn'] = "拨 *11 在此话机上登录，拨 *12 退出登录。";
+
+$text['label-dialplan_page']['en-us'] = "Page";
+$text['label-dialplan_page']['en-gb'] = "Page";
+$text['label-dialplan_page']['zh-cn'] = "广播";
+
+$text['description-dialplan_page']['en-us'] = "Dial \${number} to page the configured extensions.";
+$text['description-dialplan_page']['en-gb'] = "Dial \${number} to page the configured extensions.";
+$text['description-dialplan_page']['zh-cn'] = "拨 \${number} 向预设的分机广播。";
+
+$text['label-dialplan_sla_barge']['en-us'] = "Shared Line Barge";
+$text['label-dialplan_sla_barge']['en-gb'] = "Shared Line Barge";
+$text['label-dialplan_sla_barge']['zh-cn'] = "共享线路强插";
+
+$text['description-dialplan_sla_barge']['en-us'] = "Dial \${number}, replacing [ext] with the extension number, to join an active call on the shared line.";
+$text['description-dialplan_sla_barge']['en-gb'] = "Dial \${number}, replacing [ext] with the extension number, to join an active call on the shared line.";
+$text['description-dialplan_sla_barge']['zh-cn'] = "按 \${number} 的格式拨号，将 [ext] 替换为分机号，即可加入共享线路上正在进行的通话。";
+
+$text['label-dialplan_call_broadcast']['en-us'] = "Call Broadcast";
+$text['label-dialplan_call_broadcast']['en-gb'] = "Call Broadcast";
+$text['label-dialplan_call_broadcast']['zh-cn'] = "语音群呼";
+
+$text['description-dialplan_call_broadcast']['en-us'] = "Dial \${number} to start the configured call broadcast.";
+$text['description-dialplan_call_broadcast']['en-gb'] = "Dial \${number} to start the configured call broadcast.";
+$text['description-dialplan_call_broadcast']['zh-cn'] = "拨 \${number} 发起预设的语音群呼。";
+
+$text['description-dialplan_call-broadcast']['en-us'] = "Dial \${number} to start the configured call broadcast.";
+$text['description-dialplan_call-broadcast']['en-gb'] = "Dial \${number} to start the configured call broadcast.";
+$text['description-dialplan_call-broadcast']['zh-cn'] = "拨 \${number} 发起预设的语音群呼。";

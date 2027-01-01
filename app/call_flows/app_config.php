@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "拨打功能码，在两个呼叫目的地之间切换。";
 
 	//destination details
 		$y=0;

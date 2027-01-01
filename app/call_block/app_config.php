@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.1";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "A tool to block incoming numbers.";
-		$apps[$x]['description']['en-gb'] = "A tool to block incoming numbers.";
+		$apps[$x]['description']['en-us'] = "Block incoming or outgoing calls by phone number.";
+		$apps[$x]['description']['en-gb'] = "Block incoming or outgoing calls by phone number.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Ein Werkzeug um eingehende Rufnummern zu sperren.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -30,6 +30,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "按电话号码拦截呼入或呼出。";
 
 	//default settings
 		$y=0;

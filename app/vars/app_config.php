@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Определение переменной делает возможным управление FreeSwitch, его инициализации, и многое другое.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "定义交换机、设备自动配置等功能使用的变量。";
 
 	//permission details
 		$y=0;

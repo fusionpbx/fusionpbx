@@ -23,7 +23,7 @@ $text['title-call_broadcasts']['ru-ru'] = "Массовые вызовы";
 $text['title-call_broadcasts']['sv-se'] = "Samtalsdistributioner";
 $text['title-call_broadcasts']['uk-ua'] = "Трансляція дзвінків";
 $text['title-call_broadcasts']['tr-tr'] = "Çağrı Yayınları";
-$text['title-call_broadcasts']['zh-cn'] = "呼叫广播";
+$text['title-call_broadcasts']['zh-cn'] = "语音群呼";
 $text['title-call_broadcasts']['ja-jp'] = "コール ブロードキャスト";
 $text['title-call_broadcasts']['ko-kr'] = "통화 방송";
 
@@ -50,7 +50,7 @@ $text['title-call_broadcast']['ru-ru'] = "Массовые вызовы";
 $text['title-call_broadcast']['sv-se'] = "Samtalsdistributioner";
 $text['title-call_broadcast']['uk-ua'] = "Трансляція дзвінків";
 $text['title-call_broadcast']['tr-tr'] = "Çağrı Yayını";
-$text['title-call_broadcast']['zh-cn'] = "呼叫广播";
+$text['title-call_broadcast']['zh-cn'] = "语音群呼";
 $text['title-call_broadcast']['ja-jp'] = "コール ブロードキャスト";
 $text['title-call_broadcast']['ko-kr'] = "통화 브로드캐스트";
 
@@ -77,7 +77,7 @@ $text['title_description-call_broadcast']['ru-ru'] = "Управляйте до�
 $text['title_description-call_broadcast']['sv-se'] = "Hantera leveransen av förinspelade meddelanden till massmottagare.";
 $text['title_description-call_broadcast']['uk-ua'] = "Керуйте доставкою попередньо записаних повідомлень масовим одержувачам.";
 $text['title_description-call_broadcast']['tr-tr'] = "Önceden kaydedilmiş mesajların toplu alıcılara teslimini yönetin.";
-$text['title_description-call_broadcast']['zh-cn'] = "管理向大量收件人发送预先录制的消息。";
+$text['title_description-call_broadcast']['zh-cn'] = "向多个接收方批量发送预先录制的语音消息。";
 $text['title_description-call_broadcast']['ja-jp'] = "大量の受信者への録音済みメッセージの配信を管理します。";
 $text['title_description-call_broadcast']['ko-kr'] = "대량 수신자에게 미리 녹음된 메시지 전달을 관리합니다.";
 
@@ -104,7 +104,7 @@ $text['option-true']['ru-ru'] = "Да";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "Так";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -131,7 +131,7 @@ $text['option-false']['ru-ru'] = "Нет";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "помилковий";
 $text['option-false']['tr-tr'] = "YANLIŞ";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -158,7 +158,7 @@ $text['label-view-calls']['ru-ru'] = "Показать вызовы";
 $text['label-view-calls']['sv-se'] = "Granska Samtal";
 $text['label-view-calls']['uk-ua'] = "Перегляд дзвінків";
 $text['label-view-calls']['tr-tr'] = "Aramaları Görüntüle";
-$text['label-view-calls']['zh-cn'] = "查看通话";
+$text['label-view-calls']['zh-cn'] = "查看呼叫";
 $text['label-view-calls']['ja-jp'] = "通話を表示";
 $text['label-view-calls']['ko-kr'] = "통화 보기";
 
@@ -212,7 +212,7 @@ $text['label-timeout']['ru-ru'] = "Тайм-аут";
 $text['label-timeout']['sv-se'] = "Tidsgräns";
 $text['label-timeout']['uk-ua'] = "Таймаут";
 $text['label-timeout']['tr-tr'] = "Zaman aşımı";
-$text['label-timeout']['zh-cn'] = "暂停";
+$text['label-timeout']['zh-cn'] = "超时时间";
 $text['label-timeout']['ja-jp'] = "タイムアウト";
 $text['label-timeout']['ko-kr'] = "타임아웃";
 
@@ -266,7 +266,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "消息";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -293,7 +293,7 @@ $text['label-has-been']['ru-ru'] = "было запущено";
 $text['label-has-been']['sv-se'] = "har startat";
 $text['label-has-been']['uk-ua'] = "було запущено";
 $text['label-has-been']['tr-tr'] = "başladı";
-$text['label-has-been']['zh-cn'] = "已经开始";
+$text['label-has-been']['zh-cn'] = "已启动";
 $text['label-has-been']['ja-jp'] = "開始されました";
 $text['label-has-been']['ko-kr'] = "시작되었습니다";
 
@@ -320,7 +320,7 @@ $text['label-destination']['ru-ru'] = "Номер назначения";
 $text['label-destination']['sv-se'] = "Destinationsnummer";
 $text['label-destination']['uk-ua'] = "Номер";
 $text['label-destination']['tr-tr'] = "Hedef numara";
-$text['label-destination']['zh-cn'] = "目的地号码";
+$text['label-destination']['zh-cn'] = "目的号码";
 $text['label-destination']['ja-jp'] = "宛先番号";
 $text['label-destination']['ko-kr'] = "목적지 번호";
 
@@ -347,7 +347,7 @@ $text['label-concurrent-limit']['ru-ru'] = "Ограничение паралл�
 $text['label-concurrent-limit']['sv-se'] = "Samtidig Gräns";
 $text['label-concurrent-limit']['uk-ua'] = "Обмеження одночасної кількості";
 $text['label-concurrent-limit']['tr-tr'] = "Eşzamanlı Limit";
-$text['label-concurrent-limit']['zh-cn'] = "并发限制";
+$text['label-concurrent-limit']['zh-cn'] = "并发呼叫上限";
 $text['label-concurrent-limit']['ja-jp'] = "同時制限";
 $text['label-concurrent-limit']['ko-kr'] = "동시 제한";
 
@@ -374,7 +374,7 @@ $text['label-callerid-number']['ru-ru'] = "Идентификатор вызыв
 $text['label-callerid-number']['sv-se'] = "Nummerpresentation";
 $text['label-callerid-number']['uk-ua'] = "Ідентифікаційний номер абонента";
 $text['label-callerid-number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['label-callerid-number']['zh-cn'] = "来电显示号码";
+$text['label-callerid-number']['zh-cn'] = "主叫号码";
 $text['label-callerid-number']['ja-jp'] = "発信者番号";
 $text['label-callerid-number']['ko-kr'] = "발신자 ID 번호";
 
@@ -401,7 +401,7 @@ $text['label-caller-id-name']['ru-ru'] = "Имя вызывающего абон
 $text['label-caller-id-name']['sv-se'] = "Nummerpresentationsnamn";
 $text['label-caller-id-name']['uk-ua'] = "Ім'я ідентифікатора абонента";
 $text['label-caller-id-name']['tr-tr'] = "Arayanın Kimliği Adı";
-$text['label-caller-id-name']['zh-cn'] = "来电显示名称";
+$text['label-caller-id-name']['zh-cn'] = "主叫名称";
 $text['label-caller-id-name']['ja-jp'] = "発信者番号名";
 $text['label-caller-id-name']['ko-kr'] = "발신자 ID 이름";
 
@@ -428,7 +428,7 @@ $text['label-call-broadcasts']['ru-ru'] = "Массовые вызовы";
 $text['label-call-broadcasts']['sv-se'] = "Samtalsdistributioner";
 $text['label-call-broadcasts']['uk-ua'] = "Трансляція дзвінків";
 $text['label-call-broadcasts']['tr-tr'] = "Çağrı Yayınları";
-$text['label-call-broadcasts']['zh-cn'] = "呼叫广播";
+$text['label-call-broadcasts']['zh-cn'] = "语音群呼";
 $text['label-call-broadcasts']['ja-jp'] = "コール ブロードキャスト";
 $text['label-call-broadcasts']['ko-kr'] = "통화 방송";
 
@@ -455,7 +455,7 @@ $text['label-call-broadcast']['ru-ru'] = "Массовый вызов";
 $text['label-call-broadcast']['sv-se'] = "Samtalsdistribution";
 $text['label-call-broadcast']['uk-ua'] = "Трансляція дзвінка";
 $text['label-call-broadcast']['tr-tr'] = "Çağrı Yayını";
-$text['label-call-broadcast']['zh-cn'] = "呼叫广播";
+$text['label-call-broadcast']['zh-cn'] = "语音群呼";
 $text['label-call-broadcast']['ja-jp'] = "コール ブロードキャスト";
 $text['label-call-broadcast']['ko-kr'] = "통화 브로드캐스트";
 
@@ -482,7 +482,7 @@ $text['label-avmd']['ru-ru'] = "Определение голосовой поч
 $text['label-avmd']['sv-se'] = "Känn Av Röstbrevlåda";
 $text['label-avmd']['uk-ua'] = "Виявлення голосової пошти";
 $text['label-avmd']['tr-tr'] = "Sesli Posta Algılama";
-$text['label-avmd']['zh-cn'] = "语音邮件检测";
+$text['label-avmd']['zh-cn'] = "话音信箱检测";
 $text['label-avmd']['ja-jp'] = "ボイスメールの検出";
 $text['label-avmd']['ko-kr'] = "음성 메일 감지";
 
@@ -509,7 +509,7 @@ $text['label-broadcast_toll_allow']['ru-ru'] = "Разрешить Платно�
 $text['label-broadcast_toll_allow']['sv-se'] = "Tull Tillåt";
 $text['label-broadcast_toll_allow']['uk-ua'] = "Платний Дозволити";
 $text['label-broadcast_toll_allow']['tr-tr'] = "Geçiş Ücreti İzin Ver";
-$text['label-broadcast_toll_allow']['zh-cn'] = "通行费允许";
+$text['label-broadcast_toll_allow']['zh-cn'] = "呼出权限";
 $text['label-broadcast_toll_allow']['ja-jp'] = "トールアロー";
 $text['label-broadcast_toll_allow']['ko-kr'] = "통행료 허용";
 
@@ -536,7 +536,7 @@ $text['label-accountcode']['ru-ru'] = "Код Авторизации";
 $text['label-accountcode']['sv-se'] = "Accountcode";
 $text['label-accountcode']['uk-ua'] = "Код облікового запису";
 $text['label-accountcode']['tr-tr'] = "Hesap kodu";
-$text['label-accountcode']['zh-cn'] = "帐户代码";
+$text['label-accountcode']['zh-cn'] = "计费代码";
 $text['label-accountcode']['ja-jp'] = "口座番号";
 $text['label-accountcode']['ko-kr'] = "계정 코드";
 
@@ -563,12 +563,12 @@ $text['label-sample_file']['ru-ru'] = "Образец CSV-файла";
 $text['label-sample_file']['sv-se'] = "Exempel på CSV-fil";
 $text['label-sample_file']['uk-ua'] = "Зразок файлу CSV";
 $text['label-sample_file']['tr-tr'] = "Örnek CSV Dosyası";
-$text['label-sample_file']['zh-cn'] = "示例 CSV 文件";
+$text['label-sample_file']['zh-cn'] = "CSV 示例文件";
 $text['label-sample_file']['ja-jp'] = "サンプル CSV ファイル";
 $text['label-sample_file']['ko-kr'] = "샘플 CSV 파일";
 
-$text['label-list_example']['en-us'] = "Number|First,LastNumber|First,Last...";
-$text['label-list_example']['en-gb'] = "Number|First,LastNumber|First,Last...";
+$text['label-list_example']['en-us'] = "Number|First,Last\nNumber|First,Last...";
+$text['label-list_example']['en-gb'] = "Number|First,Last\nNumber|First,Last...";
 $text['label-list_example']['ar-eg'] = "الرقم|الأول،الرقم الأخير|الأول،الأخير...";
 $text['label-list_example']['de-at'] = "Nummer|Erste,ZuletztNummer|Erste,Zuletzt...";
 $text['label-list_example']['de-ch'] = "Nummer|Erste,ZuletztNummer|Erste,Zuletzt...";
@@ -590,7 +590,7 @@ $text['label-list_example']['ru-ru'] = "Число|Первый,Последни
 $text['label-list_example']['sv-se'] = "siffra|Först,Sistasiffra|Först,Sista...";
 $text['label-list_example']['uk-ua'] = "Номер|Перший,ОстаннійНомер|Перший,Останній...";
 $text['label-list_example']['tr-tr'] = "Numara|İlk,Son Numara|İlk,Son...";
-$text['label-list_example']['zh-cn'] = "编号|第一个，最后一个编号|第一个，最后一个...";
+$text['label-list_example']['zh-cn'] = "号码|名,姓\n号码|名,姓…";
 $text['label-list_example']['ja-jp'] = "番号|最初、最後番号|最初、最後...";
 $text['label-list_example']['ko-kr'] = "번호|이름, 성번호|이름, 성...";
 
@@ -617,7 +617,7 @@ $text['description-start_time']['ru-ru'] = "Дата и время начала 
 $text['description-start_time']['sv-se'] = "Datum och tid för att börja skicka samtal.";
 $text['description-start_time']['uk-ua'] = "Дата й час початку надсилання викликів.";
 $text['description-start_time']['tr-tr'] = "Çağrı göndermeye başlama tarihi ve saati.";
-$text['description-start_time']['zh-cn'] = "开始发送呼叫的日期和时间。";
+$text['description-start_time']['zh-cn'] = "开始群呼的日期和时间。";
 $text['description-start_time']['ja-jp'] = "通話の送信を開始する日時。";
 $text['description-start_time']['ko-kr'] = "통화 전송을 시작할 날짜 및 시간입니다.";
 
@@ -644,7 +644,7 @@ $text['description-accountcode']['ru-ru'] = "Чаще всего использ�
 $text['description-accountcode']['sv-se'] = "Används oftast för faktureringssystem.";
 $text['description-accountcode']['uk-ua'] = "Використовується найчастіше для білінгових систем.";
 $text['description-accountcode']['tr-tr'] = "En sık faturalandırma sistemlerinde kullanılır.";
-$text['description-accountcode']['zh-cn'] = "最常用于计费系统。";
+$text['description-accountcode']['zh-cn'] = "通常用于计费系统。";
 $text['description-accountcode']['ja-jp'] = "課金システムで最もよく使用されます。";
 $text['description-accountcode']['ko-kr'] = "청구 시스템에 가장 자주 사용됩니다.";
 
@@ -671,7 +671,7 @@ $text['description-timeout']['ru-ru'] = "Время ожидания (в мил�
 $text['description-timeout']['sv-se'] = "Specificera den absoluta timeout:en i sekunder.";
 $text['description-timeout']['uk-ua'] = "Вкажіть абсолютний час очікування в секундах.";
 $text['description-timeout']['tr-tr'] = "Mutlak zaman aşımını saniye cinsinden belirtin.";
-$text['description-timeout']['zh-cn'] = "以秒为单位指定绝对超时。";
+$text['description-timeout']['zh-cn'] = "设置呼叫总时长上限，单位为秒。";
 $text['description-timeout']['ja-jp'] = "絶対タイムアウトを秒単位で指定します。";
 $text['description-timeout']['ko-kr'] = "절대 제한 시간을 초 단위로 지정합니다.";
 
@@ -698,7 +698,7 @@ $text['description-phone']['ru-ru'] = "Дополнительно, задайт�
 $text['description-phone']['sv-se'] = "Frivillig, fyll i en lista med nummer (ett per rad) i följande format: 123-123-1234|Efternamn,Förnamn";
 $text['description-phone']['uk-ua'] = "Додатково, задайте список телефонних номерів по одному на рядок в наступному форматі: 123-123-1234|Прізвище,ім'я";
 $text['description-phone']['tr-tr'] = "Yüklemek için bir TXT/CSV dosyası seçin veya Telefon Numaralarını yukarıda gösterilen formatta her satıra bir tane girin.";
-$text['description-phone']['zh-cn'] = "选择要上传的 TXT/CSV 文件，或按上述格式每行输入一个电话号码。";
+$text['description-phone']['zh-cn'] = "选择要上传的 TXT 或 CSV 文件，或按上方格式输入电话号码，每行一个。";
 $text['description-phone']['ja-jp'] = "アップロードする TXT/CSV ファイルを選択するか、上記の形式で電話番号を 1 行に 1 つずつ入力します。";
 $text['description-phone']['ko-kr'] = "업로드할 TXT/CSV 파일을 선택하거나 위에 표시된 형식으로 한 줄에 하나씩 전화번호를 입력합니다.";
 
@@ -725,7 +725,7 @@ $text['description-name']['ru-ru'] = "Введите имя";
 $text['description-name']['sv-se'] = "Skriv in namnet här.";
 $text['description-name']['uk-ua'] = "Введіть назву";
 $text['description-name']['tr-tr'] = "Adı buraya girin.";
-$text['description-name']['zh-cn'] = "在此处输入名称。";
+$text['description-name']['zh-cn'] = "输入名称。";
 $text['description-name']['ja-jp'] = "ここに名前を入力します。";
 $text['description-name']['ko-kr'] = "여기에 이름을 입력합니다.";
 
@@ -752,7 +752,7 @@ $text['description-info']['ru-ru'] = "Введите описание";
 $text['description-info']['sv-se'] = "Ange beskrivning här.";
 $text['description-info']['uk-ua'] = "Введіть опис";
 $text['description-info']['tr-tr'] = "Açıklamayı buraya girin.";
-$text['description-info']['zh-cn'] = "在此处输入说明。";
+$text['description-info']['zh-cn'] = "输入说明。";
 $text['description-info']['ja-jp'] = "ここに説明を入力します。";
 $text['description-info']['ko-kr'] = "여기에 설명을 입력합니다.";
 
@@ -779,7 +779,7 @@ $text['description-destination']['ru-ru'] = "Отправить вызов на 
 $text['description-destination']['sv-se'] = "Skicka samtalet till en anknytning, knappvalsmeny, Konferens Rum eller något annat nummer.";
 $text['description-destination']['uk-ua'] = "Відправити дзвінок на розширення, меню IVR, конференцію, або будь-який інший номер.";
 $text['description-destination']['tr-tr'] = "Aramayı bir dahili numaraya, IVR Menüsüne, Konferans Odasına veya başka bir numaraya gönderin.";
-$text['description-destination']['zh-cn'] = "将呼叫发送到分机、IVR 菜单、会议室或任何其他号码。";
+$text['description-destination']['zh-cn'] = "将呼叫转至分机、IVR 菜单、会议室或其他号码。";
 $text['description-destination']['ja-jp'] = "通話を内線番号、IVR メニュー、会議室、またはその他の番号に送信します。";
 $text['description-destination']['ko-kr'] = "내선 번호, IVR 메뉴, 회의실 또는 기타 번호로 통화를 보냅니다.";
 
@@ -806,12 +806,12 @@ $text['description-concurrent-limit']['ru-ru'] = "Ограничение при�
 $text['description-concurrent-limit']['sv-se'] = "Begränsa ungefärliga antalet samtidiga samtal. Lämna det här tomt för ingen gräns.";
 $text['description-concurrent-limit']['uk-ua'] = "Обмеження приблизної кількості одночасних дзвінків. Якщо пусто - без обмежень";
 $text['description-concurrent-limit']['tr-tr'] = "Eşzamanlı çağrıların yaklaşık sayısını sınırlayın. Bunu sınırsız olarak boş bırakın.";
-$text['description-concurrent-limit']['zh-cn'] = "限制并发调用的大致数量。 将此留空表示没有限制。";
+$text['description-concurrent-limit']['zh-cn'] = "设置并发呼叫数量的大致上限。留空表示不限制。";
 $text['description-concurrent-limit']['ja-jp'] = "同時呼び出しのおおよその数を制限します。 無制限にするには、これを空のままにします。";
 $text['description-concurrent-limit']['ko-kr'] = "대략적인 동시 호출 수를 제한합니다. 제한 없이 비워 둡니다.";
 
-$text['description-caller-id-number']['en-us'] = "Applicable if the provider that allow the Caller ID number to be sent. default: 0000000000";
-$text['description-caller-id-number']['en-gb'] = "Applicable if the provider that allow the Caller ID number to be sent. default: 0000000000";
+$text['description-caller-id-number']['en-us'] = "Applies if your provider allows you to send a caller ID number. The default is 0000000000.";
+$text['description-caller-id-number']['en-gb'] = "Applies if your provider allows you to send a caller ID number. The default is 0000000000.";
 $text['description-caller-id-number']['ar-eg'] = "ينطبق إذا كان الموفر الذي يسمح بإرسال رقم معرف المتصل. الافتراضي: 0000000000";
 $text['description-caller-id-number']['de-at'] = "Gilt, wenn der Anbieter das Senden der Anrufer-ID-Nummer zulässt. Standard: 0000000000";
 $text['description-caller-id-number']['de-ch'] = "Gilt, wenn der Anbieter das Senden der Anrufer-ID-Nummer zulässt. Standard: 0000000000";
@@ -833,12 +833,12 @@ $text['description-caller-id-number']['ru-ru'] = "Используется, ес
 $text['description-caller-id-number']['sv-se'] = "Gäller om leverantör tillåter att Caller ID nummer skickas. Standard: 0000000000";
 $text['description-caller-id-number']['uk-ua'] = "Стосується, якщо постачальник, дозволяє надсилати номер абонента (Caller ID номер). За замовчуванням: 0000000000";
 $text['description-caller-id-number']['tr-tr'] = "Arayan Kimliği numarasının gönderilmesine izin veren sağlayıcı varsa geçerlidir. varsayılan: 0000000000";
-$text['description-caller-id-number']['zh-cn'] = "适用于允许发送来电显示号码的提供商。 默认值：0000000000";
+$text['description-caller-id-number']['zh-cn'] = "适用于允许传送主叫号码的服务提供商。默认值为 0000000000。";
 $text['description-caller-id-number']['ja-jp'] = "発信者 ID 番号の送信を許可するプロバイダーの場合に適用されます。 デフォルト: 0000000000";
 $text['description-caller-id-number']['ko-kr'] = "발신자 ID 번호 전송을 허용하는 공급자인 경우에 해당합니다. 기본값: 0000000000";
 
-$text['description-caller-id-name']['en-us'] = "Applicable if the provider allow the Caller ID Name to be set. default: anonymous";
-$text['description-caller-id-name']['en-gb'] = "Applicable if the provider allow the Caller ID Name to be set. default: anonymous";
+$text['description-caller-id-name']['en-us'] = "Applies if your provider allows you to set the caller ID name. The default is anonymous.";
+$text['description-caller-id-name']['en-gb'] = "Applies if your provider allows you to set the caller ID name. The default is anonymous.";
 $text['description-caller-id-name']['ar-eg'] = "قابل للتطبيق إذا سمح الموفر بتعيين اسم معرف المتصل. الافتراضي: مجهول";
 $text['description-caller-id-name']['de-at'] = "Geben Sie die Anruferkennung (Name) hier ein, sofern der Provider dieses unterstützt. Default: anonym.";
 $text['description-caller-id-name']['de-ch'] = "Geben Sie die Anruferkennung (Name) hier ein, sofern der Provider dieses unterstützt. Default: anonym.";
@@ -860,7 +860,7 @@ $text['description-caller-id-name']['ru-ru'] = "Используется, есл
 $text['description-caller-id-name']['sv-se'] = "Gäller om leverantör tillåter att Caller ID namn skickas. Standard: anonymous";
 $text['description-caller-id-name']['uk-ua'] = "Стосується, якщо постачальник, дозволяє надсилати ім’я абонента (Caller ID Ім’я). За замовчуванням: anonymous";
 $text['description-caller-id-name']['tr-tr'] = "Sağlayıcının Arayanın Kimliği Adının ayarlanmasına izin vermesi durumunda geçerlidir. varsayılan: anonim";
-$text['description-caller-id-name']['zh-cn'] = "如果提供商允许设置来电显示名称，则适用。 默认值：匿名";
+$text['description-caller-id-name']['zh-cn'] = "适用于允许设置主叫名称的服务提供商。默认值为 anonymous。";
 $text['description-caller-id-name']['ja-jp'] = "プロバイダーが発信者 ID 名の設定を許可している場合に適用されます。 デフォルト: 匿名";
 $text['description-caller-id-name']['ko-kr'] = "공급자가 발신자 ID 이름 설정을 허용하는 경우에 적용됩니다. 기본값: 익명";
 
@@ -887,7 +887,7 @@ $text['description-avmd']['ru-ru'] = "Выберите, стоит ли испо
 $text['description-avmd']['sv-se'] = "Välj om du vill aktivera eller inaktivera upptäckten av röstmeddelande- och telefonsvararsystem.";
 $text['description-avmd']['uk-ua'] = "Виберіть, чи слід включити або відключити виявлення повідомлень голосової пошти і систему автовідповідача.";
 $text['description-avmd']['tr-tr'] = "Sesli posta mesajlarının ve telesekreter sistemlerinin algılanmasının etkinleştirilip etkinleştirilmeyeceğini veya devre dışı bırakılacağını seçin.";
-$text['description-avmd']['zh-cn'] = "选择是启用还是禁用语音邮件消息和应答机系统的检测。";
+$text['description-avmd']['zh-cn'] = "选择是否检测话音信箱和电话答录机。";
 $text['description-avmd']['ja-jp'] = "ボイスメール メッセージと留守番電話システムの検出を有効にするか無効にするかを選択します。";
 $text['description-avmd']['ko-kr'] = "음성 메일 메시징 및 자동 응답기 시스템 감지를 활성화할지 비활성화할지 선택합니다.";
 
@@ -914,7 +914,7 @@ $text['description-broadcast_toll_allow']['ru-ru'] = "Введите здесь 
 $text['description-broadcast_toll_allow']['sv-se'] = "Ange 'Tull Tillåt' värde här. (Exempel: domestic,international,local)";
 $text['description-broadcast_toll_allow']['uk-ua'] = "Введіть дозволене значення мита тут. (Приклади: внутрішні, міжнародні, місцеві)";
 $text['description-broadcast_toll_allow']['tr-tr'] = "İzin verilen geçiş ücreti değerini buraya girin. (Örnekler: yurtiçi, yurtdışı, yerel)";
-$text['description-broadcast_toll_allow']['zh-cn'] = "在此处输入通行费允许值。 （示例：国内、国际、本地）";
+$text['description-broadcast_toll_allow']['zh-cn'] = "设置呼出权限，多个值用英文逗号分隔，如 domestic,international,local。";
 $text['description-broadcast_toll_allow']['ja-jp'] = "通行料の値をここに入力します。 （例：国内、海外、ローカル）";
 $text['description-broadcast_toll_allow']['ko-kr'] = "여기에 통행료 허용 값을 입력합니다. (예: 국내, 국제, 지역)";
 
@@ -941,7 +941,7 @@ $text['confirm-update']['ru-ru'] = "Обновление завершено";
 $text['confirm-update']['sv-se'] = "Uppdatering Klar";
 $text['confirm-update']['uk-ua'] = "Оновлення завершено";
 $text['confirm-update']['tr-tr'] = "Güncelleme tamamlandı";
-$text['confirm-update']['zh-cn'] = "更新完成";
+$text['confirm-update']['zh-cn'] = "已更新";
 $text['confirm-update']['ja-jp'] = "アップデート完了";
 $text['confirm-update']['ko-kr'] = "업데이트 완료";
 
@@ -968,7 +968,7 @@ $text['confirm-name']['ru-ru'] = "Пожалуйста, укажите: Имя";
 $text['confirm-name']['sv-se'] = "Ange: Namn";
 $text['confirm-name']['uk-ua'] = "Введіть назву";
 $text['confirm-name']['tr-tr'] = "Lütfen belirtin: Ad";
-$text['confirm-name']['zh-cn'] = "请提供：姓名";
+$text['confirm-name']['zh-cn'] = "请填写名称。";
 $text['confirm-name']['ja-jp'] = "入力してください: 名前";
 $text['confirm-name']['ko-kr'] = "제공하십시오: 이름";
 
@@ -995,7 +995,7 @@ $text['confirm-delete-info']['ru-ru'] = "Вы действительно хот�
 $text['confirm-delete-info']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete-info']['uk-ua'] = "Ви дійсно бажаєте це видалити?";
 $text['confirm-delete-info']['tr-tr'] = "Bunu gerçekten silmek istiyor musun?";
-$text['confirm-delete-info']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete-info']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete-info']['ja-jp'] = "本当にこれを削除しますか?";
 $text['confirm-delete-info']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -1022,7 +1022,7 @@ $text['confirm-add']['ru-ru'] = "Добавление завершено";
 $text['confirm-add']['sv-se'] = "Tillagd";
 $text['confirm-add']['uk-ua'] = "Додано";
 $text['confirm-add']['tr-tr'] = "Ekleme Tamamlandı";
-$text['confirm-add']['zh-cn'] = "添加完成";
+$text['confirm-add']['zh-cn'] = "已添加";
 $text['confirm-add']['ja-jp'] = "追加完了";
 $text['confirm-add']['ko-kr'] = "추가완료";
 
@@ -1049,7 +1049,7 @@ $text['file-error']['ru-ru'] = "Обновление завершено";
 $text['file-error']['sv-se'] = "Uppdatering Klar";
 $text['file-error']['uk-ua'] = "Оновлення завершено";
 $text['file-error']['tr-tr'] = "Üzgünüz, Dosya türüne izin verilmiyor";
-$text['file-error']['zh-cn'] = "抱歉，不允许的文件类型";
+$text['file-error']['zh-cn'] = "不允许上传此类型的文件。";
 $text['file-error']['ja-jp'] = "申し訳ありませんが、ファイル形式は許可されていません";
 $text['file-error']['ko-kr'] = "죄송합니다. 파일 형식이 허용되지 않습니다.";
 

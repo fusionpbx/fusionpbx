@@ -50,7 +50,7 @@ $text['title-domain_profile']['ru-ru'] = "Профиль домена";
 $text['title-domain_profile']['sv-se'] = "Domänprofil";
 $text['title-domain_profile']['uk-ua'] = "Профіль домену";
 $text['title-domain_profile']['tr-tr'] = "Alan Profili";
-$text['title-domain_profile']['zh-cn'] = "域名档案";
+$text['title-domain_profile']['zh-cn'] = "域配置";
 $text['title-domain_profile']['ja-jp'] = "ドメインプロフィール";
 $text['title-domain_profile']['ko-kr'] = "도메인 프로필";
 
@@ -77,7 +77,7 @@ $text['title-domain_setting-edit']['ru-ru'] = "Настройки домена";
 $text['title-domain_setting-edit']['sv-se'] = "Domän Inställning";
 $text['title-domain_setting-edit']['uk-ua'] = "Налаштування доменів";
 $text['title-domain_setting-edit']['tr-tr'] = "Etki alanı ayarı";
-$text['title-domain_setting-edit']['zh-cn'] = "域设置";
+$text['title-domain_setting-edit']['zh-cn'] = "域设置项";
 $text['title-domain_setting-edit']['ja-jp'] = "ドメイン設定";
 $text['title-domain_setting-edit']['ko-kr'] = "도메인 설정";
 
@@ -104,7 +104,7 @@ $text['title-domain_setting-add']['ru-ru'] = "Добавить настройк�
 $text['title-domain_setting-add']['sv-se'] = "Lägg Till Domän Inställning";
 $text['title-domain_setting-add']['uk-ua'] = "Додавання домену";
 $text['title-domain_setting-add']['tr-tr'] = "Etki Alanı Ayarı Ekle";
-$text['title-domain_setting-add']['zh-cn'] = "域设置添加";
+$text['title-domain_setting-add']['zh-cn'] = "添加域设置项";
 $text['title-domain_setting-add']['ja-jp'] = "ドメイン設定の追加";
 $text['title-domain_setting-add']['ko-kr'] = "도메인 설정 추가";
 
@@ -131,7 +131,7 @@ $text['title-domain-edit']['ru-ru'] = "Домен";
 $text['title-domain-edit']['sv-se'] = "Domän";
 $text['title-domain-edit']['uk-ua'] = "Домен";
 $text['title-domain-edit']['tr-tr'] = "İhtisas";
-$text['title-domain-edit']['zh-cn'] = "领域";
+$text['title-domain-edit']['zh-cn'] = "域";
 $text['title-domain-edit']['ja-jp'] = "ドメイン";
 $text['title-domain-edit']['ko-kr'] = "도메인";
 
@@ -158,7 +158,7 @@ $text['title-domain-add']['ru-ru'] = "Добавить домен";
 $text['title-domain-add']['sv-se'] = "Lägg Till Domän";
 $text['title-domain-add']['uk-ua'] = "Новий домен";
 $text['title-domain-add']['tr-tr'] = "Etki Alanı Ekle";
-$text['title-domain-add']['zh-cn'] = "域添加";
+$text['title-domain-add']['zh-cn'] = "添加域";
 $text['title-domain-add']['ja-jp'] = "ドメインの追加";
 $text['title-domain-add']['ko-kr'] = "도메인 추가";
 
@@ -186,7 +186,7 @@ $text['label-domain_name']['ru-ru'] = "Имя";
 $text['label-domain_name']['sv-se'] = "Namn";
 $text['label-domain_name']['uk-ua'] = "Назва";
 $text['label-domain_name']['tr-tr'] = "İsim";
-$text['label-domain_name']['zh-cn'] = "姓名";
+$text['label-domain_name']['zh-cn'] = "名称";
 $text['label-domain_name']['ja-jp'] = "名前";
 $text['label-domain_name']['ko-kr'] = "이름";
 
@@ -214,7 +214,7 @@ $text['label-domain_enabled']['ru-ru'] = "Включено";
 $text['label-domain_enabled']['sv-se'] = "Aktiverad";
 $text['label-domain_enabled']['uk-ua'] = "Включено";
 $text['label-domain_enabled']['tr-tr'] = "Etkinleştirildi";
-$text['label-domain_enabled']['zh-cn'] = "启用";
+$text['label-domain_enabled']['zh-cn'] = "已启用";
 $text['label-domain_enabled']['ja-jp'] = "有効";
 $text['label-domain_enabled']['ko-kr'] = "사용";
 
@@ -241,7 +241,7 @@ $text['label-domain_description']['ru-ru'] = "Описание";
 $text['label-domain_description']['sv-se'] = "Beskrivning";
 $text['label-domain_description']['uk-ua'] = "Опис";
 $text['label-domain_description']['tr-tr'] = "Açıklama";
-$text['label-domain_description']['zh-cn'] = "描述";
+$text['label-domain_description']['zh-cn'] = "说明";
 $text['label-domain_description']['ja-jp'] = "説明";
 $text['label-domain_description']['ko-kr'] = "설명";
 
@@ -268,7 +268,7 @@ $text['option-button_icons_auto']['ru-ru'] = "автоматический";
 $text['option-button_icons_auto']['sv-se'] = "Automatisk";
 $text['option-button_icons_auto']['uk-ua'] = "Автоматичний";
 $text['option-button_icons_auto']['tr-tr'] = "Otomatik";
-$text['option-button_icons_auto']['zh-cn'] = "自动的";
+$text['option-button_icons_auto']['zh-cn'] = "自动";
 $text['option-button_icons_auto']['ja-jp'] = "自動";
 $text['option-button_icons_auto']['ko-kr'] = "자동적 인";
 
@@ -295,7 +295,7 @@ $text['option-button_icons_only']['ru-ru'] = "Только";
 $text['option-button_icons_only']['sv-se'] = "Endast";
 $text['option-button_icons_only']['uk-ua'] = "Тільки";
 $text['option-button_icons_only']['tr-tr'] = "Sadece";
-$text['option-button_icons_only']['zh-cn'] = "仅有的";
+$text['option-button_icons_only']['zh-cn'] = "仅显示图标";
 $text['option-button_icons_only']['ja-jp'] = "それだけ";
 $text['option-button_icons_only']['ko-kr'] = "오직";
 
@@ -322,7 +322,7 @@ $text['option-button_icons_always']['ru-ru'] = "Всегда";
 $text['option-button_icons_always']['sv-se'] = "Alltid";
 $text['option-button_icons_always']['uk-ua'] = "Завжди";
 $text['option-button_icons_always']['tr-tr'] = "Her zaman";
-$text['option-button_icons_always']['zh-cn'] = "总是";
+$text['option-button_icons_always']['zh-cn'] = "始终";
 $text['option-button_icons_always']['ja-jp'] = "いつも";
 $text['option-button_icons_always']['ko-kr'] = "언제나";
 
@@ -349,7 +349,7 @@ $text['option-button_icons_never']['ru-ru'] = "Никогда";
 $text['option-button_icons_never']['sv-se'] = "Aldrig";
 $text['option-button_icons_never']['uk-ua'] = "Ніколи";
 $text['option-button_icons_never']['tr-tr'] = "Asla";
-$text['option-button_icons_never']['zh-cn'] = "绝不";
+$text['option-button_icons_never']['zh-cn'] = "从不";
 $text['option-button_icons_never']['ja-jp'] = "一度もない";
 $text['option-button_icons_never']['ko-kr'] = "절대";
 
@@ -376,7 +376,7 @@ $text['message-delete_failed']['ru-ru'] = "Не выбрана настройк�
 $text['message-delete_failed']['sv-se'] = "Ingen Inställning Markerad";
 $text['message-delete_failed']['uk-ua'] = "Налаштування не вказано";
 $text['message-delete_failed']['tr-tr'] = "Ayar kontrol edilmedi";
-$text['message-delete_failed']['zh-cn'] = "未检查设置";
+$text['message-delete_failed']['zh-cn'] = "未选中任何设置项";
 $text['message-delete_failed']['ja-jp'] = "設定はチェックされていません";
 $text['message-delete_failed']['ko-kr'] = "선택한 설정 없음";
 
@@ -403,7 +403,7 @@ $text['message-domain_exists']['ru-ru'] = "Домен уже существуе�
 $text['message-domain_exists']['sv-se'] = "Domän finns redan";
 $text['message-domain_exists']['uk-ua'] = "Домен вже існує";
 $text['message-domain_exists']['tr-tr'] = "Etki alanı zaten var";
-$text['message-domain_exists']['zh-cn'] = "域已经存在";
+$text['message-domain_exists']['zh-cn'] = "域已存在";
 $text['message-domain_exists']['ja-jp'] = "ドメインはすでに存在します";
 $text['message-domain_exists']['ko-kr'] = "도메인이 이미 존재합니다.";
 
@@ -483,7 +483,7 @@ $text['confirm-toggle_domains']['ru-ru'] = "Вы уверены, что хоти
 $text['confirm-toggle_domains']['sv-se'] = "Är du säker på att du vill växla dessa domäner?";
 $text['confirm-toggle_domains']['uk-ua'] = "Ви впевнені, що хочете перемкнути ці домени?";
 $text['confirm-toggle_domains']['tr-tr'] = "Bu etki alanlarını değiştirmek istediğinize emin misiniz?";
-$text['confirm-toggle_domains']['zh-cn'] = "您确定要切换这些域吗？";
+$text['confirm-toggle_domains']['zh-cn'] = "确定要切换这些域的启用状态吗？";
 $text['confirm-toggle_domains']['ja-jp'] = "これらのドメインを切り替えますか？";
 $text['confirm-toggle_domains']['ko-kr'] = "이 도메인들을 전환하시겠습니까?";
 
@@ -510,7 +510,7 @@ $text['confirm-delete_domains']['ru-ru'] = "Вы уверены, что хоти
 $text['confirm-delete_domains']['sv-se'] = "Är du säker på att du vill ta bort dessa domäner?";
 $text['confirm-delete_domains']['uk-ua'] = "Ви впевнені, що хочете видалити ці домени?";
 $text['confirm-delete_domains']['tr-tr'] = "Bu etki alanlarını silmek istediğinize emin misiniz?";
-$text['confirm-delete_domains']['zh-cn'] = "您确定要删除这些域吗？";
+$text['confirm-delete_domains']['zh-cn'] = "确定要删除这些域吗？";
 $text['confirm-delete_domains']['ja-jp'] = "これらのドメインを削除しますか？";
 $text['confirm-delete_domains']['ko-kr'] = "이 도메인들을 삭제하시겠습니까?";
 
@@ -537,7 +537,7 @@ $text['label-web_fonts']['ru-ru'] = "Шрифты Web";
 $text['label-web_fonts']['sv-se'] = "web teckensnitt";
 $text['label-web_fonts']['uk-ua'] = "веб-шрифти";
 $text['label-web_fonts']['tr-tr'] = "Web yazı tipleri";
-$text['label-web_fonts']['zh-cn'] = "网络字体";
+$text['label-web_fonts']['zh-cn'] = "网页字体";
 $text['label-web_fonts']['ja-jp'] = "ウェブフォント";
 $text['label-web_fonts']['ko-kr'] = "웹폰트";
 
@@ -645,7 +645,7 @@ $text['label-static']['ru-ru'] = "Статичный";
 $text['label-static']['sv-se'] = "Statisk";
 $text['label-static']['uk-ua'] = "статичний";
 $text['label-static']['tr-tr'] = "Statik";
-$text['label-static']['zh-cn'] = "静止的";
+$text['label-static']['zh-cn'] = "静态";
 $text['label-static']['ja-jp'] = "スタティック";
 $text['label-static']['ko-kr'] = "공전";
 
@@ -672,7 +672,7 @@ $text['label-right']['ru-ru'] = "Правый";
 $text['label-right']['sv-se'] = "Höger";
 $text['label-right']['uk-ua'] = "правий";
 $text['label-right']['tr-tr'] = "Sağ";
-$text['label-right']['zh-cn'] = "正确的";
+$text['label-right']['zh-cn'] = "右对齐";
 $text['label-right']['ja-jp'] = "右";
 $text['label-right']['ko-kr'] = "오른쪽";
 
@@ -699,7 +699,7 @@ $text['label-reference']['ru-ru'] = "Вид";
 $text['label-reference']['sv-se'] = "Referens";
 $text['label-reference']['uk-ua'] = "посилання";
 $text['label-reference']['tr-tr'] = "Görmek";
-$text['label-reference']['zh-cn'] = "看";
+$text['label-reference']['zh-cn'] = "参见";
 $text['label-reference']['ja-jp'] = "見る";
 $text['label-reference']['ko-kr'] = "보다";
 
@@ -726,7 +726,7 @@ $text['label-parent_domain']['ru-ru'] = "Родительский домен";
 $text['label-parent_domain']['sv-se'] = "Överordnad Domän";
 $text['label-parent_domain']['uk-ua'] = "Батьківський домен";
 $text['label-parent_domain']['tr-tr'] = "Ana etki alanı";
-$text['label-parent_domain']['zh-cn'] = "父域";
+$text['label-parent_domain']['zh-cn'] = "上级域";
 $text['label-parent_domain']['ja-jp'] = "親ドメイン";
 $text['label-parent_domain']['ko-kr'] = "상위 도메인";
 
@@ -780,7 +780,7 @@ $text['label-none']['ru-ru'] = "Никто";
 $text['label-none']['sv-se'] = "Ingen";
 $text['label-none']['uk-ua'] = "жоден";
 $text['label-none']['tr-tr'] = "Hiçbiri";
-$text['label-none']['zh-cn'] = "没有任何";
+$text['label-none']['zh-cn'] = "无";
 $text['label-none']['ja-jp'] = "なし";
 $text['label-none']['ko-kr'] = "없음";
 
@@ -834,7 +834,7 @@ $text['label-left']['ru-ru'] = "Слева";
 $text['label-left']['sv-se'] = "Vänster";
 $text['label-left']['uk-ua'] = "лівий";
 $text['label-left']['tr-tr'] = "Sol";
-$text['label-left']['zh-cn'] = "左边";
+$text['label-left']['zh-cn'] = "左对齐";
 $text['label-left']['ja-jp'] = "左";
 $text['label-left']['ko-kr'] = "왼쪽";
 
@@ -861,7 +861,7 @@ $text['label-inline']['ru-ru'] = "inline";
 $text['label-inline']['sv-se'] = "I kö";
 $text['label-inline']['uk-ua'] = "В лінію";
 $text['label-inline']['tr-tr'] = "Çizgide";
-$text['label-inline']['zh-cn'] = "排队";
+$text['label-inline']['zh-cn'] = "行内";
 $text['label-inline']['ja-jp'] = "インライン";
 $text['label-inline']['ko-kr'] = "인라인";
 
@@ -888,7 +888,7 @@ $text['label-image']['ru-ru'] = "Изображение";
 $text['label-image']['sv-se'] = "Bild";
 $text['label-image']['uk-ua'] = "Зображення";
 $text['label-image']['tr-tr'] = "İmaj";
-$text['label-image']['zh-cn'] = "图像";
+$text['label-image']['zh-cn'] = "图片";
 $text['label-image']['ja-jp'] = "画像";
 $text['label-image']['ko-kr'] = "영상";
 
@@ -915,7 +915,7 @@ $text['label-fixed']['ru-ru'] = "Зафиксированный";
 $text['label-fixed']['sv-se'] = "Fast";
 $text['label-fixed']['uk-ua'] = "Виправлено";
 $text['label-fixed']['tr-tr'] = "Sabit";
-$text['label-fixed']['zh-cn'] = "固定的";
+$text['label-fixed']['zh-cn'] = "固定";
 $text['label-fixed']['ja-jp'] = "修理済み";
 $text['label-fixed']['ko-kr'] = "결정된";
 
@@ -942,7 +942,7 @@ $text['label-side']['ru-ru'] = "Сторона";
 $text['label-side']['sv-se'] = "Sida";
 $text['label-side']['uk-ua'] = "сторона";
 $text['label-side']['tr-tr'] = "Taraf";
-$text['label-side']['zh-cn'] = "边";
+$text['label-side']['zh-cn'] = "侧边";
 $text['label-side']['ja-jp'] = "側";
 $text['label-side']['ko-kr'] = "옆";
 
@@ -969,7 +969,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -996,7 +996,7 @@ $text['label-center']['ru-ru'] = "Центр";
 $text['label-center']['sv-se'] = "Centrum";
 $text['label-center']['uk-ua'] = "центр";
 $text['label-center']['tr-tr'] = "Merkez";
-$text['label-center']['zh-cn'] = "中心";
+$text['label-center']['zh-cn'] = "居中";
 $text['label-center']['ja-jp'] = "センター";
 $text['label-center']['ko-kr'] = "센터";
 
@@ -1050,7 +1050,7 @@ $text['label-24-hour']['ru-ru'] = "24-часовой";
 $text['label-24-hour']['sv-se'] = "24-timmars";
 $text['label-24-hour']['uk-ua'] = "24-годинний";
 $text['label-24-hour']['tr-tr'] = "24 saat";
-$text['label-24-hour']['zh-cn'] = "24小时";
+$text['label-24-hour']['zh-cn'] = "24 小时制";
 $text['label-24-hour']['ja-jp'] = "24時間";
 $text['label-24-hour']['ko-kr'] = "24 시간";
 
@@ -1077,7 +1077,7 @@ $text['label-12-hour']['ru-ru'] = "12-часовой";
 $text['label-12-hour']['sv-se'] = "12-timmars";
 $text['label-12-hour']['uk-ua'] = "12-годинний";
 $text['label-12-hour']['tr-tr'] = "12 saat";
-$text['label-12-hour']['zh-cn'] = "12小时";
+$text['label-12-hour']['zh-cn'] = "12 小时制";
 $text['label-12-hour']['ja-jp'] = "12時間";
 $text['label-12-hour']['ko-kr'] = "12시간";
 
@@ -1131,7 +1131,7 @@ $text['label-time_zone']['ru-ru'] = "Часовой пояс";
 $text['label-time_zone']['sv-se'] = "Tidszon";
 $text['label-time_zone']['uk-ua'] = "Часовий пояс";
 $text['label-time_zone']['tr-tr'] = "Saat dilimi";
-$text['label-time_zone']['zh-cn'] = "时间区";
+$text['label-time_zone']['zh-cn'] = "时区";
 $text['label-time_zone']['ja-jp'] = "タイムゾーン";
 $text['label-time_zone']['ko-kr'] = "시간대";
 
@@ -1239,7 +1239,7 @@ $text['header-domain_setting-edit']['ru-ru'] = "Настройки домена"
 $text['header-domain_setting-edit']['sv-se'] = "Domän Inställning";
 $text['header-domain_setting-edit']['uk-ua'] = "Налаштування домену";
 $text['header-domain_setting-edit']['tr-tr'] = "Etki alanı ayarı";
-$text['header-domain_setting-edit']['zh-cn'] = "域设置";
+$text['header-domain_setting-edit']['zh-cn'] = "域设置项";
 $text['header-domain_setting-edit']['ja-jp'] = "ドメイン設定";
 $text['header-domain_setting-edit']['ko-kr'] = "도메인 설정";
 
@@ -1266,7 +1266,7 @@ $text['header-domain_setting-add']['ru-ru'] = "Добавить настройк
 $text['header-domain_setting-add']['sv-se'] = "Lägg Till Domän Inställning";
 $text['header-domain_setting-add']['uk-ua'] = "Параметри домену";
 $text['header-domain_setting-add']['tr-tr'] = "Etki Alanı Ayarı Ekle";
-$text['header-domain_setting-add']['zh-cn'] = "域设置添加";
+$text['header-domain_setting-add']['zh-cn'] = "添加域设置项";
 $text['header-domain_setting-add']['ja-jp'] = "ドメイン設定の追加";
 $text['header-domain_setting-add']['ko-kr'] = "도메인 설정 추가";
 
@@ -1293,7 +1293,7 @@ $text['header-domain']['ru-ru'] = "Домен";
 $text['header-domain']['sv-se'] = "Domän";
 $text['header-domain']['uk-ua'] = "Домен";
 $text['header-domain']['tr-tr'] = "İhtisas";
-$text['header-domain']['zh-cn'] = "领域";
+$text['header-domain']['zh-cn'] = "域";
 $text['header-domain']['ja-jp'] = "ドメイン";
 $text['header-domain']['ko-kr'] = "도메인";
 
@@ -1320,7 +1320,7 @@ $text['header-domain-add']['ru-ru'] = "Добавить домен";
 $text['header-domain-add']['sv-se'] = "Lägg Till Domän";
 $text['header-domain-add']['uk-ua'] = "Новий домен";
 $text['header-domain-add']['tr-tr'] = "Etki Alanı Ekle";
-$text['header-domain-add']['zh-cn'] = "域添加";
+$text['header-domain-add']['zh-cn'] = "添加域";
 $text['header-domain-add']['ja-jp'] = "ドメインの追加";
 $text['header-domain-add']['ko-kr'] = "도메인 추가";
 
@@ -1347,7 +1347,7 @@ $text['description-setting_enabled']['ru-ru'] = "Установить этот �
 $text['description-setting_enabled']['sv-se'] = "Ange status på denna standard inställning.";
 $text['description-setting_enabled']['uk-ua'] = "Встановіть стан цього параметра за замовчуванням.";
 $text['description-setting_enabled']['tr-tr'] = "Bu varsayılan ayarın durumunu ayarlayın.";
-$text['description-setting_enabled']['zh-cn'] = "设置此默认设置的状态。";
+$text['description-setting_enabled']['zh-cn'] = "设置此默认项的启用状态。";
 $text['description-setting_enabled']['ja-jp'] = "このデフォルト設定のステータスを設定します。";
 $text['description-setting_enabled']['ko-kr'] = "이 기본 설정의 상태를 설정합니다.";
 
@@ -1374,7 +1374,7 @@ $text['description-parent_domain']['ru-ru'] = "Установить родите
 $text['description-parent_domain']['sv-se'] = "Ange Överordan Domän.";
 $text['description-parent_domain']['uk-ua'] = "Вкажіть батьківський домен";
 $text['description-parent_domain']['tr-tr'] = "Üst etki alanını ayarlayın.";
-$text['description-parent_domain']['zh-cn'] = "设置父域。";
+$text['description-parent_domain']['zh-cn'] = "设置上级域。";
 $text['description-parent_domain']['ja-jp'] = "親ドメインを設定します。";
 $text['description-parent_domain']['ko-kr'] = "상위 도메인을 설정합니다.";
 
@@ -1455,7 +1455,7 @@ $text['description-domains']['ru-ru'] = "Списк доменов для упр
 $text['description-domains']['sv-se'] = "Kontrollera lista med Domäner att hantera.";
 $text['description-domains']['uk-ua'] = "Список доменів для керування";
 $text['description-domains']['tr-tr'] = "Yönetilecek alanlar listesini kontrol edin.";
-$text['description-domains']['zh-cn'] = "控制要管理的域列表。";
+$text['description-domains']['zh-cn'] = "管理域列表。";
 $text['description-domains']['ja-jp'] = "管理するドメインのリストを制御します。";
 $text['description-domains']['ko-kr'] = "관리할 도메인 목록을 제어합니다.";
 
@@ -1482,7 +1482,7 @@ $text['description-domain_profile']['ru-ru'] = "Управляйте часов�
 $text['description-domain_profile']['sv-se'] = "Hantera tidszon, språk och andra domäninställningar.";
 $text['description-domain_profile']['uk-ua'] = "Керуйте часовим поясом, мовою та іншими налаштуваннями домену.";
 $text['description-domain_profile']['tr-tr'] = "Saat Dilimi, Dil ve diğer alan ayarlarını yönetin.";
-$text['description-domain_profile']['zh-cn'] = "管理时区、语言和其他域设置。";
+$text['description-domain_profile']['zh-cn'] = "管理时区、语言等域设置。";
 $text['description-domain_profile']['ja-jp'] = "タイムゾーン、言語、およびその他のドメイン設定を管理します。";
 $text['description-domain_profile']['ko-kr'] = "시간대, 언어 및 기타 도메인 설정을 관리합니다.";
 
@@ -1563,7 +1563,7 @@ $text['description-domain_enabled']['ru-ru'] = "Установить стату�
 $text['description-domain_enabled']['sv-se'] = "Ange status för Domänen.";
 $text['description-domain_enabled']['uk-ua'] = "Вкажіть стан домену";
 $text['description-domain_enabled']['tr-tr'] = "Etki alanının durumunu ayarlayın.";
-$text['description-domain_enabled']['zh-cn'] = "设置域的状态。";
+$text['description-domain_enabled']['zh-cn'] = "设置域的启用状态。";
 $text['description-domain_enabled']['ja-jp'] = "ドメインのステータスを設定します。";
 $text['description-domain_enabled']['ko-kr'] = "도메인 상태를 설정합니다.";
 
@@ -1617,7 +1617,7 @@ $text['description-domain-add']['ru-ru'] = "Введите данные доме
 $text['description-domain-add']['sv-se'] = "Ange domändetaljer nedan.";
 $text['description-domain-add']['uk-ua'] = "Введіть дані домену нижче.";
 $text['description-domain-add']['tr-tr'] = "Aşağıdaki etki alanı ayrıntılarını girin.";
-$text['description-domain-add']['zh-cn'] = "在下面输入域详细信息。";
+$text['description-domain-add']['zh-cn'] = "在下方输入域的详细信息。";
 $text['description-domain-add']['ja-jp'] = "以下にドメインの詳細を入力します。";
 $text['description-domain-add']['ko-kr'] = "아래에 도메인 세부 정보를 입력하십시오.";
 
@@ -1725,7 +1725,7 @@ $text['description-time_format']['ru-ru'] = "Выберите формат вр�
 $text['description-time_format']['sv-se'] = "Välj tidsformat.";
 $text['description-time_format']['uk-ua'] = "Оберіть формат часу.";
 $text['description-time_format']['tr-tr'] = "Zaman formatını seçin.";
-$text['description-time_format']['zh-cn'] = "选择时间格式.";
+$text['description-time_format']['zh-cn'] = "选择时间格式。";
 $text['description-time_format']['ja-jp'] = "時間の形式を選択してください.";
 $text['description-time_format']['ko-kr'] = "시간 형식을 선택하세요.";
 
@@ -1777,7 +1777,7 @@ $text['description-theme']['ro-ro'] = "Selectați o temă.";
 $text['description-theme']['ru-ru'] = "Выберите тему.";
 $text['description-theme']['sv-se'] = "Välj ett tema.";
 $text['description-theme']['uk-ua'] = "Оберіть тему.";
-$text['description-theme']['zh-cn'] = "选择一个主题。";
+$text['description-theme']['zh-cn'] = "选择主题。";
 $text['description-theme']['ja-jp'] = "テーマを選択してください。";
 $text['description-theme']['ko-kr'] = "테마를 선택하세요.";
 
@@ -1804,7 +1804,7 @@ $text['label-parent_domain']['ru-ru'] = "Родительский домен";
 $text['label-parent_domain']['sv-se'] = "Överordnad Domän";
 $text['label-parent_domain']['tr-tr'] = "Üst Alan Adı";
 $text['label-parent_domain']['uk-ua'] = "Батьківський домен";
-$text['label-parent_domain']['zh-cn'] = "父域";
+$text['label-parent_domain']['zh-cn'] = "上级域";
 $text['label-parent_domain']['ja-jp'] = "親ドメイン";
 $text['label-parent_domain']['ko-kr'] = "부모 도메인";
 
@@ -1885,7 +1885,7 @@ $text['message-parent_invalid']['ru-ru'] = "Родительский домен 
 $text['message-parent_invalid']['sv-se'] = "Den överordnade domänen är ogiltig.";
 $text['message-parent_invalid']['tr-tr'] = "Üst alan adı geçersiz.";
 $text['message-parent_invalid']['uk-ua'] = "Батьківський домен недійсний.";
-$text['message-parent_invalid']['zh-cn'] = "父域无效。";
+$text['message-parent_invalid']['zh-cn'] = "上级域无效。";
 $text['message-parent_invalid']['ja-jp'] = "親ドメインが無効です。";
 $text['message-parent_invalid']['ko-kr'] = "부모 도메인이 올바르지 않습니다.";
 
@@ -1912,6 +1912,14 @@ $text['message-parent_required']['ru-ru'] = "Выберите родительс
 $text['message-parent_required']['sv-se'] = "Välj en överordnad domän.";
 $text['message-parent_required']['tr-tr'] = "Bir üst alan adı seçin.";
 $text['message-parent_required']['uk-ua'] = "Виберіть батьківський домен.";
-$text['message-parent_required']['zh-cn'] = "请选择父域。";
+$text['message-parent_required']['zh-cn'] = "选择上级域。";
 $text['message-parent_required']['ja-jp'] = "親ドメインを選択してください。";
 $text['message-parent_required']['ko-kr'] = "부모 도메인을 선택하세요.";
+
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";
+
+$text['message-unsaved_changes']['en-us'] = "Unsaved Changes";
+$text['message-unsaved_changes']['en-gb'] = "Unsaved Changes";
+$text['message-unsaved_changes']['zh-cn'] = "更改尚未保存";

@@ -50,7 +50,7 @@ $text['title-dashboards']['ru-ru'] = "Панели управления";
 $text['title-dashboards']['sv-se'] = "Instrumentbräden";
 $text['title-dashboards']['uk-ua'] = "Таблиці керування";
 $text['title-dashboards']['tr-tr'] = "Pano Görünümleri";
-$text['title-dashboards']['zh-cn'] = "仪表盘";
+$text['title-dashboards']['zh-cn'] = "仪表板";
 $text['title-dashboards']['ja-jp'] = "ダッシュボード";
 $text['title-dashboards']['ko-kr'] = "대시보드";
 
@@ -77,7 +77,7 @@ $text['title-widgets']['ru-ru'] = "Виджеты";
 $text['title-widgets']['sv-se'] = "Widgetar";
 $text['title-widgets']['uk-ua'] = "Віджети";
 $text['title-widgets']['tr-tr'] = "Bileşenler";
-$text['title-widgets']['zh-cn'] = "小工具";
+$text['title-widgets']['zh-cn'] = "组件";
 $text['title-widgets']['ja-jp'] = "ウィンドゲット";
 $text['title-widgets']['ko-kr'] = "위젯";
 
@@ -104,7 +104,7 @@ $text['title-dashboard_widget']['ru-ru'] = "Виджет панели управ
 $text['title-dashboard_widget']['sv-se'] = "Instrumentbräds-widget";
 $text['title-dashboard_widget']['uk-ua'] = "Віджет таблиці керування";
 $text['title-dashboard_widget']['tr-tr'] = "Pano Görünümü Bileşeni";
-$text['title-dashboard_widget']['zh-cn'] = "仪表盘小工具";
+$text['title-dashboard_widget']['zh-cn'] = "仪表板组件";
 $text['title-dashboard_widget']['ja-jp'] = "ダッシュボード ウィンドゲット";
 $text['title-dashboard_widget']['ko-kr'] = "대시보드 위젯";
 
@@ -131,7 +131,7 @@ $text['description-dashboard']['ru-ru'] = "Быстрый доступ к инф
 $text['description-dashboard']['sv-se'] = "Snabb tillgång till kontoinformation och funktioner.";
 $text['description-dashboard']['uk-ua'] = "Швидкий доступ до інформації та інструментів, пов'язаних з вашим обліковим записом.";
 $text['description-dashboard']['tr-tr'] = "Hesabınızla ilgili bilgilere ve araçlara hızla erişin.";
-$text['description-dashboard']['zh-cn'] = "快速访问与您的帐户相关的信息和工具。";
+$text['description-dashboard']['zh-cn'] = "快速查看账户信息并使用相关工具。";
 $text['description-dashboard']['ja-jp'] = "アカウントに関連する情報とツールにすばやくアクセスします。";
 $text['description-dashboard']['ko-kr'] = "귀하의 계정과 관련된 정보 및 도구에 빠르게 액세스하십시오.";
 
@@ -158,7 +158,7 @@ $text['label-group_uuid']['ru-ru'] = "Группа uuid";
 $text['label-group_uuid']['sv-se'] = "Grupp UUID";
 $text['label-group_uuid']['uk-ua'] = "Група uuid";
 $text['label-group_uuid']['tr-tr'] = "Grup UUID'si";
-$text['label-group_uuid']['zh-cn'] = "组uuid";
+$text['label-group_uuid']['zh-cn'] = "用户组 UUID";
 $text['label-group_uuid']['ja-jp'] = "グループUUID";
 $text['label-group_uuid']['ko-kr'] = "그룹 UUID";
 
@@ -185,7 +185,7 @@ $text['description-group_uuid']['ru-ru'] = "Введите группу UUID.";
 $text['description-group_uuid']['sv-se'] = "Ange gruppens uuid.";
 $text['description-group_uuid']['uk-ua'] = "Введіть групу UUID.";
 $text['description-group_uuid']['tr-tr'] = "UUID grubuna girin.";
-$text['description-group_uuid']['zh-cn'] = "输入组UUID。";
+$text['description-group_uuid']['zh-cn'] = "输入用户组 UUID。";
 $text['description-group_uuid']['ja-jp'] = "グループUUIDを入力します。";
 $text['description-group_uuid']['ko-kr'] = "그룹 UUID를 입력하십시오.";
 
@@ -212,7 +212,7 @@ $text['label-dashboard_name']['ru-ru'] = "Имя";
 $text['label-dashboard_name']['sv-se'] = "namn";
 $text['label-dashboard_name']['uk-ua'] = "Назва";
 $text['label-dashboard_name']['tr-tr'] = "İsim";
-$text['label-dashboard_name']['zh-cn'] = "姓名";
+$text['label-dashboard_name']['zh-cn'] = "名称";
 $text['label-dashboard_name']['ja-jp'] = "名前";
 $text['label-dashboard_name']['ko-kr'] = "이름";
 
@@ -239,7 +239,7 @@ $text['description-dashboard_name']['ru-ru'] = "Введите имя панел
 $text['description-dashboard_name']['sv-se'] = "Ange namnet på instrumentbrädet.";
 $text['description-dashboard_name']['uk-ua'] = "Введіть назву панелі управління.";
 $text['description-dashboard_name']['tr-tr'] = "Pano adını girin.";
-$text['description-dashboard_name']['zh-cn'] = "输入仪表盘名称。";
+$text['description-dashboard_name']['zh-cn'] = "输入仪表板名称。";
 $text['description-dashboard_name']['ja-jp'] = "ダッシュボードの名前を入力します。";
 $text['description-dashboard_name']['ko-kr'] = "대시보드 이름을 입력합니다.";
 
@@ -266,7 +266,7 @@ $text['label-dashboard_enabled']['ru-ru'] = "Включено";
 $text['label-dashboard_enabled']['sv-se'] = "Aktiverad";
 $text['label-dashboard_enabled']['uk-ua'] = "Увімкнено";
 $text['label-dashboard_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-dashboard_enabled']['zh-cn'] = "启用";
+$text['label-dashboard_enabled']['zh-cn'] = "已启用";
 $text['label-dashboard_enabled']['ja-jp'] = "有効";
 $text['label-dashboard_enabled']['ko-kr'] = "사용";
 
@@ -293,7 +293,7 @@ $text['description-dashboard_enabled']['ru-ru'] = "Введите включен
 $text['description-dashboard_enabled']['sv-se'] = "Ange aktiverade instrumentpanelen.";
 $text['description-dashboard_enabled']['uk-ua'] = "Введіть увімкнену панель приладів.";
 $text['description-dashboard_enabled']['tr-tr'] = "Panoyu etkinleştirin.";
-$text['description-dashboard_enabled']['zh-cn'] = "输入启用的仪表板。";
+$text['description-dashboard_enabled']['zh-cn'] = "设置是否启用仪表板。";
 $text['description-dashboard_enabled']['ja-jp'] = "ダッシュボードを有効にします。";
 $text['description-dashboard_enabled']['ko-kr'] = "대시보드 활성화를 입력합니다.";
 
@@ -320,7 +320,7 @@ $text['label-dashboard_description']['ru-ru'] = "Описание";
 $text['label-dashboard_description']['sv-se'] = "Beskrivning";
 $text['label-dashboard_description']['uk-ua'] = "опис";
 $text['label-dashboard_description']['tr-tr'] = "Tanım";
-$text['label-dashboard_description']['zh-cn'] = "描述";
+$text['label-dashboard_description']['zh-cn'] = "说明";
 $text['label-dashboard_description']['ja-jp'] = "説明";
 $text['label-dashboard_description']['ko-kr'] = "설명";
 
@@ -347,7 +347,7 @@ $text['description-dashboard_description']['ru-ru'] = "Введите описа
 $text['description-dashboard_description']['sv-se'] = "Ange instrumentpanelens beskrivning.";
 $text['description-dashboard_description']['uk-ua'] = "Введіть опис панелі інструментів.";
 $text['description-dashboard_description']['tr-tr'] = "Pano açıklamasını girin.";
-$text['description-dashboard_description']['zh-cn'] = "输入仪表板描述。";
+$text['description-dashboard_description']['zh-cn'] = "输入仪表板说明。";
 $text['description-dashboard_description']['ja-jp'] = "ダッシュボードの説明を入力します。";
 $text['description-dashboard_description']['ko-kr'] = "대시보드 설명을 입력합니다.";
 
@@ -374,7 +374,7 @@ $text['label-widget_name']['ru-ru'] = "Имя";
 $text['label-widget_name']['sv-se'] = "namn";
 $text['label-widget_name']['uk-ua'] = "Назва";
 $text['label-widget_name']['tr-tr'] = "İsim";
-$text['label-widget_name']['zh-cn'] = "姓名";
+$text['label-widget_name']['zh-cn'] = "名称";
 $text['label-widget_name']['ja-jp'] = "名前";
 $text['label-widget_name']['ko-kr'] = "이름";
 
@@ -401,7 +401,7 @@ $text['description-widget_name']['ru-ru'] = "Введите имя виджет�
 $text['description-widget_name']['sv-se'] = "Ange namnet på instrumentpanelen.";
 $text['description-widget_name']['uk-ua'] = "Введіть назву віджета інформаційної панелі.";
 $text['description-widget_name']['tr-tr'] = "Gösterge Tablosu Widget adını girin.";
-$text['description-widget_name']['zh-cn'] = "输入仪表板小部件名称。";
+$text['description-widget_name']['zh-cn'] = "输入组件名称。";
 $text['description-widget_name']['ja-jp'] = "ダッシュボードウィジェット名を入力します。";
 $text['description-widget_name']['ko-kr'] = "대시 보드 위젯 이름을 입력하십시오.";
 
@@ -428,7 +428,7 @@ $text['label-widget_path']['ru-ru'] = "Путь";
 $text['label-widget_path']['sv-se'] = "Väg";
 $text['label-widget_path']['uk-ua'] = "шлях";
 $text['label-widget_path']['tr-tr'] = "Yol";
-$text['label-widget_path']['zh-cn'] = "小路";
+$text['label-widget_path']['zh-cn'] = "路径";
 $text['label-widget_path']['ja-jp'] = "道";
 $text['label-widget_path']['ko-kr'] = "길";
 
@@ -455,7 +455,7 @@ $text['description-widget_path']['ru-ru'] = "Введите путь к видж
 $text['description-widget_path']['sv-se'] = "Ange sökvägen för instrumentpanelens widget.";
 $text['description-widget_path']['uk-ua'] = "Введіть шлях до віджета інформаційної панелі.";
 $text['description-widget_path']['tr-tr'] = "Pano widget yolunu girin.";
-$text['description-widget_path']['zh-cn'] = "输入仪表板小部件路径。";
+$text['description-widget_path']['zh-cn'] = "输入组件路径。";
 $text['description-widget_path']['ja-jp'] = "ダッシュボード ウィジェットのパスを入力します。";
 $text['description-widget_path']['ko-kr'] = "대시보드 위젯 경로를 입력합니다.";
 
@@ -482,7 +482,7 @@ $text['description-widget_icon']['ru-ru'] = "Выберите значок.";
 $text['description-widget_icon']['sv-se'] = "Välj ett ikon.";
 $text['description-widget_icon']['uk-ua'] = "Виберіть значок.";
 $text['description-widget_icon']['tr-tr'] = "Bir simge seçin.";
-$text['description-widget_icon']['zh-cn'] = "选择一个图标。";
+$text['description-widget_icon']['zh-cn'] = "选择图标。";
 $text['description-widget_icon']['ja-jp'] = "アイコンを選択してください。";
 $text['description-widget_icon']['ko-kr'] = "아이콘을 선택하세요.";
 
@@ -538,7 +538,7 @@ $text['message-invalid_image']['ru-ru'] = "Загруженный файл не 
 $text['message-invalid_image']['sv-se'] = "Den uppladdade filen är inte en giltig bild";
 $text['message-invalid_image']['tr-tr'] = "Yüklenen dosya geçerli bir görüntü değil";
 $text['message-invalid_image']['uk-ua'] = "Завантажений файл не є припустимим зображенням";
-$text['message-invalid_image']['zh-cn'] = "上传的文件不是有效的图像";
+$text['message-invalid_image']['zh-cn'] = "上传的文件不是有效的图片。";
 
 $text['message-image_too_large']['en-us'] = "The uploaded image is too large";
 $text['message-image_too_large']['en-gb'] = "The uploaded image is too large";
@@ -565,7 +565,7 @@ $text['message-image_too_large']['ru-ru'] = "Загруженное изобра
 $text['message-image_too_large']['sv-se'] = "Den uppladdade bilden är för stor";
 $text['message-image_too_large']['tr-tr'] = "Yüklenen görüntü çok büyük";
 $text['message-image_too_large']['uk-ua'] = "Завантажене зображення завелике";
-$text['message-image_too_large']['zh-cn'] = "上传的图像太大";
+$text['message-image_too_large']['zh-cn'] = "上传的图片过大。";
 $text['label-image_ready']['en-us'] = "Image ready";
 $text['label-image_ready']['en-gb'] = "Image ready";
 $text['label-image_ready']['ar-eg'] = "الصورة جاهزة";
@@ -591,7 +591,7 @@ $text['label-image_ready']['ru-ru'] = "Изображение готово";
 $text['label-image_ready']['sv-se'] = "Bild redo";
 $text['label-image_ready']['tr-tr'] = "Görüntü hazır";
 $text['label-image_ready']['uk-ua'] = "Зображення готове";
-$text['label-image_ready']['zh-cn'] = "图像已就绪";
+$text['label-image_ready']['zh-cn'] = "图片已就绪";
 
 $text['label-image_invalid']['en-us'] = "The file is not a valid image";
 $text['label-image_invalid']['en-gb'] = "The file is not a valid image";
@@ -618,7 +618,7 @@ $text['label-image_invalid']['ru-ru'] = "Файл не является допу
 $text['label-image_invalid']['sv-se'] = "Filen är inte en giltig bild";
 $text['label-image_invalid']['tr-tr'] = "Dosya geçerli bir görüntü değil";
 $text['label-image_invalid']['uk-ua'] = "Файл не є припустимим зображенням";
-$text['label-image_invalid']['zh-cn'] = "该文件不是有效的图像";
+$text['label-image_invalid']['zh-cn'] = "图片文件无效。";
 
 $text['label-image_too_large']['en-us'] = "The image is too large";
 $text['label-image_too_large']['en-gb'] = "The image is too large";
@@ -645,7 +645,7 @@ $text['label-image_too_large']['ru-ru'] = "Изображение слишком
 $text['label-image_too_large']['sv-se'] = "Bilden är för stor";
 $text['label-image_too_large']['tr-tr'] = "Görüntü çok büyük";
 $text['label-image_too_large']['uk-ua'] = "Зображення завелике";
-$text['label-image_too_large']['zh-cn'] = "图像太大";
+$text['label-image_too_large']['zh-cn'] = "图片过大。";
 
 $text['label-image_error']['en-us'] = "The image could not be read";
 $text['label-image_error']['en-gb'] = "The image could not be read";
@@ -672,7 +672,7 @@ $text['label-image_error']['ru-ru'] = "Не удалось прочитать и
 $text['label-image_error']['sv-se'] = "Bilden kunde inte läsas";
 $text['label-image_error']['tr-tr'] = "Görüntü okunamadı";
 $text['label-image_error']['uk-ua'] = "Не вдалося прочитати зображення";
-$text['label-image_error']['zh-cn'] = "无法读取图像";
+$text['label-image_error']['zh-cn'] = "无法读取图片。";
 $text['label-image_empty']['en-us'] = "No image";
 $text['label-image_empty']['en-gb'] = "No image";
 $text['label-image_empty']['ar-eg'] = "لا توجد صورة";
@@ -698,7 +698,7 @@ $text['label-image_empty']['ru-ru'] = "Нет изображения";
 $text['label-image_empty']['sv-se'] = "Ingen bild";
 $text['label-image_empty']['tr-tr'] = "Görüntü yok";
 $text['label-image_empty']['uk-ua'] = "Немає зображення";
-$text['label-image_empty']['zh-cn'] = "无图像";
+$text['label-image_empty']['zh-cn'] = "无图片";
 
 $text['label-widget_icon_image']['en-us'] = "Icon Image";
 $text['label-widget_icon_image']['en-gb'] = "Icon Image";
@@ -725,7 +725,7 @@ $text['label-widget_icon_image']['ru-ru'] = "Изображение значка
 $text['label-widget_icon_image']['sv-se'] = "Ikonbild";
 $text['label-widget_icon_image']['tr-tr'] = "Simge Görüntüsü";
 $text['label-widget_icon_image']['uk-ua'] = "Зображення піктограми";
-$text['label-widget_icon_image']['zh-cn'] = "图标图像";
+$text['label-widget_icon_image']['zh-cn'] = "自定义图标";
 $text['description-widget_icon_image']['en-us'] = "Upload an image to use instead of the icon. The image is resized and stored with the widget.";
 $text['description-widget_icon_image']['en-gb'] = "Upload an image to use instead of the icon. The image is resized and stored with the widget.";
 $text['description-widget_icon_image']['ar-eg'] = "ارفع صورة لاستخدامها بدلاً من الأيقونة. يتم تغيير حجم الصورة وحفظها مع الأداة.";
@@ -751,7 +751,7 @@ $text['description-widget_icon_image']['ru-ru'] = "Загрузите изобр
 $text['description-widget_icon_image']['sv-se'] = "Ladda upp en bild att använda i stället för ikonen. Bilden skalas och sparas med widgeten.";
 $text['description-widget_icon_image']['tr-tr'] = "Simge yerine kullanılacak bir görüntü yükleyin. Görüntü yeniden boyutlandırılır ve widget ile birlikte saklanır.";
 $text['description-widget_icon_image']['uk-ua'] = "Завантажте зображення замість піктограми. Зображення масштабується і зберігається разом із віджетом.";
-$text['description-widget_icon_image']['zh-cn'] = "上传一个图像以代替图标。图像会被调整大小并随小部件一起存储。";
+$text['description-widget_icon_image']['zh-cn'] = "上传图片替换图标。系统会调整图片大小并随组件保存。";
 $text['label-widget_background_image']['en-us'] = "Background Image";
 $text['label-widget_background_image']['en-gb'] = "Background Image";
 $text['label-widget_background_image']['ar-eg'] = "صورة الخلفية";
@@ -777,7 +777,7 @@ $text['label-widget_background_image']['ru-ru'] = "Изображение фон
 $text['label-widget_background_image']['sv-se'] = "Bakgrundsbild";
 $text['label-widget_background_image']['tr-tr'] = "Arka Plan Görüntüsü";
 $text['label-widget_background_image']['uk-ua'] = "Зображення тла";
-$text['label-widget_background_image']['zh-cn'] = "背景图像";
+$text['label-widget_background_image']['zh-cn'] = "背景图片";
 $text['description-widget_background_image']['en-us'] = "Upload an image to use instead of the background color. The image is resized and stored with the widget.";
 $text['description-widget_background_image']['en-gb'] = "Upload an image to use instead of the background color. The image is resized and stored with the widget.";
 $text['description-widget_background_image']['ar-eg'] = "ارفع صورة لاستخدامها بدلاً من لون الخلفية. يتم تغيير حجم الصورة وحفظها مع الأداة.";
@@ -803,7 +803,7 @@ $text['description-widget_background_image']['ru-ru'] = "Загрузите из
 $text['description-widget_background_image']['sv-se'] = "Ladda upp en bild att använda i stället för bakgrundsfärgen. Bilden skalas och sparas med widgeten.";
 $text['description-widget_background_image']['tr-tr'] = "Arka plan rengi yerine kullanılacak bir görüntü yükleyin. Görüntü yeniden boyutlandırılır ve widget ile birlikte saklanır.";
 $text['description-widget_background_image']['uk-ua'] = "Завантажте зображення замість кольору тла. Зображення масштабується і зберігається разом із віджетом.";
-$text['description-widget_background_image']['zh-cn'] = "上传一个图像以代替背景颜色。图像会被调整大小并随小部件一起存储。";
+$text['description-widget_background_image']['zh-cn'] = "上传图片替换背景色。系统会调整图片大小并随组件保存。";
 
 $text['description-widget_icon_color']['en-us'] = "Enter the icon color.";
 $text['description-widget_icon_color']['en-gb'] = "Enter the icon color.";
@@ -855,7 +855,7 @@ $text['description-widget_url']['ru-ru'] = "Введите URL.";
 $text['description-widget_url']['sv-se'] = "Ange URL:en.";
 $text['description-widget_url']['uk-ua'] = "Введіть URL.";
 $text['description-widget_url']['tr-tr'] = "URL'yi girin.";
-$text['description-widget_url']['zh-cn'] = "请输入网址.";
+$text['description-widget_url']['zh-cn'] = "输入 URL。";
 $text['description-widget_url']['ja-jp'] = "URLを入力してください。";
 $text['description-widget_url']['ko-kr'] = "URL을 입력하세요.";
 
@@ -882,7 +882,7 @@ $text['description-widget_width']['ru-ru'] = "Введите ширину окн
 $text['description-widget_width']['sv-se'] = "Ange fönstrets bredd.";
 $text['description-widget_width']['uk-ua'] = "Введіть ширину вікна.";
 $text['description-widget_width']['tr-tr'] = "Pencere genişliğini girin.";
-$text['description-widget_width']['zh-cn'] = "请输入窗口宽度.";
+$text['description-widget_width']['zh-cn'] = "输入窗口宽度。";
 $text['description-widget_width']['ja-jp'] = "ウィンドウの幅を入力してください。";
 $text['description-widget_width']['ko-kr'] = "창 너비를 입력하세요.";
 
@@ -909,7 +909,7 @@ $text['description-widget_height']['ru-ru'] = "Введите высоту ок�
 $text['description-widget_height']['sv-se'] = "Ange fönstrets höjd.";
 $text['description-widget_height']['uk-ua'] = "Введіть висоту вікна.";
 $text['description-widget_height']['tr-tr'] = "Pencere yüksekliğini girin.";
-$text['description-widget_height']['zh-cn'] = "请输入窗口高度.";
+$text['description-widget_height']['zh-cn'] = "输入窗口高度。";
 $text['description-widget_height']['ja-jp'] = "ウィンドウの高さを入力してください。";
 $text['description-widget_height']['ko-kr'] = "창 높이를 입력하세요.";
 
@@ -936,7 +936,7 @@ $text['label-widget_content_text_align']['ru-ru'] = "Выравнивание т
 $text['label-widget_content_text_align']['sv-se'] = "Textjustering";
 $text['label-widget_content_text_align']['uk-ua'] = "Вирівнювання тексту";
 $text['label-widget_content_text_align']['tr-tr'] = "Metin Hizalama";
-$text['label-widget_content_text_align']['zh-cn'] = "文本对齐";
+$text['label-widget_content_text_align']['zh-cn'] = "文本对齐方式";
 $text['label-widget_content_text_align']['ja-jp'] = "テキスト配置";
 $text['label-widget_content_text_align']['ko-kr'] = "텍스트 정렬";
 
@@ -963,7 +963,7 @@ $text['description-widget_content_text_align']['ru-ru'] = "Выровняйте 
 $text['description-widget_content_text_align']['sv-se'] = "Justera texten i innehållet.";
 $text['description-widget_content_text_align']['uk-ua'] = "Вирівняти текст за змістом.";
 $text['description-widget_content_text_align']['tr-tr'] = "Metni içerikte hizalayın.";
-$text['description-widget_content_text_align']['zh-cn'] = "将内容中的文本对齐。";
+$text['description-widget_content_text_align']['zh-cn'] = "设置内容区的文本对齐方式。";
 $text['description-widget_content_text_align']['ja-jp'] = "コンテンツ内のテキストを揃えます。";
 $text['description-widget_content_text_align']['ko-kr'] = "콘텐츠의 텍스트를 정렬합니다.";
 
@@ -990,7 +990,7 @@ $text['label-widget_groups']['ru-ru'] = "Группы";
 $text['label-widget_groups']['sv-se'] = "Grupper";
 $text['label-widget_groups']['uk-ua'] = "Групи";
 $text['label-widget_groups']['tr-tr'] = "Gruplar";
-$text['label-widget_groups']['zh-cn'] = "团体";
+$text['label-widget_groups']['zh-cn'] = "用户组";
 $text['label-widget_groups']['ja-jp'] = "グループ";
 $text['label-widget_groups']['ko-kr'] = "여러 떼";
 
@@ -1017,7 +1017,7 @@ $text['description-widget_target']['ru-ru'] = "Укажите цель ссыл�
 $text['description-widget_target']['sv-se'] = "Ange målet för länken.";
 $text['description-widget_target']['uk-ua'] = "Укажіть ціль посилання.";
 $text['description-widget_target']['tr-tr'] = "Bağlantının hedefini belirtin.";
-$text['description-widget_target']['zh-cn'] = "指定链接的目标。";
+$text['description-widget_target']['zh-cn'] = "指定链接的打开方式。";
 $text['description-widget_target']['ja-jp'] = "リンクのターゲットを指定します。";
 $text['description-widget_target']['ko-kr'] = "링크의 대상을 지정합니다.";
 
@@ -1044,7 +1044,7 @@ $text['description-widget_content']['ru-ru'] = "Введите контент (�
 $text['description-widget_content']['sv-se'] = "Ange innehåll (text) som ska visas i den övre delen av widgeten.";
 $text['description-widget_content']['uk-ua'] = "Введіть вміст (текст) для відображення у верхній частині віджета.";
 $text['description-widget_content']['tr-tr'] = "Widget'ın üst bölümünde görüntülenecek içeriği (metni) girin.";
-$text['description-widget_content']['zh-cn'] = "输入要显示在小部件顶部的内容（文本）。";
+$text['description-widget_content']['zh-cn'] = "输入组件顶部显示的文字。";
 $text['description-widget_content']['ja-jp'] = "ウィジェットの上部セクションに表示するコンテンツ (テキスト) を入力します。";
 $text['description-widget_content']['ko-kr'] = "위젯 상단에 표시할 내용(텍스트)을 입력하세요.";
 
@@ -1071,7 +1071,7 @@ $text['description-widget_content_details']['ru-ru'] = "Введите соде�
 $text['description-widget_content_details']['sv-se'] = "Ange innehållet (texten) som ska visas i den nedre delen av widgeten.";
 $text['description-widget_content_details']['uk-ua'] = "Введіть вміст (текст) для відображення в нижній частині віджета.";
 $text['description-widget_content_details']['tr-tr'] = "Widget'ın alt bölümünde görüntülenecek içeriği (metni) girin.";
-$text['description-widget_content_details']['zh-cn'] = "输入要在小部件底部显示的内容（文本）。";
+$text['description-widget_content_details']['zh-cn'] = "输入组件底部显示的文字。";
 $text['description-widget_content_details']['ja-jp'] = "ウィジェットの下部に表示するコンテンツ (テキスト) を入力します。";
 $text['description-widget_content_details']['ko-kr'] = "위젯 하단에 표시할 내용(텍스트)을 입력하세요.";
 
@@ -1098,7 +1098,7 @@ $text['description-widget_groups']['ru-ru'] = "Добавьте группы, у
 $text['description-widget_groups']['sv-se'] = "Lägg till grupperna som har behörighet till den här widgeten.";
 $text['description-widget_groups']['uk-ua'] = "Додайте групи, які мають дозвіл на цей віджет.";
 $text['description-widget_groups']['tr-tr'] = "Bu widget'a izni olan grupları ekleyin.";
-$text['description-widget_groups']['zh-cn'] = "添加有权访问此小部件的组。";
+$text['description-widget_groups']['zh-cn'] = "添加有权使用此组件的用户组。";
 $text['description-widget_groups']['ja-jp'] = "このウィジェットに対する権限を持つグループを追加します。";
 $text['description-widget_groups']['ko-kr'] = "이 위젯에 대한 권한이 있는 그룹을 추가하십시오.";
 
@@ -1152,7 +1152,7 @@ $text['description-widget_chart_type']['ru-ru'] = "Введите тип диа�
 $text['description-widget_chart_type']['sv-se'] = "Ange diagramtypen för instrumentpanelens widget.";
 $text['description-widget_chart_type']['uk-ua'] = "Введіть тип діаграми віджета інформаційної панелі.";
 $text['description-widget_chart_type']['tr-tr'] = "Kontrol paneli widget'ı grafik türünü girin.";
-$text['description-widget_chart_type']['zh-cn'] = "输入仪表板小部件图表类型。";
+$text['description-widget_chart_type']['zh-cn'] = "选择图表类型。";
 $text['description-widget_chart_type']['ja-jp'] = "ダッシュボード ウィジェットのグラフ タイプを入力します。";
 $text['description-widget_chart_type']['ko-kr'] = "대시보드 위젯 차트 유형을 입력합니다.";
 
@@ -1179,7 +1179,7 @@ $text['label-doughnut']['ru-ru'] = "Пончик";
 $text['label-doughnut']['sv-se'] = "Munk";
 $text['label-doughnut']['uk-ua'] = "Пончик";
 $text['label-doughnut']['tr-tr'] = "Tatlı çörek";
-$text['label-doughnut']['zh-cn'] = "油炸圈饼";
+$text['label-doughnut']['zh-cn'] = "环形图";
 $text['label-doughnut']['ja-jp'] = "ドーナツ";
 $text['label-doughnut']['ko-kr'] = "도넛";
 
@@ -1206,7 +1206,7 @@ $text['label-line']['ru-ru'] = "Линия";
 $text['label-line']['sv-se'] = "Linje";
 $text['label-line']['uk-ua'] = "Лінія";
 $text['label-line']['tr-tr'] = "Hat";
-$text['label-line']['zh-cn'] = "线路";
+$text['label-line']['zh-cn'] = "折线图";
 $text['label-line']['ja-jp'] = "回線";
 $text['label-line']['ko-kr'] = "회선";
 
@@ -1260,7 +1260,7 @@ $text['label-widget_label_enabled']['ru-ru'] = "Метка включена";
 $text['label-widget_label_enabled']['sv-se'] = "Etikett aktiverad";
 $text['label-widget_label_enabled']['uk-ua'] = "Мітка ввімкнена";
 $text['label-widget_label_enabled']['tr-tr'] = "Etiket Etkinleştirildi";
-$text['label-widget_label_enabled']['zh-cn'] = "标签已启用";
+$text['label-widget_label_enabled']['zh-cn'] = "显示标签";
 $text['label-widget_label_enabled']['ja-jp'] = "ラベルが有効";
 $text['label-widget_label_enabled']['ko-kr'] = "레이블 활성화됨";
 
@@ -1287,7 +1287,7 @@ $text['description-widget_label_enabled']['ru-ru'] = "Введите метку 
 $text['description-widget_label_enabled']['sv-se'] = "Ange instrumentpanelens widgetetikett aktiverad.";
 $text['description-widget_label_enabled']['uk-ua'] = "Введіть мітку віджета інформаційної панелі ввімкнено.";
 $text['description-widget_label_enabled']['tr-tr'] = "Gösterge paneli widget etiketini etkinleştirin.";
-$text['description-widget_label_enabled']['zh-cn'] = "输入已启用的仪表板小部件标签。";
+$text['description-widget_label_enabled']['zh-cn'] = "设置是否显示组件标签。";
 $text['description-widget_label_enabled']['ja-jp'] = "有効なダッシュボード ウィジェット ラベルを入力します。";
 $text['description-widget_label_enabled']['ko-kr'] = "대시보드 위젯 라벨을 활성화로 입력하세요.";
 
@@ -1341,7 +1341,7 @@ $text['description-widget_label_text_color']['ru-ru'] = "Введите цвет
 $text['description-widget_label_text_color']['sv-se'] = "Ange textfärgen för instrumentpanelens widgetetikett.";
 $text['description-widget_label_text_color']['uk-ua'] = "Введіть колір тексту мітки віджета інформаційної панелі.";
 $text['description-widget_label_text_color']['tr-tr'] = "Gösterge paneli widget etiketi metin rengini girin.";
-$text['description-widget_label_text_color']['zh-cn'] = "输入仪表板小部件标签文本颜色。";
+$text['description-widget_label_text_color']['zh-cn'] = "输入组件标签的文字颜色。";
 $text['description-widget_label_text_color']['ja-jp'] = "ダッシュボード ウィジェットのラベルのテキストの色を入力します。";
 $text['description-widget_label_text_color']['ko-kr'] = "대시보드 위젯 라벨 텍스트 색상을 입력하세요.";
 
@@ -1368,7 +1368,7 @@ $text['label-widget_label_text_color_hover']['ru-ru'] = "Цвет текста �
 $text['label-widget_label_text_color_hover']['sv-se'] = "Etiketttext Färg Hover";
 $text['label-widget_label_text_color_hover']['uk-ua'] = "Наведіть курсор на колір тексту мітки";
 $text['label-widget_label_text_color_hover']['tr-tr'] = "Etiket Metin Rengi Hover";
-$text['label-widget_label_text_color_hover']['zh-cn'] = "标签文本颜色悬停";
+$text['label-widget_label_text_color_hover']['zh-cn'] = "悬停时的标签文字颜色";
 $text['label-widget_label_text_color_hover']['ja-jp'] = "ラベルテキストの色ホバー";
 $text['label-widget_label_text_color_hover']['ko-kr'] = "라벨 텍스트 색상 호버";
 
@@ -1395,7 +1395,7 @@ $text['description-widget_label_text_color_hover']['ru-ru'] = "Введите ц
 $text['description-widget_label_text_color_hover']['sv-se'] = "Ange instrumentpanelswidgetens etikett för textfärg.";
 $text['description-widget_label_text_color_hover']['uk-ua'] = "Введіть колір тексту мітки віджета інформаційної панелі, наведіть курсор.";
 $text['description-widget_label_text_color_hover']['tr-tr'] = "Gösterge paneli widget etiketi metin rengini girin.";
-$text['description-widget_label_text_color_hover']['zh-cn'] = "输入仪表板小部件标签文本颜色悬停。";
+$text['description-widget_label_text_color_hover']['zh-cn'] = "输入鼠标悬停时组件标签的文字颜色。";
 $text['description-widget_label_text_color_hover']['ja-jp'] = "ダッシュボード ウィジェットのラベル テキストの色を入力します。";
 $text['description-widget_label_text_color_hover']['ko-kr'] = "대시보드 위젯 라벨 텍스트 색상 호버를 입력하세요.";
 
@@ -1422,7 +1422,7 @@ $text['label-widget_label_background_color']['ru-ru'] = "Цвет фона эт�
 $text['label-widget_label_background_color']['sv-se'] = "Etikett bakgrundsfärg";
 $text['label-widget_label_background_color']['uk-ua'] = "Колір фону мітки";
 $text['label-widget_label_background_color']['tr-tr'] = "Etiket Arkaplan Rengi";
-$text['label-widget_label_background_color']['zh-cn'] = "标签背景颜色";
+$text['label-widget_label_background_color']['zh-cn'] = "标签背景色";
 $text['label-widget_label_background_color']['ja-jp'] = "ラベルの背景色";
 $text['label-widget_label_background_color']['ko-kr'] = "라벨 배경색";
 
@@ -1449,7 +1449,7 @@ $text['description-widget_label_background_color']['ru-ru'] = "Введите ц
 $text['description-widget_label_background_color']['sv-se'] = "Ange bakgrundsfärgen för instrumentpanelwidgetetiketten.";
 $text['description-widget_label_background_color']['uk-ua'] = "Введіть колір тла мітки віджета інформаційної панелі.";
 $text['description-widget_label_background_color']['tr-tr'] = "Gösterge paneli widget etiketinin arka plan rengini girin.";
-$text['description-widget_label_background_color']['zh-cn'] = "输入仪表板小部件标签的背景颜色。";
+$text['description-widget_label_background_color']['zh-cn'] = "输入组件标签的背景色。";
 $text['description-widget_label_background_color']['ja-jp'] = "ダッシュボード ウィジェットのラベルの背景色を入力します。";
 $text['description-widget_label_background_color']['ko-kr'] = "대시보드 위젯 라벨 배경색을 입력하세요.";
 
@@ -1476,7 +1476,7 @@ $text['label-widget_label_background_color_hover']['ru-ru'] = "Цвет фона
 $text['label-widget_label_background_color_hover']['sv-se'] = "Etikett bakgrundsfärg Hover";
 $text['label-widget_label_background_color_hover']['uk-ua'] = "Наведіть курсор на фоновий колір мітки";
 $text['label-widget_label_background_color_hover']['tr-tr'] = "Etiket Arkaplan Rengi Hover";
-$text['label-widget_label_background_color_hover']['zh-cn'] = "标签背景颜色悬停";
+$text['label-widget_label_background_color_hover']['zh-cn'] = "悬停时的标签背景色";
 $text['label-widget_label_background_color_hover']['ja-jp'] = "ラベルの背景色ホバー";
 $text['label-widget_label_background_color_hover']['ko-kr'] = "라벨 배경색 호버";
 
@@ -1503,7 +1503,7 @@ $text['description-widget_label_background_color_hover']['ru-ru'] = "Введи�
 $text['description-widget_label_background_color_hover']['sv-se'] = "Ange instrumentpanelens widgetetikett för bakgrundsfärg.";
 $text['description-widget_label_background_color_hover']['uk-ua'] = "Введіть колір тла мітки віджета інформаційної панелі, наведіть курсор.";
 $text['description-widget_label_background_color_hover']['tr-tr'] = "Gösterge paneli widget etiketinin arka plan rengini girin.";
-$text['description-widget_label_background_color_hover']['zh-cn'] = "输入仪表板小部件标签背景颜色悬停。";
+$text['description-widget_label_background_color_hover']['zh-cn'] = "输入鼠标悬停时组件标签的背景色。";
 $text['description-widget_label_background_color_hover']['ja-jp'] = "ダッシュボード ウィジェットのラベルの背景色のホバーを入力します。";
 $text['description-widget_label_background_color_hover']['ko-kr'] = "대시보드 위젯 라벨 배경색에 마우스를 올려 놓으세요.";
 
@@ -1530,7 +1530,7 @@ $text['label-widget_number_text_color']['ru-ru'] = "Цвет текста ном
 $text['label-widget_number_text_color']['sv-se'] = "Nummertextfärg";
 $text['label-widget_number_text_color']['uk-ua'] = "Номер Колір тексту";
 $text['label-widget_number_text_color']['tr-tr'] = "Sayı Metin Rengi";
-$text['label-widget_number_text_color']['zh-cn'] = "数字文字颜色";
+$text['label-widget_number_text_color']['zh-cn'] = "数字颜色";
 $text['label-widget_number_text_color']['ja-jp'] = "数字のテキストの色";
 $text['label-widget_number_text_color']['ko-kr'] = "숫자 텍스트 색상";
 
@@ -1557,7 +1557,7 @@ $text['description-widget_number_text_color']['ru-ru'] = "Введите цве�
 $text['description-widget_number_text_color']['sv-se'] = "Ange instrumentpanelens widgets textfärg.";
 $text['description-widget_number_text_color']['uk-ua'] = "Введіть колір тексту номера віджета приладової панелі.";
 $text['description-widget_number_text_color']['tr-tr'] = "Kontrol paneli widget numarası metin rengini girin.";
-$text['description-widget_number_text_color']['zh-cn'] = "输入仪表板小部件编号文本颜色。";
+$text['description-widget_number_text_color']['zh-cn'] = "输入组件中数字的颜色。";
 $text['description-widget_number_text_color']['ja-jp'] = "ダッシュボード ウィジェット番号のテキストの色を入力します。";
 $text['description-widget_number_text_color']['ko-kr'] = "대시보드 위젯 번호 텍스트 색상을 입력하세요.";
 
@@ -1584,7 +1584,7 @@ $text['label-widget_number_text_color_hover']['ru-ru'] = "Номер Текст 
 $text['label-widget_number_text_color_hover']['sv-se'] = "Nummer Text Färg Hover";
 $text['label-widget_number_text_color_hover']['uk-ua'] = "Номер Колір тексту Наведіть курсор";
 $text['label-widget_number_text_color_hover']['tr-tr'] = "Sayı Metin Rengi Vurgulu";
-$text['label-widget_number_text_color_hover']['zh-cn'] = "数字文字颜色悬停";
+$text['label-widget_number_text_color_hover']['zh-cn'] = "悬停时的数字颜色";
 $text['label-widget_number_text_color_hover']['ja-jp'] = "数字 テキスト 色 ホバー";
 $text['label-widget_number_text_color_hover']['ko-kr'] = "숫자 텍스트 색상 마우스 오버";
 
@@ -1611,7 +1611,7 @@ $text['description-widget_number_text_color_hover']['ru-ru'] = "Введите �
 $text['description-widget_number_text_color_hover']['sv-se'] = "Ange instrumentpanelens widgetnummer textfärg svävare.";
 $text['description-widget_number_text_color_hover']['uk-ua'] = "Введіть номер віджета інформаційної панелі, колір тексту, наведіть курсор.";
 $text['description-widget_number_text_color_hover']['tr-tr'] = "Kontrol paneli widget numarası metin rengi vurgusunu girin.";
-$text['description-widget_number_text_color_hover']['zh-cn'] = "输入仪表板小部件编号文本颜色悬停。";
+$text['description-widget_number_text_color_hover']['zh-cn'] = "输入鼠标悬停时组件中数字的颜色。";
 $text['description-widget_number_text_color_hover']['ja-jp'] = "ダッシュボード ウィジェットの番号、テキストの色、ホバーを入力します。";
 $text['description-widget_number_text_color_hover']['ko-kr'] = "대시보드 위젯 번호 텍스트 색상을 마우스로 가리키면 입력됩니다.";
 
@@ -1638,7 +1638,7 @@ $text['label-widget_number_background_color']['ru-ru'] = "Цвет фона чи
 $text['label-widget_number_background_color']['sv-se'] = "Nummerbakgrundsfärg";
 $text['label-widget_number_background_color']['uk-ua'] = "Колір фону числа";
 $text['label-widget_number_background_color']['tr-tr'] = "Numara Arka Plan Rengi";
-$text['label-widget_number_background_color']['zh-cn'] = "数字背景颜色";
+$text['label-widget_number_background_color']['zh-cn'] = "数字背景色";
 $text['label-widget_number_background_color']['ja-jp'] = "数字の背景色";
 $text['label-widget_number_background_color']['ko-kr'] = "숫자 배경 색상";
 
@@ -1665,7 +1665,7 @@ $text['description-widget_number_background_color']['ru-ru'] = "Введите �
 $text['description-widget_number_background_color']['sv-se'] = "Ange bakgrundsfärgen för numret i dashboard-widgeten.";
 $text['description-widget_number_background_color']['uk-ua'] = "Введіть колір фону числа в віджеті панелі інструментів.";
 $text['description-widget_number_background_color']['tr-tr'] = "Panel aracındaki numara arka plan rengini girin.";
-$text['description-widget_number_background_color']['zh-cn'] = "输入仪表板小部件中数字的背景颜色。";
+$text['description-widget_number_background_color']['zh-cn'] = "输入组件中数字的背景色。";
 $text['description-widget_number_background_color']['ja-jp'] = "ダッシュボードウィジェットの数字の背景色を入力してください。";
 $text['description-widget_number_background_color']['ko-kr'] = "대시보드 위젯 숫자의 배경 색상을 입력하세요.";
 
@@ -1692,7 +1692,7 @@ $text['label-widget_background_color']['ru-ru'] = "Фоновый цвет";
 $text['label-widget_background_color']['sv-se'] = "Bakgrundsfärg";
 $text['label-widget_background_color']['uk-ua'] = "Колір фону";
 $text['label-widget_background_color']['tr-tr'] = "Arka plan rengi";
-$text['label-widget_background_color']['zh-cn'] = "背景颜色";
+$text['label-widget_background_color']['zh-cn'] = "背景色";
 $text['label-widget_background_color']['ja-jp'] = "背景色";
 $text['label-widget_background_color']['ko-kr'] = "배경색";
 
@@ -1719,7 +1719,7 @@ $text['description-widget_background_color']['ru-ru'] = "Введите цвет
 $text['description-widget_background_color']['sv-se'] = "Ange bakgrundsfärgen för instrumentpanelswidgeten.";
 $text['description-widget_background_color']['uk-ua'] = "Введіть колір тла віджета інформаційної панелі.";
 $text['description-widget_background_color']['tr-tr'] = "Kontrol paneli widget'ının arka plan rengini girin.";
-$text['description-widget_background_color']['zh-cn'] = "输入仪表板小部件的背景颜色。";
+$text['description-widget_background_color']['zh-cn'] = "输入组件背景色。";
 $text['description-widget_background_color']['ja-jp'] = "ダッシュボード ウィジェットの背景色を入力します。";
 $text['description-widget_background_color']['ko-kr'] = "대시보드 위젯 배경색을 입력하세요.";
 
@@ -1746,7 +1746,7 @@ $text['label-widget_background_color_hover']['ru-ru'] = "Цвет фона пр�
 $text['label-widget_background_color_hover']['sv-se'] = "Bakgrundsfärg Hover";
 $text['label-widget_background_color_hover']['uk-ua'] = "Колір фону при наведенні";
 $text['label-widget_background_color_hover']['tr-tr'] = "Arka Plan Rengi Vurgulu";
-$text['label-widget_background_color_hover']['zh-cn'] = "背景颜色悬停";
+$text['label-widget_background_color_hover']['zh-cn'] = "悬停时的背景色";
 $text['label-widget_background_color_hover']['ja-jp'] = "背景色ホバー";
 $text['label-widget_background_color_hover']['ko-kr'] = "배경색 마우스오버";
 
@@ -1773,7 +1773,7 @@ $text['description-widget_background_color_hover']['ru-ru'] = "Введите ц
 $text['description-widget_background_color_hover']['sv-se'] = "Gå in i instrumentpanelswidgetens bakgrundsfärg.";
 $text['description-widget_background_color_hover']['uk-ua'] = "Введіть колір тла віджета інформаційної панелі, наведіть курсор.";
 $text['description-widget_background_color_hover']['tr-tr'] = "Kontrol paneli widget'ının arka plan rengi vurgusunu girin.";
-$text['description-widget_background_color_hover']['zh-cn'] = "输入仪表板小部件背景颜色悬停。";
+$text['description-widget_background_color_hover']['zh-cn'] = "输入鼠标悬停时的组件背景色。";
 $text['description-widget_background_color_hover']['ja-jp'] = "ダッシュボード ウィジェットの背景色のホバーを入力します。";
 $text['description-widget_background_color_hover']['ko-kr'] = "대시보드 위젯 배경색 마우스오버를 입력하세요.";
 
@@ -1800,7 +1800,7 @@ $text['label-widget_detail_background_color']['ru-ru'] = "Детальный ц�
 $text['label-widget_detail_background_color']['sv-se'] = "Detalj bakgrundsfärg";
 $text['label-widget_detail_background_color']['uk-ua'] = "Колір тла деталей";
 $text['label-widget_detail_background_color']['tr-tr'] = "Ayrıntı Arka Plan Rengi";
-$text['label-widget_detail_background_color']['zh-cn'] = "详细背景颜色";
+$text['label-widget_detail_background_color']['zh-cn'] = "详情区背景色";
 $text['label-widget_detail_background_color']['ja-jp'] = "詳細背景色";
 $text['label-widget_detail_background_color']['ko-kr'] = "세부 배경색";
 
@@ -1827,7 +1827,7 @@ $text['description-widget_detail_background_color']['ru-ru'] = "Введите �
 $text['description-widget_detail_background_color']['sv-se'] = "Ange bakgrundsfärgen för instrumentpanelwidgetens detalj.";
 $text['description-widget_detail_background_color']['uk-ua'] = "Введіть колір фону деталей віджета інформаційної панелі.";
 $text['description-widget_detail_background_color']['tr-tr'] = "Kontrol paneli widget'ının ayrıntı arka plan rengini girin.";
-$text['description-widget_detail_background_color']['zh-cn'] = "输入仪表板小部件详细信息的背景颜色。";
+$text['description-widget_detail_background_color']['zh-cn'] = "输入组件详情区的背景色。";
 $text['description-widget_detail_background_color']['ja-jp'] = "ダッシュボード ウィジェットの詳細の背景色を入力します。";
 $text['description-widget_detail_background_color']['ko-kr'] = "대시보드 위젯 세부 배경색을 입력하세요.";
 
@@ -1854,7 +1854,7 @@ $text['label-widget_column_span']['ru-ru'] = "Размах столбца";
 $text['label-widget_column_span']['sv-se'] = "Kolumn Span";
 $text['label-widget_column_span']['uk-ua'] = "Розмах стовпців";
 $text['label-widget_column_span']['tr-tr'] = "Sütun Açıklığı";
-$text['label-widget_column_span']['zh-cn'] = "列跨度";
+$text['label-widget_column_span']['zh-cn'] = "跨列数";
 $text['label-widget_column_span']['ja-jp'] = "列のスパン";
 $text['label-widget_column_span']['ko-kr'] = "열 범위";
 
@@ -1881,7 +1881,7 @@ $text['description-widget_column_span']['ru-ru'] = "Введите диапаз�
 $text['description-widget_column_span']['sv-se'] = "Ange kolumnspann för instrumentpanelens widget.";
 $text['description-widget_column_span']['uk-ua'] = "Введіть діапазон стовпців віджета інформаційної панелі.";
 $text['description-widget_column_span']['tr-tr'] = "Pano gereci sütun aralığını girin.";
-$text['description-widget_column_span']['zh-cn'] = "输入仪表板小部件列跨度。";
+$text['description-widget_column_span']['zh-cn'] = "选择组件占用的列数。";
 $text['description-widget_column_span']['ja-jp'] = "ダッシュボード ウィジェットの列スパンを入力します。";
 $text['description-widget_column_span']['ko-kr'] = "대시보드 위젯 열 범위를 입력합니다.";
 
@@ -1908,7 +1908,7 @@ $text['label-widget_row_span']['ru-ru'] = "Диапазон строк";
 $text['label-widget_row_span']['sv-se'] = "Radspann";
 $text['label-widget_row_span']['uk-ua'] = "Radspann";
 $text['label-widget_row_span']['tr-tr'] = "Satır Aralığı";
-$text['label-widget_row_span']['zh-cn'] = "行跨度";
+$text['label-widget_row_span']['zh-cn'] = "跨行数";
 $text['label-widget_row_span']['ja-jp'] = "行スパン";
 $text['label-widget_row_span']['ko-kr'] = "행 범위";
 
@@ -1935,7 +1935,7 @@ $text['description-widget_row_span']['ru-ru'] = "Введите диапазон
 $text['description-widget_row_span']['sv-se'] = "Ange radspann för instrumentpanelens widget.";
 $text['description-widget_row_span']['uk-ua'] = "Введіть діапазон рядків віджета інформаційної панелі.";
 $text['description-widget_row_span']['tr-tr'] = "Kontrol paneli widget'ı satır aralığını girin.";
-$text['description-widget_row_span']['zh-cn'] = "输入仪表板小部件行跨度。";
+$text['description-widget_row_span']['zh-cn'] = "选择组件占用的行数。";
 $text['description-widget_row_span']['ja-jp'] = "ダッシュボード ウィジェットの行範囲を入力します。";
 $text['description-widget_row_span']['ko-kr'] = "대시보드 위젯 행 범위를 입력합니다.";
 
@@ -1962,7 +1962,7 @@ $text['label-widget_details_state']['ru-ru'] = "Детали Состояние"
 $text['label-widget_details_state']['sv-se'] = "Detaljer Stat";
 $text['label-widget_details_state']['uk-ua'] = "Деталі Держ";
 $text['label-widget_details_state']['tr-tr'] = "Ayrıntılar Durumu";
-$text['label-widget_details_state']['zh-cn'] = "详情状态";
+$text['label-widget_details_state']['zh-cn'] = "详情显示状态";
 $text['label-widget_details_state']['ja-jp'] = "詳細状態";
 $text['label-widget_details_state']['ko-kr'] = "세부사항 상태";
 
@@ -1989,7 +1989,7 @@ $text['description-widget_details_state']['ru-ru'] = "Установите со�
 $text['description-widget_details_state']['sv-se'] = "Ställ in standardstatus för widgetdetaljerna.";
 $text['description-widget_details_state']['uk-ua'] = "Встановити стандартний стан деталей віджета.";
 $text['description-widget_details_state']['tr-tr'] = "Widget ayrıntılarının varsayılan durumunu ayarlayın.";
-$text['description-widget_details_state']['zh-cn'] = "设置小部件详细信息的默认状态。";
+$text['description-widget_details_state']['zh-cn'] = "设置组件详情的默认显示状态。";
 $text['description-widget_details_state']['ja-jp'] = "ウィジェットの詳細のデフォルト状態を設定します。";
 $text['description-widget_details_state']['ko-kr'] = "위젯 세부 정보의 기본 상태를 설정합니다.";
 
@@ -2016,7 +2016,7 @@ $text['label-dashboard_widget_parent_uuid']['ru-ru'] = "Родитель";
 $text['label-dashboard_widget_parent_uuid']['sv-se'] = "Förälder";
 $text['label-dashboard_widget_parent_uuid']['uk-ua'] = "Батько";
 $text['label-dashboard_widget_parent_uuid']['tr-tr'] = "Ebeveyn";
-$text['label-dashboard_widget_parent_uuid']['zh-cn'] = "父母";
+$text['label-dashboard_widget_parent_uuid']['zh-cn'] = "上级";
 $text['label-dashboard_widget_parent_uuid']['ja-jp'] = "親";
 $text['label-dashboard_widget_parent_uuid']['ko-kr'] = "부모";
 
@@ -2043,7 +2043,7 @@ $text['description-dashboard_widget_parent_uuid']['ru-ru'] = "Выберите �
 $text['description-dashboard_widget_parent_uuid']['sv-se'] = "Välj det överordnade widgeten.";
 $text['description-dashboard_widget_parent_uuid']['uk-ua'] = "Виберіть батьківський віджет.";
 $text['description-dashboard_widget_parent_uuid']['tr-tr'] = "Ebeveyn widget'i seçin.";
-$text['description-dashboard_widget_parent_uuid']['zh-cn'] = "选择父级小部件。";
+$text['description-dashboard_widget_parent_uuid']['zh-cn'] = "选择上级组件。";
 $text['description-dashboard_widget_parent_uuid']['ja-jp'] = "親ウィンドウ젯を選択します。";
 $text['description-dashboard_widget_parent_uuid']['ko-kr'] = "부모 위젯을 선택합니다.";
 
@@ -2070,7 +2070,7 @@ $text['label-widget_order']['ru-ru'] = "Заказ";
 $text['label-widget_order']['sv-se'] = "Beställa";
 $text['label-widget_order']['uk-ua'] = "порядок";
 $text['label-widget_order']['tr-tr'] = "Emir";
-$text['label-widget_order']['zh-cn'] = "命令";
+$text['label-widget_order']['zh-cn'] = "顺序";
 $text['label-widget_order']['ja-jp'] = "注文";
 $text['label-widget_order']['ko-kr'] = "주문하다";
 
@@ -2097,7 +2097,7 @@ $text['description-widget_order']['ru-ru'] = "Введите порядок ви
 $text['description-widget_order']['sv-se'] = "Ange instrumentpanelens widgetordning.";
 $text['description-widget_order']['uk-ua'] = "Введіть порядок віджетів інформаційної панелі.";
 $text['description-widget_order']['tr-tr'] = "Pano widget sırasını girin.";
-$text['description-widget_order']['zh-cn'] = "输入仪表板小部件顺序。";
+$text['description-widget_order']['zh-cn'] = "选择组件的显示顺序。";
 $text['description-widget_order']['ja-jp'] = "ダッシュボード ウィジェットの順序を入力します。";
 $text['description-widget_order']['ko-kr'] = "대시보드 위젯 순서를 입력합니다.";
 
@@ -2124,7 +2124,7 @@ $text['label-widget_enabled']['ru-ru'] = "Включено";
 $text['label-widget_enabled']['sv-se'] = "Aktiverad";
 $text['label-widget_enabled']['uk-ua'] = "Увімкнено";
 $text['label-widget_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-widget_enabled']['zh-cn'] = "启用";
+$text['label-widget_enabled']['zh-cn'] = "已启用";
 $text['label-widget_enabled']['ja-jp'] = "有効";
 $text['label-widget_enabled']['ko-kr'] = "사용";
 
@@ -2151,7 +2151,7 @@ $text['description-widget_enabled']['ru-ru'] = "Введите включенн�
 $text['description-widget_enabled']['sv-se'] = "Ange den aktiverade instrumentpanelswidgeten.";
 $text['description-widget_enabled']['uk-ua'] = "Введіть увімкнений віджет інформаційної панелі.";
 $text['description-widget_enabled']['tr-tr'] = "Pano widget'ını etkinleştirin.";
-$text['description-widget_enabled']['zh-cn'] = "输入已启用的仪表板小部件。";
+$text['description-widget_enabled']['zh-cn'] = "设置是否启用组件。";
 $text['description-widget_enabled']['ja-jp'] = "ダッシュボード ウィジェットを有効にしてください。";
 $text['description-widget_enabled']['ko-kr'] = "활성화된 대시보드 위젯을 입력합니다.";
 
@@ -2178,7 +2178,7 @@ $text['label-widget_description']['ru-ru'] = "Описание";
 $text['label-widget_description']['sv-se'] = "Beskrivning";
 $text['label-widget_description']['uk-ua'] = "опис";
 $text['label-widget_description']['tr-tr'] = "Tanım";
-$text['label-widget_description']['zh-cn'] = "描述";
+$text['label-widget_description']['zh-cn'] = "说明";
 $text['label-widget_description']['ja-jp'] = "説明";
 $text['label-widget_description']['ko-kr'] = "설명";
 
@@ -2205,7 +2205,7 @@ $text['description-widget_description']['ru-ru'] = "Введите описан�
 $text['description-widget_description']['sv-se'] = "Ange beskrivningen av instrumentpanelens widget.";
 $text['description-widget_description']['uk-ua'] = "Введіть опис віджета інформаційної панелі.";
 $text['description-widget_description']['tr-tr'] = "Pano gereci açıklamasını girin.";
-$text['description-widget_description']['zh-cn'] = "输入仪表板小部件描述。";
+$text['description-widget_description']['zh-cn'] = "输入组件说明。";
 $text['description-widget_description']['ja-jp'] = "ダッシュボード ウィジェットの説明を入力します。";
 $text['description-widget_description']['ko-kr'] = "대시보드 위젯 설명을 입력합니다.";
 
@@ -2232,7 +2232,7 @@ $text['label-welcome']['ru-ru'] = "Добро пожаловать:";
 $text['label-welcome']['sv-se'] = "Välkommen:";
 $text['label-welcome']['uk-ua'] = "Ласкаво просимо:";
 $text['label-welcome']['tr-tr'] = "Hoş geldin:";
-$text['label-welcome']['zh-cn'] = "欢迎：";
+$text['label-welcome']['zh-cn'] = "欢迎，";
 $text['label-welcome']['ja-jp'] = "いらっしゃいませ：";
 $text['label-welcome']['ko-kr'] = "환영:";
 
@@ -2259,7 +2259,7 @@ $text['button-collapse_all']['ru-ru'] = "Свернуть все";
 $text['button-collapse_all']['sv-se'] = "Kollapsa alla";
 $text['button-collapse_all']['uk-ua'] = "Закрити все";
 $text['button-collapse_all']['tr-tr'] = "Hepsini Daralt";
-$text['button-collapse_all']['zh-cn'] = "全部收缩";
+$text['button-collapse_all']['zh-cn'] = "全部折叠";
 $text['button-collapse_all']['ja-jp'] = "すべて折りたたむ";
 $text['button-collapse_all']['ko-kr'] = "모든 축소";
 
@@ -2286,7 +2286,7 @@ $text['button-expand_all']['ru-ru'] = "Расширить все";
 $text['button-expand_all']['sv-se'] = "Expandera alla";
 $text['button-expand_all']['uk-ua'] = "Розгорнути все";
 $text['button-expand_all']['tr-tr'] = "Hepsini genişlet";
-$text['button-expand_all']['zh-cn'] = "展开全部";
+$text['button-expand_all']['zh-cn'] = "全部展开";
 $text['button-expand_all']['ja-jp'] = "すべて展開";
 $text['button-expand_all']['ko-kr'] = "모두 펼치기";
 
@@ -2313,7 +2313,7 @@ $text['login-message_dismiss']['ru-ru'] = "Закрыть сообщение";
 $text['login-message_dismiss']['sv-se'] = "Avvisa meddelande";
 $text['login-message_dismiss']['uk-ua'] = "Відхилити повідомлення";
 $text['login-message_dismiss']['tr-tr'] = "Mesajı Kapat";
-$text['login-message_dismiss']['zh-cn'] = "忽略消息";
+$text['login-message_dismiss']['zh-cn'] = "关闭消息";
 $text['login-message_dismiss']['ja-jp'] = "メッセージを閉じる";
 $text['login-message_dismiss']['ko-kr'] = "메시지 닫기";
 
@@ -2391,7 +2391,7 @@ $text['option-widget_background_gradient_style_option_mirror']['ru-ru'] = "Зе�
 $text['option-widget_background_gradient_style_option_mirror']['sv-se'] = "Spegel";
 $text['option-widget_background_gradient_style_option_mirror']['uk-ua'] = "Дзеркало";
 $text['option-widget_background_gradient_style_option_mirror']['tr-tr'] = "Ayna";
-$text['option-widget_background_gradient_style_option_mirror']['zh-cn'] = "镜子";
+$text['option-widget_background_gradient_style_option_mirror']['zh-cn'] = "镜像";
 $text['option-widget_background_gradient_style_option_mirror']['ja-jp'] = "鏡";
 $text['option-widget_background_gradient_style_option_mirror']['ko-kr'] = "거울";
 
@@ -2417,7 +2417,7 @@ $text['option-widget_background_gradient_style_option_simple']['ru-ru'] = "Пр�
 $text['option-widget_background_gradient_style_option_simple']['sv-se'] = "Enkel";
 $text['option-widget_background_gradient_style_option_simple']['uk-ua'] = "простий";
 $text['option-widget_background_gradient_style_option_simple']['tr-tr'] = "Basit";
-$text['option-widget_background_gradient_style_option_simple']['zh-cn'] = "简单的";
+$text['option-widget_background_gradient_style_option_simple']['zh-cn'] = "简单";
 $text['option-widget_background_gradient_style_option_simple']['ja-jp'] = "単純";
 $text['option-widget_background_gradient_style_option_simple']['ko-kr'] = "단순한";
 
@@ -2443,7 +2443,7 @@ $text['label-widget_background_gradient_angle']['ru-ru'] = "Угол задне�
 $text['label-widget_background_gradient_angle']['sv-se'] = "Bakgrundsvinkel";
 $text['label-widget_background_gradient_angle']['uk-ua'] = "Кут фону";
 $text['label-widget_background_gradient_angle']['tr-tr'] = "Arkaplan Açısı";
-$text['label-widget_background_gradient_angle']['zh-cn'] = "背景角度";
+$text['label-widget_background_gradient_angle']['zh-cn'] = "背景渐变角度";
 $text['label-widget_background_gradient_angle']['ja-jp'] = "背景の角度";
 $text['label-widget_background_gradient_angle']['ko-kr'] = "배경 각도";
 
@@ -2469,7 +2469,7 @@ $text['description-widget_background_gradient_angle']['ru-ru'] = "Выберит
 $text['description-widget_background_gradient_angle']['sv-se'] = "Välj vinkel för bakgrundsgradienten.";
 $text['description-widget_background_gradient_angle']['uk-ua'] = "Виберіть кут градієнта фону.";
 $text['description-widget_background_gradient_angle']['tr-tr'] = "Arkaplan gradyanının açısını seçin.";
-$text['description-widget_background_gradient_angle']['zh-cn'] = "选择背景渐变的角度。";
+$text['description-widget_background_gradient_angle']['zh-cn'] = "选择背景渐变角度。";
 $text['description-widget_background_gradient_angle']['ja-jp'] = "背景のグラデーションの角度を選択します。";
 $text['description-widget_background_gradient_angle']['ko-kr'] = "배경 그라데이션 각도를 선택하세요.";
 
@@ -2495,7 +2495,7 @@ $text['button-swap']['ru-ru'] = "Поменять значения";
 $text['button-swap']['sv-se'] = "Byt värden";
 $text['button-swap']['uk-ua'] = "Поміняти значення";
 $text['button-swap']['tr-tr'] = "Takas Değerleri";
-$text['button-swap']['zh-cn'] = "交换值";
+$text['button-swap']['zh-cn'] = "交换颜色";
 $text['button-swap']['ja-jp'] = "スワップ値";
 $text['button-swap']['ko-kr'] = "가치 교환";
 
@@ -2522,7 +2522,7 @@ $text['label-system_status']['ru-ru'] = "Статус Системы";
 $text['label-system_status']['sv-se'] = "System Status";
 $text['label-system_status']['uk-ua'] = "Стан системи ";
 $text['label-system_status']['tr-tr'] = "Sistem durumu";
-$text['label-system_status']['zh-cn'] = "系统状况";
+$text['label-system_status']['zh-cn'] = "系统状态";
 $text['label-system_status']['ja-jp'] = "システムステータス";
 $text['label-system_status']['ko-kr'] = "시스템 상태";
 

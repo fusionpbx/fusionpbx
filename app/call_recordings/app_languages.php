@@ -74,7 +74,7 @@ $text['title_description-call_recordings']['ro-ro'] = "Afișează înregistrări
 $text['title_description-call_recordings']['ru-ru'] = "Показывает доступные записи разговоров с именем, датой, временем и направлением вызова.";
 $text['title_description-call_recordings']['sv-se'] = "Visar samtalsinspelningarna med namn, längd, datum och tid samt samtalsriktning.";
 $text['title_description-call_recordings']['uk-ua'] = "Показує записи дзвінків із назвою, тривалістю, датою та часом, а також напрямком дзвінка.";
-$text['title_description-call_recordings']['zh-cn'] = "显示带有名称、长度、日期和时间以及呼叫方向的通话录音。";
+$text['title_description-call_recordings']['zh-cn'] = "查看通话录音的名称、时长、日期、时间及呼叫方向。";
 $text['title_description-call_recordings']['ja-jp'] = "通話録音を名前、長さ、日付と時刻、通話方向とともに表示します。";
 $text['title_description-call_recordings']['ko-kr'] = "이름, 길이, 날짜 및 시간, 통화 방향과 함께 통화 녹음을 표시합니다.";
 
@@ -100,7 +100,7 @@ $text['label-call_recording_name']['ro-ro'] = "Nume";
 $text['label-call_recording_name']['ru-ru'] = "Имя";
 $text['label-call_recording_name']['sv-se'] = "namn";
 $text['label-call_recording_name']['uk-ua'] = "Ім'я";
-$text['label-call_recording_name']['zh-cn'] = "姓名";
+$text['label-call_recording_name']['zh-cn'] = "名称";
 $text['label-call_recording_name']['ja-jp'] = "名前";
 $text['label-call_recording_name']['ko-kr'] = "이름";
 
@@ -126,7 +126,7 @@ $text['label-caller_id_name']['ro-ro'] = "Numele apelantului";
 $text['label-caller_id_name']['ru-ru'] = "CID Имя";
 $text['label-caller_id_name']['sv-se'] = "CID Namn";
 $text['label-caller_id_name']['uk-ua'] = "CID Ім’я";
-$text['label-caller_id_name']['zh-cn'] = "来电者姓名";
+$text['label-caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-caller_id_name']['ja-jp'] = "発信者名";
 $text['label-caller_id_name']['ko-kr'] = "발신자 이름";
 
@@ -152,7 +152,7 @@ $text['label-caller_id_number']['ro-ro'] = "Numărul apelantului";
 $text['label-caller_id_number']['ru-ru'] = "CID номера";
 $text['label-caller_id_number']['sv-se'] = "CID, Nummer";
 $text['label-caller_id_number']['uk-ua'] = "CID Номер";
-$text['label-caller_id_number']['zh-cn'] = "来电号码";
+$text['label-caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-caller_id_number']['ko-kr'] = "발신자 번호";
 
@@ -178,7 +178,7 @@ $text['label-caller_destination']['ro-ro'] = "Destinația apelantului";
 $text['label-caller_destination']['ru-ru'] = "Вызывающий абонент";
 $text['label-caller_destination']['sv-se'] = "Uppringarens destination";
 $text['label-caller_destination']['uk-ua'] = "Пункт призначення абонента";
-$text['label-caller_destination']['zh-cn'] = "来电目的地";
+$text['label-caller_destination']['zh-cn'] = "原被叫号码";
 $text['label-caller_destination']['ja-jp'] = "発信者の宛先";
 $text['label-caller_destination']['ko-kr'] = "발신자 목적지";
 
@@ -204,7 +204,7 @@ $text['label-destination_number']['ro-ro'] = "Destinaţie";
 $text['label-destination_number']['ru-ru'] = "Место назначения";
 $text['label-destination_number']['sv-se'] = "Destination";
 $text['label-destination_number']['uk-ua'] = "Пункт призначення";
-$text['label-destination_number']['zh-cn'] = "目的地";
+$text['label-destination_number']['zh-cn'] = "目的号码";
 $text['label-destination_number']['ja-jp'] = "行き先";
 $text['label-destination_number']['ko-kr'] = "목적지";
 
@@ -256,7 +256,7 @@ $text['label-call_recording_path']['ro-ro'] = "cale";
 $text['label-call_recording_path']['ru-ru'] = "Путь";
 $text['label-call_recording_path']['sv-se'] = "Väg";
 $text['label-call_recording_path']['uk-ua'] = "шлях";
-$text['label-call_recording_path']['zh-cn'] = "小路";
+$text['label-call_recording_path']['zh-cn'] = "路径";
 $text['label-call_recording_path']['ja-jp'] = "道";
 $text['label-call_recording_path']['ko-kr'] = "길";
 
@@ -282,7 +282,7 @@ $text['description-call_recording_path']['ro-ro'] = "Calea de înregistrare a co
 $text['description-call_recording_path']['ru-ru'] = "Путь записи разговора";
 $text['description-call_recording_path']['sv-se'] = "Konversationsinspelningsväg";
 $text['description-call_recording_path']['uk-ua'] = "Шлях запису розмови";
-$text['description-call_recording_path']['zh-cn'] = "对话录音路径";
+$text['description-call_recording_path']['zh-cn'] = "通话录音路径";
 $text['description-call_recording_path']['ja-jp'] = "会話録音パス";
 $text['description-call_recording_path']['ko-kr'] = "대화 녹음 경로";
 
@@ -308,7 +308,7 @@ $text['label-call_recording_length']['ro-ro'] = "Lungime";
 $text['label-call_recording_length']['ru-ru'] = "Длительность";
 $text['label-call_recording_length']['sv-se'] = "Längd";
 $text['label-call_recording_length']['uk-ua'] = "Довжина";
-$text['label-call_recording_length']['zh-cn'] = "长度";
+$text['label-call_recording_length']['zh-cn'] = "时长";
 $text['label-call_recording_length']['ja-jp'] = "長さ";
 $text['label-call_recording_length']['ko-kr'] = "길이";
 
@@ -438,7 +438,7 @@ $text['description-call_direction']['ro-ro'] = "Înregistrarea apelului direcți
 $text['description-call_direction']['ru-ru'] = "Запись звонков, направление звонка";
 $text['description-call_direction']['sv-se'] = "Samtalsinspelning samtalsriktning";
 $text['description-call_direction']['uk-ua'] = "Напрямок виклику запису дзвінка";
-$text['description-call_direction']['zh-cn'] = "通话录音 通话方向";
+$text['description-call_direction']['zh-cn'] = "录音对应的呼叫方向";
 $text['description-call_direction']['ja-jp'] = "通話録音の通話方向";
 $text['description-call_direction']['ko-kr'] = "통화 녹음 통화 방향";
 
@@ -464,7 +464,7 @@ $text['label-call_recording_description']['ro-ro'] = "Descriere";
 $text['label-call_recording_description']['ru-ru'] = "Описание";
 $text['label-call_recording_description']['sv-se'] = "Beskrivning";
 $text['label-call_recording_description']['uk-ua'] = "опис";
-$text['label-call_recording_description']['zh-cn'] = "描述";
+$text['label-call_recording_description']['zh-cn'] = "说明";
 $text['label-call_recording_description']['ja-jp'] = "説明";
 $text['label-call_recording_description']['ko-kr'] = "설명";
 
@@ -490,7 +490,7 @@ $text['description-call_recording_description']['ro-ro'] = "Direcția de înregi
 $text['description-call_recording_description']['ru-ru'] = "Направление записи звонков";
 $text['description-call_recording_description']['sv-se'] = "Riktning för samtalsinspelning";
 $text['description-call_recording_description']['uk-ua'] = "Напрямок запису дзвінка";
-$text['description-call_recording_description']['zh-cn'] = "通话录音方向";
+$text['description-call_recording_description']['zh-cn'] = "录音对应的呼叫方向";
 $text['description-call_recording_description']['ja-jp'] = "通話録音の方向";
 $text['description-call_recording_description']['ko-kr'] = "통화 녹음 방향";
 
@@ -516,7 +516,7 @@ $text['label-call_recording_base64']['ro-ro'] = "Base64";
 $text['label-call_recording_base64']['ru-ru'] = "Base64";
 $text['label-call_recording_base64']['sv-se'] = "Base64";
 $text['label-call_recording_base64']['uk-ua'] = "Base64";
-$text['label-call_recording_base64']['zh-cn'] = "基地64";
+$text['label-call_recording_base64']['zh-cn'] = "Base64";
 $text['label-call_recording_base64']['ja-jp'] = "ベース64";
 $text['label-call_recording_base64']['ko-kr'] = "베이스64";
 
@@ -542,7 +542,7 @@ $text['description-call_recording_base64']['ro-ro'] = "Baza64";
 $text['description-call_recording_base64']['ru-ru'] = "База64";
 $text['description-call_recording_base64']['sv-se'] = "Bas64";
 $text['description-call_recording_base64']['uk-ua'] = "База64";
-$text['description-call_recording_base64']['zh-cn'] = "基地64";
+$text['description-call_recording_base64']['zh-cn'] = "Base64";
 $text['description-call_recording_base64']['ja-jp'] = "ベース64";
 $text['description-call_recording_base64']['ko-kr'] = "베이스64";
 
@@ -568,7 +568,7 @@ $text['label-inbound']['ro-ro'] = "Intrare";
 $text['label-inbound']['ru-ru'] = "Входящий";
 $text['label-inbound']['sv-se'] = "Inkommande";
 $text['label-inbound']['uk-ua'] = "Вхідний";
-$text['label-inbound']['zh-cn'] = "入境";
+$text['label-inbound']['zh-cn'] = "呼入";
 $text['label-inbound']['ja-jp'] = "インバウンド";
 $text['label-inbound']['ko-kr'] = "인바운드";
 
@@ -594,7 +594,7 @@ $text['label-outbound']['ro-ro'] = "Outbound";
 $text['label-outbound']['ru-ru'] = "Исходящий";
 $text['label-outbound']['sv-se'] = "Utgående";
 $text['label-outbound']['uk-ua'] = "Вихідний";
-$text['label-outbound']['zh-cn'] = "出站";
+$text['label-outbound']['zh-cn'] = "呼出";
 $text['label-outbound']['ja-jp'] = "アウトバウンド";
 $text['label-outbound']['ko-kr'] = "배 밖으로";
 
@@ -620,7 +620,7 @@ $text['label-local']['ro-ro'] = "Local";
 $text['label-local']['ru-ru'] = "Местный";
 $text['label-local']['sv-se'] = "Lokal";
 $text['label-local']['uk-ua'] = "Місцевий";
-$text['label-local']['zh-cn'] = "当地的";
+$text['label-local']['zh-cn'] = "本地";
 $text['label-local']['ja-jp'] = "地元";
 $text['label-local']['ko-kr'] = "현지의";
 
@@ -650,7 +650,7 @@ $text['template-subject_transcription']['ru-ru'] = 'ID звонящего ${call
 $text['template-subject_transcription']['sv-se'] = 'Caller-ID ${caller_id_name} <${caller_id_number}> ${duration}';
 $text['template-subject_transcription']['uk-ua'] = 'ID того, хто дзвонить ${caller_id_name} <${caller_id_number}> ${duration}';
 $text['template-subject_transcription']['tr-tr'] = 'Arayan Kimliği ${caller_id_name} <${caller_id_number}> ${duration}';
-$text['template-subject_transcription']['zh-cn'] = '来电显示 ${caller_id_name} <${caller_id_number}> ${duration}';
+$text['template-subject_transcription']['zh-cn'] = '主叫 ${caller_id_name} <${caller_id_number}> 通话时长 ${duration}';
 $text['template-subject_transcription']['ja-jp'] = '発信者ID ${caller_id_name} <${caller_id_number}> ${duration}';
 $text['template-subject_transcription']['ko-kr'] = '발신자 ID ${caller_id_name} <${caller_id_number}> ${duration}';
 
@@ -677,7 +677,7 @@ $text['template-transcription_heading']['ru-ru'] = 'Запись звонка и
 $text['template-transcription_heading']['sv-se'] = 'Samtalsinspelning och transkription';
 $text['template-transcription_heading']['uk-ua'] = 'Запис дзвінка та розшифровка';
 $text['template-transcription_heading']['tr-tr'] = 'Arama Kaydı &amp; Transkripsiyon';
-$text['template-transcription_heading']['zh-cn'] = '通话录音与转录';
+$text['template-transcription_heading']['zh-cn'] = '通话录音 &amp; 转写';
 $text['template-transcription_heading']['ja-jp'] = '通話録音と文字起こし';
 $text['template-transcription_heading']['ko-kr'] = '통화 녹음 및 전사';
 
@@ -704,7 +704,7 @@ $text['template-transcription_intro']['ru-ru'] = 'Доступна новая з
 $text['template-transcription_intro']['sv-se'] = 'En ny samtalsinspelning med transkription är tillgänglig.';
 $text['template-transcription_intro']['uk-ua'] = 'Доступний новий запис дзвінка з розшифровкой.';
 $text['template-transcription_intro']['tr-tr'] = 'Transkripsiyonlu yeni bir arama kaydı mevcut.';
-$text['template-transcription_intro']['zh-cn'] = '有新的通话录音及转录可用。';
+$text['template-transcription_intro']['zh-cn'] = '有新的通话录音及转写文本可供查看。';
 $text['template-transcription_intro']['ja-jp'] = '文字起こし付きの新しい通話録音をご利用いただけます。';
 $text['template-transcription_intro']['ko-kr'] = '전사 기능이 있는 새 통화 녹음을 사용할 수 있습니다.';
 
@@ -731,7 +731,7 @@ $text['template-transcription_caller']['ru-ru'] = 'Звонящий';
 $text['template-transcription_caller']['sv-se'] = 'Ringande';
 $text['template-transcription_caller']['uk-ua'] = 'Абонент';
 $text['template-transcription_caller']['tr-tr'] = 'Arayan';
-$text['template-transcription_caller']['zh-cn'] = '来电方';
+$text['template-transcription_caller']['zh-cn'] = '主叫方';
 $text['template-transcription_caller']['ja-jp'] = '発信者';
 $text['template-transcription_caller']['ko-kr'] = '발신자';
 
@@ -758,7 +758,7 @@ $text['template-transcription_dialed']['ru-ru'] = 'Набрано';
 $text['template-transcription_dialed']['sv-se'] = 'Valt';
 $text['template-transcription_dialed']['uk-ua'] = 'Набрано';
 $text['template-transcription_dialed']['tr-tr'] = 'Aranan';
-$text['template-transcription_dialed']['zh-cn'] = '已拨打';
+$text['template-transcription_dialed']['zh-cn'] = '所拨号码';
 $text['template-transcription_dialed']['ja-jp'] = '発信先';
 $text['template-transcription_dialed']['ko-kr'] = '다이얼한 번호';
 
@@ -893,7 +893,7 @@ $text['template-transcription_transcript']['ru-ru'] = 'Расшифровка';
 $text['template-transcription_transcript']['sv-se'] = 'Transkription';
 $text['template-transcription_transcript']['uk-ua'] = 'Розшифровка';
 $text['template-transcription_transcript']['tr-tr'] = 'Transkripsiyon';
-$text['template-transcription_transcript']['zh-cn'] = '转录';
+$text['template-transcription_transcript']['zh-cn'] = '转写文本';
 $text['template-transcription_transcript']['ja-jp'] = '文字起こし';
 $text['template-transcription_transcript']['ko-kr'] = '전사';
 
@@ -920,6 +920,58 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
+
+$text['label-destination']['en-us'] = "Destination";
+$text['label-destination']['en-gb'] = "Destination";
+$text['label-destination']['zh-cn'] = "目的号码";
+
+$text['label-codecs']['en-us'] = "Codecs";
+$text['label-codecs']['en-gb'] = "Codecs";
+$text['label-codecs']['zh-cn'] = "编解码器";
+
+$text['label-wait']['en-us'] = "Wait";
+$text['label-wait']['en-gb'] = "Wait";
+$text['label-wait']['zh-cn'] = "等候时长";
+
+$text['label-pdd']['en-us'] = "PDD";
+$text['label-pdd']['en-gb'] = "PDD";
+$text['label-pdd']['zh-cn'] = "拨号后时延（PDD）";
+
+$text['label-mos']['en-us'] = "MOS";
+$text['label-mos']['en-gb'] = "MOS";
+$text['label-mos']['zh-cn'] = "平均意见得分（MOS）";
+
+$text['label-duration']['en-us'] = "Duration";
+$text['label-duration']['en-gb'] = "Duration";
+$text['label-duration']['zh-cn'] = "录音时长";
+
+$text['label-answered']['en-us'] = "Answered";
+$text['label-answered']['en-gb'] = "Answered";
+$text['label-answered']['zh-cn'] = "已应答";
+
+$text['label-no_answer']['en-us'] = "No Answer";
+$text['label-no_answer']['en-gb'] = "No Answer";
+$text['label-no_answer']['zh-cn'] = "无应答";
+
+$text['label-missed']['en-us'] = "Missed";
+$text['label-missed']['en-gb'] = "Missed";
+$text['label-missed']['zh-cn'] = "未接";
+
+$text['label-voicemail']['en-us'] = "Voicemail";
+$text['label-voicemail']['en-gb'] = "Voicemail";
+$text['label-voicemail']['zh-cn'] = "转入话音信箱";
+
+$text['label-cancelled']['en-us'] = "Cancelled";
+$text['label-cancelled']['en-gb'] = "Cancelled";
+$text['label-cancelled']['zh-cn'] = "已取消";
+
+$text['label-busy']['en-us'] = "Busy";
+$text['label-busy']['en-gb'] = "Busy";
+$text['label-busy']['zh-cn'] = "忙";
+
+$text['label-failed']['en-us'] = "Failed";
+$text['label-failed']['en-gb'] = "Failed";
+$text['label-failed']['zh-cn'] = "失败";

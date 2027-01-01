@@ -77,7 +77,7 @@ $text['button-dialplan']['ru-ru'] = "Нумерационный План";
 $text['button-dialplan']['sv-se'] = "Nummerplan";
 $text['button-dialplan']['uk-ua'] = "Belplan";
 $text['button-dialplan']['tr-tr'] = "Arama planı";
-$text['button-dialplan']['zh-cn'] = "拨号方案";
+$text['button-dialplan']['zh-cn'] = "拨号计划";
 $text['button-dialplan']['ja-jp'] = "ダイヤルプラン";
 $text['button-dialplan']['ko-kr'] = "다이얼플랜";
 
@@ -104,7 +104,7 @@ $text['message-alternate_destination_required']['ru-ru'] = "Требуется �
 $text['message-alternate_destination_required']['sv-se'] = "Alternativ Destination Krävs";
 $text['message-alternate_destination_required']['uk-ua'] = "Потрібен альтернативний пункт призначення";
 $text['message-alternate_destination_required']['tr-tr'] = "Alternatif Hedef Gerekli";
-$text['message-alternate_destination_required']['zh-cn'] = "需要备用目的地";
+$text['message-alternate_destination_required']['zh-cn'] = "请选择备用目的地。";
 $text['message-alternate_destination_required']['ja-jp'] = "代替の宛先が必要です";
 $text['message-alternate_destination_required']['ko-kr'] = "대체 목적지 필요";
 
@@ -158,7 +158,7 @@ $text['label-week-of-year']['ru-ru'] = "Неделя года";
 $text['label-week-of-year']['sv-se'] = "Vecka på Året";
 $text['label-week-of-year']['uk-ua'] = "Тиждень року";
 $text['label-week-of-year']['tr-tr'] = "Yılın Haftası";
-$text['label-week-of-year']['zh-cn'] = "一年中的一周";
+$text['label-week-of-year']['zh-cn'] = "当年第几周";
 $text['label-week-of-year']['ja-jp'] = "年間の週";
 $text['label-week-of-year']['ko-kr'] = "올해의 주";
 
@@ -185,7 +185,7 @@ $text['label-week-of-month']['ru-ru'] = "Неделя месяца";
 $text['label-week-of-month']['sv-se'] = "Vecka i Månad";
 $text['label-week-of-month']['uk-ua'] = "Тиждень місяця";
 $text['label-week-of-month']['tr-tr'] = "Ayın Haftası";
-$text['label-week-of-month']['zh-cn'] = "每月的第几周";
+$text['label-week-of-month']['zh-cn'] = "当月第几周";
 $text['label-week-of-month']['ja-jp'] = "月の週";
 $text['label-week-of-month']['ko-kr'] = "월의 주";
 
@@ -266,7 +266,7 @@ $text['label-time-of-day']['ru-ru'] = "Время суток";
 $text['label-time-of-day']['sv-se'] = "Tid på Dag";
 $text['label-time-of-day']['uk-ua'] = "Час дня";
 $text['label-time-of-day']['tr-tr'] = "Günün zamanı";
-$text['label-time-of-day']['zh-cn'] = "一天中的时间";
+$text['label-time-of-day']['zh-cn'] = "时段";
 $text['label-time-of-day']['ja-jp'] = "時刻";
 $text['label-time-of-day']['ko-kr'] = "시간";
 
@@ -401,7 +401,7 @@ $text['label-required-dialplan_number']['ru-ru'] = "Пожалуйста ука�
 $text['label-required-dialplan_number']['sv-se'] = "Ange: Anknytningsnummer";
 $text['label-required-dialplan_number']['uk-ua'] = "Будь ласка, надайте: внутрішній номер";
 $text['label-required-dialplan_number']['tr-tr'] = "Lütfen Şunu Sağlayın: Dahili Numara";
-$text['label-required-dialplan_number']['zh-cn'] = "请提供：分机号码";
+$text['label-required-dialplan_number']['zh-cn'] = "请输入分机号。";
 $text['label-required-dialplan_number']['ja-jp'] = "提供してください: 内線番号";
 $text['label-required-dialplan_number']['ko-kr'] = "제공하십시오: 내선 번호";
 
@@ -428,7 +428,7 @@ $text['label-required-dialplan_name']['ru-ru'] = "Пожалуйста, укаж
 $text['label-required-dialplan_name']['sv-se'] = "Ange: Anknytningsnamn";
 $text['label-required-dialplan_name']['uk-ua'] = "Будь ласка, надайте назву розширення";
 $text['label-required-dialplan_name']['tr-tr'] = "Lütfen Sağlayın: Uzantı Adı";
-$text['label-required-dialplan_name']['zh-cn'] = "请提供：分机名称";
+$text['label-required-dialplan_name']['zh-cn'] = "请输入分机名称。";
 $text['label-required-dialplan_name']['ja-jp'] = "入力してください: 拡張機能名";
 $text['label-required-dialplan_name']['ko-kr'] = "제공하십시오: 확장자 이름";
 
@@ -455,7 +455,7 @@ $text['label-required-action']['ru-ru'] = "Пожалуйста, укажите:
 $text['label-required-action']['sv-se'] = "Ange: Destination";
 $text['label-required-action']['uk-ua'] = "Будь ласка, вкажіть: пункт призначення";
 $text['label-required-action']['tr-tr'] = "Lütfen Sağlayın: Hedef";
-$text['label-required-action']['zh-cn'] = "请提供：目的地";
+$text['label-required-action']['zh-cn'] = "请选择目的地。";
 $text['label-required-action']['ja-jp'] = "入力してください: 目的地";
 $text['label-required-action']['ko-kr'] = "제공하십시오: 목적지";
 
@@ -513,8 +513,8 @@ $text['label-calendar']['zh-cn'] = "日历";
 $text['label-calendar']['ja-jp'] = "カレンダー";
 $text['label-calendar']['ko-kr'] = "달력";
 
-$text['label-preset_veterans_day']['en-us'] = "Veteran's Day";
-$text['label-preset_veterans_day']['en-gb'] = "Veteran's Day";
+$text['label-preset_veterans_day']['en-us'] = "Veterans Day";
+$text['label-preset_veterans_day']['en-gb'] = "Veterans Day";
 $text['label-preset_veterans_day']['ar-eg'] = "يوم المحاربين القدامى";
 $text['label-preset_veterans_day']['de-at'] = "Veteran's Day";
 $text['label-preset_veterans_day']['de-ch'] = "Veteran's Day";
@@ -536,7 +536,7 @@ $text['label-preset_veterans_day']['ru-ru'] = "День ветеранов";
 $text['label-preset_veterans_day']['sv-se'] = "Veterandagen";
 $text['label-preset_veterans_day']['uk-ua'] = "День Ветеранів";
 $text['label-preset_veterans_day']['tr-tr'] = "Gaziler Günü";
-$text['label-preset_veterans_day']['zh-cn'] = "退伍军人节";
+$text['label-preset_veterans_day']['zh-cn'] = "美国退伍军人节";
 $text['label-preset_veterans_day']['ja-jp'] = "退役軍人の日";
 $text['label-preset_veterans_day']['ko-kr'] = "재향 군인의 날";
 
@@ -590,7 +590,7 @@ $text['label-preset_presidents_day']['ru-ru'] = "День президентов
 $text['label-preset_presidents_day']['sv-se'] = "Presidentdagen";
 $text['label-preset_presidents_day']['uk-ua'] = "День президентів";
 $text['label-preset_presidents_day']['tr-tr'] = "Başkanlar Günü";
-$text['label-preset_presidents_day']['zh-cn'] = "总统日";
+$text['label-preset_presidents_day']['zh-cn'] = "美国总统日";
 $text['label-preset_presidents_day']['ja-jp'] = "会長の日";
 $text['label-preset_presidents_day']['ko-kr'] = "대통령의 날";
 
@@ -644,7 +644,7 @@ $text['label-preset_memorial_day']['ru-ru'] = "День Памяти";
 $text['label-preset_memorial_day']['sv-se'] = "Minnesdagen";
 $text['label-preset_memorial_day']['uk-ua'] = "день пам'яті";
 $text['label-preset_memorial_day']['tr-tr'] = "Anma Günü";
-$text['label-preset_memorial_day']['zh-cn'] = "纪念日";
+$text['label-preset_memorial_day']['zh-cn'] = "美国阵亡将士纪念日";
 $text['label-preset_memorial_day']['ja-jp'] = "記念日";
 $text['label-preset_memorial_day']['ko-kr'] = "기념일";
 
@@ -671,7 +671,7 @@ $text['label-preset_martin_luther_king_jr_day']['ru-ru'] = "День Марти�
 $text['label-preset_martin_luther_king_jr_day']['sv-se'] = "Martin Luther King Jr. dagen";
 $text['label-preset_martin_luther_king_jr_day']['uk-ua'] = "День Мартіна Лютера Кінга";
 $text['label-preset_martin_luther_king_jr_day']['tr-tr'] = "Martin Luther King Jr. Günü";
-$text['label-preset_martin_luther_king_jr_day']['zh-cn'] = "马丁路德金纪念日";
+$text['label-preset_martin_luther_king_jr_day']['zh-cn'] = "马丁·路德·金纪念日";
 $text['label-preset_martin_luther_king_jr_day']['ja-jp'] = "マーティン・ルーサー・キング・ジュニアの日";
 $text['label-preset_martin_luther_king_jr_day']['ko-kr'] = "마틴 루터 킹 주니어 기념일";
 
@@ -698,7 +698,7 @@ $text['label-preset_labor_day']['ru-ru'] = "День Труда";
 $text['label-preset_labor_day']['sv-se'] = "Arbetardagen";
 $text['label-preset_labor_day']['uk-ua'] = "День праці";
 $text['label-preset_labor_day']['tr-tr'] = "İşçi bayramı";
-$text['label-preset_labor_day']['zh-cn'] = "劳动节";
+$text['label-preset_labor_day']['zh-cn'] = "美国劳工节";
 $text['label-preset_labor_day']['ja-jp'] = "労働者の日";
 $text['label-preset_labor_day']['ko-kr'] = "노동절";
 
@@ -725,7 +725,7 @@ $text['label-preset_independence_day']['ru-ru'] = "День независимо
 $text['label-preset_independence_day']['sv-se'] = "Självständighetsdagen";
 $text['label-preset_independence_day']['uk-ua'] = "День Незалежності";
 $text['label-preset_independence_day']['tr-tr'] = "Bağımsızlık Günü";
-$text['label-preset_independence_day']['zh-cn'] = "独立日";
+$text['label-preset_independence_day']['zh-cn'] = "美国独立日";
 $text['label-preset_independence_day']['ja-jp'] = "独立記念日";
 $text['label-preset_independence_day']['ko-kr'] = "독립 기념일";
 
@@ -806,7 +806,7 @@ $text['label-number']['ru-ru'] = "Число";
 $text['label-number']['sv-se'] = "Nummer";
 $text['label-number']['uk-ua'] = "Номер";
 $text['label-number']['tr-tr'] = "Sayı";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "号码";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -860,7 +860,7 @@ $text['label-minute-of-hour']['ru-ru'] = "Минута часа";
 $text['label-minute-of-hour']['sv-se'] = "Minut i timma";
 $text['label-minute-of-hour']['uk-ua'] = "Хвилина години";
 $text['label-minute-of-hour']['tr-tr'] = "Saatin Dakikası";
-$text['label-minute-of-hour']['zh-cn'] = "小时的分钟";
+$text['label-minute-of-hour']['zh-cn'] = "当前小时内的分钟数";
 $text['label-minute-of-hour']['ja-jp'] = "時間分の分";
 $text['label-minute-of-hour']['ko-kr'] = "시간의 분";
 
@@ -887,7 +887,7 @@ $text['label-minute-of-day']['ru-ru'] = "Минута дня";
 $text['label-minute-of-day']['sv-se'] = "Minut på dag";
 $text['label-minute-of-day']['uk-ua'] = "Хвилина дня";
 $text['label-minute-of-day']['tr-tr'] = "Günün Dakikası";
-$text['label-minute-of-day']['zh-cn'] = "一天中的一分钟";
+$text['label-minute-of-day']['zh-cn'] = "当天第几分钟";
 $text['label-minute-of-day']['ja-jp'] = "一日の分";
 $text['label-minute-of-day']['ko-kr'] = "일의 분";
 
@@ -941,7 +941,7 @@ $text['label-hour-of-day']['ru-ru'] = "Час дня";
 $text['label-hour-of-day']['sv-se'] = "Timma på dag";
 $text['label-hour-of-day']['uk-ua'] = "Година дня";
 $text['label-hour-of-day']['tr-tr'] = "Günün Saati";
-$text['label-hour-of-day']['zh-cn'] = "一天中的小时";
+$text['label-hour-of-day']['zh-cn'] = "整点时段";
 $text['label-hour-of-day']['ja-jp'] = "昼の時間帯";
 $text['label-hour-of-day']['ko-kr'] = "일의 시간";
 
@@ -968,7 +968,7 @@ $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення (Extention)";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -995,7 +995,7 @@ $text['label-day-of-year']['ru-ru'] = "День Года";
 $text['label-day-of-year']['sv-se'] = "Dag på År";
 $text['label-day-of-year']['uk-ua'] = "День року";
 $text['label-day-of-year']['tr-tr'] = "Yılın Günü";
-$text['label-day-of-year']['zh-cn'] = "一年中的某一天";
+$text['label-day-of-year']['zh-cn'] = "当年第几天";
 $text['label-day-of-year']['ja-jp'] = "年間の日";
 $text['label-day-of-year']['ko-kr'] = "올해의 날";
 
@@ -1049,7 +1049,7 @@ $text['label-day-of-month']['ru-ru'] = "День месяца";
 $text['label-day-of-month']['sv-se'] = "Dag i Månad";
 $text['label-day-of-month']['uk-ua'] = "День місяця";
 $text['label-day-of-month']['tr-tr'] = "Ayın günü";
-$text['label-day-of-month']['zh-cn'] = "月中日";
+$text['label-day-of-month']['zh-cn'] = "当月第几天";
 $text['label-day-of-month']['ja-jp'] = "月の日";
 $text['label-day-of-month']['ko-kr'] = "달의 날";
 
@@ -1076,7 +1076,7 @@ $text['label-date-and-time']['ru-ru'] = "Дата и Время";
 $text['label-date-and-time']['sv-se'] = "Datum & Tid";
 $text['label-date-and-time']['uk-ua'] = "Дата і час";
 $text['label-date-and-time']['tr-tr'] = "Tarih ve Saat";
-$text['label-date-and-time']['zh-cn'] = "日期与时间";
+$text['label-date-and-time']['zh-cn'] = "日期和时间";
 $text['label-date-and-time']['ja-jp'] = "日付と時刻";
 $text['label-date-and-time']['ko-kr'] = "날짜 & 시간";
 
@@ -1103,7 +1103,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Context";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -1130,7 +1130,7 @@ $text['label-conditions']['ru-ru'] = "Условия";
 $text['label-conditions']['sv-se'] = "Villkor";
 $text['label-conditions']['uk-ua'] = "Умови";
 $text['label-conditions']['tr-tr'] = "Koşullar";
-$text['label-conditions']['zh-cn'] = "状况";
+$text['label-conditions']['zh-cn'] = "条件";
 $text['label-conditions']['ja-jp'] = "条件";
 $text['label-conditions']['ko-kr'] = "정황";
 
@@ -1157,7 +1157,7 @@ $text['label-condition_value']['ru-ru'] = "Значение От";
 $text['label-condition_value']['sv-se'] = "Värde";
 $text['label-condition_value']['uk-ua'] = "Значення";
 $text['label-condition_value']['tr-tr'] = "Değer";
-$text['label-condition_value']['zh-cn'] = "价值";
+$text['label-condition_value']['zh-cn'] = "值";
 $text['label-condition_value']['ja-jp'] = "価値";
 $text['label-condition_value']['ko-kr'] = "값";
 
@@ -1211,7 +1211,7 @@ $text['label-condition_parameter']['ru-ru'] = "Параметр";
 $text['label-condition_parameter']['sv-se'] = "Parameter";
 $text['label-condition_parameter']['uk-ua'] = "Параметр";
 $text['label-condition_parameter']['tr-tr'] = "Parametre";
-$text['label-condition_parameter']['zh-cn'] = "范围";
+$text['label-condition_parameter']['zh-cn'] = "参数";
 $text['label-condition_parameter']['ja-jp'] = "パラメータ";
 $text['label-condition_parameter']['ko-kr'] = "모수";
 
@@ -1238,7 +1238,7 @@ $text['label-condition']['ru-ru'] = "Условие";
 $text['label-condition']['sv-se'] = "Villkor";
 $text['label-condition']['uk-ua'] = "Умова";
 $text['label-condition']['tr-tr'] = "Durum";
-$text['label-condition']['zh-cn'] = "健康）状况";
+$text['label-condition']['zh-cn'] = "条件";
 $text['label-condition']['ja-jp'] = "状態";
 $text['label-condition']['ko-kr'] = "상태";
 
@@ -1292,7 +1292,7 @@ $text['label-group']['ru-ru'] = "Групповой";
 $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
 $text['label-group']['tr-tr'] = "Grup";
-$text['label-group']['zh-cn'] = "团体";
+$text['label-group']['zh-cn'] = "条件组";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -1346,12 +1346,12 @@ $text['description-time_conditions']['ru-ru'] = "Динамически напр
 $text['description-time_conditions']['sv-se'] = "Styr samtal dynamiskt till knappvalsmeny, externa nummer, script eller andra destinationer baserat på tidsvillkor.";
 $text['description-time_conditions']['uk-ua'] = "Маршрут дзвінків буде залежати від часу. Можна використовувати для переадресації на голосове меню (IVR), на зовнішні номери, сценарії, або інші напрямки.";
 $text['description-time_conditions']['tr-tr'] = "Aramaları zaman koşullarına göre dinamik olarak bir IVR menüsüne, harici numaralara, komut dosyalarına veya diğer hedeflere yönlendirin.";
-$text['description-time_conditions']['zh-cn'] = "根据时间条件将呼叫动态路由到 IVR 菜单、外部号码、脚本或其他目的地。";
+$text['description-time_conditions']['zh-cn'] = "根据时间条件，将呼叫动态路由至 IVR 菜单、外部号码、脚本或其他目的地。";
 $text['description-time_conditions']['ja-jp'] = "時間条件に基づいて、コールを IVR メニュー、外線番号、スクリプト、またはその他の宛先に動的にルーティングします。";
 $text['description-time_conditions']['ko-kr'] = "시간 조건에 따라 IVR 메뉴, 외부 번호, 스크립트 또는 기타 대상으로 통화를 동적으로 라우팅합니다.";
 
-$text['description-template']['en-us'] = "The templates provides a list of preset time conditions.";
-$text['description-template']['en-gb'] = "The templates provides a list of preset time conditions.";
+$text['description-template']['en-us'] = "The templates provide a list of preset time conditions.";
+$text['description-template']['en-gb'] = "The templates provide a list of preset time conditions.";
 $text['description-template']['ar-eg'] = "توفر القوالب قائمة بشروط الوقت المحددة مسبقًا.";
 $text['description-template']['de-at'] = "Die Vorlagen bieten eine Liste von Voreingestellten Zeitschaltungen.";
 $text['description-template']['de-ch'] = "Die Vorlagen bieten eine Liste von Voreingestellten Zeitschaltungen.";
@@ -1373,7 +1373,7 @@ $text['description-template']['ru-ru'] = "Шаблоны предоставля�
 $text['description-template']['sv-se'] = "Mallarna ger en lista med förinställda tidsförhållanden.";
 $text['description-template']['uk-ua'] = "Шаблони надають список попередньо встановлених часових умов.";
 $text['description-template']['tr-tr'] = "Şablonlar önceden ayarlanmış zaman koşullarının bir listesini sağlar.";
-$text['description-template']['zh-cn'] = "模板提供了预设时间条件的列表。";
+$text['description-template']['zh-cn'] = "模板提供一组预设的时间条件。";
 $text['description-template']['ja-jp'] = "テンプレートには、事前に設定された時間条件のリストが提供されます。";
 $text['description-template']['ko-kr'] = "템플릿은 미리 설정된 시간 조건 목록을 제공합니다.";
 
@@ -1400,7 +1400,7 @@ $text['description-settings']['ru-ru'] = "Определите пользова�
 $text['description-settings']['sv-se'] = "Definiera anpassade villkor som krävs för att genomföra destinationen som valts ovan.";
 $text['description-settings']['uk-ua'] = "Визначте спеціальні умови, необхідні для виконання вибраного вище призначення.";
 $text['description-settings']['tr-tr'] = "Yukarıda seçilen hedefi yürütmek için gerekli özel koşulları tanımlayın.";
-$text['description-settings']['zh-cn'] = "定义执行上面选择的目的地所需的自定义条件。";
+$text['description-settings']['zh-cn'] = "自定义转至上方所选目的地需要满足的条件。";
 $text['description-settings']['ja-jp'] = "上で選択した宛先を実行するために必要なカスタム条件を定義します。";
 $text['description-settings']['ko-kr'] = "위에서 선택한 대상을 실행하는 데 필요한 사용자 지정 조건을 정의합니다.";
 
@@ -1427,7 +1427,7 @@ $text['description-presets_advanced']['ru-ru'] = "Выберите пункт н
 $text['description-presets_advanced']['sv-se'] = "Välj en standard destination ovan som skall tillämpas på varje markerad förinställning (utan en destination redan definierad).";
 $text['description-presets_advanced']['uk-ua'] = "Виберіть пункт призначення за замовчуванням вище, який буде <i>застосовано</i> до кожного попереднього налаштування (без уже визначеного пункту призначення).";
 $text['description-presets_advanced']['tr-tr'] = "Kontrol edilen her ön ayara <i>uygulanacak</i> bir Varsayılan Hedef seçin (halihazırda tanımlanmış bir hedef olmadan).";
-$text['description-presets_advanced']['zh-cn'] = "选择上面的“Default Destination”号为<i>applied</i>,对每个预先检查的(没有已经确定的目的地)。";
+$text['description-presets_advanced']['zh-cn'] = "在上方选择默认目的地，系统会将其<i>应用</i>到所有已勾选且尚未指定目的地的预设。";
 $text['description-presets_advanced']['ja-jp'] = "上記のデフォルト宛先を選択し、<i>applied</i> を各プリセットにチェックします(既に定義されていない)。";
 $text['description-presets_advanced']['ko-kr'] = "위에서 선택한 각 사전 설정에 <i>적용</i>할 기본 대상을 선택합니다(대상이 이미 정의되지 않은 상태).";
 
@@ -1454,7 +1454,7 @@ $text['description-presets']['ru-ru'] = "Выберите один из дост
 $text['description-presets']['sv-se'] = "Välj från de tillgängliga förinställningarna. Klicka på namn för en av förinställningarna för ytterligare inställning av villkor eller destinationer.";
 $text['description-presets']['uk-ua'] = "Виберіть із доступних попередніх налаштувань. Клацніть назву попереднього налаштування, щоб додатково налаштувати умови та/або призначення кожного з них.";
 $text['description-presets']['tr-tr'] = "Mevcut ön ayarlar arasından seçim yapın. Her birinin koşullarını ve/veya hedefini daha da özelleştirmek için bir ön ayar adını tıklayın.";
-$text['description-presets']['zh-cn'] = "从可用的预设中选择。 单击预设名称以进一步自定义每个预设的条件和/或目的地。";
+$text['description-presets']['zh-cn'] = "选择可用的预设。单击预设名称，可进一步修改条件或目的地。";
 $text['description-presets']['ja-jp'] = "利用可能なプリセットから選択します。 プリセット名をクリックして、それぞれの条件や宛先をさらにカスタマイズします。";
 $text['description-presets']['ko-kr'] = "사용 가능한 사전 설정에서 선택합니다. 사전 설정 이름을 클릭하여 각각의 조건 및/또는 대상을 추가로 사용자 지정합니다.";
 
@@ -1481,7 +1481,7 @@ $text['description-calendar']['ru-ru'] = "Используйте флажки, �
 $text['description-calendar']['sv-se'] = "Använd kryssrutorna för att välja bland de tillgängliga förinställningarna för helgdagar i kalendern. Klicka på ett förinställningsnamn för att ange dess destination.";
 $text['description-calendar']['uk-ua'] = "Використовуйте прапорці, щоб вибрати з доступних пресетів календарних свят. Клацніть ім'я пресету, щоб встановити його призначення.";
 $text['description-calendar']['tr-tr'] = "Kullanılabilir takvim tatili ön ayarlarından seçim yapmak için onay kutularını kullanın. Hedefini ayarlamak için bir ön ayar adına tıklayın.";
-$text['description-calendar']['zh-cn'] = "使用复选框从可用的日历假日预设中选择。点击预设名称以设置其目的地。";
+$text['description-calendar']['zh-cn'] = "勾选日历中的节假日预设。单击预设名称即可设置目的地。";
 $text['description-calendar']['ja-jp'] = "チェックボックスを使用して、利用可能なカレンダー祝日のプリセットを選択してください。プリセット名をクリックすると、その宛先を設定できます。";
 $text['description-calendar']['ko-kr'] = "체크박스를 사용하여 사용 가능한 달력 공휴일 프리셋을 선택하세요. 프리셋 이름을 클릭하여 목적지를 설정하세요.";
 
@@ -1535,7 +1535,7 @@ $text['description-extension']['ru-ru'] = "Введите внутренний �
 $text['description-extension']['sv-se'] = "Ange anknytningsnumret.";
 $text['description-extension']['uk-ua'] = "Введіть внутрішній номер.";
 $text['description-extension']['tr-tr'] = "Dahili numarayı girin.";
-$text['description-extension']['zh-cn'] = "输入分机号码。";
+$text['description-extension']['zh-cn'] = "输入分机号。";
 $text['description-extension']['ja-jp'] = "内線番号を入力します。";
 $text['description-extension']['ko-kr'] = "내선번호를 입력하세요.";
 
@@ -1616,7 +1616,7 @@ $text['march']['ru-ru'] = "Маршировать";
 $text['march']['sv-se'] = "Mars";
 $text['march']['tr-tr'] = "Mart";
 $text['march']['uk-ua'] = "березень";
-$text['march']['zh-cn'] = "行进";
+$text['march']['zh-cn'] = "三月";
 $text['march']['ja-jp'] = "行進";
 $text['march']['ko-kr'] = "3월";
 
@@ -1670,7 +1670,7 @@ $text['may']['ru-ru'] = "Может";
 $text['may']['sv-se'] = "Maj";
 $text['may']['tr-tr'] = "Mayıs";
 $text['may']['uk-ua'] = "Може";
-$text['may']['zh-cn'] = "可能";
+$text['may']['zh-cn'] = "五月";
 $text['may']['ja-jp'] = "5月";
 $text['may']['ko-kr'] = "5월";
 
@@ -1886,7 +1886,7 @@ $text['monday']['ru-ru'] = "Понедельник";
 $text['monday']['sv-se'] = "måndag";
 $text['monday']['tr-tr'] = "Pazartesi";
 $text['monday']['uk-ua'] = "понеділок";
-$text['monday']['zh-cn'] = "周一";
+$text['monday']['zh-cn'] = "星期一";
 $text['monday']['ja-jp'] = "月曜日";
 $text['monday']['ko-kr'] = "월요일";
 
@@ -1913,7 +1913,7 @@ $text['monday-short']['ru-ru'] = "Пн";
 $text['monday-short']['sv-se'] = "Mån";
 $text['monday-short']['tr-tr'] = "Pzt";
 $text['monday-short']['uk-ua'] = "Пн";
-$text['monday-short']['zh-cn'] = "一";
+$text['monday-short']['zh-cn'] = "周一";
 $text['monday-short']['ja-jp'] = "月";
 $text['monday-short']['ko-kr'] = "월";
 
@@ -1940,7 +1940,7 @@ $text['tuesday']['ru-ru'] = "Вторник";
 $text['tuesday']['sv-se'] = "tisdag";
 $text['tuesday']['tr-tr'] = "Salı";
 $text['tuesday']['uk-ua'] = "вівторок";
-$text['tuesday']['zh-cn'] = "周二";
+$text['tuesday']['zh-cn'] = "星期二";
 $text['tuesday']['ja-jp'] = "火曜日";
 $text['tuesday']['ko-kr'] = "화요일";
 
@@ -1967,7 +1967,7 @@ $text['tuesday-short']['ru-ru'] = "Вт";
 $text['tuesday-short']['sv-se'] = "Tis";
 $text['tuesday-short']['tr-tr'] = "Sal";
 $text['tuesday-short']['uk-ua'] = "Вт";
-$text['tuesday-short']['zh-cn'] = "二";
+$text['tuesday-short']['zh-cn'] = "周二";
 $text['tuesday-short']['ja-jp'] = "火";
 $text['tuesday-short']['ko-kr'] = "화";
 
@@ -1994,7 +1994,7 @@ $text['wednesday']['ru-ru'] = "Среда";
 $text['wednesday']['sv-se'] = "onsdag";
 $text['wednesday']['tr-tr'] = "Çarşamba";
 $text['wednesday']['uk-ua'] = "Середа";
-$text['wednesday']['zh-cn'] = "周三";
+$text['wednesday']['zh-cn'] = "星期三";
 $text['wednesday']['ja-jp'] = "水曜日";
 $text['wednesday']['ko-kr'] = "수요일";
 
@@ -2021,7 +2021,7 @@ $text['wednesday-short']['ru-ru'] = "Ср";
 $text['wednesday-short']['sv-se'] = "Ons";
 $text['wednesday-short']['tr-tr'] = "Çar";
 $text['wednesday-short']['uk-ua'] = "Ср";
-$text['wednesday-short']['zh-cn'] = "三";
+$text['wednesday-short']['zh-cn'] = "周三";
 $text['wednesday-short']['ja-jp'] = "水";
 $text['wednesday-short']['ko-kr'] = "수";
 
@@ -2048,7 +2048,7 @@ $text['thursday']['ru-ru'] = "Четверг";
 $text['thursday']['sv-se'] = "torsdag";
 $text['thursday']['tr-tr'] = "Perşembe";
 $text['thursday']['uk-ua'] = "четвер";
-$text['thursday']['zh-cn'] = "周四";
+$text['thursday']['zh-cn'] = "星期四";
 $text['thursday']['ja-jp'] = "木曜日";
 $text['thursday']['ko-kr'] = "목요일";
 
@@ -2075,7 +2075,7 @@ $text['thursday-short']['ru-ru'] = "Чт";
 $text['thursday-short']['sv-se'] = "Tor";
 $text['thursday-short']['tr-tr'] = "Per";
 $text['thursday-short']['uk-ua'] = "Чт";
-$text['thursday-short']['zh-cn'] = "四";
+$text['thursday-short']['zh-cn'] = "周四";
 $text['thursday-short']['ja-jp'] = "木";
 $text['thursday-short']['ko-kr'] = "목";
 
@@ -2129,7 +2129,7 @@ $text['friday-short']['ru-ru'] = "Пт";
 $text['friday-short']['sv-se'] = "Fre";
 $text['friday-short']['tr-tr'] = "Cum";
 $text['friday-short']['uk-ua'] = "Пт";
-$text['friday-short']['zh-cn'] = "五";
+$text['friday-short']['zh-cn'] = "周五";
 $text['friday-short']['ja-jp'] = "金";
 $text['friday-short']['ko-kr'] = "금";
 
@@ -2156,7 +2156,7 @@ $text['saturday']['ru-ru'] = "Суббота";
 $text['saturday']['sv-se'] = "lördag";
 $text['saturday']['tr-tr'] = "Cumartesi";
 $text['saturday']['uk-ua'] = "Субота";
-$text['saturday']['zh-cn'] = "周六";
+$text['saturday']['zh-cn'] = "星期六";
 $text['saturday']['ja-jp'] = "土曜日";
 $text['saturday']['ko-kr'] = "토요일";
 
@@ -2183,7 +2183,7 @@ $text['saturday-short']['ru-ru'] = "Сб";
 $text['saturday-short']['sv-se'] = "Lör";
 $text['saturday-short']['tr-tr'] = "Cmt";
 $text['saturday-short']['uk-ua'] = "Сб";
-$text['saturday-short']['zh-cn'] = "六";
+$text['saturday-short']['zh-cn'] = "周六";
 $text['saturday-short']['ja-jp'] = "土";
 $text['saturday-short']['ko-kr'] = "토";
 
@@ -2237,7 +2237,62 @@ $text['sunday-short']['ru-ru'] = "Вс";
 $text['sunday-short']['sv-se'] = "Sön";
 $text['sunday-short']['tr-tr'] = "Paz";
 $text['sunday-short']['uk-ua'] = "Нд";
-$text['sunday-short']['zh-cn'] = "日";
+$text['sunday-short']['zh-cn'] = "周日";
 $text['sunday-short']['ja-jp'] = "日";
 $text['sunday-short']['ko-kr'] = "일";
 
+$text['message-access_denied']['en-us'] = "Access denied";
+$text['message-access_denied']['en-gb'] = "Access denied";
+$text['message-access_denied']['zh-cn'] = "拒绝访问";
+
+$text['label-preset_may_day']['en-us'] = "May Day";
+$text['label-preset_may_day']['en-gb'] = "May Day";
+$text['label-preset_may_day']['zh-cn'] = "五月初银行假日";
+
+$text['label-preset_spring_bank_holiday']['en-us'] = "Spring Bank Holiday";
+$text['label-preset_spring_bank_holiday']['en-gb'] = "Spring Bank Holiday";
+$text['label-preset_spring_bank_holiday']['zh-cn'] = "春季银行假日";
+
+$text['label-preset_august_bank_holiday']['en-us'] = "August Bank Holiday";
+$text['label-preset_august_bank_holiday']['en-gb'] = "August Bank Holiday";
+$text['label-preset_august_bank_holiday']['zh-cn'] = "八月银行假日";
+
+$text['label-preset_christmas_eve']['en-us'] = "Christmas Eve";
+$text['label-preset_christmas_eve']['en-gb'] = "Christmas Eve";
+$text['label-preset_christmas_eve']['zh-cn'] = "平安夜";
+
+$text['label-preset_boxing_day']['en-us'] = "Boxing Day";
+$text['label-preset_boxing_day']['en-gb'] = "Boxing Day";
+$text['label-preset_boxing_day']['zh-cn'] = "节礼日";
+
+$text['label-preset_new_years_eve']['en-us'] = "New Year's Eve";
+$text['label-preset_new_years_eve']['en-gb'] = "New Year's Eve";
+$text['label-preset_new_years_eve']['zh-cn'] = "新年前夜";
+
+$text['label-preset_black_friday']['en-us'] = "Black Friday";
+$text['label-preset_black_friday']['en-gb'] = "Black Friday";
+$text['label-preset_black_friday']['zh-cn'] = "黑色星期五";
+
+$text['label-preset_family_day']['en-us'] = "Family Day";
+$text['label-preset_family_day']['en-gb'] = "Family Day";
+$text['label-preset_family_day']['zh-cn'] = "加拿大家庭日";
+
+$text['label-preset_victoria_day']['en-us'] = "Victoria Day";
+$text['label-preset_victoria_day']['en-gb'] = "Victoria Day";
+$text['label-preset_victoria_day']['zh-cn'] = "维多利亚日";
+
+$text['label-preset_canada_day']['en-us'] = "Canada Day";
+$text['label-preset_canada_day']['en-gb'] = "Canada Day";
+$text['label-preset_canada_day']['zh-cn'] = "加拿大国庆日";
+
+$text['label-preset_bc_day']['en-us'] = "BC Day";
+$text['label-preset_bc_day']['en-gb'] = "BC Day";
+$text['label-preset_bc_day']['zh-cn'] = "不列颠哥伦比亚省日";
+
+$text['label-preset_labour_day']['en-us'] = "Labour Day";
+$text['label-preset_labour_day']['en-gb'] = "Labour Day";
+$text['label-preset_labour_day']['zh-cn'] = "加拿大劳工节";
+
+$text['label-preset_remembrance_day']['en-us'] = "Remembrance Day";
+$text['label-preset_remembrance_day']['en-gb'] = "Remembrance Day";
+$text['label-preset_remembrance_day']['zh-cn'] = "加拿大阵亡将士纪念日";

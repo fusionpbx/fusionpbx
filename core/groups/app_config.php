@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Управление группами пользователей и уровнями доступа";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "管理用户组和权限。";
 
 	//permission details
 		$y=0;

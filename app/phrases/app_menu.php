@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Fraser";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Фрази";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Cümleler";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "短语";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "语音短语";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "フレーズ";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "실없는 말";
 	$apps[$x]['menu'][$y]['uuid'] = "a5caa6dc-a6d7-41c3-a484-e556ffd0d2ff";

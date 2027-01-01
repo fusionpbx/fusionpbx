@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.1";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Conferences Centers allows one or more audio and video conference rooms.";
-		$apps[$x]['description']['en-gb'] = "Conferences Centers allows one or more audio and video conference rooms.";
+		$apps[$x]['description']['en-us'] = "A conference center can contain one or more audio and video conference rooms.";
+		$apps[$x]['description']['en-gb'] = "A conference centre can contain one or more audio and video conference rooms.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Konferenzzentralen stellen ein oder mehrere Audio- und Videokonferenzräume bereit.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "在会议中心创建一个或多个音视频会议室。";
 
 	//destination details
 		$y=0;

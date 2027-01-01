@@ -23,7 +23,7 @@ $text['title-edit']['ru-ru'] = "Запись";
 $text['title-edit']['sv-se'] = "Inspelning";
 $text['title-edit']['uk-ua'] = "Запис";
 $text['title-edit']['tr-tr'] = "Kayıt";
-$text['title-edit']['zh-cn'] = "记录";
+$text['title-edit']['zh-cn'] = "录音";
 $text['title-edit']['ja-jp'] = "録音";
 $text['title-edit']['ko-kr'] = "녹음";
 
@@ -77,7 +77,7 @@ $text['title-recordings']['ru-ru'] = "Записи";
 $text['title-recordings']['sv-se'] = "Inspelningar";
 $text['title-recordings']['uk-ua'] = "Записи";
 $text['title-recordings']['tr-tr'] = "Kayıtlar";
-$text['title-recordings']['zh-cn'] = "录音";
+$text['title-recordings']['zh-cn'] = "录音文件";
 $text['title-recordings']['ja-jp'] = "録音";
 $text['title-recordings']['ko-kr'] = "녹음";
 
@@ -104,7 +104,7 @@ $text['title-recordings_map']['ru-ru'] = "Карта Записей";
 $text['title-recordings_map']['sv-se'] = "Inspelningskarta";
 $text['title-recordings_map']['uk-ua'] = "Карта записів";
 $text['title-recordings_map']['tr-tr'] = "Kayıtlar Haritası";
-$text['title-recordings_map']['zh-cn'] = "录音地图";
+$text['title-recordings_map']['zh-cn'] = "录音使用情况";
 $text['title-recordings_map']['ja-jp'] = "録音マップ";
 $text['title-recordings_map']['ko-kr'] = "녹음 지도";
 
@@ -130,7 +130,7 @@ $text['title_description-recordings_map']['ru-ru'] = 'Карта записей 
 $text['title_description-recordings_map']['sv-se'] = 'Inspelningskartan är en sökbar katalog över alla platser där inspelningar används. Den förenklar underhållet genom att erbjuda en centraliserad översikt över dessa platser så att de kan uppdateras vid behov.';
 $text['title_description-recordings_map']['uk-ua'] = 'Карта записів є пошуковим довідником усіх місць, де використовуються записи. Вона спрощує технічне обслуговування, надаючи централізований огляд цих місць для їх оновлення за потреби.';
 $text['title_description-recordings_map']['tr-tr'] = 'Kayıt haritası, kayıtların kullanıldığı tüm konumların aranabilir bir dizinidir. Bu konumların merkezi bir görünümünü sunarak gerektiğinde güncellenebilmesine olanak tanır ve bakımı kolaylaştırır.';
-$text['title_description-recordings_map']['zh-cn'] = '录音地图是一个可搜索的目录，列出了所有使用录音的位置。它通过提供这些位置的集中视图来简化维护工作，便于随时更新。';
+$text['title_description-recordings_map']['zh-cn'] = '在此集中查看和搜索使用录音的所有位置，并按需更新设置。';
 $text['title_description-recordings_map']['ja-jp'] = 'レコーディングマップは、レコーディングが使用されているすべてのロケーションを検索可能なディレクトリです。これらのロケーションを一元的に表示し、必要に応じて更新できるようにすることで、保守作業を簡素化します。';
 $text['title_description-recordings_map']['ko-kr'] = '녹음 맵은 녹음이 사용되고 있는 모든 위치를 검색할 수 있는 디렉토리입니다. 이러한 위치들을 중앙에서 한눈에 볼 수 있도록 제공하여 필요시 업데이트할 수 있게 함으로써 유지보수를 간소화합니다.';
 
@@ -292,7 +292,7 @@ $text['label-play']['ru-ru'] = "Проиграть";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -454,7 +454,7 @@ $text['label-size']['ru-ru'] = "Размер файла";
 $text['label-size']['sv-se'] = "Filstorlek";
 $text['label-size']['uk-ua'] = "Розмір файлу";
 $text['label-size']['tr-tr'] = "Boyut";
-$text['label-size']['zh-cn'] = "尺寸";
+$text['label-size']['zh-cn'] = "大小";
 $text['label-size']['ja-jp'] = "サイズ";
 $text['label-size']['ko-kr'] = "크기";
 
@@ -481,7 +481,7 @@ $text['label-file']['ru-ru'] = "Имя файла (для загрузки)";
 $text['label-file']['sv-se'] = "Fil Ej Funnen";
 $text['label-file']['uk-ua'] = "Ім'я файла (Завантажити)";
 $text['label-file']['tr-tr'] = "Dosya adı (İndir)";
-$text['label-file']['zh-cn'] = "文件名（下载）";
+$text['label-file']['zh-cn'] = "文件名（单击下载）";
 $text['label-file']['ja-jp'] = "ファイル名（ダウンロード）";
 $text['label-file']['ko-kr'] = "파일명(다운로드)";
 
@@ -508,7 +508,7 @@ $text['label-edit_recording']['ru-ru'] = "Укажите: название за�
 $text['label-edit_recording']['sv-se'] = "Ange: Namn på inspelning (spela upp)";
 $text['label-edit_recording']['uk-ua'] = "Будь ласка, заповніть: Ім'я запису (play)";
 $text['label-edit_recording']['tr-tr'] = "Lütfen şunu sağlayın: Kayıt Adı (çal)";
-$text['label-edit_recording']['zh-cn'] = "请提供：录音名称（播放）";
+$text['label-edit_recording']['zh-cn'] = "请输入录音名称以便播放。";
 $text['label-edit_recording']['ja-jp'] = "入力してください: 録音名 (再生)";
 $text['label-edit_recording']['ko-kr'] = "입력하세요: 녹음 이름(재생)";
 
@@ -535,7 +535,7 @@ $text['label-edit_file']['ru-ru'] = "Укажите: имя файла (для �
 $text['label-edit_file']['sv-se'] = "Ange: Filnamn (ladda ned)";
 $text['label-edit_file']['uk-ua'] = "Будь ласка, надайте: ім'я файлу (завантажити)";
 $text['label-edit_file']['tr-tr'] = "Lütfen şunu sağlayın: Dosya adı (indirin)";
-$text['label-edit_file']['zh-cn'] = "请提供：文件名（下载）";
+$text['label-edit_file']['zh-cn'] = "请输入文件名以便下载。";
 $text['label-edit_file']['ja-jp'] = "ファイル名 (ダウンロード) を入力してください。";
 $text['label-edit_file']['ko-kr'] = "제공하십시오: 파일 이름(다운로드)";
 
@@ -616,7 +616,7 @@ $text['label-model']['ru-ru'] = "Модель";
 $text['label-model']['sv-se'] = "Modell";
 $text['label-model']['uk-ua'] = "Модель";
 $text['label-model']['tr-tr'] = "Modeli";
-$text['label-model']['zh-cn'] = "模型";
+$text['label-model']['zh-cn'] = "语音模型";
 $text['label-model']['ja-jp'] = "モデル";
 $text['label-model']['ko-kr'] = "모델";
 
@@ -643,7 +643,7 @@ $text['description-model']['ru-ru'] = "Выберите модель, котор
 $text['description-model']['sv-se'] = "Välj den modell som används för att göra inspelningen.";
 $text['description-model']['uk-ua'] = "Виберіть модель, яка використовується для запису.";
 $text['description-model']['tr-tr'] = "Kaydı yapmak için kullanılan modeli seçin.";
-$text['description-model']['zh-cn'] = "选择用于进行录制的型号。";
+$text['description-model']['zh-cn'] = "选择生成录音所用的模型。";
 $text['description-model']['ja-jp'] = "録音に使用したモデルを選択します。";
 $text['description-model']['ko-kr'] = "녹음에 사용되는 모델을 선택합니다.";
 
@@ -670,7 +670,7 @@ $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
 $text['label-voice']['tr-tr'] = "Ses";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "音色";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -697,7 +697,7 @@ $text['description-voice']['ru-ru'] = "Выберите голос, которы
 $text['description-voice']['sv-se'] = "Välj rösten som används för att göra inspelningen.";
 $text['description-voice']['uk-ua'] = "Виберіть голос, який використовується для запису.";
 $text['description-voice']['tr-tr'] = "Kaydı yapmak için kullanılan sesi seçin.";
-$text['description-voice']['zh-cn'] = "选择用于录音的声音。";
+$text['description-voice']['zh-cn'] = "选择生成录音所用的音色。";
 $text['description-voice']['ja-jp'] = "録音に使用する音声を選択します。";
 $text['description-voice']['ko-kr'] = "녹음에 사용되는 음성을 선택합니다.";
 
@@ -724,7 +724,7 @@ $text['label-speed']['ru-ru'] = "Скорость";
 $text['label-speed']['sv-se'] = "Hastighet";
 $text['label-speed']['uk-ua'] = "Швидкість";
 $text['label-speed']['tr-tr'] = "Hız";
-$text['label-speed']['zh-cn'] = "速度";
+$text['label-speed']['zh-cn'] = "语速";
 $text['label-speed']['ja-jp'] = "速度";
 $text['label-speed']['ko-kr'] = "속도";
 
@@ -751,7 +751,7 @@ $text['description-speed']['ru-ru'] = "Выберите скорость реч�
 $text['description-speed']['sv-se'] = "Välj talhastigheten (1.0 är normal).";
 $text['description-speed']['uk-ua'] = "Виберіть швидкість мовлення (1.0 — нормальна).";
 $text['description-speed']['tr-tr'] = "Konuşma hızını seçin (1.0 normaldir).";
-$text['description-speed']['zh-cn'] = "选择语音速度（1.0 为正常）。";
+$text['description-speed']['zh-cn'] = "选择语速（1.0 为正常语速）。";
 $text['description-speed']['ja-jp'] = "音声速度を選択します（1.0 が通常です）。";
 $text['description-speed']['ko-kr'] = "음성 속도를 선택하세요(1.0이 보통).";
 
@@ -778,7 +778,7 @@ $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "朗读文本";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -805,7 +805,7 @@ $text['description-message']['ru-ru'] = "Сообщение о записи.";
 $text['description-message']['sv-se'] = "Inspelningsmeddelandet.";
 $text['description-message']['uk-ua'] = "Запис повідомлення.";
 $text['description-message']['tr-tr'] = "Kayıt mesajı.";
-$text['description-message']['zh-cn'] = "录音消息。";
+$text['description-message']['zh-cn'] = "要录制的文本。";
 $text['description-message']['ja-jp'] = "録音メッセージ。";
 $text['description-message']['ko-kr'] = "녹음 메시지입니다.";
 
@@ -832,7 +832,7 @@ $text['label-create_recording']['ru-ru'] = "Обновлять";
 $text['label-create_recording']['sv-se'] = "Uppdatera";
 $text['label-create_recording']['uk-ua'] = "Оновлення";
 $text['label-create_recording']['tr-tr'] = "Güncelleme";
-$text['label-create_recording']['zh-cn'] = "更新";
+$text['label-create_recording']['zh-cn'] = "重新生成录音";
 $text['label-create_recording']['ja-jp'] = "アップデート";
 $text['label-create_recording']['ko-kr'] = "업데이트";
 
@@ -859,7 +859,7 @@ $text['description-create_recording']['ru-ru'] = "При включении эт
 $text['description-create_recording']['sv-se'] = "När den är aktiverad skapas en inspelning för att ersätta den föregående.";
 $text['description-create_recording']['uk-ua'] = "Якщо ввімкнено, запис буде створено замість попереднього.";
 $text['description-create_recording']['tr-tr'] = "Etkinleştirildiğinde öncekinin yerine geçecek bir kayıt oluşturulacaktır.";
-$text['description-create_recording']['zh-cn'] = "启用后，将创建一个录音来替换之前的录音。";
+$text['description-create_recording']['zh-cn'] = "启用后，新生成的录音将替换原录音。";
 $text['description-create_recording']['ja-jp'] = "有効にすると、以前の録音を置き換える録音が作成されます。";
 $text['description-create_recording']['ko-kr'] = "이 기능을 활성화하면, 이전 녹음을 대체하는 녹음이 생성됩니다.";
 
@@ -886,7 +886,7 @@ $text['description-recording']['ru-ru'] = "Имя для записи.";
 $text['description-recording']['sv-se'] = "Namn på Inspelning.";
 $text['description-recording']['uk-ua'] = "Ім'я для запису.";
 $text['description-recording']['tr-tr'] = "Kayıt için bir ad.";
-$text['description-recording']['zh-cn'] = "记录的名称。";
+$text['description-recording']['zh-cn'] = "录音的名称。";
 $text['description-recording']['ja-jp'] = "録音の名前。";
 $text['description-recording']['ko-kr'] = "녹음의 이름.";
 
@@ -913,12 +913,12 @@ $text['description-file']['ru-ru'] = "Имя файла. example.wav";
 $text['description-file']['sv-se'] = "Namn på filen. exempel: inspelning.wav";
 $text['description-file']['uk-ua'] = "Назва файлу. Приклад.wav";
 $text['description-file']['tr-tr'] = "Dosyanın adı. örnek.wav";
-$text['description-file']['zh-cn'] = "文件的名称。 例子.wav";
+$text['description-file']['zh-cn'] = "文件名，例如 example.wav。";
 $text['description-file']['ja-jp'] = "ファイルの名前。 たとえば .wav";
 $text['description-file']['ko-kr'] = "파일의 이름입니다. example.wav";
 
-$text['description']['en-us'] = "Dial *732 to create a recording, or (for best results) upload a 16bit 8khz/16khz mono WAV file.";
-$text['description']['en-gb'] = "Dial *732 to create a recording, or (for best results) upload a 16bit 8khz/16khz mono WAV file.";
+$text['description']['en-us'] = "Dial *732 to create a recording. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
+$text['description']['en-gb'] = "Dial *732 to create a recording. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
 $text['description']['ar-eg'] = "الهاتف *732 لخلق تسجيل، أو (لأفضل النتائج) تحميل 16بتة 8khz/16khz Un wav ملف.";
 $text['description']['de-at'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
 $text['description']['de-ch'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
@@ -940,12 +940,12 @@ $text['description']['ru-ru'] = "Наберите *732 для создания �
 $text['description']['sv-se'] = "För att göra en inspelning ring *732 eller ladda upp en 16bit 8kHz/16kHz Mono WAV-fil och kopiera den till följande katalog uppdatera sedan sidan för att spela upp den.";
 $text['description']['uk-ua'] = "Наберіть *732, щоб створити запис, або (для найкращих результатів) завантажте монофонічний WAV-файл 16 біт 8 кГц/16 кГц.";
 $text['description']['tr-tr'] = "Bir kayıt oluşturmak için *732'yi çevirin veya (en iyi sonuçlar için) 16bit 8khz/16khz mono WAV dosyasını yükleyin.";
-$text['description']['zh-cn'] = "拨打 *732 以创建录音，或（为了获得最佳效果）上传 16 位 8khz/16khz 单声道 WAV 文件。";
+$text['description']['zh-cn'] = "拨 *732 进行录音。为获得最佳效果，建议上传 16 位、采样率为 8 或 16 kHz 的单声道 WAV 文件。";
 $text['description']['ja-jp'] = "*732 にダイヤルして録音を作成するか、（最良の結果を得るには）16 ビット 8khz/16khz モノラル WAV ファイルをアップロードします。";
 $text['description']['ko-kr'] = "*732를 눌러 녹음을 만들거나 (최상의 결과를 위해) 16비트 8khz/16khz 모노 WAV 파일을 업로드하십시오.";
 
-$text['description-with_password']['en-us'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by a number for the recording to create. Or, for best results, upload a 16bit 8khz/16khz mono WAV file.";
-$text['description-with_password']['en-gb'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by a number for the recording to create. Or, for best results, upload a 16bit 8khz/16khz mono WAV file.";
+$text['description-with_password']['en-us'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by the recording number. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
+$text['description-with_password']['en-gb'] = "Dial *732 and enter the password ||RECORDING_PASSWORD||, followed by the recording number. For best results, upload a 16-bit mono WAV file with a sample rate of 8 kHz or 16 kHz.";
 $text['description-with_password']['ar-eg'] = "اطلب * 732 وأدخل كلمة المرور || RECORDING_PASSWORD || متبوعًا برقم للتسجيل لإنشائه. أو ، للحصول على أفضل النتائج ، قم بتحميل ملف WAV أحادي 16 بت 8 كيلو هرتز / 16 كيلو هرتز.";
 $text['description-with_password']['de-at'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
 $text['description-with_password']['de-ch'] = "Wählen Sie *732 um eine Aufnahme direkt vom Telefon zu starten oder laden Sie eine 16bit 8/16kHz mono WAV-Datei hoch.";
@@ -967,7 +967,10 @@ $text['description-with_password']['ru-ru'] = "Наберите *732 для со
 $text['description-with_password']['sv-se'] = "För att göra en inspelning ring * 732 eller så kan du göra en 16bit 8kHz/16kHz Mono WAV-fil och kopiera den till följande katalog uppdatera sedan sidan för att spela upp den.";
 $text['description-with_password']['uk-ua'] = "Наберіть *732 і введіть пароль ||RECORDING_PASSWORD||, а потім номер для створення запису. Або, щоб отримати найкращі результати, завантажте монофонічний WAV-файл 16 біт 8 кГц/16 кГц.";
 $text['description-with_password']['tr-tr'] = "Bir kayıt oluşturmak için *732'yi çevirin veya (en iyi sonuçlar için) 16bit 8khz/16khz mono WAV dosyasını yükleyin.";
-$text['description-with_password']['zh-cn'] = "拨打 *732 并输入密码 ||RECORDING_PASSWORD||，然后输入用于创建录音的号码。 或者，为获得最佳效果，请上传 16 位 8khz/16khz 单声道 WAV 文件。";
+$text['description-with_password']['zh-cn'] = "拨 *732，输入密码 ||RECORDING_PASSWORD||，再输入要创建的录音编号。为获得最佳效果，也可上传 16 位、采样率为 8 或 16 kHz 的单声道 WAV 文件。";
 $text['description-with_password']['ja-jp'] = "*732 にダイヤルし、パスワード ||RECORDING_PASSWORD|| を入力し、その後に作成する録音の番号を入力します。 または、最良の結果を得るには、16 ビット 8khz/16khz モノラル WAV ファイルをアップロードします。";
 $text['description-with_password']['ko-kr'] = "*732를 다이얼하고 비밀번호 ||RECORDING_PASSWORD||를 입력한 다음 생성할 녹음 번호를 입력합니다. 또는 최상의 결과를 얻으려면 16비트 8khz/16khz 모노 WAV 파일을 업로드하십시오.";
 
+$text['label-music']['en-us'] = "Audio Source";
+$text['label-music']['en-gb'] = "Audio Source";
+$text['label-music']['zh-cn'] = "音频来源";

@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "公共拨号计划根据上下文及一个或多个条件，将来电送至相应目的地。";
 
 	//permission details
 		$y=0;

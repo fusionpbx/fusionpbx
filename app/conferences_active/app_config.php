@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "AJAX утилита для просмотра и управления всеми активными участниками в конференции.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "通过 AJAX 实时查看和管理会议室中所有正在通话的与会者。";
 
 	//permission details
 		$y=0;

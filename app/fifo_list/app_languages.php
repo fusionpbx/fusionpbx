@@ -50,7 +50,7 @@ $text['title-active_queues']['ru-ru'] = "Активные Очереди";
 $text['title-active_queues']['sv-se'] = "Aktiva Köer";
 $text['title-active_queues']['uk-ua'] = "Активні черги";
 $text['title-active_queues']['tr-tr'] = "Aktif Kuyruklar";
-$text['title-active_queues']['zh-cn'] = "活动队列";
+$text['title-active_queues']['zh-cn'] = "队列监控";
 $text['title-active_queues']['ja-jp'] = "アクティブなキュー";
 $text['title-active_queues']['ko-kr'] = "활성 대기열";
 
@@ -77,7 +77,7 @@ $text['label-waiting_count']['ru-ru'] = "Счетчик ожиданий";
 $text['label-waiting_count']['sv-se'] = "Antal väntande";
 $text['label-waiting_count']['uk-ua'] = "Кількість в очікуванні";
 $text['label-waiting_count']['tr-tr'] = "Bekleme Sayısı";
-$text['label-waiting_count']['zh-cn'] = "等待计数";
+$text['label-waiting_count']['zh-cn'] = "等候人数";
 $text['label-waiting_count']['ja-jp'] = "待機数";
 $text['label-waiting_count']['ko-kr'] = "대기 카운트";
 
@@ -104,7 +104,7 @@ $text['label-view']['ru-ru'] = "Просмотр";
 $text['label-view']['sv-se'] = "Visa";
 $text['label-view']['uk-ua'] = "Перегляд";
 $text['label-view']['tr-tr'] = "Görüş";
-$text['label-view']['zh-cn'] = "看法";
+$text['label-view']['zh-cn'] = "查看";
 $text['label-view']['ja-jp'] = "意見";
 $text['label-view']['ko-kr'] = "보다";
 
@@ -158,7 +158,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Стан";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -185,7 +185,7 @@ $text['label-priority']['ru-ru'] = "Приоритет";
 $text['label-priority']['sv-se'] = "Prioritet";
 $text['label-priority']['uk-ua'] = "Пріоритет";
 $text['label-priority']['tr-tr'] = "Öncelik";
-$text['label-priority']['zh-cn'] = "优先事项";
+$text['label-priority']['zh-cn'] = "优先级";
 $text['label-priority']['ja-jp'] = "優先順位";
 $text['label-priority']['ko-kr'] = "우선 사항";
 
@@ -212,7 +212,7 @@ $text['label-position']['ru-ru'] = "Позиция";
 $text['label-position']['sv-se'] = "Position";
 $text['label-position']['uk-ua'] = "Позиція";
 $text['label-position']['tr-tr'] = "Konum";
-$text['label-position']['zh-cn'] = "位置";
+$text['label-position']['zh-cn'] = "排队位置";
 $text['label-position']['ja-jp'] = "位置";
 $text['label-position']['ko-kr'] = "위치";
 
@@ -239,7 +239,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -293,7 +293,7 @@ $text['label-importance']['ru-ru'] = "Важность";
 $text['label-importance']['sv-se'] = "Betydelse";
 $text['label-importance']['uk-ua'] = "Важливість";
 $text['label-importance']['tr-tr'] = "Önem";
-$text['label-importance']['zh-cn'] = "重要性";
+$text['label-importance']['zh-cn'] = "重要程度";
 $text['label-importance']['ja-jp'] = "重要性";
 $text['label-importance']['ko-kr'] = "중요성";
 
@@ -320,7 +320,7 @@ $text['label-duration']['ru-ru'] = "Продолжительность";
 $text['label-duration']['sv-se'] = "Samtalstid";
 $text['label-duration']['uk-ua'] = "Тривалість";
 $text['label-duration']['tr-tr'] = "Süre";
-$text['label-duration']['zh-cn'] = "期间";
+$text['label-duration']['zh-cn'] = "时长";
 $text['label-duration']['ja-jp'] = "間隔";
 $text['label-duration']['ko-kr'] = "지속";
 
@@ -347,7 +347,7 @@ $text['label-destination_number']['ru-ru'] = "Целевой номер";
 $text['label-destination_number']['sv-se'] = "Destination Nummer";
 $text['label-destination_number']['uk-ua'] = "Номер";
 $text['label-destination_number']['tr-tr'] = "Hedef numara";
-$text['label-destination_number']['zh-cn'] = "目的地号码";
+$text['label-destination_number']['zh-cn'] = "目的号码";
 $text['label-destination_number']['ja-jp'] = "宛先番号";
 $text['label-destination_number']['ko-kr'] = "목적지 번호";
 
@@ -374,7 +374,7 @@ $text['label-consumer_count']['ru-ru'] = "Количество клиентов"
 $text['label-consumer_count']['sv-se'] = "Antal kunder";
 $text['label-consumer_count']['uk-ua'] = "Кількість споживачів";
 $text['label-consumer_count']['tr-tr'] = "Tüketici Sayısı";
-$text['label-consumer_count']['zh-cn'] = "消费者计数";
+$text['label-consumer_count']['zh-cn'] = "接听座席数";
 $text['label-consumer_count']['ja-jp'] = "消費者の数";
 $text['label-consumer_count']['ko-kr'] = "소비자 수";
 
@@ -401,7 +401,7 @@ $text['label-caller_id_number']['ru-ru'] = "Caller ID Номера";
 $text['label-caller_id_number']['sv-se'] = "Inringande ID Nummer";
 $text['label-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['label-caller_id_number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['label-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['label-caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -428,7 +428,7 @@ $text['label-caller_id_name']['ru-ru'] = "Caller ID Имя";
 $text['label-caller_id_name']['sv-se'] = "Inringande ID Namn";
 $text['label-caller_id_name']['uk-ua'] = "Ім'я ідентифікатора абонента";
 $text['label-caller_id_name']['tr-tr'] = "Arayanın Kimliği Adı";
-$text['label-caller_id_name']['zh-cn'] = "来电显示名称";
+$text['label-caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -455,7 +455,7 @@ $text['label-caller_count']['ru-ru'] = "Количество абонентов"
 $text['label-caller_count']['sv-se'] = "Antal samtal";
 $text['label-caller_count']['uk-ua'] = "Кількість абонентів";
 $text['label-caller_count']['tr-tr'] = "Arayan Sayısı";
-$text['label-caller_count']['zh-cn'] = "来电计数";
+$text['label-caller_count']['zh-cn'] = "主叫方数";
 $text['label-caller_count']['ja-jp'] = "発信者の数";
 $text['label-caller_count']['ko-kr'] = "발신자 수";
 
@@ -509,7 +509,7 @@ $text['header-active_queues']['ru-ru'] = "Активные Очереди";
 $text['header-active_queues']['sv-se'] = "Aktiva Köer";
 $text['header-active_queues']['uk-ua'] = "Активні черги";
 $text['header-active_queues']['tr-tr'] = "Aktif Kuyruklar";
-$text['header-active_queues']['zh-cn'] = "活动队列";
+$text['header-active_queues']['zh-cn'] = "队列监控";
 $text['header-active_queues']['ja-jp'] = "アクティブなキュー";
 $text['header-active_queues']['ko-kr'] = "활성 대기열";
 
@@ -536,12 +536,12 @@ $text['description-queue']['ru-ru'] = "Используйте эту стран�
 $text['description-queue']['sv-se'] = "Använd denna sida för att monitorera kö aktivitet";
 $text['description-queue']['uk-ua'] = "Використовуйте цю сторінку, щоб стежити за активністю черги.";
 $text['description-queue']['tr-tr'] = "Kuyruk etkinliğini izlemek için bu sayfayı kullanın.";
-$text['description-queue']['zh-cn'] = "使用此页面监视队列活动。";
+$text['description-queue']['zh-cn'] = "在此页面监控队列动态。";
 $text['description-queue']['ja-jp'] = "このページを使用して、キューのアクティビティを監視します。";
 $text['description-queue']['ko-kr'] = "이 페이지를 사용하여 대기열 활동을 모니터링합니다.";
 
-$text['description-active_queues']['en-us'] = "List all the queues that are currently active with one or more callers.";
-$text['description-active_queues']['en-gb'] = "List all the queues that are currently active with one or more callers.";
+$text['description-active_queues']['en-us'] = "List queues and show how many callers are waiting.";
+$text['description-active_queues']['en-gb'] = "List queues and show how many callers are waiting.";
 $text['description-active_queues']['ar-eg'] = "إدراج جميع الاستفسارات التي تعمل حاليا مع واحد أو أكثر من المتصلين.";
 $text['description-active_queues']['de-at'] = "Auflistung aller derzeit aktiven Warteschlangen mit einem oder mehreren Anrufern.";
 $text['description-active_queues']['de-ch'] = "Auflistung aller derzeit aktiven Warteschlangen mit einem oder mehreren Anrufern.";
@@ -563,7 +563,7 @@ $text['description-active_queues']['ru-ru'] = "Список всех очере�
 $text['description-active_queues']['sv-se'] = "Lista alla köer med en eller fler aktiva samtal";
 $text['description-active_queues']['uk-ua'] = "Перелік всіх черг, в яких в даний час є активні абоненти.";
 $text['description-active_queues']['tr-tr'] = "Bir veya daha fazla arayanla birlikte aktif olan tüm kuyrukları listeleyin.";
-$text['description-active_queues']['zh-cn'] = "列出一个或多个呼叫者当前处于活动状态的所有队列。";
+$text['description-active_queues']['zh-cn'] = "列出队列及当前等候人数。";
 $text['description-active_queues']['ja-jp'] = "1 人以上の呼び出し元で現在アクティブになっているすべてのキューをリストします。";
 $text['description-active_queues']['ko-kr'] = "하나 이상의 발신자와 함께 현재 활성 상태인 모든 대기열을 나열합니다.";
 

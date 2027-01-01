@@ -22,7 +22,7 @@ $text['title-conference_profiles']['ro-ro'] = "Profiluri conferinte";
 $text['title-conference_profiles']['ru-ru'] = "Профили Конференций";
 $text['title-conference_profiles']['sv-se'] = "Konferens Profiler";
 $text['title-conference_profiles']['uk-ua'] = "Профілі конференцій";
-$text['title-conference_profiles']['zh-cn'] = "会议简介";
+$text['title-conference_profiles']['zh-cn'] = "会议配置";
 $text['title-conference_profiles']['ja-jp'] = "会議プロファイル";
 $text['title-conference_profiles']['ko-kr'] = "컨퍼런스 프로필";
 
@@ -48,7 +48,7 @@ $text['title-conference_profile']['ro-ro'] = "Profilul conferinței";
 $text['title-conference_profile']['ru-ru'] = "Профиль Конференции";
 $text['title-conference_profile']['sv-se'] = "Konferens Profil";
 $text['title-conference_profile']['uk-ua'] = "Профіль конференції";
-$text['title-conference_profile']['zh-cn'] = "会议简介";
+$text['title-conference_profile']['zh-cn'] = "会议配置";
 $text['title-conference_profile']['ja-jp'] = "会議のプロフィール";
 $text['title-conference_profile']['ko-kr'] = "컨퍼런스 프로필";
 
@@ -74,7 +74,7 @@ $text['description-conference_profiles']['ro-ro'] = "Un grup de parametri de con
 $text['description-conference_profiles']['ru-ru'] = "Группа параметров конференции, сохраненных вместе как профиль.";
 $text['description-conference_profiles']['sv-se'] = "En grupp av konferens parametrar sammankopplade till en profil.";
 $text['description-conference_profiles']['uk-ua'] = "Група параметрів конференції, збережених разом як профіль.";
-$text['description-conference_profiles']['zh-cn'] = "一组会议参数一起保存为配置文件。";
+$text['description-conference_profiles']['zh-cn'] = "将一组会议参数保存为一套配置。";
 $text['description-conference_profiles']['ja-jp'] = "プロファイルとして一緒に保存される会議パラメーターのグループ。";
 $text['description-conference_profiles']['ko-kr'] = "프로필로 함께 저장된 회의 매개변수 그룹입니다.";
 
@@ -100,7 +100,7 @@ $text['label-profile_name']['ro-ro'] = "Nume";
 $text['label-profile_name']['ru-ru'] = "Имя";
 $text['label-profile_name']['sv-se'] = "Namn";
 $text['label-profile_name']['uk-ua'] = "Ім'я";
-$text['label-profile_name']['zh-cn'] = "姓名";
+$text['label-profile_name']['zh-cn'] = "名称";
 $text['label-profile_name']['ja-jp'] = "名前";
 $text['label-profile_name']['ko-kr'] = "이름";
 
@@ -126,7 +126,7 @@ $text['description-profile_name']['ro-ro'] = "Introduceți numele profilului.";
 $text['description-profile_name']['ru-ru'] = "Введите имя профиля.";
 $text['description-profile_name']['sv-se'] = "Ang eprofilens namn.";
 $text['description-profile_name']['uk-ua'] = "Introduceți numele profilului.";
-$text['description-profile_name']['zh-cn'] = "输入配置文件名称。";
+$text['description-profile_name']['zh-cn'] = "输入配置名称。";
 $text['description-profile_name']['ja-jp'] = "プロファイル名を入力します。";
 $text['description-profile_name']['ko-kr'] = "프로필 이름을 입력합니다.";
 
@@ -152,7 +152,7 @@ $text['label-profile_enabled']['ro-ro'] = "Activat";
 $text['label-profile_enabled']['ru-ru'] = "Включено";
 $text['label-profile_enabled']['sv-se'] = "Aktiverad";
 $text['label-profile_enabled']['uk-ua'] = "Увімкнено";
-$text['label-profile_enabled']['zh-cn'] = "启用";
+$text['label-profile_enabled']['zh-cn'] = "已启用";
 $text['label-profile_enabled']['ja-jp'] = "有効";
 $text['label-profile_enabled']['ko-kr'] = "사용";
 
@@ -178,7 +178,7 @@ $text['description-profile_enabled']['ro-ro'] = "Defina o status do perfil.";
 $text['description-profile_enabled']['ru-ru'] = "Установите статус профиля.";
 $text['description-profile_enabled']['sv-se'] = "Ange status för profilen.";
 $text['description-profile_enabled']['uk-ua'] = "Встановити статус профілю.";
-$text['description-profile_enabled']['zh-cn'] = "设置配置文件的状态。";
+$text['description-profile_enabled']['zh-cn'] = "设置配置的启用状态。";
 $text['description-profile_enabled']['ja-jp'] = "プロファイルのステータスを設定します。";
 $text['description-profile_enabled']['ko-kr'] = "프로필 상태를 설정합니다.";
 
@@ -204,7 +204,7 @@ $text['label-profile_description']['ro-ro'] = "Descriere";
 $text['label-profile_description']['ru-ru'] = "Описание";
 $text['label-profile_description']['sv-se'] = "Beskrivning";
 $text['label-profile_description']['uk-ua'] = "опис";
-$text['label-profile_description']['zh-cn'] = "描述";
+$text['label-profile_description']['zh-cn'] = "说明";
 $text['label-profile_description']['ja-jp'] = "説明";
 $text['label-profile_description']['ko-kr'] = "설명";
 
@@ -256,7 +256,7 @@ $text['title-conference_profile_params']['ro-ro'] = "Parametrii profilului";
 $text['title-conference_profile_params']['ru-ru'] = "Параметры Профилей";
 $text['title-conference_profile_params']['sv-se'] = "Profil Parameters";
 $text['title-conference_profile_params']['uk-ua'] = "Параметри профілю";
-$text['title-conference_profile_params']['zh-cn'] = "配置文件参数";
+$text['title-conference_profile_params']['zh-cn'] = "配置参数";
 $text['title-conference_profile_params']['ja-jp'] = "プロファイル パラメータ";
 $text['title-conference_profile_params']['ko-kr'] = "프로필 매개변수";
 
@@ -282,7 +282,7 @@ $text['title-conference_profile_param']['ro-ro'] = "Parametrul de profil";
 $text['title-conference_profile_param']['ru-ru'] = "Параметры Профиля";
 $text['title-conference_profile_param']['sv-se'] = "Profil Parameter";
 $text['title-conference_profile_param']['uk-ua'] = "Параметр профілю";
-$text['title-conference_profile_param']['zh-cn'] = "配置文件参数";
+$text['title-conference_profile_param']['zh-cn'] = "配置参数";
 $text['title-conference_profile_param']['ja-jp'] = "プロファイル パラメータ";
 $text['title-conference_profile_param']['ko-kr'] = "프로필 매개변수";
 
@@ -308,7 +308,7 @@ $text['title_description-conference_profile_param']['ro-ro'] = "Setări atribuit
 $text['title_description-conference_profile_param']['ru-ru'] = "Параметры, назначенные профилям конференции.";
 $text['title_description-conference_profile_param']['sv-se'] = "Inställningar kopplade till konferens profiler.";
 $text['title_description-conference_profile_param']['uk-ua'] = "Параметри, призначені профілям конференції.";
-$text['title_description-conference_profile_param']['zh-cn'] = "分配给会议简档的设置。";
+$text['title_description-conference_profile_param']['zh-cn'] = "会议配置中的设置项。";
 $text['title_description-conference_profile_param']['ja-jp'] = "会議プロファイルに割り当てられた設定。";
 $text['title_description-conference_profile_param']['ko-kr'] = "회의 프로필에 할당된 설정입니다.";
 
@@ -334,7 +334,7 @@ $text['label-profile_param_name']['ro-ro'] = "Nume";
 $text['label-profile_param_name']['ru-ru'] = "Имя";
 $text['label-profile_param_name']['sv-se'] = "Namn";
 $text['label-profile_param_name']['uk-ua'] = "Nume";
-$text['label-profile_param_name']['zh-cn'] = "姓名";
+$text['label-profile_param_name']['zh-cn'] = "名称";
 $text['label-profile_param_name']['ja-jp'] = "名前";
 $text['label-profile_param_name']['ko-kr'] = "이름";
 
@@ -386,7 +386,7 @@ $text['label-profile_param_value']['ro-ro'] = "Valoare";
 $text['label-profile_param_value']['ru-ru'] = "Значение";
 $text['label-profile_param_value']['sv-se'] = "Värde";
 $text['label-profile_param_value']['uk-ua'] = "Значення";
-$text['label-profile_param_value']['zh-cn'] = "价值";
+$text['label-profile_param_value']['zh-cn'] = "值";
 $text['label-profile_param_value']['ja-jp'] = "価値";
 $text['label-profile_param_value']['ko-kr'] = "값";
 
@@ -438,7 +438,7 @@ $text['label-profile_param_enabled']['ro-ro'] = "Habilitado";
 $text['label-profile_param_enabled']['ru-ru'] = "Включено";
 $text['label-profile_param_enabled']['sv-se'] = "Aktiverad";
 $text['label-profile_param_enabled']['uk-ua'] = "Увімкнено";
-$text['label-profile_param_enabled']['zh-cn'] = "启用";
+$text['label-profile_param_enabled']['zh-cn'] = "已启用";
 $text['label-profile_param_enabled']['ja-jp'] = "有効";
 $text['label-profile_param_enabled']['ko-kr'] = "사용";
 
@@ -464,7 +464,7 @@ $text['description-profile_param_enabled']['ro-ro'] = "Setați starea parametrul
 $text['description-profile_param_enabled']['ru-ru'] = "Установите состояние параметра.";
 $text['description-profile_param_enabled']['sv-se'] = "Ange statusen för parametern.";
 $text['description-profile_param_enabled']['uk-ua'] = "Встановити статус параметра.";
-$text['description-profile_param_enabled']['zh-cn'] = "设置参数的状态。";
+$text['description-profile_param_enabled']['zh-cn'] = "设置参数的启用状态。";
 $text['description-profile_param_enabled']['ja-jp'] = "パラメータのステータスを設定します。";
 $text['description-profile_param_enabled']['ko-kr'] = "매개변수의 상태를 설정합니다.";
 
@@ -490,7 +490,7 @@ $text['label-profile_param_description']['ro-ro'] = "Descriere";
 $text['label-profile_param_description']['ru-ru'] = "Описание";
 $text['label-profile_param_description']['sv-se'] = "Beskrivning";
 $text['label-profile_param_description']['uk-ua'] = "опис";
-$text['label-profile_param_description']['zh-cn'] = "描述";
+$text['label-profile_param_description']['zh-cn'] = "说明";
 $text['label-profile_param_description']['ja-jp'] = "説明";
 $text['label-profile_param_description']['ko-kr'] = "설명";
 

@@ -54,8 +54,8 @@ $text['title-database_transaction']['zh-cn'] = "数据库事务";
 $text['title-database_transaction']['ja-jp'] = "データベース トランザクション";
 $text['title-database_transaction']['ko-kr'] = "데이터베이스 트랜잭션";
 
-$text['description-database_transactions']['en-us'] = "Track changes to the database. Track when the changes were made, the user and address of the user that made the changes. Provide an option to undo delete and update transactions.";
-$text['description-database_transactions']['en-gb'] = "Track changes to the database. Track when the changes were made, the user and address of the user that made the changes. Provide an option to undo delete and update transactions.";
+$text['description-database_transactions']['en-us'] = "Track database changes, including when they were made and the username and IP address of the user who made them. You can undo delete and update transactions.";
+$text['description-database_transactions']['en-gb'] = "Track database changes, including when they were made and the username and IP address of the user who made them. You can undo delete and update transactions.";
 $text['description-database_transactions']['ar-eg'] = "تغيير المسار إلى قاعدة البيانات. تعقّب عند إجراء التغييرات، مستخدم وعنوان المستخدم الذي أدخل التغييرات. Provide an option to undo delete and update transactions.";
 $text['description-database_transactions']['de-at'] = "Verfolgen Sie Änderungen an der Datenbank. Verfolgen Sie, wann die Änderungen vorgenommen wurden, den Benutzer und die Adresse des Benutzers, der die Änderungen vorgenommen hat. Stellen Sie eine Option bereit, um das Löschen und Aktualisieren von Transaktionen rückgängig zu machen.";
 $text['description-database_transactions']['de-ch'] = "Verfolgen Sie Änderungen an der Datenbank. Verfolgen Sie, wann die Änderungen vorgenommen wurden, den Benutzer und die Adresse des Benutzers, der die Änderungen vorgenommen hat. Stellen Sie eine Option bereit, um das Löschen und Aktualisieren von Transaktionen rückgängig zu machen.";
@@ -77,7 +77,7 @@ $text['description-database_transactions']['ru-ru'] = "Отслеживайте 
 $text['description-database_transactions']['sv-se'] = "Spåra ändringar i databasen. Spåra när ändringarna gjordes, användaren och adressen till användaren som gjorde ändringarna. Ge ett alternativ för att ångra radering och uppdatering av transaktioner.";
 $text['description-database_transactions']['uk-ua'] = "Відстежуйте зміни до бази даних. Відстежуйте, коли внесені зміни, користувач та адреса користувача, який вніс зміни. Забезпечити варіант видалення та оновлення транзакцій.";
 $text['description-database_transactions']['tr-tr'] = "Veritabanındaki değişiklikleri izleyin. Değişikliklerin ne zaman yapıldığını, değişiklikleri yapan kullanıcının kullanıcısını ve adresini izleyin. İşlemleri silme ve güncellemeyi geri alma seçeneği sağlayın.";
-$text['description-database_transactions']['zh-cn'] = "跟踪对数据库的更改。 跟踪进行更改的时间、进行更改的用户和地址。 提供撤消删除和更新事务的选项。";
+$text['description-database_transactions']['zh-cn'] = "跟踪数据库变更，记录变更时间、操作用户及其 IP 地址。可撤销删除和更新事务。";
 $text['description-database_transactions']['ja-jp'] = "データベースへの変更を追跡します。 変更がいつ行われたか、変更を行ったユーザーのユーザーとアドレスを追跡します。 トランザクションの削除と更新を元に戻すオプションを提供します。";
 $text['description-database_transactions']['ko-kr'] = "데이터베이스에 대한 변경 사항을 추적합니다. 변경된 시기, 사용자 및 변경한 사용자의 주소를 추적합니다. 트랜잭션 삭제 및 업데이트를 실행 취소하는 옵션을 제공합니다.";
 
@@ -158,7 +158,7 @@ $text['description-user_uuid']['ru-ru'] = "Транзакции пользова
 $text['description-user_uuid']['sv-se'] = "Användar transaktion";
 $text['description-user_uuid']['uk-ua'] = "Операція користувача.";
 $text['description-user_uuid']['tr-tr'] = "Kullanıcı işlemi.";
-$text['description-user_uuid']['zh-cn'] = "用户交易。";
+$text['description-user_uuid']['zh-cn'] = "执行事务的用户。";
 $text['description-user_uuid']['ja-jp'] = "ユーザー取引。";
 $text['description-user_uuid']['ko-kr'] = "사용자 거래.";
 
@@ -239,12 +239,12 @@ $text['label-app_uuid']['ru-ru'] = "Id приложения";
 $text['label-app_uuid']['sv-se'] = "Applikation Id.";
 $text['label-app_uuid']['uk-ua'] = "Додаток Id";
 $text['label-app_uuid']['tr-tr'] = "Uygulama Kimliği";
-$text['label-app_uuid']['zh-cn'] = "申请编号";
+$text['label-app_uuid']['zh-cn'] = "应用 ID";
 $text['label-app_uuid']['ja-jp'] = "アプリケーションID";
 $text['label-app_uuid']['ko-kr'] = "애플리케이션 ID";
 
-$text['description-app_uuid']['en-us'] = "Application name.";
-$text['description-app_uuid']['en-gb'] = "Application name.";
+$text['description-app_uuid']['en-us'] = "Application UUID.";
+$text['description-app_uuid']['en-gb'] = "Application UUID.";
 $text['description-app_uuid']['ar-eg'] = "اسم التطبيق.";
 $text['description-app_uuid']['de-at'] = "Anwendungs-Name.";
 $text['description-app_uuid']['de-ch'] = "Anwendungs-Name.";
@@ -266,7 +266,7 @@ $text['description-app_uuid']['ru-ru'] = "Имя приложения.";
 $text['description-app_uuid']['sv-se'] = "Applikation namn.";
 $text['description-app_uuid']['uk-ua'] = "Назва заявки.";
 $text['description-app_uuid']['tr-tr'] = "Uygulama adı.";
-$text['description-app_uuid']['zh-cn'] = "应用名称。";
+$text['description-app_uuid']['zh-cn'] = "应用 UUID。";
 $text['description-app_uuid']['ja-jp'] = "アプリケーション名。";
 $text['description-app_uuid']['ko-kr'] = "애플리케이션 이름.";
 
@@ -320,7 +320,7 @@ $text['description-transaction_code']['ru-ru'] = "Код транзакции.";
 $text['description-transaction_code']['sv-se'] = "Transaktion kod.";
 $text['description-transaction_code']['uk-ua'] = "Код транзакції.";
 $text['description-transaction_code']['tr-tr'] = "İşlem kodu.";
-$text['description-transaction_code']['zh-cn'] = "交易代码。";
+$text['description-transaction_code']['zh-cn'] = "事务代码。";
 $text['description-transaction_code']['ja-jp'] = "取引コード。";
 $text['description-transaction_code']['ko-kr'] = "트랜잭션 코드.";
 
@@ -347,7 +347,7 @@ $text['label-transaction_address']['ru-ru'] = "IP Адреса";
 $text['label-transaction_address']['sv-se'] = "IP Address";
 $text['label-transaction_address']['uk-ua'] = "IP-адреса";
 $text['label-transaction_address']['tr-tr'] = "IP Adresi";
-$text['label-transaction_address']['zh-cn'] = "IP地址";
+$text['label-transaction_address']['zh-cn'] = "IP 地址";
 $text['label-transaction_address']['ja-jp'] = "IPアドレス";
 $text['label-transaction_address']['ko-kr'] = "IP 주소";
 
@@ -428,7 +428,7 @@ $text['description-transaction_type']['ru-ru'] = "Тип: добавить, об
 $text['description-transaction_type']['sv-se'] = "Typ: lägg till, ändra, ta bort, välj";
 $text['description-transaction_type']['uk-ua'] = "Тип: додати, оновити, видалити";
 $text['description-transaction_type']['tr-tr'] = "Tür: ekle, güncelle, sil";
-$text['description-transaction_type']['zh-cn'] = "类型：添加、更新、删除";
+$text['description-transaction_type']['zh-cn'] = "类型包括添加、更新和删除。";
 $text['description-transaction_type']['ja-jp'] = "タイプ: 追加、更新、削除";
 $text['description-transaction_type']['ko-kr'] = "유형: 추가, 업데이트, 삭제";
 
@@ -482,7 +482,7 @@ $text['description-transaction_date']['ru-ru'] = "Дата транзакции.
 $text['description-transaction_date']['sv-se'] = "Transaktions datum.";
 $text['description-transaction_date']['uk-ua'] = "Дата операції.";
 $text['description-transaction_date']['tr-tr'] = "İşlem tarihi.";
-$text['description-transaction_date']['zh-cn'] = "交易日期。";
+$text['description-transaction_date']['zh-cn'] = "事务日期。";
 $text['description-transaction_date']['ja-jp'] = "取引日。";
 $text['description-transaction_date']['ko-kr'] = "거래 날짜.";
 
@@ -509,7 +509,7 @@ $text['label-transaction_old']['ru-ru'] = "До";
 $text['label-transaction_old']['sv-se'] = "Före";
 $text['label-transaction_old']['uk-ua'] = "До";
 $text['label-transaction_old']['tr-tr'] = "Önce";
-$text['label-transaction_old']['zh-cn'] = "前";
+$text['label-transaction_old']['zh-cn'] = "变更前";
 $text['label-transaction_old']['ja-jp'] = "前";
 $text['label-transaction_old']['ko-kr'] = "전에";
 
@@ -536,7 +536,7 @@ $text['description-transaction_old']['ru-ru'] = "Массив перед тра�
 $text['description-transaction_old']['sv-se'] = "Array före transaktionen.";
 $text['description-transaction_old']['uk-ua'] = "Проти операції.";
 $text['description-transaction_old']['tr-tr'] = "İşlemden önceki dizi.";
-$text['description-transaction_old']['zh-cn'] = "交易前的数组。";
+$text['description-transaction_old']['zh-cn'] = "执行事务前的数组。";
 $text['description-transaction_old']['ja-jp'] = "トランザクション前の配列。";
 $text['description-transaction_old']['ko-kr'] = "거래 전 배열.";
 
@@ -563,7 +563,7 @@ $text['label-transaction_new']['ru-ru'] = "После";
 $text['label-transaction_new']['sv-se'] = "Efter";
 $text['label-transaction_new']['uk-ua'] = "Після";
 $text['label-transaction_new']['tr-tr'] = "Sonrasında";
-$text['label-transaction_new']['zh-cn'] = "后";
+$text['label-transaction_new']['zh-cn'] = "变更后";
 $text['label-transaction_new']['ja-jp'] = "後";
 $text['label-transaction_new']['ko-kr'] = "후에";
 
@@ -590,7 +590,7 @@ $text['description-transaction_new']['ru-ru'] = "Массив после тра�
 $text['description-transaction_new']['sv-se'] = "Array efter transaktionen.";
 $text['description-transaction_new']['uk-ua'] = "Проводити після операції.";
 $text['description-transaction_new']['tr-tr'] = "İşlem sonrası dizi.";
-$text['description-transaction_new']['zh-cn'] = "交易后的数组。";
+$text['description-transaction_new']['zh-cn'] = "执行事务后的数组。";
 $text['description-transaction_new']['ja-jp'] = "トランザクション後の配列。";
 $text['description-transaction_new']['ko-kr'] = "트랜잭션 후 배열.";
 
@@ -644,7 +644,7 @@ $text['description-transaction_result']['ru-ru'] = "Результат тран�
 $text['description-transaction_result']['sv-se'] = "Resultat av transaktionen.";
 $text['description-transaction_result']['uk-ua'] = "Результат операції.";
 $text['description-transaction_result']['tr-tr'] = "İşlemin sonucu.";
-$text['description-transaction_result']['zh-cn'] = "交易的结果。";
+$text['description-transaction_result']['zh-cn'] = "事务执行结果。";
 $text['description-transaction_result']['ja-jp'] = "トランザクションの結果。";
 $text['description-transaction_result']['ko-kr'] = "거래 결과.";
 
@@ -671,7 +671,7 @@ $text['label-true']['ru-ru'] = "Да";
 $text['label-true']['sv-se'] = "sann";
 $text['label-true']['uk-ua'] = "Справді";
 $text['label-true']['tr-tr'] = "doğru";
-$text['label-true']['zh-cn'] = "真的";
+$text['label-true']['zh-cn'] = "是";
 $text['label-true']['ja-jp'] = "真実";
 $text['label-true']['ko-kr'] = "진실";
 
@@ -698,7 +698,7 @@ $text['label-false']['ru-ru'] = "Нет";
 $text['label-false']['sv-se'] = "falsk";
 $text['label-false']['uk-ua'] = "Логін";
 $text['label-false']['tr-tr'] = "YANLIŞ";
-$text['label-false']['zh-cn'] = "错误的";
+$text['label-false']['zh-cn'] = "否";
 $text['label-false']['ja-jp'] = "間違い";
 $text['label-false']['ko-kr'] = "거짓";
 
@@ -806,7 +806,7 @@ $text['button-save']['ru-ru'] = "Сохранить";
 $text['button-save']['sv-se'] = "Spara";
 $text['button-save']['uk-ua'] = "Зберегти";
 $text['button-save']['tr-tr'] = "Kaydetmek";
-$text['button-save']['zh-cn'] = "节省";
+$text['button-save']['zh-cn'] = "保存";
 $text['button-save']['ja-jp'] = "保存";
 $text['button-save']['ko-kr'] = "구하다";
 
@@ -833,7 +833,7 @@ $text['button-view']['ru-ru'] = "Просмотрт";
 $text['button-view']['sv-se'] = "Visa";
 $text['button-view']['uk-ua'] = "Переглянути";
 $text['button-view']['tr-tr'] = "Görüş";
-$text['button-view']['zh-cn'] = "看法";
+$text['button-view']['zh-cn'] = "查看";
 $text['button-view']['ja-jp'] = "意見";
 $text['button-view']['ko-kr'] = "보다";
 
@@ -860,7 +860,7 @@ $text['button-back']['ru-ru'] = "Назад";
 $text['button-back']['sv-se'] = "Tillbaka";
 $text['button-back']['uk-ua'] = "Назад";
 $text['button-back']['tr-tr'] = "Geri";
-$text['button-back']['zh-cn'] = "后退";
+$text['button-back']['zh-cn'] = "返回";
 $text['button-back']['ja-jp'] = "戻る";
 $text['button-back']['ko-kr'] = "뒤쪽에";
 
@@ -887,7 +887,7 @@ $text['confirm-delete']['ru-ru'] = "Вы действительно хотите
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно хочете видалити це?";
 $text['confirm-delete']['tr-tr'] = "Bunu gerçekten silmek istiyor musunuz?";
-$text['confirm-delete']['zh-cn'] = "您真的要删除它吗？";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "本当にこれを削除しますか?";
 $text['confirm-delete']['ko-kr'] = "정말 삭제하시겠습니까?";
 
@@ -914,7 +914,7 @@ $text['message-add']['ru-ru'] = "Добавление выполнено";
 $text['message-add']['sv-se'] = "Tillagd";
 $text['message-add']['uk-ua'] = "Додати завершено";
 $text['message-add']['tr-tr'] = "Tamamlandı Ekle";
-$text['message-add']['zh-cn'] = "添加完成";
+$text['message-add']['zh-cn'] = "已添加";
 $text['message-add']['ja-jp'] = "追加完了";
 $text['message-add']['ko-kr'] = "추가완료";
 
@@ -941,7 +941,7 @@ $text['message-update']['ru-ru'] = "Обновление выполнено";
 $text['message-update']['sv-se'] = "Ändring utförd";
 $text['message-update']['uk-ua'] = "Оновлення завершено";
 $text['message-update']['tr-tr'] = "Güncelleme Tamamlandı";
-$text['message-update']['zh-cn'] = "更新完成";
+$text['message-update']['zh-cn'] = "已更新";
 $text['message-update']['ja-jp'] = "アップデート完了";
 $text['message-update']['ko-kr'] = "업데이트 완료";
 
@@ -968,7 +968,7 @@ $text['message-delete']['ru-ru'] = "Удаление выполнено";
 $text['message-delete']['sv-se'] = "Borttagning utförd";
 $text['message-delete']['uk-ua'] = "Видалити завершено";
 $text['message-delete']['tr-tr'] = "Sil Tamamlandı";
-$text['message-delete']['zh-cn'] = "删除完成";
+$text['message-delete']['zh-cn'] = "已删除";
 $text['message-delete']['ja-jp'] = "削除完了";
 $text['message-delete']['ko-kr'] = "삭제 완료";
 
@@ -995,7 +995,7 @@ $text['message-required']['ru-ru'] = "Пожалуйста предоставь�
 $text['message-required']['sv-se'] = "Var god ange: ";
 $text['message-required']['uk-ua'] = "Будь ласка, заповніть:";
 $text['message-required']['tr-tr'] = "Lütfen şunları sağlayın:";
-$text['message-required']['zh-cn'] = "请提供：";
+$text['message-required']['zh-cn'] = "请填写：";
 $text['message-required']['ja-jp'] = "どうか提供してください：";
 $text['message-required']['ko-kr'] = "제공 부탁드립니다:";
 

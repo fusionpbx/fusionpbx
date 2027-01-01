@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "План нумерации";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Nummerplan";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Маршрутизація";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "拨号方案";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "拨号计划";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "ダイアルプラン";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "다이얼플랜";
 	$apps[$x]['menu'][$y]['uuid'] = "b94e8bd9-9eb5-e427-9c26-ff7a6c21552a";
@@ -55,7 +55,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Управление планом нумерации";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Inställningar för nummerplan";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Керування маршрутизацією";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "拨号方案管理器";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "拨号计划管理";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "ダイヤルプラン マネージャー";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "다이얼플랜 관리자";
 	$apps[$x]['menu'][$y]['uuid'] = "52929fee-81d3-4d94-50b7-64842d9393c2";

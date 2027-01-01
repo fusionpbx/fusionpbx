@@ -31,6 +31,7 @@
 		$apps[$x]['description']['sv-se'] = "Standardinställningar som gäller alla domäner.";
 		$apps[$x]['description']['uk-ua'] = "Налаштування за умовчанням, які застосовуються до всіх доменів.";
 		$apps[$x]['description']['tr-tr'] = "Tüm etki alanları için geçerli olan varsayılan ayarlar.";
+		$apps[$x]['description']['zh-cn'] = "设置适用于所有域的默认值。";
 
 	//permission details
 		$y=0;

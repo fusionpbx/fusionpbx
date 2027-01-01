@@ -50,7 +50,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -77,7 +77,7 @@ $text['label-response']['ru-ru'] = "Отклик:";
 $text['label-response']['sv-se'] = "Respons:";
 $text['label-response']['uk-ua'] = "Відповідь:";
 $text['label-response']['tr-tr'] = "Cevap:";
-$text['label-response']['zh-cn'] = "回复：";
+$text['label-response']['zh-cn'] = "响应：";
 $text['label-response']['ja-jp'] = "応答：";
 $text['label-response']['ko-kr'] = "응답:";
 
@@ -104,7 +104,7 @@ $text['label-refresh_pause']['ru-ru'] = "Приостановить обновл
 $text['label-refresh_pause']['sv-se'] = "Paus Uppdatera";
 $text['label-refresh_pause']['uk-ua'] = "пауза Оновити";
 $text['label-refresh_pause']['tr-tr'] = "Yenilemeyi Duraklat";
-$text['label-refresh_pause']['zh-cn'] = "暂停刷新";
+$text['label-refresh_pause']['zh-cn'] = "暂停自动刷新";
 $text['label-refresh_pause']['ja-jp'] = "リフレッシュの一時停止";
 $text['label-refresh_pause']['ko-kr'] = "새로고침 일시중지";
 
@@ -131,7 +131,7 @@ $text['label-refresh_enable']['ru-ru'] = "Включить обновление"
 $text['label-refresh_enable']['sv-se'] = "Aktivera Uppdatera";
 $text['label-refresh_enable']['uk-ua'] = "включити Оновити";
 $text['label-refresh_enable']['tr-tr'] = "Yenilemeyi Etkinleştir";
-$text['label-refresh_enable']['zh-cn'] = "启用刷新";
+$text['label-refresh_enable']['zh-cn'] = "启用自动刷新";
 $text['label-refresh_enable']['ja-jp'] = "リフレッシュを有効にする";
 $text['label-refresh_enable']['ko-kr'] = "새로 고침 활성화";
 
@@ -158,7 +158,7 @@ $text['label-port']['ru-ru'] = "Порт";
 $text['label-port']['sv-se'] = "Hamn";
 $text['label-port']['uk-ua'] = "Порт";
 $text['label-port']['tr-tr'] = "Liman";
-$text['label-port']['zh-cn'] = "港口";
+$text['label-port']['zh-cn'] = "端口";
 $text['label-port']['ja-jp'] = "ポート";
 $text['label-port']['ko-kr'] = "포트";
 
@@ -185,7 +185,7 @@ $text['label-ping']['ru-ru'] = "пинг";
 $text['label-ping']['sv-se'] = "Ping";
 $text['label-ping']['uk-ua'] = "пінг";
 $text['label-ping']['tr-tr'] = "ping";
-$text['label-ping']['zh-cn'] = "平";
+$text['label-ping']['zh-cn'] = "探测时延";
 $text['label-ping']['ja-jp'] = "ピン";
 $text['label-ping']['ko-kr'] = "핑";
 
@@ -212,7 +212,7 @@ $text['label-message']['ru-ru'] = "Недопустимый профиль!";
 $text['label-message']['sv-se'] = "Ogiltig Profil!";
 $text['label-message']['uk-ua'] = "Хибний профіль!";
 $text['label-message']['tr-tr'] = "Geçersiz Profil!";
-$text['label-message']['zh-cn'] = "个人资料无效！";
+$text['label-message']['zh-cn'] = "SIP 配置无效！";
 $text['label-message']['ja-jp'] = "無効なプロフィールです!!";
 $text['label-message']['ko-kr'] = "프로필이 잘못되었습니다!";
 
@@ -239,7 +239,7 @@ $text['label-lan_ip']['ru-ru'] = "LAN IP";
 $text['label-lan_ip']['sv-se'] = "LAN IP";
 $text['label-lan_ip']['uk-ua'] = "LAN IP";
 $text['label-lan_ip']['tr-tr'] = "LAN IP";
-$text['label-lan_ip']['zh-cn'] = "LAN IP";
+$text['label-lan_ip']['zh-cn'] = "局域网 IP 地址";
 $text['label-lan_ip']['ja-jp'] = "LAN IP";
 $text['label-lan_ip']['ko-kr'] = "LAN IP";
 
@@ -266,7 +266,7 @@ $text['label-ip']['ru-ru'] = "IP-адрес";
 $text['label-ip']['sv-se'] = "IP";
 $text['label-ip']['uk-ua'] = "IP";
 $text['label-ip']['tr-tr'] = "IP";
-$text['label-ip']['zh-cn'] = "IP";
+$text['label-ip']['zh-cn'] = "IP 地址";
 $text['label-ip']['ja-jp'] = "IPアドレス";
 $text['label-ip']['ko-kr'] = "IP";
 
@@ -374,7 +374,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -401,7 +401,7 @@ $text['label-agent']['ru-ru'] = "Оператор";
 $text['label-agent']['sv-se'] = "Ombud";
 $text['label-agent']['uk-ua'] = "Оператор";
 $text['label-agent']['tr-tr'] = "Ajan";
-$text['label-agent']['zh-cn'] = "代理人";
+$text['label-agent']['zh-cn'] = "SIP 用户代理";
 $text['label-agent']['ja-jp'] = "エージェント";
 $text['label-agent']['ko-kr'] = "대리인";
 
@@ -428,7 +428,7 @@ $text['label-contact']['ru-ru'] = "Контакт";
 $text['label-contact']['sv-se'] = "Kontakt";
 $text['label-contact']['uk-ua'] = "Контакт";
 $text['label-contact']['tr-tr'] = "Temas etmek";
-$text['label-contact']['zh-cn'] = "接触";
+$text['label-contact']['zh-cn'] = "联系地址（Contact）";
 $text['label-contact']['ja-jp'] = "コンタクト";
 $text['label-contact']['ko-kr'] = "연락하다";
 
@@ -455,7 +455,7 @@ $text['label-sip_profile_name']['ru-ru'] = "Профили";
 $text['label-sip_profile_name']['sv-se'] = "Profiler";
 $text['label-sip_profile_name']['uk-ua'] = "профілі";
 $text['label-sip_profile_name']['tr-tr'] = "Profil";
-$text['label-sip_profile_name']['zh-cn'] = "轮廓";
+$text['label-sip_profile_name']['zh-cn'] = "SIP 配置";
 $text['label-sip_profile_name']['ja-jp'] = "プロフィール";
 $text['label-sip_profile_name']['ko-kr'] = "프로필";
 
@@ -482,7 +482,7 @@ $text['header-registrations']['ru-ru'] = "Регистрация";
 $text['header-registrations']['sv-se'] = "Registreringar";
 $text['header-registrations']['uk-ua'] = "Реєстрації";
 $text['header-registrations']['tr-tr'] = "Kayıtlar";
-$text['header-registrations']['zh-cn'] = "登记";
+$text['header-registrations']['zh-cn'] = "注册信息";
 $text['header-registrations']['ja-jp'] = "登録";
 $text['header-registrations']['ko-kr'] = "등록";
 
@@ -509,7 +509,7 @@ $text['description-registrations']['ru-ru'] = "Управление текущи
 $text['description-registrations']['sv-se'] = "Hantera aktuella anknytningar som är registrerade i systemet.";
 $text['description-registrations']['uk-ua'] = "Керуйте поточними розширеннями, зареєстрованими в системі.";
 $text['description-registrations']['tr-tr'] = "Sisteme kayıtlı mevcut uzantıları yönetin.";
-$text['description-registrations']['zh-cn'] = "管理当前注册到系统的分机。";
+$text['description-registrations']['zh-cn'] = "管理当前已在系统中注册的分机。";
 $text['description-registrations']['ja-jp'] = "システムに登録されている現在の拡張機能を管理します。";
 $text['description-registrations']['ko-kr'] = "시스템에 등록 된 현재 확장을 관리합니다.";
 
@@ -536,7 +536,7 @@ $text['error-event-socket']['ru-ru'] = "Подключение к сокету �
 $text['error-event-socket']['sv-se'] = "Kontakten till 'Event Socket' misslyckades.";
 $text['error-event-socket']['uk-ua'] = "Помилка підключення до Event Socket";
 $text['error-event-socket']['tr-tr'] = "Olay Soketine bağlantı başarısız oldu.";
-$text['error-event-socket']['zh-cn'] = "与事件套接字的连接失败。";
+$text['error-event-socket']['zh-cn'] = "连接事件套接字失败。";
 $text['error-event-socket']['ja-jp'] = "イベントソケットへの接続に失敗しました。";
 $text['error-event-socket']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
@@ -590,7 +590,7 @@ $text['button-reboot']['ru-ru'] = "Перезагрузить";
 $text['button-reboot']['sv-se'] = "Starta Om";
 $text['button-reboot']['uk-ua'] = "Перезавантажити";
 $text['button-reboot']['tr-tr'] = "Yeniden başlat";
-$text['button-reboot']['zh-cn'] = "重启";
+$text['button-reboot']['zh-cn'] = "重启设备";
 $text['button-reboot']['ja-jp'] = "リブート";
 $text['button-reboot']['ko-kr'] = "재부팅";
 
@@ -617,7 +617,7 @@ $text['button-provision']['ru-ru'] = "Обеспечение";
 $text['button-provision']['sv-se'] = "Provisionera";
 $text['button-provision']['uk-ua'] = "забезпечення ";
 $text['button-provision']['tr-tr'] = "Karşılık";
-$text['button-provision']['zh-cn'] = "条款";
+$text['button-provision']['zh-cn'] = "下发配置";
 $text['button-provision']['ja-jp'] = "規定";
 $text['button-provision']['ko-kr'] = "공급";
 
@@ -644,7 +644,7 @@ $text['button-all_profiles']['ru-ru'] = "Все профили";
 $text['button-all_profiles']['sv-se'] = "Alla profiler";
 $text['button-all_profiles']['uk-ua'] = "Усі профілі";
 $text['button-all_profiles']['tr-tr'] = "Tüm profiller";
-$text['button-all_profiles']['zh-cn'] = "所有配置文件";
+$text['button-all_profiles']['zh-cn'] = "全部 SIP 配置";
 $text['button-all_profiles']['ja-jp'] = "すべてのプロファイル";
 $text['button-all_profiles']['ko-kr'] = "모든 프로필";
 
@@ -671,12 +671,12 @@ $text['button-single_profile']['ru-ru'] = "Одиночный профиль";
 $text['button-single_profile']['sv-se'] = "Enskild profil";
 $text['button-single_profile']['uk-ua'] = "Єдиний профіль";
 $text['button-single_profile']['tr-tr'] = "Tek Profil";
-$text['button-single_profile']['zh-cn'] = "单一配置文件";
+$text['button-single_profile']['zh-cn'] = "单个 SIP 配置";
 $text['button-single_profile']['ja-jp'] = "単一プロファイル";
 $text['button-single_profile']['ko-kr'] = "단일 프로필";
 
-$text['message-registrations_unregistered']['en-us'] = "Unregistered";
-$text['message-registrations_unregistered']['en-gb'] = "Unregistered";
+$text['message-registrations_unregistered']['en-us'] = "Unregistration requested";
+$text['message-registrations_unregistered']['en-gb'] = "Unregistration requested";
 $text['message-registrations_unregistered']['ar-eg'] = "غير مسجل";
 $text['message-registrations_unregistered']['de-at'] = "Abgemeldet";
 $text['message-registrations_unregistered']['de-ch'] = "Abgemeldet";
@@ -696,12 +696,12 @@ $text['message-registrations_unregistered']['pt-pt'] = "Desregistrado";
 $text['message-registrations_unregistered']['ro-ro'] = "Dezactivat";
 $text['message-registrations_unregistered']['ru-ru'] = "Отменена регистрация";
 $text['message-registrations_unregistered']['tr-tr'] = "Kaydı Silindi";
-$text['message-registrations_unregistered']['zh-cn'] = "已注销";
+$text['message-registrations_unregistered']['zh-cn'] = "已发送注销请求";
 $text['message-registrations_unregistered']['ja-jp'] = "登録解除されました";
 $text['message-registrations_unregistered']['ko-kr'] = "등록 해제됨";
 
-$text['message-registrations_provisioned']['en-us'] = "Provisioned";
-$text['message-registrations_provisioned']['en-gb'] = "Provisioned";
+$text['message-registrations_provisioned']['en-us'] = "Configuration sync requested";
+$text['message-registrations_provisioned']['en-gb'] = "Configuration sync requested";
 $text['message-registrations_provisioned']['ar-eg'] = "مُعد";
 $text['message-registrations_provisioned']['de-at'] = "Bereitgestellt";
 $text['message-registrations_provisioned']['de-ch'] = "Bereitgestellt";
@@ -721,12 +721,12 @@ $text['message-registrations_provisioned']['pt-pt'] = "Provisionado";
 $text['message-registrations_provisioned']['ro-ro'] = "Provizionat";
 $text['message-registrations_provisioned']['ru-ru'] = "Подготовлен";
 $text['message-registrations_provisioned']['tr-tr'] = "Hazırlanmış";
-$text['message-registrations_provisioned']['zh-cn'] = "已配置";
+$text['message-registrations_provisioned']['zh-cn'] = "已发送配置同步请求";
 $text['message-registrations_provisioned']['ja-jp'] = "プロビジョニング完了";
 $text['message-registrations_provisioned']['ko-kr'] = "프로비저닝됨";
 
-$text['message-registrations_rebooted']['en-us'] = "Rebooted";
-$text['message-registrations_rebooted']['en-gb'] = "Rebooted";
+$text['message-registrations_rebooted']['en-us'] = "Reboot requested";
+$text['message-registrations_rebooted']['en-gb'] = "Reboot requested";
 $text['message-registrations_rebooted']['ar-eg'] = "تم إعادة تشغيله";
 $text['message-registrations_rebooted']['de-at'] = "Neugestartet";
 $text['message-registrations_rebooted']['de-ch'] = "Neugestartet";
@@ -746,7 +746,7 @@ $text['message-registrations_rebooted']['pt-pt'] = "Reiniciado";
 $text['message-registrations_rebooted']['ro-ro'] = "Repornit";
 $text['message-registrations_rebooted']['ru-ru'] = "Перезагружен";
 $text['message-registrations_rebooted']['tr-tr'] = "Yeniden Başlatıldı";
-$text['message-registrations_rebooted']['zh-cn'] = "已重启";
+$text['message-registrations_rebooted']['zh-cn'] = "已发送重启请求";
 $text['message-registrations_rebooted']['ja-jp'] = "再起動されました";
 $text['message-registrations_rebooted']['ko-kr'] = "재부팅됨";
 
@@ -773,7 +773,7 @@ $text['confirm-unregister']['ru-ru'] = "Вы действительно хоти
 $text['confirm-unregister']['sv-se'] = "Vill du verkligen AVREGISTRERA dessa?";
 $text['confirm-unregister']['uk-ua'] = "Ви дійсно хочете СКАСУВАТИ РЕЄСТРАЦІЮ?";
 $text['confirm-unregister']['tr-tr'] = "Gerçekten bunların KAYDINI SİLMEK istiyor musunuz?";
-$text['confirm-unregister']['zh-cn'] = "您真的要注销这些吗";
+$text['confirm-unregister']['zh-cn'] = "确定要注销所选终端的注册吗？";
 $text['confirm-unregister']['ja-jp'] = "本当に登録を解除しますか?";
 $text['confirm-unregister']['ko-kr'] = "등록을 취소하시겠습니까?";
 
@@ -800,7 +800,7 @@ $text['confirm-provision']['ru-ru'] = "Вы действительно хоти�
 $text['confirm-provision']['sv-se'] = "Vill du verkligen tillhandahålla dessa?";
 $text['confirm-provision']['uk-ua'] = "Ви справді хочете НАДАТИ це?";
 $text['confirm-provision']['tr-tr'] = "Bunları gerçekten SAĞLAMAK istiyor musunuz?";
-$text['confirm-provision']['zh-cn'] = "您真的要提供这些吗？";
+$text['confirm-provision']['zh-cn'] = "确定要向所选设备发送配置同步请求吗？";
 $text['confirm-provision']['ja-jp'] = "本当にこれらをプロビジョニングしますか?";
 $text['confirm-provision']['ko-kr'] = "프로비저닝하시겠습니까?";
 
@@ -827,6 +827,10 @@ $text['confirm-reboot']['ru-ru'] = "Вы действительно хотите
 $text['confirm-reboot']['sv-se'] = "Vill du verkligen starta om dessa?";
 $text['confirm-reboot']['uk-ua'] = "Ви справді хочете ПЕРЕЗАВАНТАЖИТИ їх?";
 $text['confirm-reboot']['tr-tr'] = "Bunları gerçekten YENİDEN BAŞLATMAK istiyor musunuz?";
-$text['confirm-reboot']['zh-cn'] = "您真的要重新启动这些吗？";
+$text['confirm-reboot']['zh-cn'] = "确定要重启所选设备吗？";
 $text['confirm-reboot']['ja-jp'] = "本当に再起動しますか?";
 $text['confirm-reboot']['ko-kr'] = "정말 재부팅하시겠습니까?";
+
+$text['title-registrations']['en-us'] = "Registrations";
+$text['title-registrations']['en-gb'] = "Registrations";
+$text['title-registrations']['zh-cn'] = "注册信息";

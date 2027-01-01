@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Manager voicemail greetings for extensions.";
-		$apps[$x]['description']['en-gb'] = "Manager voicemail greetings for extensions.";
+		$apps[$x]['description']['en-us'] = "Manage voicemail greetings for extensions.";
+		$apps[$x]['description']['en-gb'] = "Manage voicemail greetings for extensions.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Verwalte Voicemail-Begrüßungen für Nebenstellen.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Менеджер приветствий Голосовой почты для Внутренних Номеров.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "管理分机的话音信箱问候语。";
 
 	//permission details
 		$y=0;

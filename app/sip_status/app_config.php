@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Displays system information such as RAM, CPU and Hard Drive information.";
-		$apps[$x]['description']['en-gb'] = "Displays system information such as RAM, CPU and Hard Drive information.";
+		$apps[$x]['description']['en-us'] = "View and manage the status of SIP profiles and gateways.";
+		$apps[$x]['description']['en-gb'] = "View and manage the status of SIP profiles and gateways.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Zeigt den SIP-Status an.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Отображает системную информацию о состоянии Памяти, Процессора и Дисковых накопителей.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "查看和管理 SIP 配置和网关的状态。";
 
 	//permission details
 		$y=0;

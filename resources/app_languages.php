@@ -22,7 +22,7 @@ $text['language-name']['ru-ru'] = "Русский - Россия";
 $text['language-name']['sv-se'] = "Svenska - Sverige";
 $text['language-name']['uk-ua'] = "Українська - Україна";
 $text['language-name']['tr-tr'] = "Türkçe - Türkiye";
-$text['language-name']['zh-cn'] = "中国 - 中国";
+$text['language-name']['zh-cn'] = "简体中文（中国）";
 $text['language-name']['ja-jp'] = "日本語 - 日本";
 $text['language-name']['ko-kr'] = "한국 - 한국";
 $text['language-name']['ka-ge'] = "ქართული - საქართველო";
@@ -76,7 +76,7 @@ $text['message-update']['ru-ru'] = "Обновление завершено";
 $text['message-update']['sv-se'] = "Uppdatering Klar";
 $text['message-update']['uk-ua'] = "Оновлення завершено";
 $text['message-update']['tr-tr'] = "Güncelleme Tamamlandı";
-$text['message-update']['zh-cn'] = "更新完成";
+$text['message-update']['zh-cn'] = "已更新";
 $text['message-update']['ja-jp'] = "アップデートが完了しました";
 $text['message-update']['ko-kr'] = "업데이트 완료";
 $text['message-update']['ka-ge'] = "განახლება დასრულდა";
@@ -130,7 +130,7 @@ $text['message-delete']['ru-ru'] = "Удаление выполнено";
 $text['message-delete']['sv-se'] = "Borttagning Klar";
 $text['message-delete']['uk-ua'] = "Видалено";
 $text['message-delete']['tr-tr'] = "Silme İşlemi Tamamlandı";
-$text['message-delete']['zh-cn'] = "删除完成";
+$text['message-delete']['zh-cn'] = "已删除";
 $text['message-delete']['ja-jp'] = "削除完了";
 $text['message-delete']['ko-kr'] = "삭제 완료";
 $text['message-delete']['ka-ge'] = "წაშლა დასრულდა";
@@ -184,7 +184,7 @@ $text['message-delete_selection']['ru-ru'] = "Что вы хотите удал�
 $text['message-delete_selection']['sv-se'] = "Vad vill du ta bort?";
 $text['message-delete_selection']['uk-ua'] = "Що ви хочете видалити?";
 $text['message-delete_selection']['tr-tr'] = "Nasıl silmek istiyorsunuz?";
-$text['message-delete_selection']['zh-cn'] = "你想删除什么？";
+$text['message-delete_selection']['zh-cn'] = "请选择要删除的内容。";
 $text['message-delete_selection']['ja-jp'] = "何を削除したいですか?";
 $text['message-delete_selection']['ko-kr'] = "무엇을 삭제하시겠습니까?";
 $text['message-delete_selection']['ka-ge'] = "რისი წაშლა გსურთ?";
@@ -211,7 +211,7 @@ $text['message-add']['ru-ru'] = "Добавление выполнено";
 $text['message-add']['sv-se'] = "Tillagd";
 $text['message-add']['uk-ua'] = "Додано";
 $text['message-add']['tr-tr'] = "Ekleme İşlemi Tamamlandı";
-$text['message-add']['zh-cn'] = "添加完成";
+$text['message-add']['zh-cn'] = "已添加";
 $text['message-add']['ja-jp'] = "追加完了";
 $text['message-add']['ko-kr'] = "추가완료";
 $text['message-add']['ka-ge'] = "დამატება შესრულდა";
@@ -238,7 +238,7 @@ $text['message-failed']['ru-ru'] = "Обновление не удалось - �
 $text['message-failed']['sv-se'] = "Uppdatering Misslyckades - Kontakta Support";
 $text['message-failed']['uk-ua'] = "Помилка оновлення – зверніться до служби підтримки";
 $text['message-failed']['tr-tr'] = "Ekleme İşlemi Başarısız Oldu - Destek Ekibine Ulaşın";
-$text['message-failed']['zh-cn'] = "更新失败 - 联系支持";
+$text['message-failed']['zh-cn'] = "更新失败，请联系技术支持。";
 $text['message-failed']['ja-jp'] = "アップデートに失敗しました - サポートにお問い合わせください";
 $text['message-failed']['ko-kr'] = "업데이트 실패 - 지원팀에 문의";
 $text['message-failed']['ka-ge'] = "განახლება ჩავარდა - გთხოვთ, მიმართოთ მხარდაჭერის ჯგუფს";
@@ -265,7 +265,7 @@ $text['message-copy']['ru-ru'] = "Копирование выполнено";
 $text['message-copy']['sv-se'] = "Kopiering Slutförd";
 $text['message-copy']['uk-ua'] = "Скопійовано";
 $text['message-copy']['tr-tr'] = "Kopyalama İşlemi Tamamlandı";
-$text['message-copy']['zh-cn'] = "复制完成";
+$text['message-copy']['zh-cn'] = "已复制";
 $text['message-copy']['ja-jp'] = "コピーが完了しました";
 $text['message-copy']['ko-kr'] = "복사 완료";
 $text['message-copy']['ka-ge'] = "დაკოპირდა";
@@ -319,7 +319,7 @@ $text['message-toggle']['ru-ru'] = "Переключить выполнено";
 $text['message-toggle']['sv-se'] = "Växla Avslutade";
 $text['message-toggle']['uk-ua'] = "переключити Завершений";
 $text['message-toggle']['tr-tr'] = "toggle tamamlandı";
-$text['message-toggle']['zh-cn'] = "切换完成";
+$text['message-toggle']['zh-cn'] = "已切换状态";
 $text['message-toggle']['ja-jp'] = "切り替えが完了しました";
 $text['message-toggle']['ko-kr'] = "토글 완료됨";
 $text['message-toggle']['ka-ge'] = "გადართვა დასრულდა";
@@ -347,7 +347,7 @@ $text['message-reload']['ru-ru'] = "Перезагрузка завершена"
 $text['message-reload']['sv-se'] = "Omstart klar";
 $text['message-reload']['uk-ua'] = "Перезавантаження завершено";
 $text['message-reload']['tr-tr'] = "Yeniden yükleme tamamlandı";
-$text['message-reload']['zh-cn'] = "重新加载完成";
+$text['message-reload']['zh-cn'] = "已重新加载";
 $text['message-reload']['ja-jp'] = "リロードが完了しました";
 $text['message-reload']['ko-kr'] = "리로딩이 완료되었습니다";
 
@@ -373,7 +373,7 @@ $text['message-authentication_failed']['ru-ru'] = "Authentication Failed";
 $text['message-authentication_failed']['sv-se'] = "Authentication Failed";
 $text['message-authentication_failed']['uk-ua'] = "Authentication Failed";
 $text['message-authentication_failed']['tr-tr'] = "Authentication Failed";
-$text['message-authentication_failed']['zh-cn'] = "Authentication Failed";
+$text['message-authentication_failed']['zh-cn'] = "身份验证失败";
 $text['message-authentication_failed']['ja-jp'] = "Authentication Failed";
 $text['message-authentication_failed']['ko-kr'] = "Authentication Failed";
 $text['message-authentication_failed']['ka-ge'] = "აუტენტიფიკაცია ჩავარდა";
@@ -427,7 +427,7 @@ $text['message-message']['ru-ru'] = "Сообщение";
 $text['message-message']['sv-se'] = "Meddelande";
 $text['message-message']['uk-ua'] = "Повідомлення";
 $text['message-message']['tr-tr'] = "Mesaj";
-$text['message-message']['zh-cn'] = "信息";
+$text['message-message']['zh-cn'] = "消息";
 $text['message-message']['ja-jp'] = "メッセージ";
 $text['message-message']['ko-kr'] = "메시지";
 $text['message-message']['ka-ge'] = "შეტყობინება";
@@ -454,7 +454,7 @@ $text['message-restore']['ru-ru'] = "Восстановление выполне
 $text['message-restore']['sv-se'] = "Återställning Klar";
 $text['message-restore']['uk-ua'] = "Відновлено";
 $text['message-restore']['tr-tr'] = "Geri Yükleme İşlemi Tamamlandı";
-$text['message-restore']['zh-cn'] = "恢复完成";
+$text['message-restore']['zh-cn'] = "已恢复";
 $text['message-restore']['ja-jp'] = "復元が完了しました";
 $text['message-restore']['ko-kr'] = "복원 완료";
 $text['message-restore']['ka-ge'] = "აღდგენა დასრულდა";
@@ -481,7 +481,7 @@ $text['message-duplicate']['ru-ru'] = "Обнаружено дублирован
 $text['message-duplicate']['sv-se'] = "Dubblett Upptäckt";
 $text['message-duplicate']['uk-ua'] = "Знайдено дублікат";
 $text['message-duplicate']['tr-tr'] = "Kopya Algılandı";
-$text['message-duplicate']['zh-cn'] = "重复检测";
+$text['message-duplicate']['zh-cn'] = "检测到重复项";
 $text['message-duplicate']['ja-jp'] = "重複が検出されました";
 $text['message-duplicate']['ko-kr'] = "중복 감지됨";
 $text['message-duplicate']['ka-ge'] = "აღმოჩენილია დუბლიკატი";
@@ -508,7 +508,7 @@ $text['message-unsupported_file_type']['sv-se'] = "Inte stöds filtyp";
 $text['message-unsupported_file_type']['uk-ua'] = "Тип файлу не підтримується";
 $text['message-unsupported_file_type']['el-gr'] = "μη υποστηριζόμενο είδος αρχείου";
 $text['message-unsupported_file_type']['tr-tr'] = "Desteksiz Dosya Türü";
-$text['message-unsupported_file_type']['zh-cn'] = "不支持的文件类型";
+$text['message-unsupported_file_type']['zh-cn'] = "不支持此文件类型";
 $text['message-unsupported_file_type']['ja-jp'] = "サポートされていないファイルの種類";
 $text['message-unsupported_file_type']['ko-kr'] = "지원되지 않는 파일 형식";
 $text['message-unsupported_file_type']['ka-ge'] = "მხარდაუჭერელი ფაილის ტიპი";
@@ -535,7 +535,7 @@ $text['message-username_format_invalid']['sv-se'] = "Ogiltigt användarnamnsform
 $text['message-username_format_invalid']['uk-ua'] = "Geçersiz Kullanıcı Adı";
 $text['message-username_format_invalid']['el-gr'] = "ακυρωμένη μορφή χρήστη";
 $text['message-username_format_invalid']['tr-tr'] = "Geçerli kullanıcı adı";
-$text['message-username_format_invalid']['zh-cn'] = "无效用户名称格式";
+$text['message-username_format_invalid']['zh-cn'] = "用户名格式无效";
 $text['message-username_format_invalid']['ja-jp'] = "無効なユーザー名形式";
 $text['message-username_format_invalid']['ko-kr'] = "잘못된 사용자 이름 형식";
 $text['message-username_format_invalid']['ka-ge'] = "არასწორი მომხმარებლის სახელის ფორმატი";
@@ -562,7 +562,7 @@ $text['option-username_format_any']['sv-se'] = "Några";
 $text['option-username_format_any']['uk-ua'] = "Будь-який";
 $text['option-username_format_any']['el-gr'] = "Οποιαδήποτε";
 $text['option-username_format_any']['tr-tr'] = "Herhangi";
-$text['option-username_format_any']['zh-cn'] = "任何";
+$text['option-username_format_any']['zh-cn'] = "不限";
 $text['option-username_format_any']['ja-jp'] = "どれでも";
 $text['option-username_format_any']['ko-kr'] = "어느";
 $text['option-username_format_any']['ka-ge'] = "ნებისმიერი";
@@ -589,7 +589,7 @@ $text['option-username_format_email']['sv-se'] = "E-postadress";
 $text['option-username_format_email']['uk-ua'] = "Адреса електронної пошти";
 $text['option-username_format_email']['el-gr'] = "διεύθυνση ηλεκτρονικού ταχυδρομείου";
 $text['option-username_format_email']['tr-tr'] = "E-posta Adresi";
-$text['option-username_format_email']['zh-cn'] = "电子邮件地址";
+$text['option-username_format_email']['zh-cn'] = "电子邮箱地址";
 $text['option-username_format_email']['ja-jp'] = "電子メールアドレス";
 $text['option-username_format_email']['ko-kr'] = "이메일 주소";
 $text['option-username_format_email']['ka-ge'] = "ელფოსტის მისამართი";
@@ -616,7 +616,7 @@ $text['option-username_format_no_email']['sv-se'] = "Inte e-postadress";
 $text['option-username_format_no_email']['uk-ua'] = "Не адреса електронної пошти";
 $text['option-username_format_no_email']['el-gr'] = "Όχι διεύθυνση email";
 $text['option-username_format_no_email']['tr-tr'] = "E-posta Adresi";
-$text['option-username_format_no_email']['zh-cn'] = "不是电子邮件地址";
+$text['option-username_format_no_email']['zh-cn'] = "非电子邮箱地址";
 $text['option-username_format_no_email']['ja-jp'] = "メールアドレスではありません";
 $text['option-username_format_no_email']['ko-kr'] = "이메일 주소 아님";
 $text['option-username_format_no_email']['ka-ge'] = "ელფოსტის მისამართი არაა";
@@ -643,7 +643,7 @@ $text['confirm-delete']['ru-ru'] = "Вы действительно хотите
 $text['confirm-delete']['sv-se'] = "Vill du verkligen ta bort detta?";
 $text['confirm-delete']['uk-ua'] = "Ви дійсно бажаєте це видалити?";
 $text['confirm-delete']['tr-tr'] = "Bunu gerçekten silmek istiyor musunuz?";
-$text['confirm-delete']['zh-cn'] = "你真的要删除这个吗？";
+$text['confirm-delete']['zh-cn'] = "确定要删除此项吗？";
 $text['confirm-delete']['ja-jp'] = "本当にこれを削除しますか?";
 $text['confirm-delete']['ko-kr'] = "정말 삭제하시겠습니까?";
 $text['confirm-delete']['ka-ge'] = "ნამდვილად გსურთ წაშლა";
@@ -670,7 +670,7 @@ $text['confirm-copy']['ru-ru'] = "Вы действительно хотите �
 $text['confirm-copy']['sv-se'] = "Vill du verkligen kopiera detta?";
 $text['confirm-copy']['uk-ua'] = "Ви дійсно хочете КОПІЮВАТИ це?";
 $text['confirm-copy']['tr-tr'] = "Bunu gerçekten kopyalamak istiyor musunuz?";
-$text['confirm-copy']['zh-cn'] = "你真的要复制这个吗？";
+$text['confirm-copy']['zh-cn'] = "确定要复制此项吗？";
 $text['confirm-copy']['ja-jp'] = "あなたは本当にこれをCOPYしたいですか?";
 $text['confirm-copy']['ko-kr'] = "이것을 복사하시겠습니까?";
 $text['confirm-copy']['ka-ge'] = "ნამდვილად გსურთ დაკოპირება?";
@@ -697,7 +697,7 @@ $text['confirm-toggle']['ru-ru'] = "Вы действительно хотите
 $text['confirm-toggle']['sv-se'] = "Vill du verkligen VÄXLA detta?";
 $text['confirm-toggle']['uk-ua'] = "Ви дійсно хочете КОПІЮВАТИ це?";
 $text['confirm-toggle']['tr-tr'] = "Bunu gerçekten KOPYALAMAK istiyor musunuz?";
-$text['confirm-toggle']['zh-cn'] = "你真的想切换这个吗？";
+$text['confirm-toggle']['zh-cn'] = "确定要切换此项的状态吗？";
 $text['confirm-toggle']['ja-jp'] = "あなたは本当にこれをTOGGLEしたいですか?";
 $text['confirm-toggle']['ko-kr'] = "정말 토글하시겠습니까?";
 $text['confirm-toggle']['ka-ge'] = "ნამდვილად გსურთ გადართვა?";
@@ -724,7 +724,7 @@ $text['confirm-reload']['ru-ru'] = "Вы действительно хотите
 $text['confirm-reload']['sv-se'] = "Vill du verkligen ladda om detta?";
 $text['confirm-reload']['uk-ua'] = "Ви дійсно хочете перезавантажити це?";
 $text['confirm-reload']['tr-tr'] = "Bunu gerçekten yeniden yüklemek istiyor musunuz?";
-$text['confirm-reload']['zh-cn'] = "你真的想重新加载这个吗？";
+$text['confirm-reload']['zh-cn'] = "确定要重新加载此项吗？";
 $text['confirm-reload']['ja-jp'] = "本当にこれを再読み込みますか?";
 $text['confirm-reload']['ko-kr'] = "정말로 다시 로드하시겠습니까?";
 $text['confirm-reload']['ka-ge'] = "ნამდვილად გსურთ ახლიდან ჩატვირება?";
@@ -751,7 +751,7 @@ $text['confirm-unassign']['ru-ru'] = "Вы действительно хотит
 $text['confirm-unassign']['sv-se'] = "Vill du verkligen avregistrera detta?";
 $text['confirm-unassign']['uk-ua'] = "Ви дійсно бажаєте скасувати призначення?";
 $text['confirm-unassign']['tr-tr'] = "Bunu gerçekten devre dışı bırakmak istiyor musunuz?";
-$text['confirm-unassign']['zh-cn'] = "你真的要取消分配这个吗？";
+$text['confirm-unassign']['zh-cn'] = "确定要取消分配此项吗？";
 $text['confirm-unassign']['ja-jp'] = "本当にこれを解除しますか?";
 $text['confirm-unassign']['ko-kr'] = "정말로 이 할당을 해제하시겠습니까?";
 
@@ -777,7 +777,7 @@ $text['button-apply']['ru-ru'] = "Применить";
 $text['button-apply']['sv-se'] = "Tillämpa";
 $text['button-apply']['uk-ua'] = "Застосувати";
 $text['button-apply']['tr-tr'] = "Uygula";
-$text['button-apply']['zh-cn'] = "申请";
+$text['button-apply']['zh-cn'] = "应用";
 $text['button-apply']['ja-jp'] = "申し込み";
 $text['button-apply']['ko-kr'] = "적용하다";
 $text['button-apply']['ka-ge'] = "გადატარება(Apply)";
@@ -804,7 +804,7 @@ $text['button-provision']['ru-ru'] = "Обеспечение";
 $text['button-provision']['sv-se'] = "Provisionera";
 $text['button-provision']['uk-ua'] = "Provision ";
 $text['button-provision']['tr-tr'] = "Geçici hüküm";
-$text['button-provision']['zh-cn'] = "条款";
+$text['button-provision']['zh-cn'] = "下发配置";
 $text['button-provision']['ja-jp'] = "規定";
 $text['button-provision']['ko-kr'] = "공급";
 $text['button-provision']['ka-ge'] = "სამუშაოდ მომზადება";
@@ -832,7 +832,7 @@ $text['button-applied']['ru-ru'] = "Применяется";
 $text['button-applied']['sv-se'] = "Tillämpad";
 $text['button-applied']['uk-ua'] = "Прикладний";
 $text['button-applied']['tr-tr'] = "Uygulandı";
-$text['button-applied']['zh-cn'] = "应用";
+$text['button-applied']['zh-cn'] = "已应用";
 $text['button-applied']['ja-jp'] = "適用";
 $text['button-applied']['ko-kr'] = "적용된";
 $text['button-applied']['ka-ge'] = "გადატარებულია";
@@ -886,7 +886,7 @@ $text['button-clear']['ru-ru'] = "Очистить";
 $text['button-clear']['sv-se'] = "Rensa";
 $text['button-clear']['uk-ua'] = "ясно";
 $text['button-clear']['tr-tr'] = "Temizle";
-$text['button-clear']['zh-cn'] = "明确";
+$text['button-clear']['zh-cn'] = "清除";
 $text['button-clear']['ja-jp'] = "クリア";
 $text['button-clear']['ko-kr'] = "분명한";
 $text['button-clear']['ka-ge'] = "გასუფთავება";
@@ -940,7 +940,7 @@ $text['button-save']['ru-ru'] = "Сохранить";
 $text['button-save']['sv-se'] = "Spara";
 $text['button-save']['uk-ua'] = "Зберегти";
 $text['button-save']['tr-tr'] = "Kaydet";
-$text['button-save']['zh-cn'] = "节省";
+$text['button-save']['zh-cn'] = "保存";
 $text['button-save']['ja-jp'] = "保存する";
 $text['button-save']['ko-kr'] = "구하다";
 $text['button-save']['ka-ge'] = "შენახვა";
@@ -1022,7 +1022,7 @@ $text['button-show_all']['ru-ru'] = "Показать все";
 $text['button-show_all']['sv-se'] = "Visa Allt";
 $text['button-show_all']['uk-ua'] = "Показати всі";
 $text['button-show_all']['tr-tr'] = "Hepsini Görüntüle";
-$text['button-show_all']['zh-cn'] = "显示所有";
+$text['button-show_all']['zh-cn'] = "全部显示";
 $text['button-show_all']['ja-jp'] = "すべて表示";
 $text['button-show_all']['ko-kr'] = "모두 보이기";
 
@@ -1049,7 +1049,7 @@ $text['button-show_local']['ru-ru'] = "Показать местный";
 $text['button-show_local']['sv-se'] = "Visa lokalt";
 $text['button-show_local']['uk-ua'] = "Показати місцевий";
 $text['button-show_local']['tr-tr'] = "Yereli Göster";
-$text['button-show_local']['zh-cn'] = "显示本地";
+$text['button-show_local']['zh-cn'] = "仅显示本域";
 $text['button-show_local']['ja-jp'] = "ローカルを表示";
 $text['button-show_local']['ko-kr'] = "로컬 표시";
 
@@ -1076,7 +1076,7 @@ $text['button-restore']['ru-ru'] = "Выставить значения по у�
 $text['button-restore']['sv-se'] = "Aktivera Standard Inställningar";
 $text['button-restore']['uk-ua'] = "Відновити типові значення";
 $text['button-restore']['tr-tr'] = "Varsayılana Geri Yükle";
-$text['button-restore']['zh-cn'] = "恢复默认";
+$text['button-restore']['zh-cn'] = "恢复默认设置";
 $text['button-restore']['ja-jp'] = "デフォルトを復元する";
 $text['button-restore']['ko-kr'] = "기본값 복원";
 
@@ -1184,7 +1184,7 @@ $text['button-next']['ru-ru'] = "Далее";
 $text['button-next']['sv-se'] = "Nästa";
 $text['button-next']['uk-ua'] = "Далі";
 $text['button-next']['tr-tr'] = "Sonraki";
-$text['button-next']['zh-cn'] = "下一个";
+$text['button-next']['zh-cn'] = "下一页";
 $text['button-next']['ja-jp'] = "次";
 $text['button-next']['ko-kr'] = "다음";
 
@@ -1211,7 +1211,7 @@ $text['button-back']['ru-ru'] = "Назад";
 $text['button-back']['sv-se'] = "Tillbaka";
 $text['button-back']['uk-ua'] = "Назад";
 $text['button-back']['tr-tr'] = "Geri";
-$text['button-back']['zh-cn'] = "后退";
+$text['button-back']['zh-cn'] = "返回";
 $text['button-back']['ja-jp'] = "戻る";
 $text['button-back']['ko-kr'] = "뒤쪽에";
 
@@ -1238,7 +1238,7 @@ $text['button-undo']['ru-ru'] = "Отменить";
 $text['button-undo']['sv-se'] = "Ångra";
 $text['button-undo']['uk-ua'] = "Скасувати";
 $text['button-undo']['tr-tr'] = "Geri alma";
-$text['button-undo']['zh-cn'] = "撤消";
+$text['button-undo']['zh-cn'] = "撤销";
 $text['button-undo']['ja-jp'] = "元に戻す";
 $text['button-undo']['ko-kr'] = "실행 취소";
 
@@ -1401,7 +1401,7 @@ $text['button-export']['sv-se'] = "Export";
 $text['button-export']['uk-ua'] = "Експортувати";
 $text['button-export']['tr-tr'] = "Dışa Aktar";
 $text['button-export']['el-gr'] = "Εξαγωγή εξαγωγών";
-$text['button-export']['zh-cn'] = "出口";
+$text['button-export']['zh-cn'] = "导出";
 $text['button-export']['ja-jp'] = "輸出";
 $text['button-export']['ko-kr'] = "내보내다";
 
@@ -1455,7 +1455,7 @@ $text['button-view']['ru-ru'] = "Посмотреть";
 $text['button-view']['sv-se'] = "Visa";
 $text['button-view']['uk-ua'] = "вид";
 $text['button-view']['tr-tr'] = "Görüntüle";
-$text['button-view']['zh-cn'] = "看法";
+$text['button-view']['zh-cn'] = "查看";
 $text['button-view']['ja-jp'] = "意見";
 $text['button-view']['ko-kr'] = "보다";
 
@@ -1536,7 +1536,7 @@ $text['button-downloads']['ru-ru'] = "Скачать";
 $text['button-downloads']['sv-se'] = "Ladda Ned";
 $text['button-downloads']['uk-ua'] = "Скачати";
 $text['button-downloads']['tr-tr'] = "İndirilenler";
-$text['button-downloads']['zh-cn'] = "下载";
+$text['button-downloads']['zh-cn'] = "下载列表";
 $text['button-downloads']['ja-jp'] = "ダウンロード";
 $text['button-downloads']['ko-kr'] = "다운로드";
 
@@ -1563,7 +1563,7 @@ $text['button-restart']['ru-ru'] = "Перезапуск";
 $text['button-restart']['sv-se'] = "Starta Om";
 $text['button-restart']['uk-ua'] = "Перезапустити";
 $text['button-restart']['tr-tr'] = "Yeniden Başlat";
-$text['button-restart']['zh-cn'] = "重新开始";
+$text['button-restart']['zh-cn'] = "重新启动";
 $text['button-restart']['ja-jp'] = "再起動";
 $text['button-restart']['ko-kr'] = "재시작";
 
@@ -1617,7 +1617,7 @@ $text['button-advanced']['ru-ru'] = "Продвинутый";
 $text['button-advanced']['sv-se'] = "Avancerat";
 $text['button-advanced']['uk-ua'] = "Додатково";
 $text['button-advanced']['tr-tr'] = "Gelişmiş";
-$text['button-advanced']['zh-cn'] = "先进的";
+$text['button-advanced']['zh-cn'] = "高级";
 $text['button-advanced']['ja-jp'] = "高度";
 $text['button-advanced']['ko-kr'] = "고급의";
 
@@ -1644,7 +1644,7 @@ $text['button-basic']['ru-ru'] = "Базовое";
 $text['button-basic']['sv-se'] = "Grundläggande";
 $text['button-basic']['uk-ua'] = "Основний";
 $text['button-basic']['tr-tr'] = "Temel";
-$text['button-basic']['zh-cn'] = "基本的";
+$text['button-basic']['zh-cn'] = "基本设置";
 $text['button-basic']['ja-jp'] = "基本";
 $text['button-basic']['ko-kr'] = "기초적인";
 
@@ -1698,7 +1698,7 @@ $text['button-status']['ru-ru'] = "Статус";
 $text['button-status']['sv-se'] = "Status";
 $text['button-status']['uk-ua'] = "Статус";
 $text['button-status']['tr-tr'] = "Durum";
-$text['button-status']['zh-cn'] = "地位";
+$text['button-status']['zh-cn'] = "状态";
 $text['button-status']['ja-jp'] = "スターテス";
 $text['button-status']['ko-kr'] = "상태";
 
@@ -1725,7 +1725,7 @@ $text['button-start']['ru-ru'] = "Старт";
 $text['button-start']['sv-se'] = "Start";
 $text['button-start']['uk-ua'] = "Запустити";
 $text['button-start']['tr-tr'] = "Başlat";
-$text['button-start']['zh-cn'] = "开始";
+$text['button-start']['zh-cn'] = "启动";
 $text['button-start']['ja-jp'] = "始める";
 $text['button-start']['ko-kr'] = "시작";
 
@@ -1752,7 +1752,7 @@ $text['button-overview']['ru-ru'] = "Обзор";
 $text['button-overview']['sv-se'] = "Översikt";
 $text['button-overview']['uk-ua'] = "Översikt";
 $text['button-overview']['tr-tr'] = "Genel Bakış";
-$text['button-overview']['zh-cn'] = "概述";
+$text['button-overview']['zh-cn'] = "概览";
 $text['button-overview']['ja-jp'] = "概要";
 $text['button-overview']['ko-kr'] = "개요";
 
@@ -1779,7 +1779,7 @@ $text['button-summary']['ru-ru'] = "Краткое содержание";
 $text['button-summary']['sv-se'] = "Sammanfattning";
 $text['button-summary']['uk-ua'] = "Резюме";
 $text['button-summary']['tr-tr'] = "Özet";
-$text['button-summary']['zh-cn'] = "概括";
+$text['button-summary']['zh-cn'] = "汇总";
 $text['button-summary']['ja-jp'] = "まとめ";
 $text['button-summary']['ko-kr'] = "요약";
 
@@ -1806,7 +1806,7 @@ $text['button-summarize']['ru-ru'] = "Обобщить";
 $text['button-summarize']['sv-se'] = "Sammanfatta";
 $text['button-summarize']['uk-ua'] = "Підсумувати";
 $text['button-summarize']['tr-tr'] = "Özetle";
-$text['button-summarize']['zh-cn'] = "总结";
+$text['button-summarize']['zh-cn'] = "生成摘要";
 $text['button-summarize']['ja-jp'] = "要約";
 $text['button-summarize']['ko-kr'] = "요약";
 
@@ -1887,7 +1887,7 @@ $text['button-import']['ru-ru'] = "Импорт";
 $text['button-import']['sv-se'] = "Importera";
 $text['button-import']['uk-ua'] = "Імпорт";
 $text['button-import']['tr-tr'] = "İçe Aktar";
-$text['button-import']['zh-cn'] = "进口";
+$text['button-import']['zh-cn'] = "导入";
 $text['button-import']['ja-jp'] = "輸入";
 $text['button-import']['ko-kr'] = "수입";
 
@@ -1941,7 +1941,7 @@ $text['button-toggle']['ru-ru'] = "Переключать";
 $text['button-toggle']['sv-se'] = "Växla";
 $text['button-toggle']['uk-ua'] = "Перемикач";
 $text['button-toggle']['tr-tr'] = "Toggle";
-$text['button-toggle']['zh-cn'] = "切换";
+$text['button-toggle']['zh-cn'] = "切换状态";
 $text['button-toggle']['ja-jp'] = "トグル";
 $text['button-toggle']['ko-kr'] = "비녀장";
 
@@ -1968,7 +1968,7 @@ $text['button-check_all']['ru-ru'] = "Отметить все";
 $text['button-check_all']['sv-se'] = "Markera alla";
 $text['button-check_all']['uk-ua'] = "Перевірити все";
 $text['button-check_all']['tr-tr'] = "Check All Check";
-$text['button-check_all']['zh-cn'] = "选择所有";
+$text['button-check_all']['zh-cn'] = "全选";
 $text['button-check_all']['ja-jp'] = "すべてチェック";
 $text['button-check_all']['ko-kr'] = "모두 확인";
 
@@ -1995,7 +1995,7 @@ $text['button-check_none']['ru-ru'] = "Отметить нет";
 $text['button-check_none']['sv-se'] = "Markera Ingen";
 $text['button-check_none']['uk-ua'] = "Позначте «Нічого».";
 $text['button-check_none']['tr-tr'] = "Kimseyi kontrol et";
-$text['button-check_none']['zh-cn'] = "不勾选";
+$text['button-check_none']['zh-cn'] = "取消全选";
 $text['button-check_none']['ja-jp'] = "チェックなし";
 $text['button-check_none']['ko-kr'] = "없음 선택";
 
@@ -2076,7 +2076,7 @@ $text['button-remove']['ru-ru'] = "Удалить";
 $text['button-remove']['sv-se'] = "Ta Bort";
 $text['button-remove']['uk-ua'] = "Видалити";
 $text['button-remove']['tr-tr'] = "Sil";
-$text['button-remove']['zh-cn'] = "消除";
+$text['button-remove']['zh-cn'] = "移除";
 $text['button-remove']['ja-jp'] = "削除";
 $text['button-remove']['ko-kr'] = "제거하다";
 
@@ -2157,7 +2157,7 @@ $text['button-play']['sv-se'] = "Spela Upp";
 $text['button-play']['uk-ua'] = "Відтворити";
 $text['button-play']['el-gr'] = "Παίξτε Play Play";
 $text['button-play']['tr-tr'] = "Play Play Play Play";
-$text['button-play']['zh-cn'] = "玩";
+$text['button-play']['zh-cn'] = "播放";
 $text['button-play']['ja-jp'] = "遊ぶ";
 $text['button-play']['ko-kr'] = "놀다";
 
@@ -2184,7 +2184,7 @@ $text['button-map']['ru-ru'] = "Карта";
 $text['button-map']['sv-se'] = "Karta";
 $text['button-map']['uk-ua'] = "Карта";
 $text['button-map']['tr-tr'] = "Harita";
-$text['button-map']['zh-cn'] = "地图";
+$text['button-map']['zh-cn'] = "使用情况";
 $text['button-map']['ja-jp'] = "地図";
 $text['button-map']['ko-kr'] = "지도";
 
@@ -2290,7 +2290,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -2344,7 +2344,7 @@ $text['label-total']['ru-ru'] = "Всего";
 $text['label-total']['sv-se'] = "Totalt";
 $text['label-total']['uk-ua'] = "Всього";
 $text['label-total']['tr-tr'] = "Toplam";
-$text['label-total']['zh-cn'] = "全部的";
+$text['label-total']['zh-cn'] = "总计";
 $text['label-total']['ja-jp'] = "合計";
 $text['label-total']['ko-kr'] = "총";
 
@@ -2371,7 +2371,7 @@ $text['label-overview']['ru-ru'] = "Обзор";
 $text['label-overview']['sv-se'] = "Översikt";
 $text['label-overview']['uk-ua'] = "Огляд";
 $text['label-overview']['tr-tr'] = "Genel Bakış";
-$text['label-overview']['zh-cn'] = "概述";
+$text['label-overview']['zh-cn'] = "概览";
 $text['label-overview']['ja-jp'] = "概要";
 $text['label-overview']['ko-kr'] = "개요";
 
@@ -2398,7 +2398,7 @@ $text['label-summary']['ru-ru'] = "Краткое содержание";
 $text['label-summary']['sv-se'] = "Sammanfattning";
 $text['label-summary']['uk-ua'] = "Резюме";
 $text['label-summary']['tr-tr'] = "Özet";
-$text['label-summary']['zh-cn'] = "概括";
+$text['label-summary']['zh-cn'] = "汇总";
 $text['label-summary']['ja-jp'] = "まとめ";
 $text['label-summary']['ko-kr'] = "요약";
 
@@ -2425,7 +2425,7 @@ $text['label-import']['ru-ru'] = "Импорт";
 $text['label-import']['sv-se'] = "Importera";
 $text['label-import']['uk-ua'] = "Імпорт";
 $text['label-import']['tr-tr'] = "İçe Aktar";
-$text['label-import']['zh-cn'] = "进口";
+$text['label-import']['zh-cn'] = "导入";
 $text['label-import']['ja-jp'] = "輸入";
 $text['label-import']['ko-kr'] = "수입";
 
@@ -2452,7 +2452,7 @@ $text['label-time_zone']['ru-ru'] = "Часовой пояс";
 $text['label-time_zone']['sv-se'] = "Tidszon";
 $text['label-time_zone']['uk-ua'] = "Часовий пояс";
 $text['label-time_zone']['tr-tr'] = "Saat dilimi";
-$text['label-time_zone']['zh-cn'] = "时间区";
+$text['label-time_zone']['zh-cn'] = "时区";
 $text['label-time_zone']['ja-jp'] = "タイムゾーン";
 $text['label-time_zone']['ko-kr'] = "시간대";
 
@@ -2533,7 +2533,7 @@ $text['description-import']['ru-ru'] = "Загрузите данные с ра�
 $text['description-import']['sv-se'] = "Ladda upp avgränsade data för att lägga till flera poster.";
 $text['description-import']['uk-ua'] = "Завантажте дані з роздільниками, щоб додати кілька записів.";
 $text['description-import']['tr-tr'] = "Birden fazla kayıt eklemek için yükleme delimited data.";
-$text['description-import']['zh-cn'] = "上传分隔数据以添加多条记录。";
+$text['description-import']['zh-cn'] = "上传以分隔符分隔的数据，批量添加记录。";
 $text['description-import']['ja-jp'] = "複数のレコードを追加するには、区切り文字で区切られたデータをアップロードします。";
 $text['description-import']['ko-kr'] = "구분된 데이터를 업로드하여 여러 레코드를 추가합니다.";
 
@@ -2587,7 +2587,7 @@ $text['label-import_delimiter']['ru-ru'] = "Разделитель";
 $text['label-import_delimiter']['sv-se'] = "Avgränsare";
 $text['label-import_delimiter']['uk-ua'] = "роздільник";
 $text['label-import_delimiter']['tr-tr'] = "Ayırıcı";
-$text['label-import_delimiter']['zh-cn'] = "定界符";
+$text['label-import_delimiter']['zh-cn'] = "分隔符";
 $text['label-import_delimiter']['ja-jp'] = "デリミタ";
 $text['label-import_delimiter']['ko-kr'] = "구분자";
 
@@ -2614,7 +2614,7 @@ $text['label-import_enclosure']['ru-ru'] = "Разделитель текста"
 $text['label-import_enclosure']['sv-se'] = "Inkapsling";
 $text['label-import_enclosure']['uk-ua'] = "роздільник";
 $text['label-import_enclosure']['tr-tr'] = "Sonlandırma";
-$text['label-import_enclosure']['zh-cn'] = "外壳";
+$text['label-import_enclosure']['zh-cn'] = "文本限定符";
 $text['label-import_enclosure']['ja-jp'] = "囲い";
 $text['label-import_enclosure']['ko-kr'] = "울로 둘러싼 땅";
 
@@ -2641,7 +2641,7 @@ $text['label-import_file_upload']['ru-ru'] = "Файл для загрузки";
 $text['label-import_file_upload']['sv-se'] = "Fil att ladda upp";
 $text['label-import_file_upload']['uk-ua'] = "Файл для завантаження";
 $text['label-import_file_upload']['tr-tr'] = "Yüklenecek Dosya";
-$text['label-import_file_upload']['zh-cn'] = "要上传的文件";
+$text['label-import_file_upload']['zh-cn'] = "待上传文件";
 $text['label-import_file_upload']['ja-jp'] = "アップロードするファイル";
 $text['label-import_file_upload']['ko-kr'] = "업로드할 파일";
 
@@ -2668,7 +2668,7 @@ $text['label-from_row']['ru-ru'] = "Из ряда";
 $text['label-from_row']['sv-se'] = "Från Row";
 $text['label-from_row']['uk-ua'] = "Від рядка";
 $text['label-from_row']['tr-tr'] = "Row'dan";
-$text['label-from_row']['zh-cn'] = "从行";
+$text['label-from_row']['zh-cn'] = "起始行";
 $text['label-from_row']['ja-jp'] = "行から";
 $text['label-from_row']['ko-kr'] = "행에서";
 
@@ -2695,7 +2695,7 @@ $text['description-from_row']['ru-ru'] = "Начните импортирова�
 $text['description-from_row']['sv-se'] = "Börja importera data från den här raden.";
 $text['description-from_row']['uk-ua'] = "Почніть імпортувати дані з цього рядка.";
 $text['description-from_row']['tr-tr'] = "Bu satırdan verileri ithal etmeye başlayın.";
-$text['description-from_row']['zh-cn'] = "开始从该行导入数据。";
+$text['description-from_row']['zh-cn'] = "从此行开始导入数据。";
 $text['description-from_row']['ja-jp'] = "この行からデータのインポートを開始します。";
 $text['description-from_row']['ko-kr'] = "이 행에서 데이터 가져오기를 시작합니다.";
 
@@ -2722,7 +2722,7 @@ $text['label-toggle_line_numbers']['ru-ru'] = "Переключить номер
 $text['label-toggle_line_numbers']['sv-se'] = "Växla linjenumren";
 $text['label-toggle_line_numbers']['uk-ua'] = "Перемикання номерів рядків";
 $text['label-toggle_line_numbers']['tr-tr'] = "Satır Numaralarını Değiştir";
-$text['label-toggle_line_numbers']['zh-cn'] = "切换行号";
+$text['label-toggle_line_numbers']['zh-cn'] = "显示或隐藏行号";
 $text['label-toggle_line_numbers']['ja-jp'] = "行番号を切り替える";
 $text['label-toggle_line_numbers']['ko-kr'] = "줄 번호 전환";
 
@@ -2749,7 +2749,7 @@ $text['label-toggle_invisibles']['ru-ru'] = "Переключить невиди
 $text['label-toggle_invisibles']['sv-se'] = "Växla osynliga karaktärer";
 $text['label-toggle_invisibles']['uk-ua'] = "Перемикання невидимих символів";
 $text['label-toggle_invisibles']['tr-tr'] = "Görünmez Karakterleri Aç / Kapat";
-$text['label-toggle_invisibles']['zh-cn'] = "切换不可见字符";
+$text['label-toggle_invisibles']['zh-cn'] = "显示或隐藏不可见字符";
 $text['label-toggle_invisibles']['ja-jp'] = "非表示文字の切り替え";
 $text['label-toggle_invisibles']['ko-kr'] = "보이지 않는 문자 전환";
 
@@ -2776,7 +2776,7 @@ $text['label-toggle_indent_guides']['ru-ru'] = "Переключить напр�
 $text['label-toggle_indent_guides']['sv-se'] = "Växla mellan indragsguiderna";
 $text['label-toggle_indent_guides']['uk-ua'] = "Перемикання напрямних відступів";
 $text['label-toggle_indent_guides']['tr-tr'] = "Girinti Kılavuzlarını Değiştir";
-$text['label-toggle_indent_guides']['zh-cn'] = "切换缩进参考线";
+$text['label-toggle_indent_guides']['zh-cn'] = "显示或隐藏缩进参考线";
 $text['label-toggle_indent_guides']['ja-jp'] = "インデントガイドの切り替え";
 $text['label-toggle_indent_guides']['ko-kr'] = "들여쓰기 안내선 전환";
 
@@ -2803,7 +2803,7 @@ $text['label-find_replace']['ru-ru'] = "Найти/Заменить";
 $text['label-find_replace']['sv-se'] = "Hitta/ersätt";
 $text['label-find_replace']['uk-ua'] = "Знайти / Замінити";
 $text['label-find_replace']['tr-tr'] = "Bul / Değiştir";
-$text['label-find_replace']['zh-cn'] = "查找/替换";
+$text['label-find_replace']['zh-cn'] = "查找和替换 [Ctrl+H]";
 $text['label-find_replace']['ja-jp'] = "検索/置換";
 $text['label-find_replace']['ko-kr'] = "찾기 / 바꾸기";
 
@@ -2830,14 +2830,14 @@ $text['label-go_to_line']['ru-ru'] = "Перейти к строке";
 $text['label-go_to_line']['sv-se'] = "Gå till linje";
 $text['label-go_to_line']['uk-ua'] = "Перейти до рядка";
 $text['label-go_to_line']['tr-tr'] = "Hatta Git";
-$text['label-go_to_line']['zh-cn'] = "前往线路";
+$text['label-go_to_line']['zh-cn'] = "转到指定行";
 $text['label-go_to_line']['ja-jp'] = "行に移動";
 $text['label-go_to_line']['ko-kr'] = "라인으로 이동";
 
 
-$text['description-import_data']['en-us'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
+$text['description-import_data']['en-us'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ka-ge'] = "იმპორტის დასაწყებად დააკოპირეთ და ჩასვით მძიმით გამოყოფილი მონაცემები ტექსტურ ალაგში.";
-$text['description-import_data']['en-gb'] = "Copy and paste the comma delimitted data into the text area to begin the import.";
+$text['description-import_data']['en-gb'] = "Copy and paste the comma-delimited data into the text area to begin the import.";
 $text['description-import_data']['ar-eg'] = "انسخ والصق البيانات المحددة بفاصلة في منطقة النص لبدء الاستيراد.";
 $text['description-import_data']['de-at'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";
 $text['description-import_data']['de-ch'] = "Kopieren Sie die komma-getrennten Daten in den Textbereich um den Import zu starten.";
@@ -2858,7 +2858,7 @@ $text['description-import_data']['ru-ru'] = "Скопируйте и встав�
 $text['description-import_data']['sv-se'] = "Kopiera och klistra in din kommaseparerade data i textområdet för att börja importera.";
 $text['description-import_data']['uk-ua'] = "Скопіюйте та вставте дані, розділені комами, у текстову область, щоб почати імпорт.";
 $text['description-import_data']['tr-tr'] = "İçe aktarmayı başlatmak için virgül ile ayrılmış olan veriyi metin alanına kopyalayıp yapıştırın.";
-$text['description-import_data']['zh-cn'] = "将逗号分隔的数据复制并粘贴到文本区域以开始导入。";
+$text['description-import_data']['zh-cn'] = "将以逗号分隔的数据粘贴到文本框中，即可开始导入。";
 $text['description-import_data']['ja-jp'] = "カンマ区切りのデータをコピーしてテキスト領域に貼り付けて、インポートを開始します。";
 $text['description-import_data']['ko-kr'] = "쉼표로 구분된 데이터를 복사하여 텍스트 영역에 붙여넣어 가져오기를 시작합니다.";
 
@@ -2912,7 +2912,7 @@ $text['description-import_enclosure']['ru-ru'] = "Выберите оболоч�
 $text['description-import_enclosure']['sv-se'] = "Välj inkapsling av text (dubbla citattecken eller ingenting).";
 $text['description-import_enclosure']['uk-ua'] = "Виберіть вкладення тексту (подвійні лапки або нічого).";
 $text['description-import_enclosure']['tr-tr'] = "Metin sonlandırmasını seçin (çift tırnak ya da hiçbir şey).";
-$text['description-import_enclosure']['zh-cn'] = "选择文本的包围（双引号或无）。";
+$text['description-import_enclosure']['zh-cn'] = "选择文本限定符（双引号或无）。";
 $text['description-import_enclosure']['ja-jp'] = "テキストの囲み（二重引用符または何もない）を選択します。";
 $text['description-import_enclosure']['ko-kr'] = "텍스트 둘러싸기를 선택합니다(큰따옴표 또는 없음).";
 
@@ -2939,7 +2939,7 @@ $text['header-export']['ru-ru'] = "Экспорт";
 $text['header-export']['sv-se'] = "Export";
 $text['header-export']['uk-ua'] = "Експортувати";
 $text['header-export']['tr-tr'] = "Dışa Aktar";
-$text['header-export']['zh-cn'] = "出口";
+$text['header-export']['zh-cn'] = "导出";
 $text['header-export']['ja-jp'] = "輸出";
 $text['header-export']['ko-kr'] = "내보내다";
 
@@ -2966,7 +2966,7 @@ $text['option-last_hour']['ru-ru'] = "За последний час";
 $text['option-last_hour']['sv-se'] = "Senaste Timman";
 $text['option-last_hour']['uk-ua'] = "За останню годину";
 $text['option-last_hour']['tr-tr'] = "Geçtiğimiz Saat";
-$text['option-last_hour']['zh-cn'] = "上一个小时";
+$text['option-last_hour']['zh-cn'] = "最近一小时";
 $text['option-last_hour']['ja-jp'] = "最後の時間";
 $text['option-last_hour']['ko-kr'] = "지난 시간";
 
@@ -3047,7 +3047,7 @@ $text['option-this_week']['ru-ru'] = "На этой неделе";
 $text['option-this_week']['sv-se'] = "Denna Månaden";
 $text['option-this_week']['uk-ua'] = "Цього тижня";
 $text['option-this_week']['tr-tr'] = "Bu Hafta";
-$text['option-this_week']['zh-cn'] = "本星期";
+$text['option-this_week']['zh-cn'] = "本周";
 $text['option-this_week']['ja-jp'] = "今週";
 $text['option-this_week']['ko-kr'] = "이번 주";
 
@@ -3101,7 +3101,7 @@ $text['option-this_month']['ru-ru'] = "В этом месяце";
 $text['option-this_month']['sv-se'] = "Denna Månaden";
 $text['option-this_month']['uk-ua'] = "Цього місяця";
 $text['option-this_month']['tr-tr'] = "Bu Ay";
-$text['option-this_month']['zh-cn'] = "这个月";
+$text['option-this_month']['zh-cn'] = "本月";
 $text['option-this_month']['ja-jp'] = "今月";
 $text['option-this_month']['ko-kr'] = "이번 달";
 
@@ -3209,7 +3209,7 @@ $text['option-week']['ru-ru'] = "На этой неделе";
 $text['option-week']['sv-se'] = "Månaden";
 $text['option-week']['uk-ua'] = "Цього тижня";
 $text['option-week']['tr-tr'] = "Bu Hafta";
-$text['option-week']['zh-cn'] = "星期";
+$text['option-week']['zh-cn'] = "周";
 $text['option-week']['ja-jp'] = "週";
 $text['option-week']['ko-kr'] = "주";
 
@@ -3344,7 +3344,7 @@ $text['label-start_date_time']['ru-ru'] = "Старт Дата/Время";
 $text['label-start_date_time']['sv-se'] = "Start Datum/Tid";
 $text['label-start_date_time']['uk-ua'] = "Дата/час початку";
 $text['label-start_date_time']['tr-tr'] = "Başlangıç Tarihi/Zamanı";
-$text['label-start_date_time']['zh-cn'] = "开始日期/时间";
+$text['label-start_date_time']['zh-cn'] = "开始日期和时间";
 $text['label-start_date_time']['ja-jp'] = "開始日時";
 $text['label-start_date_time']['ko-kr'] = "시작 날짜/시간";
 
@@ -3371,7 +3371,7 @@ $text['label-start']['ru-ru'] = "Старт";
 $text['label-start']['sv-se'] = "Starta";
 $text['label-start']['uk-ua'] = "Запустити";
 $text['label-start']['tr-tr'] = "Başlangıç";
-$text['label-start']['zh-cn'] = "开始";
+$text['label-start']['zh-cn'] = "开始时间";
 $text['label-start']['ja-jp'] = "始める";
 $text['label-start']['ko-kr'] = "시작";
 
@@ -3398,7 +3398,7 @@ $text['label-extension']['ru-ru'] = "Внутренний номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення (Extention)";
 $text['label-extension']['tr-tr'] = "Uzatma";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -3425,7 +3425,7 @@ $text['label-end_stamp']['ru-ru'] = "Конец";
 $text['label-end_stamp']['sv-se'] = "Slut";
 $text['label-end_stamp']['uk-ua'] = "Кінець";
 $text['label-end_stamp']['tr-tr'] = "Bitiş";
-$text['label-end_stamp']['zh-cn'] = "结尾";
+$text['label-end_stamp']['zh-cn'] = "结束时间";
 $text['label-end_stamp']['ja-jp'] = "終わり";
 $text['label-end_stamp']['ko-kr'] = "끝";
 
@@ -3452,7 +3452,7 @@ $text['label-end_range']['ru-ru'] = "Окончание";
 $text['label-end_range']['sv-se'] = "Intervall Slut";
 $text['label-end_range']['uk-ua'] = "Кінцевий діапазон";
 $text['label-end_range']['tr-tr'] = "Bitiş Aralığı";
-$text['label-end_range']['zh-cn'] = "结束范围";
+$text['label-end_range']['zh-cn'] = "范围终点";
 $text['label-end_range']['ja-jp'] = "終了範囲";
 $text['label-end_range']['ko-kr'] = "종료 범위";
 
@@ -3479,7 +3479,7 @@ $text['label-end_date_time']['ru-ru'] = "Конечная дата/время";
 $text['label-end_date_time']['sv-se'] = "Slut Datum/Tid";
 $text['label-end_date_time']['uk-ua'] = "Дата/час завершення";
 $text['label-end_date_time']['tr-tr'] = "Bitiş Tarihi/Zamanı";
-$text['label-end_date_time']['zh-cn'] = "结束日期/时间";
+$text['label-end_date_time']['zh-cn'] = "结束日期和时间";
 $text['label-end_date_time']['ja-jp'] = "終了日時";
 $text['label-end_date_time']['ko-kr'] = "종료 날짜/시간";
 
@@ -3560,7 +3560,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -3614,7 +3614,7 @@ $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['uk-ua'] = "Опис";
 $text['label-description']['tr-tr'] = "Açıklama";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -3641,7 +3641,7 @@ $text['label-value']['ru-ru'] = "Значения";
 $text['label-value']['sv-se'] = "Värde";
 $text['label-value']['uk-ua'] = "Значення";
 $text['label-value']['tr-tr'] = "Değer";
-$text['label-value']['zh-cn'] = "价值";
+$text['label-value']['zh-cn'] = "值";
 $text['label-value']['ja-jp'] = "価値";
 $text['label-value']['ko-kr'] = "값";
 
@@ -3722,7 +3722,7 @@ $text['label-subtype']['ru-ru'] = "Тип";
 $text['label-subtype']['sv-se'] = "Typ";
 $text['label-subtype']['uk-ua'] = "Тип";
 $text['label-subtype']['tr-tr'] = "Tür";
-$text['label-subtype']['zh-cn'] = "亚型";
+$text['label-subtype']['zh-cn'] = "子类型";
 $text['label-subtype']['ja-jp'] = "サブタイプ";
 $text['label-subtype']['ko-kr'] = "하위 유형";
 
@@ -3749,7 +3749,7 @@ $text['label-remaining']['sv-se'] = "Återstående";
 $text['label-remaining']['uk-ua'] = "Залишилося";
 $text['label-remaining']['el-gr'] = "Παραμένει";
 $text['label-remaining']['tr-tr'] = "Kalanlar";
-$text['label-remaining']['zh-cn'] = "其余的";
+$text['label-remaining']['zh-cn'] = "剩余";
 $text['label-remaining']['ja-jp'] = "残り";
 $text['label-remaining']['ko-kr'] = "남은";
 
@@ -3830,7 +3830,7 @@ $text['label-true']['ru-ru'] = "Да";
 $text['label-true']['sv-se'] = "Ja";
 $text['label-true']['uk-ua'] = "Так";
 $text['label-true']['tr-tr'] = "Doğru";
-$text['label-true']['zh-cn'] = "真的";
+$text['label-true']['zh-cn'] = "是";
 $text['label-true']['ja-jp'] = "真実";
 $text['label-true']['ko-kr'] = "진실";
 
@@ -3857,7 +3857,7 @@ $text['label-false']['ru-ru'] = "Нет";
 $text['label-false']['sv-se'] = "Nej";
 $text['label-false']['uk-ua'] = "помилковий";
 $text['label-false']['tr-tr'] = "Yanlış";
-$text['label-false']['zh-cn'] = "错误的";
+$text['label-false']['zh-cn'] = "否";
 $text['label-false']['ja-jp'] = "間違い";
 $text['label-false']['ko-kr'] = "거짓";
 
@@ -3909,7 +3909,7 @@ $text['label-no']['ru-ru'] = 'Нет';
 $text['label-no']['sv-se'] = 'Nej';
 $text['label-no']['uk-ua'] = 'Ні';
 $text['label-no']['tr-tr'] = 'Hayır';
-$text['label-no']['zh-cn'] = '不是';
+$text['label-no']['zh-cn'] = '否';
 $text['label-no']['ja-jp'] = 'いいえ';
 $text['label-no']['ko-kr'] = '아니요';
 
@@ -3936,7 +3936,7 @@ $text['label-before']['ru-ru'] = "До";
 $text['label-before']['sv-se'] = "Innan";
 $text['label-before']['uk-ua'] = "До";
 $text['label-before']['tr-tr'] = "Önceki";
-$text['label-before']['zh-cn'] = "前";
+$text['label-before']['zh-cn'] = "之前";
 $text['label-before']['ja-jp'] = "前";
 $text['label-before']['ko-kr'] = "전에";
 
@@ -3963,7 +3963,7 @@ $text['label-after']['ru-ru'] = "После";
 $text['label-after']['sv-se'] = "Efter";
 $text['label-after']['uk-ua'] = "Після";
 $text['label-after']['tr-tr'] = "Sonrasında";
-$text['label-after']['zh-cn'] = "后";
+$text['label-after']['zh-cn'] = "之后";
 $text['label-after']['ja-jp'] = "後";
 $text['label-after']['ko-kr'] = "후에";
 
@@ -3990,7 +3990,7 @@ $text['label-enable']['ru-ru'] = "Включить";
 $text['label-enable']['sv-se'] = "Aktivera ";
 $text['label-enable']['uk-ua'] = "Увімкнути";
 $text['label-enable']['tr-tr'] = "Etkinleştir";
-$text['label-enable']['zh-cn'] = "使能够";
+$text['label-enable']['zh-cn'] = "启用";
 $text['label-enable']['ja-jp'] = "有効";
 $text['label-enable']['ko-kr'] = "할 수 있게 하다";
 
@@ -4017,7 +4017,7 @@ $text['label-enabled']['ru-ru'] = "Включено";
 $text['label-enabled']['sv-se'] = "Aktiverad";
 $text['label-enabled']['uk-ua'] = "Включено";
 $text['label-enabled']['tr-tr'] = "Etkinleştirildi";
-$text['label-enabled']['zh-cn'] = "启用";
+$text['label-enabled']['zh-cn'] = "已启用";
 $text['label-enabled']['ja-jp'] = "有効";
 $text['label-enabled']['ko-kr'] = "사용";
 
@@ -4044,7 +4044,7 @@ $text['label-disable']['ru-ru'] = "Выключить";
 $text['label-disable']['sv-se'] = "Inaktivera ";
 $text['label-disable']['uk-ua'] = "Відключити";
 $text['label-disable']['tr-tr'] = "Devre Dışı";
-$text['label-disable']['zh-cn'] = "停用";
+$text['label-disable']['zh-cn'] = "禁用";
 $text['label-disable']['ja-jp'] = "無効にする";
 $text['label-disable']['ko-kr'] = "장애를 입히다";
 
@@ -4071,7 +4071,7 @@ $text['label-disabled']['ru-ru'] = "Выключено";
 $text['label-disabled']['sv-se'] = "Inaktiverad";
 $text['label-disabled']['uk-ua'] = "Відключено";
 $text['label-disabled']['tr-tr'] = "Devre Dışı Bırakıldı";
-$text['label-disabled']['zh-cn'] = "残疾人";
+$text['label-disabled']['zh-cn'] = "已禁用";
 $text['label-disabled']['ja-jp'] = "無効";
 $text['label-disabled']['ko-kr'] = "장애가 있는";
 
@@ -4098,7 +4098,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "Alan Adı";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -4125,7 +4125,7 @@ $text['label-domain_uuid']['ru-ru'] = "Домен";
 $text['label-domain_uuid']['sv-se'] = "Domän";
 $text['label-domain_uuid']['uk-ua'] = "Домен";
 $text['label-domain_uuid']['tr-tr'] = "Alan Adı";
-$text['label-domain_uuid']['zh-cn'] = "领域";
+$text['label-domain_uuid']['zh-cn'] = "域";
 $text['label-domain_uuid']['ja-jp'] = "ドメイン";
 $text['label-domain_uuid']['ko-kr'] = "도메인";
 
@@ -4152,7 +4152,7 @@ $text['label-global']['ru-ru'] = "Глобальный";
 $text['label-global']['sv-se'] = "Global";
 $text['label-global']['uk-ua'] = "Global";
 $text['label-global']['tr-tr'] = "Global";
-$text['label-global']['zh-cn'] = "全球的";
+$text['label-global']['zh-cn'] = "全局";
 $text['label-global']['ja-jp'] = "グローバル";
 $text['label-global']['ko-kr'] = "글로벌";
 
@@ -4206,7 +4206,7 @@ $text['label-none']['ru-ru'] = "Никто";
 $text['label-none']['sv-se'] = "Ingen";
 $text['label-none']['uk-ua'] = "Жоден";
 $text['label-none']['tr-tr'] = "Hiçbiri";
-$text['label-none']['zh-cn'] = "没有任何";
+$text['label-none']['zh-cn'] = "无";
 $text['label-none']['ja-jp'] = "なし";
 $text['label-none']['ko-kr'] = "없음";
 
@@ -4238,6 +4238,7 @@ $text['label-select']['ja-jp'] = "選択する";
 $text['label-select']['ko-kr'] = "선택하다";
 
 $text['label-select_all']['en-us'] = "Select All";
+$text['label-select_all']['zh-cn'] = "全选";
 
 $text['label-search']['en-us'] = "Search...";
 $text['label-search']['ka-ge'] = "ძიება...";
@@ -4262,7 +4263,7 @@ $text['label-search']['ru-ru'] = "Поиск...";
 $text['label-search']['sv-se'] = "Sök ...";
 $text['label-search']['uk-ua'] = "Результати пошуку";
 $text['label-search']['tr-tr'] = "Ara...";
-$text['label-search']['zh-cn'] = "搜索...";
+$text['label-search']['zh-cn'] = "搜索…";
 $text['label-search']['ja-jp'] = "検索...";
 $text['label-search']['ko-kr'] = "찾다...";
 
@@ -4289,7 +4290,7 @@ $text['label-order']['ru-ru'] = "Приоритет";
 $text['label-order']['sv-se'] = "Ordning";
 $text['label-order']['uk-ua'] = "Інше";
 $text['label-order']['tr-tr'] = "Sipariş";
-$text['label-order']['zh-cn'] = "命令";
+$text['label-order']['zh-cn'] = "顺序";
 $text['label-order']['ja-jp'] = "注文";
 $text['label-order']['ko-kr'] = "주문하다";
 
@@ -4316,7 +4317,7 @@ $text['label-level']['ru-ru'] = "Уровень";
 $text['label-level']['sv-se'] = "Nivå";
 $text['label-level']['uk-ua'] = "Рівень";
 $text['label-level']['tr-tr'] = "Seviye";
-$text['label-level']['zh-cn'] = "等级";
+$text['label-level']['zh-cn'] = "级别";
 $text['label-level']['ja-jp'] = "レベル";
 $text['label-level']['ko-kr'] = "수준";
 
@@ -4424,7 +4425,7 @@ $text['label-actions']['ru-ru'] = "Действия";
 $text['label-actions']['sv-se'] = "Åtgärder";
 $text['label-actions']['uk-ua'] = "Дії";
 $text['label-actions']['tr-tr'] = "Eylemler";
-$text['label-actions']['zh-cn'] = "动作";
+$text['label-actions']['zh-cn'] = "操作";
 $text['label-actions']['ja-jp'] = "行動";
 $text['label-actions']['ko-kr'] = "행위";
 
@@ -4451,7 +4452,7 @@ $text['label-action']['ru-ru'] = "Действия";
 $text['label-action']['sv-se'] = "Åtgärder";
 $text['label-action']['uk-ua'] = "Дії";
 $text['label-action']['tr-tr'] = "Eylem";
-$text['label-action']['zh-cn'] = "行动";
+$text['label-action']['zh-cn'] = "操作";
 $text['label-action']['ja-jp'] = "アクション";
 $text['label-action']['ko-kr'] = "행동";
 
@@ -4478,7 +4479,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Context";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -4532,7 +4533,7 @@ $text['label-duplicate']['ru-ru'] = "Копировать";
 $text['label-duplicate']['sv-se'] = "Kopiera";
 $text['label-duplicate']['uk-ua'] = "Копіювати";
 $text['label-duplicate']['tr-tr'] = "Kopyala";
-$text['label-duplicate']['zh-cn'] = "复制";
+$text['label-duplicate']['zh-cn'] = "重复项";
 $text['label-duplicate']['ja-jp'] = "複製";
 $text['label-duplicate']['ko-kr'] = "복제하다";
 
@@ -4586,7 +4587,7 @@ $text['label-music_on_hold']['ru-ru'] = "Музыка на удержании";
 $text['label-music_on_hold']['sv-se'] = "Väntmusik";
 $text['label-music_on_hold']['uk-ua'] = "Музика на утриманні";
 $text['label-music_on_hold']['tr-tr'] = "Müzik Beklemede";
-$text['label-music_on_hold']['zh-cn'] = "保留音乐";
+$text['label-music_on_hold']['zh-cn'] = "保持音乐";
 $text['label-music_on_hold']['ja-jp'] = "保留音";
 $text['label-music_on_hold']['ko-kr'] = "음악 보류";
 
@@ -4613,7 +4614,7 @@ $text['label-recordings']['ru-ru'] = "Записи";
 $text['label-recordings']['sv-se'] = "Inspelningar";
 $text['label-recordings']['uk-ua'] = "записи";
 $text['label-recordings']['tr-tr'] = "Kayıtlar";
-$text['label-recordings']['zh-cn'] = "录音";
+$text['label-recordings']['zh-cn'] = "录音文件";
 $text['label-recordings']['ja-jp'] = "録音";
 $text['label-recordings']['ko-kr'] = "녹음";
 
@@ -4694,7 +4695,7 @@ $text['label-streams']['ru-ru'] = "Потоки";
 $text['label-streams']['sv-se'] = "Strömmar";
 $text['label-streams']['uk-ua'] = "Потоки";
 $text['label-streams']['tr-tr'] = "Akışlar";
-$text['label-streams']['zh-cn'] = "溪流";
+$text['label-streams']['zh-cn'] = "音频流";
 $text['label-streams']['ja-jp'] = "ストリーム";
 $text['label-streams']['ko-kr'] = "스트림";
 
@@ -4721,7 +4722,7 @@ $text['label-tones']['ru-ru'] = "Тон";
 $text['label-tones']['sv-se'] = "Toner";
 $text['label-tones']['uk-ua'] = "Тон";
 $text['label-tones']['tr-tr'] = "Tonlar";
-$text['label-tones']['zh-cn'] = "音调";
+$text['label-tones']['zh-cn'] = "信号音";
 $text['label-tones']['ja-jp'] = "トーン";
 $text['label-tones']['ko-kr'] = "톤";
 
@@ -4829,7 +4830,7 @@ $text['label-virtual']['ru-ru'] = "Виртуальный";
 $text['label-virtual']['sv-se'] = "Virtuell";
 $text['label-virtual']['uk-ua'] = "віртуальний";
 $text['label-virtual']['tr-tr'] = "Sanal";
-$text['label-virtual']['zh-cn'] = "虚拟的";
+$text['label-virtual']['zh-cn'] = "虚拟";
 $text['label-virtual']['ja-jp'] = "バーチャル";
 $text['label-virtual']['ko-kr'] = "가상";
 
@@ -4883,7 +4884,7 @@ $text['label-git_commit']['ru-ru'] = "Принять:";
 $text['label-git_commit']['sv-se'] = "Begå";
 $text['label-git_commit']['uk-ua'] = "здійснити";
 $text['label-git_commit']['tr-tr'] = "Commit:";
-$text['label-git_commit']['zh-cn'] = "犯罪：";
+$text['label-git_commit']['zh-cn'] = "提交：";
 $text['label-git_commit']['ja-jp'] = "専念：";
 $text['label-git_commit']['ko-kr'] = "저지르다:";
 
@@ -4910,7 +4911,7 @@ $text['label-us-ring']['ru-ru'] = "нам-кольцо";
 $text['label-us-ring']['sv-se'] = "oss-ring";
 $text['label-us-ring']['uk-ua'] = "us-ring";
 $text['label-us-ring']['tr-tr'] = "us-ring";
-$text['label-us-ring']['zh-cn'] = "美国环";
+$text['label-us-ring']['zh-cn'] = "美国回铃音";
 $text['label-us-ring']['ja-jp'] = "私たちのリング";
 $text['label-us-ring']['ko-kr'] = "우리 반지";
 
@@ -4937,7 +4938,7 @@ $text['label-uk-ring']['ru-ru'] = "великобритания кольцо";
 $text['label-uk-ring']['sv-se'] = "uk-ring";
 $text['label-uk-ring']['uk-ua'] = "uk-ring";
 $text['label-uk-ring']['tr-tr'] = "İngiltere halkası";
-$text['label-uk-ring']['zh-cn'] = "英国环";
+$text['label-uk-ring']['zh-cn'] = "英国回铃音";
 $text['label-uk-ring']['ja-jp'] = "英国リング";
 $text['label-uk-ring']['ko-kr'] = "UK 링";
 
@@ -4964,7 +4965,7 @@ $text['label-pt-ring']['ru-ru'] = "pt-кольцо";
 $text['label-pt-ring']['sv-se'] = "pt-ring";
 $text['label-pt-ring']['uk-ua'] = "пт-кільце";
 $text['label-pt-ring']['tr-tr'] = "nokta halkası";
-$text['label-pt-ring']['zh-cn'] = "pt环";
+$text['label-pt-ring']['zh-cn'] = "葡萄牙回铃音";
 $text['label-pt-ring']['ja-jp'] = "ptリング";
 $text['label-pt-ring']['ko-kr'] = "pt-링";
 
@@ -4991,7 +4992,7 @@ $text['label-ru-ring']['ru-ru'] = "ру-ринг";
 $text['label-ru-ring']['sv-se'] = "ru-ring";
 $text['label-ru-ring']['uk-ua'] = "ru-ring";
 $text['label-ru-ring']['tr-tr'] = "ru-ring";
-$text['label-ru-ring']['zh-cn'] = "ru环";
+$text['label-ru-ring']['zh-cn'] = "俄罗斯回铃音";
 $text['label-ru-ring']['ja-jp'] = "るーリング";
 $text['label-ru-ring']['ko-kr'] = "루링";
 
@@ -5018,7 +5019,7 @@ $text['label-it-ring']['ru-ru'] = "это кольцо";
 $text['label-it-ring']['sv-se'] = "det-ring";
 $text['label-it-ring']['uk-ua'] = "it-ring";
 $text['label-it-ring']['tr-tr'] = "o-ring";
-$text['label-it-ring']['zh-cn'] = "戒指";
+$text['label-it-ring']['zh-cn'] = "意大利回铃音";
 $text['label-it-ring']['ja-jp'] = "それリング";
 $text['label-it-ring']['ko-kr'] = "잇링";
 
@@ -5044,7 +5045,7 @@ $text['label-fr-ring']['ru-ru'] = "переднее кольцо";
 $text['label-fr-ring']['sv-se'] = "fr-ring";
 $text['label-fr-ring']['uk-ua'] = "фр-кільце";
 $text['label-fr-ring']['tr-tr'] = "fr-ring";
-$text['label-fr-ring']['zh-cn'] = "弗林";
+$text['label-fr-ring']['zh-cn'] = "法国回铃音";
 $text['label-fr-ring']['ja-jp'] = "FRリング";
 $text['label-fr-ring']['ko-kr'] = "프 링";
 
@@ -5071,7 +5072,7 @@ $text['option-true']['ru-ru'] = "Да";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "правда";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -5098,7 +5099,7 @@ $text['option-false']['ru-ru'] = "Нет";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "помилковий";
 $text['option-false']['tr-tr'] = "Yanlış";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -5152,7 +5153,7 @@ $text['label-groups']['ru-ru'] = "Группы";
 $text['label-groups']['sv-se'] = "Grupper";
 $text['label-groups']['uk-ua'] = "Групи";
 $text['label-groups']['tr-tr'] = "Gruplar";
-$text['label-groups']['zh-cn'] = "团体";
+$text['label-groups']['zh-cn'] = "用户组";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "여러 떼";
 
@@ -5179,7 +5180,7 @@ $text['label-group']['sv-se'] = "Grupp";
 $text['label-group']['uk-ua'] = "Група";
 $text['label-group']['el-gr'] = "Group";
 $text['label-group']['tr-tr'] = "Grup";
-$text['label-group']['zh-cn'] = "团体";
+$text['label-group']['zh-cn'] = "用户组";
 $text['label-group']['ja-jp'] = "グループ";
 $text['label-group']['ko-kr'] = "그룹";
 
@@ -5206,7 +5207,7 @@ $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
 $text['label-recording']['tr-tr'] = "Kaydediyor";
-$text['label-recording']['zh-cn'] = "录音录音";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "録音 録音";
 $text['label-recording']['ko-kr'] = "녹음 녹음";
 
@@ -5260,7 +5261,7 @@ $text['label-miscellaneous']['ru-ru'] = "Разное";
 $text['label-miscellaneous']['sv-se'] = "Diverse";
 $text['label-miscellaneous']['uk-ua'] = "Різне";
 $text['label-miscellaneous']['tr-tr'] = "Miscellane";
-$text['label-miscellaneous']['zh-cn'] = "各种各样的";
+$text['label-miscellaneous']['zh-cn'] = "其他";
 $text['label-miscellaneous']['ja-jp'] = "その他";
 $text['label-miscellaneous']['ko-kr'] = "여러 가지 잡다한";
 
@@ -5287,7 +5288,7 @@ $text['label-phrases']['ru-ru'] = "Фразы";
 $text['label-phrases']['sv-se'] = "Fraser";
 $text['label-phrases']['uk-ua'] = "Фрази";
 $text['label-phrases']['tr-tr'] = "Cümle cümleleri";
-$text['label-phrases']['zh-cn'] = "短语";
+$text['label-phrases']['zh-cn'] = "语音短语";
 $text['label-phrases']['ja-jp'] = "フレーズ";
 $text['label-phrases']['ko-kr'] = "실없는 말";
 
@@ -5314,7 +5315,7 @@ $text['label-sounds']['ru-ru'] = "Звуки";
 $text['label-sounds']['sv-se'] = "Ljud";
 $text['label-sounds']['uk-ua'] = "звуки";
 $text['label-sounds']['tr-tr'] = "Sesler";
-$text['label-sounds']['zh-cn'] = "声音";
+$text['label-sounds']['zh-cn'] = "声音文件";
 $text['label-sounds']['ja-jp'] = "音";
 $text['label-sounds']['ko-kr'] = "소리";
 
@@ -5368,7 +5369,7 @@ $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['el-gr'] = "Παίξτε Play Play";
 $text['label-play']['tr-tr'] = "Play Play Play Play";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -5422,7 +5423,7 @@ $text['label-caller_id_number']['ru-ru'] = "Caller ID Номера";
 $text['label-caller_id_number']['sv-se'] = "Nummerpresentation";
 $text['label-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['label-caller_id_number']['tr-tr'] = "caller id number";
-$text['label-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['label-caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -5449,7 +5450,7 @@ $text['label-caller_id_name']['ru-ru'] = "Caller ID Имя";
 $text['label-caller_id_name']['sv-se'] = "Namnpresentation";
 $text['label-caller_id_name']['uk-ua'] = "Caller ID Ім’я";
 $text['label-caller_id_name']['tr-tr'] = "caller id name";
-$text['label-caller_id_name']['zh-cn'] = "来电显示名称";
+$text['label-caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -5476,7 +5477,7 @@ $text['label-characters']['ru-ru'] = "символов";
 $text['label-characters']['sv-se'] = "Tecken";
 $text['label-characters']['uk-ua'] = "персонажі";
 $text['label-characters']['tr-tr'] = "Karakterler";
-$text['label-characters']['zh-cn'] = "来电显示名称";
+$text['label-characters']['zh-cn'] = "字符";
 $text['label-characters']['ja-jp'] = "発信者ID名";
 $text['label-characters']['ko-kr'] = "발신자 ID 이름";
 
@@ -5503,7 +5504,7 @@ $text['label-number']['ru-ru'] = "Число";
 $text['label-number']['sv-se'] = "siffra";
 $text['label-number']['uk-ua'] = "Номер";
 $text['label-number']['tr-tr'] = "Sayı";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "数值";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -5638,7 +5639,7 @@ $text['label-bridges']['ru-ru'] = "Мосты";
 $text['label-bridges']['sv-se'] = "Bryggor";
 $text['label-bridges']['uk-ua'] = "Мости";
 $text['label-bridges']['tr-tr'] = "köprüler";
-$text['label-bridges']['zh-cn'] = "桥梁";
+$text['label-bridges']['zh-cn'] = "呼叫桥接";
 $text['label-bridges']['ja-jp'] = "橋";
 $text['label-bridges']['ko-kr'] = "교량";
 
@@ -5692,7 +5693,7 @@ $text['label-peak']['ru-ru'] = "Вершина горы";
 $text['label-peak']['sv-se'] = "Topp";
 $text['label-peak']['uk-ua'] = "пік";
 $text['label-peak']['tr-tr'] = "Peak";
-$text['label-peak']['zh-cn'] = "顶峰";
+$text['label-peak']['zh-cn'] = "峰值";
 $text['label-peak']['ja-jp'] = "ピーク";
 $text['label-peak']['ko-kr'] = "정점";
 
@@ -5746,7 +5747,7 @@ $text['label-tickets']['ru-ru'] = "Билеты";
 $text['label-tickets']['sv-se'] = "Biljetter";
 $text['label-tickets']['uk-ua'] = "Квитки";
 $text['label-tickets']['tr-tr'] = "Bilet";
-$text['label-tickets']['zh-cn'] = "门票";
+$text['label-tickets']['zh-cn'] = "工单";
 $text['label-tickets']['ja-jp'] = "切符売場";
 $text['label-tickets']['ko-kr'] = "티켓";
 
@@ -5800,7 +5801,7 @@ $text['label-ascending']['sv-se'] = "Stigande";
 $text['label-ascending']['uk-ua'] = "Висхідний";
 $text['label-ascending']['el-gr'] = "Αναλαμβάνοντας";
 $text['label-ascending']['tr-tr'] = "Yükselmek";
-$text['label-ascending']['zh-cn'] = "上升";
+$text['label-ascending']['zh-cn'] = "升序";
 $text['label-ascending']['ja-jp'] = "上昇";
 $text['label-ascending']['ko-kr'] = "오름차순";
 
@@ -5908,7 +5909,7 @@ $text['label-provider']['sv-se'] = "Leverantör";
 $text['label-provider']['uk-ua'] = "Провайдер";
 $text['label-provider']['el-gr'] = "Πάροχος πάροχος";
 $text['label-provider']['tr-tr'] = "Sağlayıcı";
-$text['label-provider']['zh-cn'] = "供应商";
+$text['label-provider']['zh-cn'] = "服务提供商";
 $text['label-provider']['ja-jp'] = "プロバイダー";
 $text['label-provider']['ko-kr'] = "공급자";
 
@@ -5989,7 +5990,7 @@ $text['label-cdr']['ru-ru'] = "CDR";
 $text['label-cdr']['sv-se'] = "CDR";
 $text['label-cdr']['uk-ua'] = "CDR";
 $text['label-cdr']['tr-tr'] = "CDR";
-$text['label-cdr']['zh-cn'] = "通话明细记录";
+$text['label-cdr']['zh-cn'] = "呼叫详单（CDR）";
 $text['label-cdr']['ja-jp'] = "通話詳細記録";
 $text['label-cdr']['ko-kr'] = "통화 내역 기록";
 
@@ -6043,7 +6044,7 @@ $text['label-size']['sv-se'] = "Storlek";
 $text['label-size']['uk-ua'] = "Розмір";
 $text['label-size']['el-gr'] = "μέγεθος μέγεθος";
 $text['label-size']['tr-tr'] = "Boyut Boyutu";
-$text['label-size']['zh-cn'] = "尺寸";
+$text['label-size']['zh-cn'] = "大小";
 $text['label-size']['ja-jp'] = "サイズ";
 $text['label-size']['ko-kr'] = "크기";
 
@@ -6125,7 +6126,7 @@ $text['label-target']['ro-ro'] = "Ţintă";
 $text['label-target']['ru-ru'] = "Цель";
 $text['label-target']['sv-se'] = "Mål";
 $text['label-target']['uk-ua'] = "Цільова";
-$text['label-target']['zh-cn'] = "目标";
+$text['label-target']['zh-cn'] = "打开方式";
 $text['label-target']['ja-jp'] = "目標";
 $text['label-target']['ko-kr'] = "표적";
 
@@ -6231,7 +6232,7 @@ $text['label-new_window']['ru-ru'] = "Новое окно";
 $text['label-new_window']['sv-se'] = "Nytt fönster";
 $text['label-new_window']['uk-ua'] = "Нове вікно";
 $text['label-new_window']['tr-tr'] = "Yeni Pencere";
-$text['label-new_window']['zh-cn'] = "新窗户";
+$text['label-new_window']['zh-cn'] = "新窗口";
 $text['label-new_window']['ja-jp'] = "新しい窓";
 $text['label-new_window']['ko-kr'] = "새창";
 
@@ -6284,7 +6285,7 @@ $text['label-others']['sv-se'] = "Andra";
 $text['label-others']['uk-ua'] = "інші";
 $text['label-others']['el-gr'] = "Άλλοι";
 $text['label-others']['tr-tr'] = "Diğerleri";
-$text['label-others']['zh-cn'] = "其他的";
+$text['label-others']['zh-cn'] = "其他";
 $text['label-others']['ja-jp'] = "其他的";
 $text['label-others']['ko-kr'] = "其他的";
 
@@ -6311,7 +6312,7 @@ $text['button-tickets']['ru-ru'] = "Билеты";
 $text['button-tickets']['sv-se'] = "Biljetter";
 $text['button-tickets']['uk-ua'] = "Квитки";
 $text['button-tickets']['tr-tr'] = "Bilet";
-$text['button-tickets']['zh-cn'] = "门票";
+$text['button-tickets']['zh-cn'] = "工单";
 $text['button-tickets']['ja-jp'] = "切符売場";
 $text['button-tickets']['ko-kr'] = "티켓";
 
@@ -6338,7 +6339,7 @@ $text['button-cdr']['ru-ru'] = "CDR";
 $text['button-cdr']['sv-se'] = "CDR";
 $text['button-cdr']['uk-ua'] = "CDR";
 $text['button-cdr']['tr-tr'] = "cdr";
-$text['button-cdr']['zh-cn'] = "通话明细记录";
+$text['button-cdr']['zh-cn'] = "呼叫详单（CDR）";
 $text['button-cdr']['ja-jp'] = "通話詳細記録";
 $text['button-cdr']['ko-kr'] = "통화 내역 기록";
 
@@ -6392,7 +6393,7 @@ $text['description-greeting']['ru-ru'] = "Выберите желаемое пр
 $text['description-greeting']['sv-se'] = "Ange Hälsningens ID";
 $text['description-greeting']['uk-ua'] = "Введіть ID привітання";
 $text['description-greeting']['tr-tr'] = "İstenen Greeting'i seçin.";
-$text['description-greeting']['zh-cn'] = "选择所需的问候语。";
+$text['description-greeting']['zh-cn'] = "选择要使用的问候语。";
 $text['description-greeting']['ja-jp'] = "目的の挨拶を選択します。";
 $text['description-greeting']['ko-kr'] = "원하는 인사말을 선택하세요.";
 
@@ -6687,7 +6688,7 @@ $text['title-logout']['ro-ro'] = "Log out";
 $text['title-logout']['ru-ru'] = "Выйти";
 $text['title-logout']['sv-se'] = "Logga ut";
 $text['title-logout']['uk-ua'] = "вийти";
-$text['title-logout']['zh-cn'] = "登出";
+$text['title-logout']['zh-cn'] = "退出登录";
 $text['title-logout']['ja-jp'] = "ログアウト";
 $text['title-logout']['ko-kr'] = "로그아웃";
 
@@ -6714,7 +6715,7 @@ $text['title-user_profile']['ru-ru'] = "Профиль пользователя"
 $text['title-user_profile']['sv-se'] = "Användarprofil";
 $text['title-user_profile']['uk-ua'] = "Профіль користувача";
 $text['title-user_profile']['tr-tr'] = "Kullanıcı Profili";
-$text['title-user_profile']['zh-cn'] = "用户资料";
+$text['title-user_profile']['zh-cn'] = "个人资料";
 $text['title-user_profile']['ja-jp'] = "ユーザープロフィール";
 $text['title-user_profile']['ko-kr'] = "사용자 프로필";
 
@@ -6768,7 +6769,7 @@ $text['option-contracted']['ru-ru'] = "Контракт";
 $text['option-contracted']['sv-se'] = "Avtalad";
 $text['option-contracted']['uk-ua'] = "Контрактований";
 $text['option-contracted']['tr-tr'] = "sözleşmeli";
-$text['option-contracted']['zh-cn'] = "签约";
+$text['option-contracted']['zh-cn'] = "折叠";
 $text['option-contracted']['ja-jp'] = "契約済み";
 $text['option-contracted']['ko-kr'] = "옹졸한";
 
@@ -6795,7 +6796,7 @@ $text['option-hidden']['ru-ru'] = "Скрытый";
 $text['option-hidden']['sv-se'] = "Dold";
 $text['option-hidden']['uk-ua'] = "Прихований";
 $text['option-hidden']['tr-tr'] = "Dold";
-$text['option-hidden']['zh-cn'] = "隐";
+$text['option-hidden']['zh-cn'] = "隐藏";
 $text['option-hidden']['ja-jp'] = "隠れた";
 $text['option-hidden']['ko-kr'] = "숨겨진";
 
@@ -6822,7 +6823,7 @@ $text['option-hover']['ru-ru'] = "Наведите курсор";
 $text['option-hover']['sv-se'] = "Sväva";
 $text['option-hover']['uk-ua'] = "Наведіть курсор";
 $text['option-hover']['tr-tr'] = "Fareyle üzerine gelin";
-$text['option-hover']['zh-cn'] = "徘徊";
+$text['option-hover']['zh-cn'] = "悬停";
 $text['option-hover']['ja-jp'] = "ホバー";
 $text['option-hover']['ko-kr'] = "호버";
 
@@ -6849,7 +6850,7 @@ $text['option-click']['ru-ru'] = "Нажмите";
 $text['option-click']['sv-se'] = "Klick";
 $text['option-click']['uk-ua'] = "Натисніть";
 $text['option-click']['tr-tr'] = "Tıklamak";
-$text['option-click']['zh-cn'] = "点击";
+$text['option-click']['zh-cn'] = "单击";
 $text['option-click']['ja-jp'] = "クリック";
 $text['option-click']['ko-kr'] = "딸깍 하는 소리";
 
@@ -6876,7 +6877,7 @@ $text['option-shrink']['ru-ru'] = "Сокращать";
 $text['option-shrink']['sv-se'] = "Krympa";
 $text['option-shrink']['uk-ua'] = "скорочення";
 $text['option-shrink']['tr-tr'] = "Çekmek";
-$text['option-shrink']['zh-cn'] = "收缩";
+$text['option-shrink']['zh-cn'] = "收起";
 $text['option-shrink']['ja-jp'] = "縮む";
 $text['option-shrink']['ko-kr'] = "수축";
 
@@ -6903,7 +6904,7 @@ $text['option-fixed']['ru-ru'] = "Зафиксированный";
 $text['option-fixed']['sv-se'] = "Fast";
 $text['option-fixed']['uk-ua'] = "Виправлено";
 $text['option-fixed']['tr-tr'] = "Sabit";
-$text['option-fixed']['zh-cn'] = "固定的";
+$text['option-fixed']['zh-cn'] = "固定";
 $text['option-fixed']['ja-jp'] = "修理済み";
 $text['option-fixed']['ko-kr'] = "결정된";
 
@@ -6930,7 +6931,7 @@ $text['option-automatic']['ru-ru'] = "автоматический";
 $text['option-automatic']['sv-se'] = "Automatisk";
 $text['option-automatic']['uk-ua'] = "Автоматичний";
 $text['option-automatic']['tr-tr'] = "Otomatik";
-$text['option-automatic']['zh-cn'] = "自动的";
+$text['option-automatic']['zh-cn'] = "自动";
 $text['option-automatic']['ja-jp'] = "自動";
 $text['option-automatic']['ko-kr'] = "자동적 인";
 
@@ -6957,7 +6958,7 @@ $text['option-manual']['ru-ru'] = "Руководство";
 $text['option-manual']['sv-se'] = "Manuell";
 $text['option-manual']['uk-ua'] = "Інструкція";
 $text['option-manual']['tr-tr'] = "Manuel";
-$text['option-manual']['zh-cn'] = "手动的";
+$text['option-manual']['zh-cn'] = "手动";
 $text['option-manual']['ja-jp'] = "マニュアル";
 $text['option-manual']['ko-kr'] = "수동";
 
@@ -7034,7 +7035,7 @@ $text['description-language']['ro-ro'] = "Selectați limba, vocea și dialectul.
 $text['description-language']['ru-ru'] = "Выберите язык, голос и диалект.";
 $text['description-language']['sv-se'] = "Välj språk, röst och dialekt.";
 $text['description-language']['uk-ua'] = "Виберіть мову, голос і діалект.";
-$text['description-language']['zh-cn'] = "选择语言、语音和方言。";
+$text['description-language']['zh-cn'] = "选择语言、音色和方言。";
 $text['description-language']['ja-jp'] = "言語、音声、方言を選択します。";
 $text['description-language']['ko-kr'] = "언어, 음성 및 방언을 선택합니다.";
 
@@ -7086,7 +7087,7 @@ $text['button-transcribe']['ru-ru'] = "транскрибировать";
 $text['button-transcribe']['sv-se'] = "transkribera";
 $text['button-transcribe']['uk-ua'] = "переписати";
 $text['button-transcribe']['tr-tr'] = "Uyarlamak";
-$text['button-transcribe']['zh-cn'] = "录制";
+$text['button-transcribe']['zh-cn'] = "转写";
 $text['button-transcribe']['ja-jp'] = "転写する";
 $text['button-transcribe']['ko-kr'] = "고쳐 쓰다";
 
@@ -7113,7 +7114,7 @@ $text['label-transcription']['ru-ru'] = "Транскрипция";
 $text['label-transcription']['sv-se'] = "Transcription";
 $text['label-transcription']['uk-ua'] = "Транскрипція";
 $text['label-transcription']['tr-tr'] = "Transkripsiyon";
-$text['label-transcription']['zh-cn'] = "转录";
+$text['label-transcription']['zh-cn'] = "转写文本";
 $text['label-transcription']['ja-jp'] = "転写";
 $text['label-transcription']['ko-kr'] = "전사";
 
@@ -7140,7 +7141,7 @@ $text['message-audio_transcribed']['ru-ru'] = "Аудио расшифрован
 $text['message-audio_transcribed']['sv-se'] = "Ljud transkriberat";
 $text['message-audio_transcribed']['uk-ua'] = "Транскрибований звук";
 $text['message-audio_transcribed']['tr-tr'] = "Sesin Yazıya Dönüştürülmesi";
-$text['message-audio_transcribed']['zh-cn'] = "音频转录";
+$text['message-audio_transcribed']['zh-cn'] = "音频已转写";
 $text['message-audio_transcribed']['ja-jp'] = "文字起こしされた音声";
 $text['message-audio_transcribed']['ko-kr'] = "오디오가 전사됨";
 
@@ -7167,7 +7168,7 @@ $text['message-added_to_queue']['ru-ru'] = "Добавлено в очередь
 $text['message-added_to_queue']['sv-se'] = "Tillagd i kö";
 $text['message-added_to_queue']['uk-ua'] = "Додано до черги";
 $text['message-added_to_queue']['tr-tr'] = "Kuyrukta eklendi";
-$text['message-added_to_queue']['zh-cn'] = "已添加到队列";
+$text['message-added_to_queue']['zh-cn'] = "已加入队列";
 $text['message-added_to_queue']['ja-jp'] = "キューに追加されました";
 $text['message-added_to_queue']['ko-kr'] = "큐에 추가되었습니다";
 
@@ -7221,7 +7222,7 @@ $text['button-disable']['sv-se'] = "Inaktivera";
 $text['button-disable']['uk-ua'] = "Вимкнути";
 $text['button-disable']['el-gr'] = "Αποδεικνύη";
 $text['button-disable']['tr-tr'] = "Engelli";
-$text['button-disable']['zh-cn'] = "停用";
+$text['button-disable']['zh-cn'] = "禁用";
 $text['button-disable']['ja-jp'] = "無効にする";
 $text['button-disable']['ko-kr'] = "장애를 입히다";
 
@@ -7301,7 +7302,7 @@ $text['label-details']['ro-ro'] = "Detalii";
 $text['label-details']['ru-ru'] = "Детали";
 $text['label-details']['sv-se'] = "Detaljer";
 $text['label-details']['uk-ua'] = "Деталі";
-$text['label-details']['zh-cn'] = "详细情况";
+$text['label-details']['zh-cn'] = "详细信息";
 $text['label-details']['ja-jp'] = "インフォメーション";
 $text['label-details']['ko-kr'] = "제품 정보";
 
@@ -7327,7 +7328,7 @@ $text['label-left']['ro-ro'] = "Stânga";
 $text['label-left']['ru-ru'] = "Левый";
 $text['label-left']['sv-se'] = "Vänster";
 $text['label-left']['uk-ua'] = "Ліворуч";
-$text['label-left']['zh-cn'] = "左边";
+$text['label-left']['zh-cn'] = "左对齐";
 $text['label-left']['ja-jp'] = "左";
 $text['label-left']['ko-kr'] = "왼쪽";
 
@@ -7353,7 +7354,7 @@ $text['label-right']['ro-ro'] = "Dreapta";
 $text['label-right']['ru-ru'] = "Верно";
 $text['label-right']['sv-se'] = "Höger";
 $text['label-right']['uk-ua'] = "правильно";
-$text['label-right']['zh-cn'] = "正确的";
+$text['label-right']['zh-cn'] = "右对齐";
 $text['label-right']['ja-jp'] = "右";
 $text['label-right']['ko-kr'] = "오른쪽";
 
@@ -7379,7 +7380,7 @@ $text['label-center']['ro-ro'] = "Centru";
 $text['label-center']['ru-ru'] = "Центр";
 $text['label-center']['sv-se'] = "Centrum";
 $text['label-center']['uk-ua'] = "центр";
-$text['label-center']['zh-cn'] = "中心";
+$text['label-center']['zh-cn'] = "居中";
 $text['label-center']['ja-jp'] = "中心";
 $text['label-center']['ko-kr'] = "센터";
 
@@ -7460,7 +7461,7 @@ $text['label-speaker']['ru-ru'] = "Динамик";
 $text['label-speaker']['sv-se'] = "Högtalare";
 $text['label-speaker']['uk-ua'] = "Спікер";
 $text['label-speaker']['tr-tr'] = "Hoparlör";
-$text['label-speaker']['zh-cn'] = "扬声器";
+$text['label-speaker']['zh-cn'] = "说话人";
 $text['label-speaker']['ja-jp'] = "スピーカー";
 $text['label-speaker']['ko-kr'] = "스피커";
 
@@ -7487,7 +7488,7 @@ $text['label-primary-contact-attachment-image']['ru-ru'] = "Изображени
 $text['label-primary-contact-attachment-image']['sv-se'] = "Bifogad bild för primär tilldelad kontakt";
 $text['label-primary-contact-attachment-image']['uk-ua'] = "Зображення вкладеного основного призначеного контакту";
 $text['label-primary-contact-attachment-image']['tr-tr'] = "Birincil Atanmış Kişi Eki Görüntüsü";
-$text['label-primary-contact-attachment-image']['zh-cn'] = "主要指定联系人附件图像";
+$text['label-primary-contact-attachment-image']['zh-cn'] = "关联联系人的主图片附件";
 $text['label-primary-contact-attachment-image']['ja-jp'] = "主な連絡先の添付ファイル画像";
 $text['label-primary-contact-attachment-image']['ko-kr'] = "기본 할당된 연락처 첨부 이미지";
 
@@ -8327,3 +8328,99 @@ $text['label-no_results']['tr-tr'] = "Eşleşme bulunamadı";
 $text['label-no_results']['zh-cn'] = "未找到匹配项";
 $text['label-no_results']['ja-jp'] = "一致するものが見つかりません";
 $text['label-no_results']['ko-kr'] = "일치하는 항목이 없습니다";
+
+$text['label-au-ring']['en-us'] = "au-ring";
+$text['label-au-ring']['en-gb'] = "au-ring";
+$text['label-au-ring']['zh-cn'] = "澳大利亚回铃音";
+
+$text['label-be-ring']['en-us'] = "be-ring";
+$text['label-be-ring']['en-gb'] = "be-ring";
+$text['label-be-ring']['zh-cn'] = "比利时回铃音";
+
+$text['label-ca-ring']['en-us'] = "ca-ring";
+$text['label-ca-ring']['en-gb'] = "ca-ring";
+$text['label-ca-ring']['zh-cn'] = "加拿大回铃音";
+
+$text['label-cn-ring']['en-us'] = "cn-ring";
+$text['label-cn-ring']['en-gb'] = "cn-ring";
+$text['label-cn-ring']['zh-cn'] = "中国回铃音";
+
+$text['label-cy-ring']['en-us'] = "cy-ring";
+$text['label-cy-ring']['en-gb'] = "cy-ring";
+$text['label-cy-ring']['zh-cn'] = "塞浦路斯回铃音";
+
+$text['label-cz-ring']['en-us'] = "cz-ring";
+$text['label-cz-ring']['en-gb'] = "cz-ring";
+$text['label-cz-ring']['zh-cn'] = "捷克回铃音";
+
+$text['label-de-ring']['en-us'] = "de-ring";
+$text['label-de-ring']['en-gb'] = "de-ring";
+$text['label-de-ring']['zh-cn'] = "德国回铃音";
+
+$text['label-dk-ring']['en-us'] = "dk-ring";
+$text['label-dk-ring']['en-gb'] = "dk-ring";
+$text['label-dk-ring']['zh-cn'] = "丹麦回铃音";
+
+$text['label-dz-ring']['en-us'] = "dz-ring";
+$text['label-dz-ring']['en-gb'] = "dz-ring";
+$text['label-dz-ring']['zh-cn'] = "阿尔及利亚回铃音";
+
+$text['label-eg-ring']['en-us'] = "eg-ring";
+$text['label-eg-ring']['en-gb'] = "eg-ring";
+$text['label-eg-ring']['zh-cn'] = "埃及回铃音";
+
+$text['label-fi-ring']['en-us'] = "fi-ring";
+$text['label-fi-ring']['en-gb'] = "fi-ring";
+$text['label-fi-ring']['zh-cn'] = "芬兰回铃音";
+
+$text['label-hk-ring']['en-us'] = "hk-ring";
+$text['label-hk-ring']['en-gb'] = "hk-ring";
+$text['label-hk-ring']['zh-cn'] = "中国香港回铃音";
+
+$text['label-hu-ring']['en-us'] = "hu-ring";
+$text['label-hu-ring']['en-gb'] = "hu-ring";
+$text['label-hu-ring']['zh-cn'] = "匈牙利回铃音";
+
+$text['label-il-ring']['en-us'] = "il-ring";
+$text['label-il-ring']['en-gb'] = "il-ring";
+$text['label-il-ring']['zh-cn'] = "以色列回铃音";
+
+$text['label-in-ring']['en-us'] = "in-ring";
+$text['label-in-ring']['en-gb'] = "in-ring";
+$text['label-in-ring']['zh-cn'] = "印度回铃音";
+
+$text['label-jp-ring']['en-us'] = "jp-ring";
+$text['label-jp-ring']['en-gb'] = "jp-ring";
+$text['label-jp-ring']['zh-cn'] = "日本回铃音";
+
+$text['label-ko-ring']['en-us'] = "ko-ring";
+$text['label-ko-ring']['en-gb'] = "ko-ring";
+$text['label-ko-ring']['zh-cn'] = "KO 回铃音";
+
+$text['label-pk-ring']['en-us'] = "pk-ring";
+$text['label-pk-ring']['en-gb'] = "pk-ring";
+$text['label-pk-ring']['zh-cn'] = "巴基斯坦回铃音";
+
+$text['label-pl-ring']['en-us'] = "pl-ring";
+$text['label-pl-ring']['en-gb'] = "pl-ring";
+$text['label-pl-ring']['zh-cn'] = "波兰回铃音";
+
+$text['label-ro-ring']['en-us'] = "ro-ring";
+$text['label-ro-ring']['en-gb'] = "ro-ring";
+$text['label-ro-ring']['zh-cn'] = "罗马尼亚回铃音";
+
+$text['label-rs-ring']['en-us'] = "rs-ring";
+$text['label-rs-ring']['en-gb'] = "rs-ring";
+$text['label-rs-ring']['zh-cn'] = "塞尔维亚回铃音";
+
+$text['label-sa-ring']['en-us'] = "sa-ring";
+$text['label-sa-ring']['en-gb'] = "sa-ring";
+$text['label-sa-ring']['zh-cn'] = "沙特阿拉伯回铃音";
+
+$text['label-tr-ring']['en-us'] = "tr-ring";
+$text['label-tr-ring']['en-gb'] = "tr-ring";
+$text['label-tr-ring']['zh-cn'] = "土耳其回铃音";
+
+$text['label-bong-ring']['en-us'] = "bong-ring";
+$text['label-bong-ring']['en-gb'] = "bong-ring";
+$text['label-bong-ring']['zh-cn'] = "Bong 回铃音";

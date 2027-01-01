@@ -23,7 +23,7 @@ $text['title-sys-status']['ru-ru'] = "Статус Системы";
 $text['title-sys-status']['sv-se'] = "System Status";
 $text['title-sys-status']['uk-ua'] = "Стан системи ";
 $text['title-sys-status']['tr-tr'] = "Sistem durumu";
-$text['title-sys-status']['zh-cn'] = "系统状况";
+$text['title-sys-status']['zh-cn'] = "系统状态";
 $text['title-sys-status']['ja-jp'] = "システムステータス";
 $text['title-sys-status']['ko-kr'] = "시스템 상태";
 
@@ -131,7 +131,7 @@ $text['title-memcache']['ru-ru'] = "Информация о кеш памяти"
 $text['title-memcache']['sv-se'] = "Memcache Information ";
 $text['title-memcache']['uk-ua'] = "Інформація про кеш-пам'ять ";
 $text['title-memcache']['tr-tr'] = "Memcache Bilgileri";
-$text['title-memcache']['zh-cn'] = "内存缓存信息";
+$text['title-memcache']['zh-cn'] = "Memcache 信息";
 $text['title-memcache']['ja-jp'] = "Memcache 情報";
 $text['title-memcache']['ko-kr'] = "Memcache 정보";
 
@@ -185,7 +185,7 @@ $text['title-drive']['ru-ru'] = "Сведения о дисках";
 $text['title-drive']['sv-se'] = "Enhetsinformation";
 $text['title-drive']['uk-ua'] = "Інформація про привід ";
 $text['title-drive']['tr-tr'] = "Sürücü Bilgileri";
-$text['title-drive']['zh-cn'] = "驱动信息";
+$text['title-drive']['zh-cn'] = "磁盘信息";
 $text['title-drive']['ja-jp'] = "ドライブ情報";
 $text['title-drive']['ko-kr'] = "드라이브 정보";
 
@@ -293,7 +293,7 @@ $text['label-running']['ru-ru'] = "Запущено";
 $text['label-running']['sv-se'] = "Löpning";
 $text['label-running']['uk-ua'] = "Запущено";
 $text['label-running']['tr-tr'] = "Koşma";
-$text['label-running']['zh-cn'] = "跑步";
+$text['label-running']['zh-cn'] = "运行中";
 $text['label-running']['ja-jp'] = "ランニング";
 $text['label-running']['ko-kr'] = "달리기";
 
@@ -319,7 +319,7 @@ $text['label-yes']['ru-ru'] = "Да";
 $text['label-yes']['sv-se'] = "Ja";
 $text['label-yes']['uk-ua'] = "Так";
 $text['label-yes']['tr-tr'] = "Evet";
-$text['label-yes']['zh-cn'] = "是的";
+$text['label-yes']['zh-cn'] = "是";
 $text['label-yes']['ja-jp'] = "はい";
 $text['label-yes']['ko-kr'] = "예";
 
@@ -345,7 +345,7 @@ $text['label-no']['ru-ru'] = "Нет";
 $text['label-no']['sv-se'] = "Nej";
 $text['label-no']['uk-ua'] = "Ні";
 $text['label-no']['tr-tr'] = "HAYIR";
-$text['label-no']['zh-cn'] = "不";
+$text['label-no']['zh-cn'] = "否";
 $text['label-no']['ja-jp'] = "いいえ";
 $text['label-no']['ko-kr'] = "아니요";
 
@@ -399,7 +399,7 @@ $text['label-kernel']['ru-ru'] = "ядро";
 $text['label-kernel']['sv-se'] = "Kärna";
 $text['label-kernel']['uk-ua'] = "Ядро";
 $text['label-kernel']['tr-tr'] = "Çekirdek";
-$text['label-kernel']['zh-cn'] = "核心";
+$text['label-kernel']['zh-cn'] = "内核";
 $text['label-kernel']['ja-jp'] = "カーネル";
 $text['label-kernel']['ko-kr'] = "핵심";
 
@@ -426,7 +426,7 @@ $text['label-uptime']['ru-ru'] = "Время работы";
 $text['label-uptime']['sv-se'] = "Drifttid";
 $text['label-uptime']['uk-ua'] = "Час працювання";
 $text['label-uptime']['tr-tr'] = "Çalışma süresi";
-$text['label-uptime']['zh-cn'] = "运行时间";
+$text['label-uptime']['zh-cn'] = "运行时长";
 $text['label-uptime']['ja-jp'] = "稼働時間";
 $text['label-uptime']['ko-kr'] = "작동 시간";
 
@@ -480,7 +480,7 @@ $text['label-git_info']['ru-ru'] = "Информация о Git";
 $text['label-git_info']['sv-se'] = "Git Information";
 $text['label-git_info']['uk-ua'] = "Гіт інформація";
 $text['label-git_info']['tr-tr'] = "Git Bilgileri";
-$text['label-git_info']['zh-cn'] = "Git 资讯";
+$text['label-git_info']['zh-cn'] = "Git 信息";
 $text['label-git_info']['ja-jp'] = "Git情報";
 $text['label-git_info']['ko-kr'] = "힘내 정보";
 
@@ -534,7 +534,7 @@ $text['label-switch']['ru-ru'] = "FreeSwitch";
 $text['label-switch']['sv-se'] = "Switch";
 $text['label-switch']['uk-ua'] = "перемикач";
 $text['label-switch']['tr-tr'] = "Anahtar";
-$text['label-switch']['zh-cn'] = "转变";
+$text['label-switch']['zh-cn'] = "交换机";
 $text['label-switch']['ja-jp'] = "スイッチ";
 $text['label-switch']['ko-kr'] = "스위치";
 
@@ -615,7 +615,7 @@ $text['label-git_commit']['ru-ru'] = "Фиксация";
 $text['label-git_commit']['sv-se'] = "Commit";
 $text['label-git_commit']['uk-ua'] = "здійснити";
 $text['label-git_commit']['tr-tr'] = "İşlemek";
-$text['label-git_commit']['zh-cn'] = "犯罪";
+$text['label-git_commit']['zh-cn'] = "提交";
 $text['label-git_commit']['ja-jp'] = "専念";
 $text['label-git_commit']['ko-kr'] = "저지르다";
 
@@ -642,7 +642,7 @@ $text['label-git_origin']['ru-ru'] = "Происхождение";
 $text['label-git_origin']['sv-se'] = "Ursprung";
 $text['label-git_origin']['uk-ua'] = "походження";
 $text['label-git_origin']['tr-tr'] = "Menşei";
-$text['label-git_origin']['zh-cn'] = "起源";
+$text['label-git_origin']['zh-cn'] = "远程仓库（origin）";
 $text['label-git_origin']['ja-jp'] = "元";
 $text['label-git_origin']['ko-kr'] = "기원";
 
@@ -669,7 +669,7 @@ $text['label-git_status']['ru-ru'] = "Статус";
 $text['label-git_status']['sv-se'] = "Status";
 $text['label-git_status']['uk-ua'] = "Статус";
 $text['label-git_status']['tr-tr'] = "Durum";
-$text['label-git_status']['zh-cn'] = "地位";
+$text['label-git_status']['zh-cn'] = "状态";
 $text['label-git_status']['ja-jp'] = "スターテス";
 $text['label-git_status']['ko-kr'] = "상태";
 
@@ -696,7 +696,7 @@ $text['label-database_connections']['ru-ru'] = "Соединения";
 $text['label-database_connections']['sv-se'] = "Anslutningar";
 $text['label-database_connections']['uk-ua'] = "Зв'язки";
 $text['label-database_connections']['tr-tr'] = "Bağlantılar";
-$text['label-database_connections']['zh-cn'] = "连接";
+$text['label-database_connections']['zh-cn'] = "连接数";
 $text['label-database_connections']['ja-jp'] = "接続";
 $text['label-database_connections']['ko-kr'] = "사이";
 
@@ -723,7 +723,7 @@ $text['label-memcache_status']['ru-ru'] = "Статус кеш памяти";
 $text['label-memcache_status']['sv-se'] = "Memcache Status ";
 $text['label-memcache_status']['uk-ua'] = "Стан кеш-пам'яті";
 $text['label-memcache_status']['tr-tr'] = "Memcache Durumu";
-$text['label-memcache_status']['zh-cn'] = "内存缓存状态";
+$text['label-memcache_status']['zh-cn'] = "Memcache 状态";
 $text['label-memcache_status']['ja-jp'] = "Memcache のステータス";
 $text['label-memcache_status']['ko-kr'] = "Memcache 상태";
 
@@ -777,7 +777,7 @@ $text['label-drive-percent']['ru-ru'] = "Процент свободных";
 $text['label-drive-percent']['sv-se'] = "Procent Ledigt";
 $text['label-drive-percent']['uk-ua'] = "Відсоток вільного";
 $text['label-drive-percent']['tr-tr'] = "Yüzde Ücretsiz";
-$text['label-drive-percent']['zh-cn'] = "免费百分比";
+$text['label-drive-percent']['zh-cn'] = "可用空间占比";
 $text['label-drive-percent']['ja-jp'] = "空き率";
 $text['label-drive-percent']['ko-kr'] = "퍼센트 무료";
 
@@ -858,7 +858,7 @@ $text['label-drive']['ru-ru'] = "Объем дискового простран�
 $text['label-drive']['sv-se'] = "Enhetsutrymme";
 $text['label-drive']['uk-ua'] = "Диски";
 $text['label-drive']['tr-tr'] = "Sürücü Alanı";
-$text['label-drive']['zh-cn'] = "驱动器空间";
+$text['label-drive']['zh-cn'] = "磁盘空间";
 $text['label-drive']['ja-jp'] = "ドライブ容量";
 $text['label-drive']['ko-kr'] = "드라이브 공간";
 
@@ -885,7 +885,7 @@ $text['label-cpu']['ru-ru'] = "Статус процессора";
 $text['label-cpu']['sv-se'] = "CPU Status";
 $text['label-cpu']['uk-ua'] = "Стан процесора ";
 $text['label-cpu']['tr-tr'] = "CPU Durumu";
-$text['label-cpu']['zh-cn'] = "CPU 现况";
+$text['label-cpu']['zh-cn'] = "CPU 状态";
 $text['label-cpu']['ja-jp'] = "CPU ステータス";
 $text['label-cpu']['ko-kr'] = "CPU 상태";
 
@@ -913,7 +913,7 @@ $text['label-cpu_usage']['ru-ru'] = "Использование CPU";
 $text['label-cpu_usage']['sv-se'] = "processor Usage";
 $text['label-cpu_usage']['uk-ua'] = "Використання процесора";
 $text['label-cpu_usage']['tr-tr'] = "CPU kullanımı";
-$text['label-cpu_usage']['zh-cn'] = "CPU使用率";
+$text['label-cpu_usage']['zh-cn'] = "CPU 使用率";
 $text['label-cpu_usage']['ja-jp'] = "CPU使用率";
 $text['label-cpu_usage']['ko-kr'] = "CPU 사용량";
 
@@ -940,7 +940,7 @@ $text['label-cpu_cores']['ru-ru'] = "Ядра процессора";
 $text['label-cpu_cores']['sv-se'] = "CPU-kärnor";
 $text['label-cpu_cores']['uk-ua'] = "Ядра ЦП";
 $text['label-cpu_cores']['tr-tr'] = "CPU Çekirdekleri";
-$text['label-cpu_cores']['zh-cn'] = "CPU 站点地图";
+$text['label-cpu_cores']['zh-cn'] = "CPU 核心数";
 $text['label-cpu_cores']['ja-jp'] = "CPUのサイトマップ";
 $text['label-cpu_cores']['ko-kr'] = "CPU의 사이트맵";
 
@@ -1020,7 +1020,7 @@ $text['header-sys-status']['ru-ru'] = "Статус Системы";
 $text['header-sys-status']['sv-se'] = "System Status";
 $text['header-sys-status']['uk-ua'] = "Стан системи ";
 $text['header-sys-status']['tr-tr'] = "Sistem durumu";
-$text['header-sys-status']['zh-cn'] = "系统状况";
+$text['header-sys-status']['zh-cn'] = "系统状态";
 $text['header-sys-status']['ja-jp'] = "システムステータス";
 $text['header-sys-status']['ko-kr'] = "시스템 상태";
 
@@ -1045,7 +1045,7 @@ $text['label-support']['ro-ro'] = "Informații de asistență";
 $text['label-support']['ru-ru'] = "Информация о поддержке";
 $text['label-support']['sv-se'] = "Supportinformation";
 $text['label-support']['uk-ua'] = "Інформація про підтримку";
-$text['label-support']['zh-cn'] = "支持信息";
+$text['label-support']['zh-cn'] = "技术支持信息";
 $text['label-support']['ja-jp'] = "サポート情報";
 $text['label-support']['ko-kr'] = "지원 정보";
 
@@ -1098,7 +1098,7 @@ $text['label-system_cpu_usage']['ru-ru'] = "Использование CPU";
 $text['label-system_cpu_usage']['sv-se'] = "processor Usage";
 $text['label-system_cpu_usage']['uk-ua'] = "Використання процесора";
 $text['label-system_cpu_usage']['tr-tr'] = "CPU kullanımı";
-$text['label-system_cpu_usage']['zh-cn'] = "CPU使用率";
+$text['label-system_cpu_usage']['zh-cn'] = "CPU 使用率";
 $text['label-system_cpu_usage']['ja-jp'] = "CPU使用率";
 $text['label-system_cpu_usage']['ko-kr'] = "CPU 사용량";
 
@@ -1174,7 +1174,10 @@ $text['label-system_status']['ru-ru'] = "Статус Системы";
 $text['label-system_status']['sv-se'] = "System Status";
 $text['label-system_status']['uk-ua'] = "Стан системи ";
 $text['label-system_status']['tr-tr'] = "Sistem durumu";
-$text['label-system_status']['zh-cn'] = "系统状况";
+$text['label-system_status']['zh-cn'] = "系统状态";
 $text['label-system_status']['ja-jp'] = "システムステータス";
 $text['label-system_status']['ko-kr'] = "시스템 상태";
 
+$text['label-system_cpu_status']['en-us'] = "System CPU Status";
+$text['label-system_cpu_status']['en-gb'] = "System CPU Status";
+$text['label-system_cpu_status']['zh-cn'] = "系统 CPU 状态";

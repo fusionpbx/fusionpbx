@@ -22,7 +22,7 @@ $text['title-2']['ro-ro'] = "Extensii active";
 $text['title-2']['ru-ru'] = "Активные внутренние номера";
 $text['title-2']['sv-se'] = "Aktiva anknytningar";
 $text['title-2']['uk-ua'] = "Активні розширення";
-$text['title-2']['zh-cn'] = "活动扩展";
+$text['title-2']['zh-cn'] = "在线分机";
 $text['title-2']['ja-jp'] = "アクティブな拡張機能";
 $text['title-2']['ko-kr'] = "활성 확장";
 
@@ -48,7 +48,7 @@ $text['title']['ro-ro'] = "Apeluri active";
 $text['title']['ru-ru'] = "Активные вызовы";
 $text['title']['sv-se'] = "Aktiva Samtal";
 $text['title']['uk-ua'] = "Активні дзвінки";
-$text['title']['zh-cn'] = "主动通话";
+$text['title']['zh-cn'] = "当前通话";
 $text['title']['ja-jp'] = "アクティブな通話";
 $text['title']['ko-kr'] = "활성 통화";
 
@@ -100,7 +100,7 @@ $text['label-stop']['ro-ro'] = "opri înregistrarea";
 $text['label-stop']['ru-ru'] = "остановить запись";
 $text['label-stop']['sv-se'] = "Stoppa inspelning";
 $text['label-stop']['uk-ua'] = "Зупинити запис";
-$text['label-stop']['zh-cn'] = "停止记录";
+$text['label-stop']['zh-cn'] = "停止录音";
 $text['label-stop']['ja-jp'] = "記録を停止する";
 $text['label-stop']['ko-kr'] = "기록 중지";
 
@@ -126,7 +126,7 @@ $text['label-status']['ro-ro'] = "stare";
 $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -152,7 +152,7 @@ $text['label-start']['ro-ro'] = "începe înregistrarea";
 $text['label-start']['ru-ru'] = "начать запись";
 $text['label-start']['sv-se'] = "Starta inspelning";
 $text['label-start']['uk-ua'] = "Запустити запис";
-$text['label-start']['zh-cn'] = "开始记录";
+$text['label-start']['zh-cn'] = "开始录音";
 $text['label-start']['ja-jp'] = "レコードを開始します";
 $text['label-start']['ko-kr'] = "기록 시작";
 
@@ -178,7 +178,7 @@ $text['label-secure']['ro-ro'] = "Sigur";
 $text['label-secure']['ru-ru'] = "Безопасный";
 $text['label-secure']['sv-se'] = "Skydda";
 $text['label-secure']['uk-ua'] = "Захищено";
-$text['label-secure']['zh-cn'] = "安全的";
+$text['label-secure']['zh-cn'] = "通话安全性";
 $text['label-secure']['ja-jp'] = "安全";
 $text['label-secure']['ko-kr'] = "안전한";
 
@@ -204,7 +204,7 @@ $text['label-refresh_pause']['ro-ro'] = "Întrerupeți reîmprospătarea";
 $text['label-refresh_pause']['ru-ru'] = "Приостановить обновление";
 $text['label-refresh_pause']['sv-se'] = "Paus Uppdatera";
 $text['label-refresh_pause']['uk-ua'] = "пауза Оновити";
-$text['label-refresh_pause']['zh-cn'] = "暂停刷新";
+$text['label-refresh_pause']['zh-cn'] = "暂停自动刷新";
 $text['label-refresh_pause']['ja-jp'] = "リフレッシュの一時停止";
 $text['label-refresh_pause']['ko-kr'] = "새로고침 일시중지";
 
@@ -230,7 +230,7 @@ $text['label-refresh_enable']['ro-ro'] = "Activați Reîmprospătare";
 $text['label-refresh_enable']['ru-ru'] = "Включить обновление";
 $text['label-refresh_enable']['sv-se'] = "Aktivera Uppdatering";
 $text['label-refresh_enable']['uk-ua'] = "включити Оновити";
-$text['label-refresh_enable']['zh-cn'] = "启用刷新";
+$text['label-refresh_enable']['zh-cn'] = "启用自动刷新";
 $text['label-refresh_enable']['ja-jp'] = "リフレッシュを有効にする";
 $text['label-refresh_enable']['ko-kr'] = "새로 고침 활성화";
 
@@ -256,7 +256,7 @@ $text['label-profile']['ro-ro'] = "Profil";
 $text['label-profile']['ru-ru'] = "Профиль";
 $text['label-profile']['sv-se'] = "Profil";
 $text['label-profile']['uk-ua'] = "Профіль";
-$text['label-profile']['zh-cn'] = "轮廓";
+$text['label-profile']['zh-cn'] = "配置";
 $text['label-profile']['ja-jp'] = "プロフィール";
 $text['label-profile']['ko-kr'] = "프로필";
 
@@ -282,7 +282,7 @@ $text['label-park-extension']['ro-ro'] = "Parc";
 $text['label-park-extension']['ru-ru'] = "Парковка";
 $text['label-park-extension']['sv-se'] = "Parkera";
 $text['label-park-extension']['uk-ua'] = "Паркувати";
-$text['label-park-extension']['zh-cn'] = "公园";
+$text['label-park-extension']['zh-cn'] = "呼叫驻留";
 $text['label-park-extension']['ja-jp'] = "公園";
 $text['label-park-extension']['ko-kr'] = "공원";
 
@@ -308,7 +308,7 @@ $text['label-park']['ro-ro'] = "parc";
 $text['label-park']['ru-ru'] = "парковка";
 $text['label-park']['sv-se'] = "parkera";
 $text['label-park']['uk-ua'] = "паркувати";
-$text['label-park']['zh-cn'] = "公园";
+$text['label-park']['zh-cn'] = "呼叫驻留";
 $text['label-park']['ja-jp'] = "公園";
 $text['label-park']['ko-kr'] = "공원";
 
@@ -360,7 +360,7 @@ $text['label-number']['ro-ro'] = "Număr";
 $text['label-number']['ru-ru'] = "Номер";
 $text['label-number']['sv-se'] = "Nummer";
 $text['label-number']['uk-ua'] = "Номер";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "号码";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -386,7 +386,7 @@ $text['label-message']['ro-ro'] = "Mesaj";
 $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "消息";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -412,7 +412,7 @@ $text['label-hangup']['ro-ro'] = "Rezistă";
 $text['label-hangup']['ru-ru'] = "Завершить";
 $text['label-hangup']['sv-se'] = "Avsluta";
 $text['label-hangup']['uk-ua'] = "Розірвати";
-$text['label-hangup']['zh-cn'] = "不挂断";
+$text['label-hangup']['zh-cn'] = "挂机";
 $text['label-hangup']['ja-jp'] = "ちょっとまって";
 $text['label-hangup']['ko-kr'] = "잠깐만";
 
@@ -464,7 +464,7 @@ $text['label-domain']['ro-ro'] = "Domeniu";
 $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -516,7 +516,7 @@ $text['label-created']['ro-ro'] = "Creată";
 $text['label-created']['ru-ru'] = "Создан";
 $text['label-created']['sv-se'] = "Skapad";
 $text['label-created']['uk-ua'] = "Створено";
-$text['label-created']['zh-cn'] = "已创建";
+$text['label-created']['zh-cn'] = "创建时间";
 $text['label-created']['ja-jp'] = "作成した";
 $text['label-created']['ko-kr'] = "만들어진";
 
@@ -542,7 +542,7 @@ $text['label-codec']['ro-ro'] = "Codec de citire/scriere";
 $text['label-codec']['ru-ru'] = "Кодек Чтение / Запись";
 $text['label-codec']['sv-se'] = "Läs/Skriv Codec";
 $text['label-codec']['uk-ua'] = "Кодеки читання/запису";
-$text['label-codec']['zh-cn'] = "读/写编解码器";
+$text['label-codec']['zh-cn'] = "接收／发送编解码器";
 $text['label-codec']['ja-jp'] = "読み取り/書き込みコーデック";
 $text['label-codec']['ko-kr'] = "읽기/쓰기 코덱";
 
@@ -568,7 +568,7 @@ $text['label-cid-number']['ro-ro'] = "Număr CID";
 $text['label-cid-number']['ru-ru'] = "CID Номер";
 $text['label-cid-number']['sv-se'] = "CID, nummerspresentation";
 $text['label-cid-number']['uk-ua'] = "CID Номер";
-$text['label-cid-number']['zh-cn'] = "来电号码";
+$text['label-cid-number']['zh-cn'] = "主叫号码";
 $text['label-cid-number']['ja-jp'] = "CID番号";
 $text['label-cid-number']['ko-kr'] = "CID 번호";
 
@@ -594,7 +594,7 @@ $text['label-cid-name']['ro-ro'] = "Nume CID";
 $text['label-cid-name']['ru-ru'] = "CID Имя";
 $text['label-cid-name']['sv-se'] = "CID namnpresentation";
 $text['label-cid-name']['uk-ua'] = "CID Ім’я";
-$text['label-cid-name']['zh-cn'] = "客户ID名称";
+$text['label-cid-name']['zh-cn'] = "主叫名称";
 $text['label-cid-name']['ja-jp'] = "CID名";
 $text['label-cid-name']['ko-kr'] = "CID 이름";
 
@@ -646,7 +646,7 @@ $text['label-eavesdrop']['ro-ro'] = "Trage cu urechea";
 $text['label-eavesdrop']['ru-ru'] = "Подслушивать";
 $text['label-eavesdrop']['sv-se'] = "Medlyssning";
 $text['label-eavesdrop']['uk-ua'] = "підслуховувати";
-$text['label-eavesdrop']['zh-cn'] = "窃听";
+$text['label-eavesdrop']['zh-cn'] = "监听";
 $text['label-eavesdrop']['ja-jp'] = "盗聴";
 $text['label-eavesdrop']['ko-kr'] = "엿듣다";
 
@@ -673,7 +673,7 @@ $text['label-duration']['ru-ru'] = "Продолжительность";
 $text['label-duration']['sv-se'] = "Samtalstid";
 $text['label-duration']['uk-ua'] = "Тривалість";
 $text['label-duration']['tr-tr'] = "Süre";
-$text['label-duration']['zh-cn'] = "期间";
+$text['label-duration']['zh-cn'] = "时长";
 $text['label-duration']['ja-jp'] = "間隔";
 $text['label-duration']['ko-kr'] = "지속";
 
@@ -699,7 +699,7 @@ $text['description-2']['ro-ro'] = "Utilizați aceasta pentru a vizualiza toate e
 $text['description-2']['ru-ru'] = "Используйте для просмотра всех внутренних номеров и мониторинга и взаимодействия с активными вызовами.";
 $text['description-2']['sv-se'] = "Använd detta för att se alla anknytningar och monitorera och hantera aktiva samtal.";
 $text['description-2']['uk-ua'] = "Використовуйте це, щоб переглянути всі розширення, контролювати і взаємодіяти з активними викликами.";
-$text['description-2']['zh-cn'] = "使用它来查看所有分机并监控活动呼叫并与之交互。";
+$text['description-2']['zh-cn'] = "查看所有分机，监控和管理当前通话。";
 $text['description-2']['ja-jp'] = "これを使用して、すべての内線を表示し、アクティブな通話を監視および対話します。";
 $text['description-2']['ko-kr'] = "이를 사용하여 모든 내선을 보고 활성 통화를 모니터링하고 상호 작용합니다.";
 
@@ -725,7 +725,7 @@ $text['description']['ro-ro'] = "Utilizați aceasta pentru a monitoriza și a in
 $text['description']['ru-ru'] = "Используйте для отслеживания и взаимодействия с активными вызовами.";
 $text['description']['sv-se'] = "Använd detta för att monitorera och hantera aktiva samtal.";
 $text['description']['uk-ua'] = "Використовуйте це, щоб контролювати і взаємодіяти з активними викликами.";
-$text['description']['zh-cn'] = "使用它来监视活动呼叫并与之交互。";
+$text['description']['zh-cn'] = "监控和管理当前通话。";
 $text['description']['ja-jp'] = "これを使用して、アクティブな通話を監視し、対話します。";
 $text['description']['ko-kr'] = "이를 사용하여 활성 통화를 모니터링하고 상호 작용합니다.";
 
@@ -751,7 +751,7 @@ $text['description-eavesdrop_destination']['ro-ro'] = "Selectați Destinația Ea
 $text['description-eavesdrop_destination']['ru-ru'] = "Выберите подслушивание пункта назначения";
 $text['description-eavesdrop_destination']['sv-se'] = "Välj Medlyssning Destination";
 $text['description-eavesdrop_destination']['uk-ua'] = "Виберіть пункт призначення підслуховувати";
-$text['description-eavesdrop_destination']['zh-cn'] = "选择窃听目的地";
+$text['description-eavesdrop_destination']['zh-cn'] = "选择用于监听的分机";
 $text['description-eavesdrop_destination']['ja-jp'] = "盗聴先を選択";
 $text['description-eavesdrop_destination']['ko-kr'] = "도청 대상 선택";
 
@@ -777,12 +777,12 @@ $text['confirm-socket']['ro-ro'] = "Conexiunea la Event Socket a eșuat.";
 $text['confirm-socket']['ru-ru'] = "Не удалось подключиться к сокету событий.";
 $text['confirm-socket']['sv-se'] = "Anslutning till 'Event Socket' misslyckades";
 $text['confirm-socket']['uk-ua'] = "Помилка підключення до сокета подій";
-$text['confirm-socket']['zh-cn'] = "与事件套接字的连接失败。";
+$text['confirm-socket']['zh-cn'] = "连接事件套接字失败。";
 $text['confirm-socket']['ja-jp'] = "イベントソケットへの接続に失敗しました。";
 $text['confirm-socket']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
-$text['confirm-hangup']['en-us'] = "Do you really want to hangup this call?";
-$text['confirm-hangup']['en-gb'] = "Do you really want to hangup this call?";
+$text['confirm-hangup']['en-us'] = "Do you really want to hang up this call?";
+$text['confirm-hangup']['en-gb'] = "Do you really want to hang up this call?";
 $text['confirm-hangup']['ar-eg'] = "هل تريد حقًا إنهاء المكالمة؟";
 $text['confirm-hangup']['de-at'] = "Wollen Sie dieses Gespräch wirklich beenden?";
 $text['confirm-hangup']['de-ch'] = "Wollen Sie dieses Gespräch wirklich beenden?";
@@ -803,7 +803,7 @@ $text['confirm-hangup']['ro-ro'] = "Chiar vrei să închizi acest apel?";
 $text['confirm-hangup']['ru-ru'] = "Вы действительно хотите завершить вызов?";
 $text['confirm-hangup']['sv-se'] = "Vill du verkligen avsluta detta samtal";
 $text['confirm-hangup']['uk-ua'] = "Ви дійсно бажаєте розірвати дзвінок?";
-$text['confirm-hangup']['zh-cn'] = "你真的要挂断这个电话吗？";
+$text['confirm-hangup']['zh-cn'] = "确定要挂断此通话吗？";
 $text['confirm-hangup']['ja-jp'] = "本当にこの電話を切りますか?";
 $text['confirm-hangup']['ko-kr'] = "이 전화를 끊으시겠습니까?";
 
@@ -829,12 +829,12 @@ $text['confirm-eavesdrop']['ro-ro'] = "Chiar vrei să asculti cu urechea la aces
 $text['confirm-eavesdrop']['ru-ru'] = "Вы действительно хотите подслушать этот звонок?";
 $text['confirm-eavesdrop']['sv-se'] = "Vill du verkligen avlyssna det här samtalet?";
 $text['confirm-eavesdrop']['uk-ua'] = "Ви дійсно хочете підслухати цей дзвінок?";
-$text['confirm-eavesdrop']['zh-cn'] = "你真的想窃听这个电话吗？";
+$text['confirm-eavesdrop']['zh-cn'] = "确定要监听此通话吗？";
 $text['confirm-eavesdrop']['ja-jp'] = "本当にこの通話を盗聴したいですか?";
 $text['confirm-eavesdrop']['ko-kr'] = "정말로 이 통화를 엿듣고 싶으신가요?";
 
-$text['confirm-hangups']['en-us'] = "Do you really want to hangup these calls?";
-$text['confirm-hangups']['en-gb'] = "Do you really want to hangup these calls?";
+$text['confirm-hangups']['en-us'] = "Do you really want to hang up these calls?";
+$text['confirm-hangups']['en-gb'] = "Do you really want to hang up these calls?";
 $text['confirm-hangups']['ar-eg'] = "هل تريد حقًا إنهاء هذه المكالمات؟";
 $text['confirm-hangups']['de-at'] = "Wollen Sie dieses Gespräch wirklich beenden?";
 $text['confirm-hangups']['de-ch'] = "Wollen Sie dieses Gespräch wirklich beenden?";
@@ -855,7 +855,7 @@ $text['confirm-hangups']['ro-ro'] = "Chiar vrei să închizi aceste apeluri?";
 $text['confirm-hangups']['ru-ru'] = "Вы действительно хотите завершить вызов?";
 $text['confirm-hangups']['sv-se'] = "Vill du verkligen avsluta detta samtal";
 $text['confirm-hangups']['uk-ua'] = "Ви дійсно бажаєте розірвати дзвінок?";
-$text['confirm-hangups']['zh-cn'] = "您真的要挂断这些电话吗？";
+$text['confirm-hangups']['zh-cn'] = "确定要挂断这些通话吗？";
 $text['confirm-hangups']['ja-jp'] = "本当に電話を切ってもいいですか?";
 $text['confirm-hangups']['ko-kr'] = "이 전화를 끊으시겠습니까?";
 
@@ -881,7 +881,7 @@ $text['check-onbreak-status']['ro-ro'] = "In pauza";
 $text['check-onbreak-status']['ru-ru'] = "Перерыв";
 $text['check-onbreak-status']['sv-se'] = "På Rast";
 $text['check-onbreak-status']['uk-ua'] = "На перерві";
-$text['check-onbreak-status']['zh-cn'] = "休息时";
+$text['check-onbreak-status']['zh-cn'] = "小休";
 $text['check-onbreak-status']['ja-jp'] = "休んで";
 $text['check-onbreak-status']['ko-kr'] = "쉬는 중";
 
@@ -907,7 +907,7 @@ $text['check-loggedout-status']['ro-ro'] = "Delogat";
 $text['check-loggedout-status']['ru-ru'] = "Не в сети";
 $text['check-loggedout-status']['sv-se'] = "Utloggad";
 $text['check-loggedout-status']['uk-ua'] = "Вийшов";
-$text['check-loggedout-status']['zh-cn'] = "登出";
+$text['check-loggedout-status']['zh-cn'] = "已签出";
 $text['check-loggedout-status']['ja-jp'] = "ログアウトしました";
 $text['check-loggedout-status']['ko-kr'] = "로그아웃됨";
 
@@ -933,7 +933,7 @@ $text['check-do-not-disturb-status']['ro-ro'] = "Nu deranjați";
 $text['check-do-not-disturb-status']['ru-ru'] = "Не беспокоить (DND)";
 $text['check-do-not-disturb-status']['sv-se'] = "Stör ej";
 $text['check-do-not-disturb-status']['uk-ua'] = "Не турбувати";
-$text['check-do-not-disturb-status']['zh-cn'] = "请勿打扰";
+$text['check-do-not-disturb-status']['zh-cn'] = "免打扰";
 $text['check-do-not-disturb-status']['ja-jp'] = "邪魔しないでください";
 $text['check-do-not-disturb-status']['ko-kr'] = "방해하지 마";
 
@@ -959,7 +959,7 @@ $text['check-available-status']['ro-ro'] = "Disponibil";
 $text['check-available-status']['ru-ru'] = "Доступен";
 $text['check-available-status']['sv-se'] = "Anträffbar";
 $text['check-available-status']['uk-ua'] = "Доступний";
-$text['check-available-status']['zh-cn'] = "可用的";
+$text['check-available-status']['zh-cn'] = "就绪";
 $text['check-available-status']['ja-jp'] = "利用可能";
 $text['check-available-status']['ko-kr'] = "사용 가능";
 
@@ -985,7 +985,7 @@ $text['check-available-on-demand-status']['ro-ro'] = "Disponibil (la cerere)";
 $text['check-available-on-demand-status']['ru-ru'] = "Доступен (по требованию)";
 $text['check-available-on-demand-status']['sv-se'] = "Anträffbar (På Begäran)";
 $text['check-available-on-demand-status']['uk-ua'] = "Доступний (на вимогу)";
-$text['check-available-on-demand-status']['zh-cn'] = "可用（按需）";
+$text['check-available-on-demand-status']['zh-cn'] = "就绪（按需接听）";
 $text['check-available-on-demand-status']['ja-jp'] = "利用可能 (オンデマンド)";
 $text['check-available-on-demand-status']['ko-kr'] = "사용 가능(주문형)";
 
@@ -1011,7 +1011,7 @@ $text['button-show_all']['ro-ro'] = "Arata tot";
 $text['button-show_all']['ru-ru'] = "Показать все";
 $text['button-show_all']['sv-se'] = "Visa Allt";
 $text['button-show_all']['uk-ua'] = "Показати всі";
-$text['button-show_all']['zh-cn'] = "显示所有";
+$text['button-show_all']['zh-cn'] = "全部显示";
 $text['button-show_all']['ja-jp'] = "すべて表示する";
 $text['button-show_all']['ko-kr'] = "모두 보이기";
 
@@ -1037,7 +1037,7 @@ $text['message-calls_ended']['ro-ro'] = "Apeluri încheiate";
 $text['message-calls_ended']['ru-ru'] = "Вызовы завершены";
 $text['message-calls_ended']['sv-se'] = "Samtal avslutade";
 $text['message-calls_ended']['uk-ua'] = "Дзвінки завершено";
-$text['message-calls_ended']['zh-cn'] = "通话结束";
+$text['message-calls_ended']['zh-cn'] = "通话已结束";
 $text['message-calls_ended']['ja-jp'] = "通話が終了しました";
 $text['message-calls_ended']['ko-kr'] = "종료된 통화";
 

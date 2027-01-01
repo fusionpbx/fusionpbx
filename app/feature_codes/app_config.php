@@ -28,6 +28,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "查看系统已配置的功能码。";
 
 	//permission details
 		$y = 0;

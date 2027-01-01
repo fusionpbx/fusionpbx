@@ -50,7 +50,7 @@ $text['title-upgrade_schema']['ru-ru'] = "Схема обновления";
 $text['title-upgrade_schema']['sv-se'] = "Uppgraderingsschema";
 $text['title-upgrade_schema']['uk-ua'] = "Схема оновлення";
 $text['title-upgrade_schema']['tr-tr'] = "Yükseltme Şeması";
-$text['title-upgrade_schema']['zh-cn'] = "升级架构";
+$text['title-upgrade_schema']['zh-cn'] = "升级数据库结构";
 $text['title-upgrade_schema']['ja-jp'] = "アップグレードスキーマ";
 $text['title-upgrade_schema']['ko-kr'] = "업그레이드 스키마";
 
@@ -104,7 +104,7 @@ $text['option-true']['ru-ru'] = "Истинный";
 $text['option-true']['sv-se'] = "Ja";
 $text['option-true']['uk-ua'] = "правда";
 $text['option-true']['tr-tr'] = "Doğru";
-$text['option-true']['zh-cn'] = "真的";
+$text['option-true']['zh-cn'] = "是";
 $text['option-true']['ja-jp'] = "真実";
 $text['option-true']['ko-kr'] = "진실";
 
@@ -131,7 +131,7 @@ $text['option-false']['ru-ru'] = "ЛОЖЬ";
 $text['option-false']['sv-se'] = "Nej";
 $text['option-false']['uk-ua'] = "помилковий";
 $text['option-false']['tr-tr'] = "YANLIŞ";
-$text['option-false']['zh-cn'] = "错误的";
+$text['option-false']['zh-cn'] = "否";
 $text['option-false']['ja-jp'] = "間違い";
 $text['option-false']['ko-kr'] = "거짓";
 
@@ -158,7 +158,7 @@ $text['message-upgrade_permissions']['ru-ru'] = "Разрешения по ум�
 $text['message-upgrade_permissions']['sv-se'] = "Tillståndsinställningar återställda";
 $text['message-upgrade_permissions']['uk-ua'] = "Дозволи за замовчуванням відновлено";
 $text['message-upgrade_permissions']['tr-tr'] = "İzin Varsayılanları Geri Yüklendi";
-$text['message-upgrade_permissions']['zh-cn'] = "权限默认值已恢复";
+$text['message-upgrade_permissions']['zh-cn'] = "已恢复用户组的默认权限";
 $text['message-upgrade_permissions']['ja-jp'] = "許可デフォルトが復元されました";
 $text['message-upgrade_permissions']['ko-kr'] = "권한 기본값이 복원되었습니다";
 
@@ -185,7 +185,7 @@ $text['message-upgrade_source_scripts']['ru-ru'] = "Исходные файлы 
 $text['message-upgrade_source_scripts']['sv-se'] = "Källfiler och skript uppdaterade";
 $text['message-upgrade_source_scripts']['uk-ua'] = "Вихідні файли і сценарії оновлено";
 $text['message-upgrade_source_scripts']['tr-tr'] = "Kaynak Dosyaları ve Komut Dosyaları Güncellendi";
-$text['message-upgrade_source_scripts']['zh-cn'] = "源文件和脚本已更新";
+$text['message-upgrade_source_scripts']['zh-cn'] = "已更新源文件和脚本";
 $text['message-upgrade_source_scripts']['ja-jp'] = "ソースファイルとスクリプトが更新されました";
 $text['message-upgrade_source_scripts']['ko-kr'] = "소스 파일 및 스크립트가 업데이트되었습니다";
 
@@ -266,7 +266,7 @@ $text['message-optional_apps_upgrade_source']['ru-ru'] = "Обновлены д�
 $text['message-optional_apps_upgrade_source']['sv-se'] = "Valfria programkällfiler uppdaterade";
 $text['message-optional_apps_upgrade_source']['uk-ua'] = "Оновлено додаткові вихідні файли програми";
 $text['message-optional_apps_upgrade_source']['tr-tr'] = "İsteğe Bağlı Uygulama Kaynak Dosyaları Güncellendi";
-$text['message-optional_apps_upgrade_source']['zh-cn'] = "更新了可选的应用程序源文件";
+$text['message-optional_apps_upgrade_source']['zh-cn'] = "可选应用的源文件已更新";
 $text['message-optional_apps_upgrade_source']['ja-jp'] = "オプションのアプリケーション ソース ファイルが更新されました";
 $text['message-optional_apps_upgrade_source']['ko-kr'] = "선택적 애플리케이션 소스 파일이 업데이트되었습니다.";
 
@@ -293,7 +293,7 @@ $text['message-optional_apps_upgrade_source_cli']['ru-ru'] = "Обновлено
 $text['message-optional_apps_upgrade_source_cli']['sv-se'] = "Uppdaterad";
 $text['message-optional_apps_upgrade_source_cli']['uk-ua'] = "Оновлено";
 $text['message-optional_apps_upgrade_source_cli']['tr-tr'] = "Güncellenmiş";
-$text['message-optional_apps_upgrade_source_cli']['zh-cn'] = "更新";
+$text['message-optional_apps_upgrade_source_cli']['zh-cn'] = "已更新";
 $text['message-optional_apps_upgrade_source_cli']['ja-jp'] = "更新しました";
 $text['message-optional_apps_upgrade_source_cli']['ko-kr'] = "업데이트됨";
 
@@ -347,7 +347,7 @@ $text['message-upgrade_schema']['ru-ru'] = "Схема проверена";
 $text['message-upgrade_schema']['sv-se'] = "Schema Verifierat";
 $text['message-upgrade_schema']['uk-ua'] = "Схеми перевірено";
 $text['message-upgrade_schema']['tr-tr'] = "Şema Doğrulandı";
-$text['message-upgrade_schema']['zh-cn'] = "架构已验证";
+$text['message-upgrade_schema']['zh-cn'] = "数据库结构已验证";
 $text['message-upgrade_schema']['ja-jp'] = "スキーマ検証済み";
 $text['message-upgrade_schema']['ko-kr'] = "스키마가 확인되었습니다";
 
@@ -374,7 +374,7 @@ $text['message-upgrade_menu']['ru-ru'] = "Меню по умолчанию во�
 $text['message-upgrade_menu']['sv-se'] = "Standard Meny Återställd";
 $text['message-upgrade_menu']['uk-ua'] = "Відновлено типові елементи меню";
 $text['message-upgrade_menu']['tr-tr'] = "Menü Varsayılanları Geri Yüklendi";
-$text['message-upgrade_menu']['zh-cn'] = "메뉴 기본값이 복원되었습니다";
+$text['message-upgrade_menu']['zh-cn'] = "已恢复默认菜单";
 $text['message-upgrade_menu']['ja-jp'] = "メニューのデフォルトが復元されました";
 $text['message-upgrade_menu']['ko-kr'] = "메뉴 기본값이 복원되었습니다";
 
@@ -401,7 +401,7 @@ $text['message-upgrade_apps']['ru-ru'] = "Выполнение настроек 
 $text['message-upgrade_apps']['sv-se'] = "App Standardinställningar Utförd";
 $text['message-upgrade_apps']['uk-ua'] = "Стандартні параметри програми виконано";
 $text['message-upgrade_apps']['tr-tr'] = "Yürütülen Uygulama Varsayılanları";
-$text['message-upgrade_apps']['zh-cn'] = "应用默认执行";
+$text['message-upgrade_apps']['zh-cn'] = "已执行应用默认设置脚本";
 $text['message-upgrade_apps']['ja-jp'] = "アプリのデフォルトが実行されました";
 $text['message-upgrade_apps']['ko-kr'] = "앱 기본값이 실행됨";
 
@@ -455,7 +455,7 @@ $text['message-optional_apps_upgrade_source_failed']['ru-ru'] = "Не удало
 $text['message-optional_apps_upgrade_source_failed']['sv-se'] = "Uppdatering av valfria appkällfiler misslyckades";
 $text['message-optional_apps_upgrade_source_failed']['uk-ua'] = "Помилка оновлення вихідних файлів додаткових програм";
 $text['message-optional_apps_upgrade_source_failed']['tr-tr'] = "İsteğe Bağlı Uygulama Kaynak Dosyaları Güncellemesi Başarısız Oldu";
-$text['message-optional_apps_upgrade_source_failed']['zh-cn'] = "可选应用程序源文件更新失败";
+$text['message-optional_apps_upgrade_source_failed']['zh-cn'] = "可选应用的源文件更新失败";
 $text['message-optional_apps_upgrade_source_failed']['ja-jp'] = "オプションのアプリのソース ファイルの更新に失敗しました";
 $text['message-optional_apps_upgrade_source_failed']['ko-kr'] = "선택적 앱 소스 파일 업데이트 실패";
 
@@ -482,7 +482,7 @@ $text['message-optional_apps_upgrade_source_failed_cli']['ru-ru'] = "Не уда
 $text['message-optional_apps_upgrade_source_failed_cli']['sv-se'] = "Uppdateringen misslyckades";
 $text['message-optional_apps_upgrade_source_failed_cli']['uk-ua'] = "Не вдалося оновити";
 $text['message-optional_apps_upgrade_source_failed_cli']['tr-tr'] = "Arızalı";
-$text['message-optional_apps_upgrade_source_failed_cli']['zh-cn'] = "更新失败";
+$text['message-optional_apps_upgrade_source_failed_cli']['zh-cn'] = "失败";
 $text['message-optional_apps_upgrade_source_failed_cli']['ja-jp'] = "アップデートに失敗しました";
 $text['message-optional_apps_upgrade_source_failed_cli']['ko-kr'] = "업데이트가 실패";
 
@@ -509,7 +509,7 @@ $text['login-message_text']['ru-ru'] = "Следите за проектом Fus
 $text['login-message_text']['sv-se'] = "Håll dig uppdaterad med de FusionPBX projektet genom att konfigurera dina inställningar i nytillkomna Notifications avsnitt , under Systemmenyn !";
 $text['login-message_text']['uk-ua'] = "Будьте в курсі проекту FusionPBX, налаштовуючи свої налаштування в нещодавно доданому <a href='/core/notifications/notification_edit.php'> сповіщення </a> Розділ, в меню системи!";
 $text['login-message_text']['tr-tr'] = "Sistem menüsü altına yeni eklenen <a href=''/core/notifications/notification_edit.php''>Bildirimler</a> bölümündeki tercihlerinizi yapılandırarak FusionPBX projesini takip edin!";
-$text['login-message_text']['zh-cn'] = "跟上FusionPBX项目，通过在系统菜单下的新添加的<a href=''/core/notification/notification_edit.php''> notifications中配置您的首选项</notification/notification_edit.php''> notifications </a>部分！";
+$text['login-message_text']['zh-cn'] = "前往“系统”菜单中新增的<a href=''/core/notifications/notification_edit.php''>通知</a>页面设置偏好，了解 FusionPBX 项目动态。";
 $text['login-message_text']['ja-jp'] = '新しく追加された <a href=""/core/notifications/notifications_edit.php">Notifications</a> セクションで設定することで FusionPBX プロジェクトを続けてください。';
 $text['login-message_text']['ko-kr'] = "시스템 메뉴에서 새로 추가 된 <a href=''/core/notifications/notification_edit.php'''php'' '> 알림 </a>에서 선호도를 구성하여 Fusionpbx 프로젝트를 유지하십시오!";
 
@@ -563,7 +563,7 @@ $text['label-optional_apps']['ru-ru'] = "Дополнительные прило
 $text['label-optional_apps']['sv-se'] = "Valfria appar";
 $text['label-optional_apps']['uk-ua'] = "Додаткові програми";
 $text['label-optional_apps']['tr-tr'] = "İsteğe Bağlı Uygulamalar";
-$text['label-optional_apps']['zh-cn'] = "可选应用程序";
+$text['label-optional_apps']['zh-cn'] = "可选应用";
 $text['label-optional_apps']['ja-jp'] = "オプションのアプリ";
 $text['label-optional_apps']['ko-kr'] = "선택적 앱";
 
@@ -590,7 +590,7 @@ $text['label-upgrade_schema']['ru-ru'] = "Схема базы данных";
 $text['label-upgrade_schema']['sv-se'] = "Databasschema";
 $text['label-upgrade_schema']['uk-ua'] = "Схема бази даних";
 $text['label-upgrade_schema']['tr-tr'] = "Veritabanı şeması";
-$text['label-upgrade_schema']['zh-cn'] = "数据库架构";
+$text['label-upgrade_schema']['zh-cn'] = "数据库结构";
 $text['label-upgrade_schema']['ja-jp'] = "データベーススキーマ";
 $text['label-upgrade_schema']['ko-kr'] = "데이터베이스 스키마";
 
@@ -617,7 +617,7 @@ $text['label-upgrade_permissions']['ru-ru'] = "Разрешения группы
 $text['label-upgrade_permissions']['sv-se'] = "Gruppbehörigheter";
 $text['label-upgrade_permissions']['uk-ua'] = "Права групи";
 $text['label-upgrade_permissions']['tr-tr'] = "Grup İzinleri";
-$text['label-upgrade_permissions']['zh-cn'] = "组权限";
+$text['label-upgrade_permissions']['zh-cn'] = "用户组权限";
 $text['label-upgrade_permissions']['ja-jp'] = "グループ権限";
 $text['label-upgrade_permissions']['ko-kr'] = "그룹 권한";
 
@@ -671,7 +671,7 @@ $text['message-updated_autoloader']['ru-ru'] = 'Обновленный авто�
 $text['message-updated_autoloader']['sv-se'] = 'Uppdaterad autoloader';
 $text['message-updated_autoloader']['uk-ua'] = 'Оновлений автозавантажувач';
 $text['message-updated_autoloader']['tr-tr'] = 'Güncellenmiş otomatik yükleyici';
-$text['message-updated_autoloader']['zh-cn'] = '更新的自动加载器';
+$text['message-updated_autoloader']['zh-cn'] = '自动加载器已更新';
 $text['message-updated_autoloader']['ja-jp'] = 'オートローダーの更新';
 $text['message-updated_autoloader']['ko-kr'] = '업데이트된 자동 로더';
 
@@ -698,7 +698,7 @@ $text['label-upgrade_menu']['ru-ru'] = "Меню по умолчанию";
 $text['label-upgrade_menu']['sv-se'] = "Meny förinställda";
 $text['label-upgrade_menu']['uk-ua'] = "Меню за замовчуванням";
 $text['label-upgrade_menu']['tr-tr'] = "Menü Varsayılanları";
-$text['label-upgrade_menu']['zh-cn'] = "菜单默认";
+$text['label-upgrade_menu']['zh-cn'] = "默认菜单";
 $text['label-upgrade_menu']['ja-jp'] = "メニューのデフォルト";
 $text['label-upgrade_menu']['ko-kr'] = "메뉴 기본값";
 
@@ -752,7 +752,7 @@ $text['label-upgrade_apps']['ru-ru'] = "Настройки приложения 
 $text['label-upgrade_apps']['sv-se'] = "Appens standardinställningar";
 $text['label-upgrade_apps']['uk-ua'] = "Додатки за замовчуванням";
 $text['label-upgrade_apps']['tr-tr'] = "Uygulama Varsayılanları";
-$text['label-upgrade_apps']['zh-cn'] = "应用程序默认设置";
+$text['label-upgrade_apps']['zh-cn'] = "应用默认设置";
 $text['label-upgrade_apps']['ja-jp'] = "アプリのデフォルト";
 $text['label-upgrade_apps']['ko-kr'] = "앱 기본값";
 
@@ -779,7 +779,7 @@ $text['label-upgrade_switch']['ru-ru'] = "Обновление коммутат�
 $text['label-upgrade_switch']['sv-se'] = "Uppgradera Switch";
 $text['label-upgrade_switch']['uk-ua'] = "Перемикач оновлення";
 $text['label-upgrade_switch']['tr-tr'] = "Anahtar Yükseltmesi";
-$text['label-upgrade_switch']['zh-cn'] = "切换升级";
+$text['label-upgrade_switch']['zh-cn'] = "交换机升级";
 $text['label-upgrade_switch']['ja-jp'] = "スイッチアップグレード";
 $text['label-upgrade_switch']['ko-kr'] = "스위치 업그레이드";
 
@@ -860,7 +860,7 @@ $text['label-table']['ru-ru'] = "Таблица";
 $text['label-table']['sv-se'] = "Tabell";
 $text['label-table']['uk-ua'] = "Таблиця";
 $text['label-table']['tr-tr'] = "Masa";
-$text['label-table']['zh-cn'] = "桌子";
+$text['label-table']['zh-cn'] = "表";
 $text['label-table']['ja-jp'] = "テーブル";
 $text['label-table']['ko-kr'] = "테이블";
 
@@ -887,7 +887,7 @@ $text['label-sql_changes']['ru-ru'] = "Изменения SQL";
 $text['label-sql_changes']['sv-se'] = "SQL Ändringar";
 $text['label-sql_changes']['uk-ua'] = "Зміни SQL";
 $text['label-sql_changes']['tr-tr'] = "SQL Değişiklikleri";
-$text['label-sql_changes']['zh-cn'] = "SQL更改";
+$text['label-sql_changes']['zh-cn'] = "SQL 变更";
 $text['label-sql_changes']['ja-jp'] = "SQLの変更";
 $text['label-sql_changes']['ko-kr'] = "SQL 변경";
 
@@ -914,7 +914,7 @@ $text['label-schema']['ru-ru'] = "Схема";
 $text['label-schema']['sv-se'] = "Schema";
 $text['label-schema']['uk-ua'] = "Схеми";
 $text['label-schema']['tr-tr'] = "Şema";
-$text['label-schema']['zh-cn'] = "架构";
+$text['label-schema']['zh-cn'] = "数据库结构";
 $text['label-schema']['ja-jp'] = "スキーマ";
 $text['label-schema']['ko-kr'] = "개요";
 
@@ -941,7 +941,7 @@ $text['label-no_changes']['ru-ru'] = "Без изменений";
 $text['label-no_changes']['sv-se'] = "Inga ändringar";
 $text['label-no_changes']['uk-ua'] = "Без змін";
 $text['label-no_changes']['tr-tr'] = "Değişiklik yok";
-$text['label-no_changes']['zh-cn'] = "没有更改";
+$text['label-no_changes']['zh-cn'] = "无变更";
 $text['label-no_changes']['ja-jp'] = "変更なし";
 $text['label-no_changes']['ko-kr'] = "변경 사항 없음";
 
@@ -968,7 +968,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -995,7 +995,7 @@ $text['label-exists']['ru-ru'] = "Существует";
 $text['label-exists']['sv-se'] = "Existerar";
 $text['label-exists']['uk-ua'] = "Існує";
 $text['label-exists']['tr-tr'] = "Var";
-$text['label-exists']['zh-cn'] = "存在";
+$text['label-exists']['zh-cn'] = "已存在";
 $text['label-exists']['ja-jp'] = "存在します";
 $text['label-exists']['ko-kr'] = "존재합니다";
 
@@ -1022,7 +1022,7 @@ $text['label-details']['ru-ru'] = "Детали";
 $text['label-details']['sv-se'] = "Detaljer";
 $text['label-details']['uk-ua'] = "Деталі";
 $text['label-details']['tr-tr'] = "Detaylar";
-$text['label-details']['zh-cn'] = "细节";
+$text['label-details']['zh-cn'] = "详细信息";
 $text['label-details']['ja-jp'] = "詳細";
 $text['label-details']['ko-kr'] = "세부";
 
@@ -1184,7 +1184,7 @@ $text['description-source_code_changes_found']['ru-ru'] = "Следующие ф
 $text['description-source_code_changes_found']['sv-se'] = "Följande källkodsfiler för APP_NAME har ändrats sedan du senast uppgraderade...";
 $text['description-source_code_changes_found']['uk-ua'] = "Наступні файли вихідного коду APP_NAME було змінено після останнього оновлення...";
 $text['description-source_code_changes_found']['tr-tr'] = "Aşağıdaki APP_NAME kaynak kodu dosyaları, son yükseltmenizden bu yana değiştirildi...";
-$text['description-source_code_changes_found']['zh-cn'] = "自您上次升级以来，以下 APP_NAME 源代码文件已更改...";
+$text['description-source_code_changes_found']['zh-cn'] = "自上次升级以来，APP_NAME 的以下源文件发生了变更…";
 $text['description-source_code_changes_found']['ja-jp'] = "次の APP_NAME ソース コード ファイルは、最後にアップグレードしてから変更されています...";
 $text['description-source_code_changes_found']['ko-kr'] = "마지막 업그레이드 이후 다음 APP_NAME 소스 코드 파일이 변경되었습니다.";
 
@@ -1211,7 +1211,7 @@ $text['description-source_code_no_changes_found']['ru-ru'] = "Никаких и�
 $text['description-source_code_no_changes_found']['sv-se'] = "Inga ändringar av källkoden för APP_NAME upptäcktes.";
 $text['description-source_code_no_changes_found']['uk-ua'] = "Змін вихідного коду APP_NAME не виявлено.";
 $text['description-source_code_no_changes_found']['tr-tr'] = "APP_NAME kaynak kodu değişikliği algılanmadı.";
-$text['description-source_code_no_changes_found']['zh-cn'] = "未检测到 APP_NAME 源代码更改。";
+$text['description-source_code_no_changes_found']['zh-cn'] = "未检测到 APP_NAME 的源代码变更。";
 $text['description-source_code_no_changes_found']['ja-jp'] = "APP_NAME ソース コードの変更は検出されませんでした。";
 $text['description-source_code_no_changes_found']['ko-kr'] = "APP_NAME 소스 코드 변경사항이 감지되지 않았습니다.";
 
@@ -1238,7 +1238,7 @@ $text['description-upgrade_source']['ru-ru'] = "Обновляет исходн�
 $text['description-upgrade_source']['sv-se'] = "Uppdaterar FusionPBX källfiler från respository.";
 $text['description-upgrade_source']['uk-ua'] = "Оновлення вихідних файлів  FusionPBX з репозиторію Subversion .";
 $text['description-upgrade_source']['tr-tr'] = "FusionPBX kaynak dosyalarını depodan günceller.";
-$text['description-upgrade_source']['zh-cn'] = "从存储库更新FusionPBX源文件。";
+$text['description-upgrade_source']['zh-cn'] = "从代码仓库更新 FusionPBX 源文件。";
 $text['description-upgrade_source']['ja-jp'] = "FusionPBXソースファイルをリポジトリから更新します。";
 $text['description-upgrade_source']['ko-kr'] = "저장소에서 Fusionpbx 소스 파일을 업데이트합니다.";
 
@@ -1319,7 +1319,7 @@ $text['description-upgrade_permissions']['ru-ru'] = "Восстанавлива�
 $text['description-upgrade_permissions']['sv-se'] = "Återställ standardrättigheter för grupper.";
 $text['description-upgrade_permissions']['uk-ua'] = "Відновлює дозволи групи за замовчуванням.";
 $text['description-upgrade_permissions']['tr-tr'] = "Varsayılan grup izinlerini geri yükler.";
-$text['description-upgrade_permissions']['zh-cn'] = "还原默认组权限。";
+$text['description-upgrade_permissions']['zh-cn'] = "恢复用户组的默认权限。";
 $text['description-upgrade_permissions']['ja-jp'] = "デフォルトのグループ許可を復元します。";
 $text['description-upgrade_permissions']['ko-kr'] = "기본 그룹 권한을 복원합니다.";
 
@@ -1373,7 +1373,7 @@ $text['label-header1']['ru-ru'] = 'Для этой опции необходим
 $text['label-header1']['sv-se'] = 'Root-konto eller sudo-konto måste användas för detta alternativ';
 $text['label-header1']['uk-ua'] = 'Для цієї опції необхідно використовувати обліковий запис root або sudo';
 $text['label-header1']['tr-tr'] = 'Bu seçenek için kök hesap veya sudo hesabı kullanılmalıdır';
-$text['label-header1']['zh-cn'] = '此选项必须使用 root 帐户或 sudo 帐户';
+$text['label-header1']['zh-cn'] = '此选项需要使用 root 账户或具有 sudo 权限的账户。';
 $text['label-header1']['ja-jp'] = 'このオプションにはルートアカウントまたはsudoアカウントを使用する必要があります';
 $text['label-header1']['ko-kr'] = '이 옵션에는 루트 계정 또는 sudo 계정을 사용해야 합니다.';
 
@@ -1400,7 +1400,7 @@ $text['label-header2']['ru-ru'] = 'Эта опция используется д
 $text['label-header2']['sv-se'] = 'Det här alternativet används för att återställa behörigheterna på filsystemet efter att ha kört kommandon med root-användarkontot';
 $text['label-header2']['uk-ua'] = 'Цей параметр використовується для скидання дозволів на файлову систему після виконання команд за допомогою облікового запису користувача root';
 $text['label-header2']['tr-tr'] = 'Bu seçenek, kök kullanıcı hesabını kullanarak komutları yürüttükten sonra dosya sistemindeki izinleri sıfırlamak için kullanılır';
-$text['label-header2']['zh-cn'] = '此选项用于在使用 root 用户帐户执行命令后重置文件系统的权限';
+$text['label-header2']['zh-cn'] = '使用 root 账户执行命令后，可用此选项重置文件系统权限。';
 $text['label-header2']['ja-jp'] = 'このオプションは、ルートユーザーアカウントを使用してコマンドを実行した後にファイルシステムの権限をリセットするために使用されます。';
 $text['label-header2']['ko-kr'] = '이 옵션은 root 사용자 계정을 사용하여 명령을 실행한 후 파일 시스템의 권한을 재설정하는 데 사용됩니다.';
 
@@ -1427,7 +1427,7 @@ $text['description-upgrade_menu']['ru-ru'] = "Восстанавливает э�
 $text['description-upgrade_menu']['sv-se'] = "Återställer standard objekt i den valda menyn.";
 $text['description-upgrade_menu']['uk-ua'] = "Відновлює типові елементи в обраному меню.";
 $text['description-upgrade_menu']['tr-tr'] = "Menüdeki varsayılan öğeleri geri yükler.";
-$text['description-upgrade_menu']['zh-cn'] = "恢复所选菜单中的默认项目。";
+$text['description-upgrade_menu']['zh-cn'] = "恢复默认菜单项。";
 $text['description-upgrade_menu']['ja-jp'] = "選択したメニューのデフォルトアイテムを復元します。";
 $text['description-upgrade_menu']['ko-kr'] = "선택한 메뉴에서 기본 항목을 복원합니다.";
 
@@ -1454,7 +1454,7 @@ $text['description-upgrade_data_types']['ru-ru'] = "Обнаруживает и 
 $text['description-upgrade_data_types']['sv-se'] = "Detekterar och uppdaterar inkorrekta fält datatyper.";
 $text['description-upgrade_data_types']['uk-ua'] = "Виявляє  і оновлює невірні типи даних полів.";
 $text['description-upgrade_data_types']['tr-tr'] = "Yanlış alan veri türlerini algılar ve günceller.";
-$text['description-upgrade_data_types']['zh-cn'] = "检测和更新错误的字段数据类型。";
+$text['description-upgrade_data_types']['zh-cn'] = "检测并修正有误的字段数据类型。";
 $text['description-upgrade_data_types']['ja-jp'] = "誤ったフィールドデータ型を検出して更新します。";
 $text['description-upgrade_data_types']['ko-kr'] = "잘못된 필드 데이터 유형을 감지하고 업데이트합니다.";
 
@@ -1481,7 +1481,7 @@ $text['description-upgrade_apps']['ru-ru'] = "Восстановить знач�
 $text['description-upgrade_apps']['sv-se'] = "Återställ programstandardinställningarna.";
 $text['description-upgrade_apps']['uk-ua'] = "Відновити стандартні налаштування застосунку.";
 $text['description-upgrade_apps']['tr-tr'] = "Uygulama varsayılan ayarlarını geri yükle.";
-$text['description-upgrade_apps']['zh-cn'] = "恢复应用程序的默认设置。";
+$text['description-upgrade_apps']['zh-cn'] = "恢复应用默认设置。";
 $text['description-upgrade_apps']['ja-jp'] = "アプリケーションのデフォルト設定を復元します。";
 $text['description-upgrade_apps']['ko-kr'] = "응용 프로그램의 기본 설정을 복원합니다.";
 
@@ -1508,7 +1508,7 @@ $text['description-upgrade_switch']['ru-ru'] = "Выполняет процед�
 $text['description-upgrade_switch']['sv-se'] = "Kör uppgraderingsväxlingsrutinen.";
 $text['description-upgrade_switch']['uk-ua'] = "Запускає процедуру перемикання оновлення.";
 $text['description-upgrade_switch']['tr-tr'] = "Yükseltme anahtarı rutinini çalıştırır.";
-$text['description-upgrade_switch']['zh-cn'] = "运行升级开关例程。";
+$text['description-upgrade_switch']['zh-cn'] = "执行交换机升级程序。";
 $text['description-upgrade_switch']['ja-jp'] = "アップグレードスイッチルーチンを実行します。";
 $text['description-upgrade_switch']['ko-kr'] = "업그레이드 스위치 루틴을 실행합니다.";
 
@@ -1535,7 +1535,7 @@ $text['description-upgrade']['ru-ru'] = "Выберите действия ни�
 $text['description-upgrade']['sv-se'] = "Välj de åtgärder nedan som du vill utföra.";
 $text['description-upgrade']['uk-ua'] = "Виберіть об’єкти для оновлення";
 $text['description-upgrade']['tr-tr'] = "Aşağıda gerçekleştirmek istediğiniz eylemleri seçin.";
-$text['description-upgrade']['zh-cn'] = "选择您希望执行的操作。";
+$text['description-upgrade']['zh-cn'] = "在下方选择要执行的操作。";
 $text['description-upgrade']['ja-jp'] = "実行する以下のアクションを選択します。";
 $text['description-upgrade']['ko-kr'] = "수행하려는 아래의 작업을 선택하십시오.";
 
@@ -1589,7 +1589,7 @@ $text['label-upgrade_services']['ru-ru'] = "Параметры услуг по �
 $text['label-upgrade_services']['sv-se'] = "Standardinställningar för tjänster";
 $text['label-upgrade_services']['uk-ua'] = "Стандартні налаштування сервісів";
 $text['label-upgrade_services']['tr-tr'] = "Hizmet Varsayılanları";
-$text['label-upgrade_services']['zh-cn'] = "服务默认设置";
+$text['label-upgrade_services']['zh-cn'] = "默认服务";
 $text['label-upgrade_services']['ja-jp'] = "サービスの既定値";
 $text['label-upgrade_services']['ko-kr'] = "서비스 기본 설정";
 
@@ -1643,7 +1643,7 @@ $text['label-restart_services']['ru-ru'] = "Перезапустить служ�
 $text['label-restart_services']['sv-se'] = "Starta om tjänster";
 $text['label-restart_services']['uk-ua'] = "Перезапустити сервіси";
 $text['label-restart_services']['tr-tr'] = "Hizmetleri Yeniden Başlat";
-$text['label-restart_services']['zh-cn'] = "重启服务";
+$text['label-restart_services']['zh-cn'] = "重新启动服务";
 $text['label-restart_services']['ja-jp'] = "サービスを再起動";
 $text['label-restart_services']['ko-kr'] = "서비스 다시 시작";
 
@@ -1670,7 +1670,7 @@ $text['description-restart_services']['ru-ru'] = 'Перезапустить в�
 $text['description-restart_services']['sv-se'] = 'Starta om alla tjänster.';
 $text['description-restart_services']['uk-ua'] = 'Перезапустити всі служби.';
 $text['description-restart_services']['tr-tr'] = 'Tüm hizmetleri yeniden başlatın.';
-$text['description-restart_services']['zh-cn'] = '重启所有服务。';
+$text['description-restart_services']['zh-cn'] = '重新启动所有服务。';
 $text['description-restart_services']['ja-jp'] = 'すべてのサービスを再起動します。';
 $text['description-restart_services']['ko-kr'] = '모든 서비스를 재시작합니다.';
 
@@ -1697,7 +1697,7 @@ $text['label-all_of_the_above']['ru-ru'] = "Все вышеперечислен�
 $text['label-all_of_the_above']['sv-se'] = "Alla ovanstående";
 $text['label-all_of_the_above']['uk-ua'] = "Все вищеперераховане";
 $text['label-all_of_the_above']['tr-tr'] = "Yukarıdakilerin hepsi";
-$text['label-all_of_the_above']['zh-cn'] = "上述所有的";
+$text['label-all_of_the_above']['zh-cn'] = "以上全部";
 $text['label-all_of_the_above']['ja-jp'] = "上記のすべて";
 $text['label-all_of_the_above']['ko-kr'] = "무엇보다도";
 
@@ -1751,12 +1751,12 @@ $text['label-main_software']['ru-ru'] = "Основное программное
 $text['label-main_software']['sv-se'] = "Huvudprogramvara";
 $text['label-main_software']['uk-ua'] = "Основне програмне забезпечення";
 $text['label-main_software']['tr-tr'] = "Ana Yazılım";
-$text['label-main_software']['zh-cn'] = "主软件";
+$text['label-main_software']['zh-cn'] = "主程序";
 $text['label-main_software']['ja-jp'] = "メインソフトウェア";
 $text['label-main_software']['ko-kr'] = "주요 소프트웨어";
 
-$text['description-main_software']['en-us'] = "Updates all external repositories.";
-$text['description-main_software']['en-gb'] = "Updates all external repositories.";
+$text['description-main_software']['en-us'] = "Updates the FusionPBX source code from the main repository.";
+$text['description-main_software']['en-gb'] = "Updates the FusionPBX source code from the main repository.";
 $text['description-main_software']['ar-eg'] = "يقوم بتحديث جميع مستودعات خارجية.";
 $text['description-main_software']['de-at'] = "Aktualisiert alle externen Repositorys.";
 $text['description-main_software']['de-ch'] = "Aktualisiert alle externen Repositorys.";
@@ -1778,7 +1778,7 @@ $text['description-main_software']['ru-ru'] = "Обновляет все вне�
 $text['description-main_software']['sv-se'] = "Uppdaterar alla externa databaser.";
 $text['description-main_software']['uk-ua'] = "Оновлює всі зовнішні репозиторії.";
 $text['description-main_software']['tr-tr'] = "Tüm dış depoları günceller.";
-$text['description-main_software']['zh-cn'] = "更新所有外部存储库。";
+$text['description-main_software']['zh-cn'] = "更新 FusionPBX 主仓库的源代码。";
 $text['description-main_software']['ja-jp'] = "すべての外部リポジトリを更新します。";
 $text['description-main_software']['ko-kr'] = "모든 외부 저장소를 업데이트합니다.";
 
@@ -1832,7 +1832,7 @@ $text['description-optional_applications']['ru-ru'] = "Обновляет все
 $text['description-optional_applications']['sv-se'] = "Uppdaterar alla externa arkiv som finns i apparna/mappen.";
 $text['description-optional_applications']['uk-ua'] = "Оновлює всі зовнішні сховища, знайдені в папці apps/.";
 $text['description-optional_applications']['tr-tr'] = "apps/ klasöründe bulunan tüm harici depoları günceller.";
-$text['description-optional_applications']['zh-cn'] = "更新 apps/ 文件夹中找到的所有外部存储库。";
+$text['description-optional_applications']['zh-cn'] = "更新可选应用的外部仓库。";
 $text['description-optional_applications']['ja-jp'] = "apps/ フォルダー内にあるすべての外部リポジトリを更新します。";
 $text['description-optional_applications']['ko-kr'] = "apps/ 폴더에 있는 모든 외부 저장소를 업데이트합니다.";
 
@@ -1913,7 +1913,7 @@ $text['description-update_auto_loader']['ru-ru'] = 'Обновляет файл 
 $text['description-update_auto_loader']['sv-se'] = 'Uppdaterar cachefilen för auto_loader för att inkludera alla nya klasser som lagts till i projektet';
 $text['description-update_auto_loader']['uk-ua'] = 'Оновлює файл кешу auto_loader, щоб включити всі нові класи, додані до проекту';
 $text['description-update_auto_loader']['tr-tr'] = 'Projeye eklenen tüm yeni sınıfları içerecek şekilde auto_loader önbellek dosyasını günceller';
-$text['description-update_auto_loader']['zh-cn'] = '更新 auto_loader 缓存文件以包含添加到项目中的任何新类';
+$text['description-update_auto_loader']['zh-cn'] = '更新 auto_loader 缓存文件，纳入项目中新增的类。';
 $text['description-update_auto_loader']['ja-jp'] = 'プロジェクトに追加された新しいクラスを含めるために auto_loader キャッシュ ファイルを更新します。';
 $text['description-update_auto_loader']['ko-kr'] = '프로젝트에 추가된 모든 새 클래스를 포함하도록 auto_loader 캐시 파일을 업데이트합니다.';
 
@@ -1940,7 +1940,7 @@ $text['label-reloaded_classes']['ru-ru'] = 'Перезагруженные кл�
 $text['label-reloaded_classes']['sv-se'] = 'Omladdade klasser';
 $text['label-reloaded_classes']['uk-ua'] = 'Перезавантажені класи';
 $text['label-reloaded_classes']['tr-tr'] = 'Yeniden yüklenen sınıflar';
-$text['label-reloaded_classes']['zh-cn'] = '重新加载的类';
+$text['label-reloaded_classes']['zh-cn'] = '类已重新加载';
 $text['label-reloaded_classes']['ja-jp'] = 'リロードされたクラス';
 $text['label-reloaded_classes']['ko-kr'] = '다시 로드된 클래스';
 
@@ -1967,7 +1967,7 @@ $text['label-updated_cache']['ru-ru'] = 'Обновлен кэш';
 $text['label-updated_cache']['sv-se'] = 'Uppdaterad cache';
 $text['label-updated_cache']['uk-ua'] = 'Оновлений кеш';
 $text['label-updated_cache']['tr-tr'] = 'Güncellenen önbellek';
-$text['label-updated_cache']['zh-cn'] = '更新缓存';
+$text['label-updated_cache']['zh-cn'] = '缓存已更新';
 $text['label-updated_cache']['ja-jp'] = 'キャッシュを更新しました';
 $text['label-updated_cache']['ko-kr'] = '캐시 업데이트됨';
 
@@ -1994,6 +1994,10 @@ $text['label-not_running_as_root']['ru-ru'] = 'Не пользователь roo
 $text['label-not_running_as_root']['sv-se'] = 'Inte root-användare - åtgärden hoppades över';
 $text['label-not_running_as_root']['uk-ua'] = 'Не root користувач - операцію пропущено';
 $text['label-not_running_as_root']['tr-tr'] = 'Kök kullanıcı değil - işlem atlandı';
-$text['label-not_running_as_root']['zh-cn'] = '非 root 用户 – 操作已跳过';
+$text['label-not_running_as_root']['zh-cn'] = '当前用户不是 root，已跳过此操作。';
 $text['label-not_running_as_root']['ja-jp'] = 'ルートユーザーではありません - 操作はスキップされました';
 $text['label-not_running_as_root']['ko-kr'] = '루트 사용자가 아닙니다. 작업이 건너뛰어졌습니다.';
+
+$text['header-message']['en-us'] = "Message";
+$text['header-message']['en-gb'] = "Message";
+$text['header-message']['zh-cn'] = "消息";

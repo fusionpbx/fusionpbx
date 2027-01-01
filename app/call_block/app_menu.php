@@ -23,7 +23,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Черный список";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Blockera samtal";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Блокування дзвінків";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "呼叫块";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "呼叫拦截";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "コール ブロック";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "통화 차단";
 	$apps[$x]['menu'][$y]['uuid'] = "29295c90-b1b9-440b-9c7E-c8363c6e8975";

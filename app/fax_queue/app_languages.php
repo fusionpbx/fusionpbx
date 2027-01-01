@@ -74,7 +74,7 @@ $text['label-fax_uuid']['ru-ru'] = "fax id";
 $text['label-fax_uuid']['sv-se'] = "Fax Id";
 $text['label-fax_uuid']['uk-ua'] = "Код ЄДРПОУ";
 $text['label-fax_uuid']['tr-tr'] = "faks kimliği";
-$text['label-fax_uuid']['zh-cn'] = "传真识别";
+$text['label-fax_uuid']['zh-cn'] = "传真 ID";
 $text['label-fax_uuid']['ja-jp'] = "ファックス識別";
 $text['label-fax_uuid']['ko-kr'] = "팩스 ID";
 
@@ -130,8 +130,8 @@ $text['label-fax_date']['zh-cn'] = "日期";
 $text['label-fax_date']['ja-jp'] = "日にち";
 $text['label-fax_date']['ko-kr'] = "날짜";
 
-$text['description-fax_date']['en-us'] = "Date of the FAX entered the queue.";
-$text['description-fax_date']['en-gb'] = "Date of the FAX entered the queue.";
+$text['description-fax_date']['en-us'] = "Date the fax was added to the queue.";
+$text['description-fax_date']['en-gb'] = "Date the fax was added to the queue.";
 $text['description-fax_date']['ar-eg'] = "تاريخ الـ (إف إكس) دخل في الصف";
 $text['description-fax_date']['de-at'] = "Datum des FAX in die Warteschlange eingetragen.";
 $text['description-fax_date']['de-ch'] = "Datum des FAX in die Warteschlange eingetragen.";
@@ -152,7 +152,7 @@ $text['description-fax_date']['ru-ru'] = "Дата выхода FAX вошла �
 $text['description-fax_date']['sv-se'] = "Datum för FAX in i kön.";
 $text['description-fax_date']['uk-ua'] = "Дата FAX вступив у чергу.";
 $text['description-fax_date']['tr-tr'] = "Kuyruğa girilen FAX'ın tarihi.";
-$text['description-fax_date']['zh-cn'] = "传真进入队列的日期。";
+$text['description-fax_date']['zh-cn'] = "传真加入队列的日期。";
 $text['description-fax_date']['ja-jp'] = "FAX がキューに入った日付。";
 $text['description-fax_date']['ko-kr'] = "팩스가 대기열에 들어간 날짜입니다.";
 
@@ -204,7 +204,7 @@ $text['description-hostname']['ru-ru'] = "Имя сервера.";
 $text['description-hostname']['sv-se'] = "Hostname av servern.";
 $text['description-hostname']['uk-ua'] = "Статус на сервери";
 $text['description-hostname']['tr-tr'] = "Sunucunun ana bilgisayar adı.";
-$text['description-hostname']['zh-cn'] = "服务器的主机名。";
+$text['description-hostname']['zh-cn'] = "服务器主机名。";
 $text['description-hostname']['ja-jp'] = "サーバーのホスト名。";
 $text['description-hostname']['ko-kr'] = "서버의 호스트 이름입니다.";
 
@@ -230,7 +230,7 @@ $text['label-fax_caller_id_name']['ru-ru'] = "Имя идентификатор�
 $text['label-fax_caller_id_name']['sv-se'] = "Nummerpresentationsnamn";
 $text['label-fax_caller_id_name']['uk-ua'] = "Ім'я ідентифікатора абонента";
 $text['label-fax_caller_id_name']['tr-tr'] = "Arayan Kimliği Adı";
-$text['label-fax_caller_id_name']['zh-cn'] = "来电显示名称";
+$text['label-fax_caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-fax_caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-fax_caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -256,7 +256,7 @@ $text['description-fax_caller_id_name']['ru-ru'] = "Введите имя зво
 $text['description-fax_caller_id_name']['sv-se'] = "Ange Caller ID-namnet.";
 $text['description-fax_caller_id_name']['uk-ua'] = "Введіть ім'я ідентифікатора Caller.";
 $text['description-fax_caller_id_name']['tr-tr'] = "Arayan Kimliği adını girin.";
-$text['description-fax_caller_id_name']['zh-cn'] = "输入来电显示名称。";
+$text['description-fax_caller_id_name']['zh-cn'] = "输入主叫名称。";
 $text['description-fax_caller_id_name']['ja-jp'] = "発信者ID名を入力します。";
 $text['description-fax_caller_id_name']['ko-kr'] = "발신자 ID 이름을 입력합니다.";
 
@@ -282,7 +282,7 @@ $text['label-fax_caller_id_number']['ru-ru'] = "Номер идентифика�
 $text['label-fax_caller_id_number']['sv-se'] = "Nummerpresentation";
 $text['label-fax_caller_id_number']['uk-ua'] = "Номер ідентифікатора абонента";
 $text['label-fax_caller_id_number']['tr-tr'] = "Arayan Kimliği Numarası";
-$text['label-fax_caller_id_number']['zh-cn'] = "来电显示号码";
+$text['label-fax_caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-fax_caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-fax_caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -308,7 +308,7 @@ $text['description-fax_caller_id_number']['ru-ru'] = "Введите идент�
 $text['description-fax_caller_id_number']['sv-se'] = "Ange nummerpresentation.";
 $text['description-fax_caller_id_number']['uk-ua'] = "Введіть ідентифікаційний номер абонента.";
 $text['description-fax_caller_id_number']['tr-tr'] = "Arayan Kimliği numarasını girin.";
-$text['description-fax_caller_id_number']['zh-cn'] = "输入来电显示号码。";
+$text['description-fax_caller_id_number']['zh-cn'] = "输入主叫号码。";
 $text['description-fax_caller_id_number']['ja-jp'] = "発信者番号を入力します。";
 $text['description-fax_caller_id_number']['ko-kr'] = "발신자 ID 번호를 입력합니다.";
 
@@ -334,7 +334,7 @@ $text['label-fax_number']['ru-ru'] = "Число";
 $text['label-fax_number']['sv-se'] = "Nummernummer";
 $text['label-fax_number']['uk-ua'] = "Кількість";
 $text['label-fax_number']['tr-tr'] = "Sayı";
-$text['label-fax_number']['zh-cn'] = "数字";
+$text['label-fax_number']['zh-cn'] = "号码";
 $text['label-fax_number']['ja-jp'] = "番号";
 $text['label-fax_number']['ko-kr'] = "숫자";
 
@@ -360,7 +360,7 @@ $text['description-fax_number']['ru-ru'] = "Введите факс.";
 $text['description-fax_number']['sv-se'] = "Ange fax destination.";
 $text['description-fax_number']['uk-ua'] = "Введіть пункт призначення факсу.";
 $text['description-fax_number']['tr-tr'] = "Faks hedefini girin.";
-$text['description-fax_number']['zh-cn'] = "输入传真目的地。";
+$text['description-fax_number']['zh-cn'] = "输入目的传真号码。";
 $text['description-fax_number']['ja-jp'] = "ファクスの宛先を入力します。";
 $text['description-fax_number']['ko-kr'] = "팩스 대상을 입력합니다.";
 
@@ -386,7 +386,7 @@ $text['label-fax_prefix']['ru-ru'] = "Префикс";
 $text['label-fax_prefix']['sv-se'] = "Prefix";
 $text['label-fax_prefix']['uk-ua'] = "Префікс";
 $text['label-fax_prefix']['tr-tr'] = "Önek";
-$text['label-fax_prefix']['zh-cn'] = "字首";
+$text['label-fax_prefix']['zh-cn'] = "前缀";
 $text['label-fax_prefix']['ja-jp'] = "プレフィックス";
 $text['label-fax_prefix']['ko-kr'] = "접두사";
 
@@ -438,7 +438,7 @@ $text['label-fax_email_address']['ru-ru'] = "Адрес электронной �
 $text['label-fax_email_address']['sv-se'] = "E-postadress";
 $text['label-fax_email_address']['uk-ua'] = "Адреса електронної пошти";
 $text['label-fax_email_address']['tr-tr'] = "E-posta Adresi";
-$text['label-fax_email_address']['zh-cn'] = "电子邮件地址";
+$text['label-fax_email_address']['zh-cn'] = "电子邮箱地址";
 $text['label-fax_email_address']['ja-jp'] = "電子メールアドレス";
 $text['label-fax_email_address']['ko-kr'] = "이메일 주소";
 
@@ -464,7 +464,7 @@ $text['description-fax_email_address']['ru-ru'] = "Введите адрес э�
 $text['description-fax_email_address']['sv-se'] = "Ange fax e-postadressen.";
 $text['description-fax_email_address']['uk-ua'] = "Введіть адресу електронної пошти факсу.";
 $text['description-fax_email_address']['tr-tr'] = "Faks e-posta adresini girin.";
-$text['description-fax_email_address']['zh-cn'] = "输入传真电子邮件地址。";
+$text['description-fax_email_address']['zh-cn'] = "输入传真邮箱地址。";
 $text['description-fax_email_address']['ja-jp'] = "FAXのメールアドレスを入力します。";
 $text['description-fax_email_address']['ko-kr'] = "팩스 이메일 주소를 입력합니다.";
 
@@ -542,7 +542,7 @@ $text['description-fax_file']['ru-ru'] = "Введите факс.";
 $text['description-fax_file']['sv-se'] = "Ange faxfilen.";
 $text['description-fax_file']['uk-ua'] = "Введіть файл факсу.";
 $text['description-fax_file']['tr-tr'] = "Faks dosyasını girin.";
-$text['description-fax_file']['zh-cn'] = "输入传真文件。";
+$text['description-fax_file']['zh-cn'] = "输入传真文件路径。";
 $text['description-fax_file']['ja-jp'] = "FAX ファイルを入力します。";
 $text['description-fax_file']['ko-kr'] = "팩스 파일을 입력합니다.";
 
@@ -568,7 +568,7 @@ $text['label-fax_status']['ru-ru'] = "Статус";
 $text['label-fax_status']['sv-se'] = "Status";
 $text['label-fax_status']['uk-ua'] = "Статус на сервери";
 $text['label-fax_status']['tr-tr'] = "Durum";
-$text['label-fax_status']['zh-cn'] = "地位";
+$text['label-fax_status']['zh-cn'] = "状态";
 $text['label-fax_status']['ja-jp'] = "スターテス";
 $text['label-fax_status']['ko-kr'] = "상태";
 
@@ -620,7 +620,7 @@ $text['label-fax_retry_date']['ru-ru'] = "Дата повтору";
 $text['label-fax_retry_date']['sv-se'] = "Försök igen datum";
 $text['label-fax_retry_date']['uk-ua'] = "Дата народження";
 $text['label-fax_retry_date']['tr-tr'] = "Yeniden Deneme Tarihi";
-$text['label-fax_retry_date']['zh-cn'] = "重试日期";
+$text['label-fax_retry_date']['zh-cn'] = "上次重试时间";
 $text['label-fax_retry_date']['ja-jp'] = "再試行日";
 $text['label-fax_retry_date']['ko-kr'] = "재시도 날짜";
 
@@ -646,7 +646,7 @@ $text['label-fax_notify_date']['ru-ru'] = "Дата уведомления";
 $text['label-fax_notify_date']['sv-se'] = "Meddela datum";
 $text['label-fax_notify_date']['uk-ua'] = "Повідомлення";
 $text['label-fax_notify_date']['tr-tr'] = "Bildirim Tarihi";
-$text['label-fax_notify_date']['zh-cn'] = "通知日期";
+$text['label-fax_notify_date']['zh-cn'] = "通知时间";
 $text['label-fax_notify_date']['ja-jp'] = "通知日";
 $text['label-fax_notify_date']['ko-kr'] = "통지 날짜";
 
@@ -672,12 +672,12 @@ $text['description-fax_retry_date']['ru-ru'] = "Дата получения фа
 $text['description-fax_retry_date']['sv-se'] = "Datum faxet hämtades";
 $text['description-fax_retry_date']['uk-ua'] = "Дата подання факсу";
 $text['description-fax_retry_date']['tr-tr'] = "Faksın yeniden denendiği tarih";
-$text['description-fax_retry_date']['zh-cn'] = "重试传真的日期";
+$text['description-fax_retry_date']['zh-cn'] = "上次重试发送传真的日期。";
 $text['description-fax_retry_date']['ja-jp'] = "ファックスが再試行された日付";
 $text['description-fax_retry_date']['ko-kr'] = "팩스를 재시도한 날짜";
 
-$text['description-fax_notify_date']['en-us'] = "Date the fax was notified";
-$text['description-fax_notify_date']['en-gb'] = "Date the fax was notified";
+$text['description-fax_notify_date']['en-us'] = "Date the fax notification was sent.";
+$text['description-fax_notify_date']['en-gb'] = "Date the fax notification was sent.";
 $text['description-fax_notify_date']['ar-eg'] = "تاريخ الإخطار بالفاكس";
 $text['description-fax_notify_date']['de-at'] = "Datum der Mitteilung";
 $text['description-fax_notify_date']['de-ch'] = "Datum der Mitteilung";
@@ -698,7 +698,7 @@ $text['description-fax_notify_date']['ru-ru'] = "Дата уведомления
 $text['description-fax_notify_date']['sv-se'] = "Datum faxet meddelades";
 $text['description-fax_notify_date']['uk-ua'] = "Дата публікації факсу";
 $text['description-fax_notify_date']['tr-tr'] = "Faksın bildirildiği tarih";
-$text['description-fax_notify_date']['zh-cn'] = "通知传真的日期";
+$text['description-fax_notify_date']['zh-cn'] = "发送传真通知的日期。";
 $text['description-fax_notify_date']['ja-jp'] = "FAXが通知された日";
 $text['description-fax_notify_date']['ko-kr'] = "팩스가 통지된 날짜";
 
@@ -776,7 +776,7 @@ $text['label-fax_accountcode']['ru-ru'] = "Код счета";
 $text['label-fax_accountcode']['sv-se'] = "Kontokod";
 $text['label-fax_accountcode']['uk-ua'] = "Код рахунку";
 $text['label-fax_accountcode']['tr-tr'] = "Hesap kodu";
-$text['label-fax_accountcode']['zh-cn'] = "帐户代码";
+$text['label-fax_accountcode']['zh-cn'] = "计费代码";
 $text['label-fax_accountcode']['ja-jp'] = "口座番号";
 $text['label-fax_accountcode']['ko-kr'] = "계정 코드";
 
@@ -802,7 +802,7 @@ $text['description-fax_accountcode']['ru-ru'] = "Введите код учет�
 $text['description-fax_accountcode']['sv-se'] = "Ange kontokoden.";
 $text['description-fax_accountcode']['uk-ua'] = "Введіть код облікового запису.";
 $text['description-fax_accountcode']['tr-tr'] = "Hesap kodunu giriniz.";
-$text['description-fax_accountcode']['zh-cn'] = "输入帐户代码。";
+$text['description-fax_accountcode']['zh-cn'] = "输入计费代码。";
 $text['description-fax_accountcode']['ja-jp'] = "アカウントコードを入力します。";
 $text['description-fax_accountcode']['ko-kr'] = "계정코드를 입력하세요.";
 
@@ -854,7 +854,7 @@ $text['description-fax_command']['ru-ru'] = "Команда, используе�
 $text['description-fax_command']['sv-se'] = "Kommandot används för att skicka faxet.";
 $text['description-fax_command']['uk-ua'] = "Команда для надсилання факсу.";
 $text['description-fax_command']['tr-tr'] = "Faksı göndermek için kullanılan komut.";
-$text['description-fax_command']['zh-cn'] = "用于发送传真的命令。";
+$text['description-fax_command']['zh-cn'] = "发送传真所用的命令。";
 $text['description-fax_command']['ja-jp'] = "FAX を送信するために使用されるコマンド。";
 $text['description-fax_command']['ko-kr'] = "팩스를 보내는 데 사용되는 명령입니다.";
 
@@ -880,12 +880,12 @@ $text['label-fax_response']['ru-ru'] = "Ответ";
 $text['label-fax_response']['sv-se'] = "Svar";
 $text['label-fax_response']['uk-ua'] = "Відповідь";
 $text['label-fax_response']['tr-tr'] = "Cevap";
-$text['label-fax_response']['zh-cn'] = "回复";
+$text['label-fax_response']['zh-cn'] = "响应";
 $text['label-fax_response']['ja-jp'] = "応答";
 $text['label-fax_response']['ko-kr'] = "응답";
 
-$text['description-fax_response']['en-us'] = "Response recieved from sending the fax.";
-$text['description-fax_response']['en-gb'] = "Response recieved from sending the fax.";
+$text['description-fax_response']['en-us'] = "Response received after sending the fax.";
+$text['description-fax_response']['en-gb'] = "Response received after sending the fax.";
 $text['description-fax_response']['ar-eg'] = "تم تلقي الرد من إرسال الفاكس.";
 $text['description-fax_response']['de-at'] = "Vom Senden des Faxes erhaltene Antwort.";
 $text['description-fax_response']['de-ch'] = "Vom Senden des Faxes erhaltene Antwort.";
@@ -906,7 +906,7 @@ $text['description-fax_response']['ru-ru'] = "Получен ответ на о�
 $text['description-fax_response']['sv-se'] = "Svar mottaget från att skicka faxet.";
 $text['description-fax_response']['uk-ua'] = "Отримано відповідь від надсилання факсу.";
 $text['description-fax_response']['tr-tr'] = "Faksın gönderilmesinden cevap alındı.";
-$text['description-fax_response']['zh-cn'] = "发送传真收到的响应。";
+$text['description-fax_response']['zh-cn'] = "发送传真后收到的响应。";
 $text['description-fax_response']['ja-jp'] = "FAX送信からの応答を受信しました。";
 $text['description-fax_response']['ko-kr'] = "팩스 전송에서 응답을 받았습니다.";
 
@@ -932,7 +932,7 @@ $text['label-waiting']['ru-ru'] = "ждать";
 $text['label-waiting']['sv-se'] = "väntar";
 $text['label-waiting']['uk-ua'] = "Зареєструватися";
 $text['label-waiting']['tr-tr'] = "beklemek";
-$text['label-waiting']['zh-cn'] = "等待";
+$text['label-waiting']['zh-cn'] = "等待发送";
 $text['label-waiting']['ja-jp'] = "待っている";
 $text['label-waiting']['ko-kr'] = "대기 중";
 
@@ -958,7 +958,7 @@ $text['label-failed']['ru-ru'] = "неудача";
 $text['label-failed']['sv-se'] = "Misslyckades";
 $text['label-failed']['uk-ua'] = "не вдалося";
 $text['label-failed']['tr-tr'] = "arızalı";
-$text['label-failed']['zh-cn'] = "失败的";
+$text['label-failed']['zh-cn'] = "发送失败";
 $text['label-failed']['ja-jp'] = "失敗した";
 $text['label-failed']['ko-kr'] = "실패한";
 
@@ -984,7 +984,7 @@ $text['label-sent']['ru-ru'] = "отправление";
 $text['label-sent']['sv-se'] = "skickas";
 $text['label-sent']['uk-ua'] = "Увійти";
 $text['label-sent']['tr-tr'] = "gönderilmiş";
-$text['label-sent']['zh-cn'] = "发送";
+$text['label-sent']['zh-cn'] = "已发送";
 $text['label-sent']['ja-jp'] = "送信済";
 $text['label-sent']['ko-kr'] = "전송된";
 
@@ -1010,7 +1010,7 @@ $text['label-trying']['ru-ru'] = "попробовать";
 $text['label-trying']['sv-se'] = "försöker försöka";
 $text['label-trying']['uk-ua'] = "Навігація";
 $text['label-trying']['tr-tr'] = "denemek";
-$text['label-trying']['zh-cn'] = "试";
+$text['label-trying']['zh-cn'] = "正在尝试发送";
 $text['label-trying']['ja-jp'] = "試しています";
 $text['label-trying']['ko-kr'] = "견딜 수 없는";
 
@@ -1036,7 +1036,7 @@ $text['label-sending']['ru-ru'] = "отправка";
 $text['label-sending']['sv-se'] = "skicka";
 $text['label-sending']['uk-ua'] = "Відправити";
 $text['label-sending']['tr-tr'] = "gönderiyor";
-$text['label-sending']['zh-cn'] = "发送";
+$text['label-sending']['zh-cn'] = "正在发送";
 $text['label-sending']['ja-jp'] = "送信";
 $text['label-sending']['ko-kr'] = "배상";
 
@@ -1062,7 +1062,7 @@ $text['label-busy']['ru-ru'] = "занят";
 $text['label-busy']['sv-se'] = "Upptagen";
 $text['label-busy']['uk-ua'] = "свінгери";
 $text['label-busy']['tr-tr'] = "Meşgul";
-$text['label-busy']['zh-cn'] = "忙碌的";
+$text['label-busy']['zh-cn'] = "占线";
 $text['label-busy']['ja-jp'] = "忙しい";
 $text['label-busy']['ko-kr'] = "바쁘다";
 
@@ -1089,7 +1089,7 @@ $text['button-resend']['ru-ru'] = "Отправить";
 $text['button-resend']['sv-se'] = "Skicka igen";
 $text['button-resend']['uk-ua'] = "Надіслати повторно";
 $text['button-resend']['tr-tr'] = "Yeniden gönder";
-$text['button-resend']['zh-cn'] = "重发";
+$text['button-resend']['zh-cn'] = "重新发送";
 $text['button-resend']['ja-jp'] = "再送信";
 $text['button-resend']['ko-kr'] = "재전송";
 
@@ -1143,7 +1143,7 @@ $text['modal_message-resend']['ru-ru'] = "Вы собираетесь повто
 $text['modal_message-resend']['sv-se'] = "Du ska skicka om de valda faxen i faxkön.";
 $text['modal_message-resend']['uk-ua'] = "Faks kuyruğundaki seçili faksları yeniden göndermek üzeresiniz.";
 $text['modal_message-resend']['tr-tr'] = "Faks kuyruğundaki seçili faksları yeniden göndermek üzeresiniz.";
-$text['modal_message-resend']['zh-cn'] = "您即将重新发送传真队列中选定的传真。";
+$text['modal_message-resend']['zh-cn'] = "即将重新发送传真队列中选中的传真。";
 $text['modal_message-resend']['ja-jp'] = "ファックス キュー内の選択したファックスを再送信しようとしています。";
 $text['modal_message-resend']['ko-kr'] = "팩스 대기열에서 선택한 팩스를 다시 보내려고 합니다.";
 
@@ -1170,7 +1170,7 @@ $text['message-resending_faxes']['ru-ru'] = "Вы собираетесь пов�
 $text['message-resending_faxes']['sv-se'] = "Du ska skicka om de valda faxen i faxkön.";
 $text['message-resending_faxes']['uk-ua'] = "Ви збираєтеся повторно надіслати вибрані факси з черги факсів.";
 $text['message-resending_faxes']['tr-tr'] = "Faks kuyruğundaki seçili faksları yeniden göndermek üzeresiniz.";
-$text['message-resending_faxes']['zh-cn'] = "您即将重新发送传真队列中选定的传真。";
+$text['message-resending_faxes']['zh-cn'] = "正在重新发送传真";
 $text['message-resending_faxes']['ja-jp'] = "ファックス キュー内の選択したファックスを再送信しようとしています。";
 $text['message-resending_faxes']['ko-kr'] = "팩스 대기열에서 선택한 팩스를 다시 보내려고 합니다.";
 

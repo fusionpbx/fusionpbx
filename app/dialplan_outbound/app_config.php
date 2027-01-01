@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "呼出拨号计划使用一个或多个条件匹配呼叫属性。呼叫满足条件后，系统将其送至相应网关。";
 
 	//permission details
 		$y=0;

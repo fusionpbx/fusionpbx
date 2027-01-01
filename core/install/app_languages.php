@@ -77,7 +77,7 @@ $text['title-assumed_configuration']['ru-ru'] = "Предполагаемая к
 $text['title-assumed_configuration']['sv-se'] = "Antagen Konfiguration";
 $text['title-assumed_configuration']['uk-ua'] = "передбачуваний Конфігурація";
 $text['title-assumed_configuration']['tr-tr'] = "Varsayılan Yapılandırma";
-$text['title-assumed_configuration']['zh-cn'] = "假定配置";
+$text['title-assumed_configuration']['zh-cn'] = "推定配置";
 $text['title-assumed_configuration']['ja-jp'] = "想定される構成";
 $text['title-assumed_configuration']['ko-kr'] = "가정된 구성";
 
@@ -131,7 +131,7 @@ $text['description-ft-install']['ru-ru'] = "Выполните все дейст
 $text['description-ft-install']['sv-se'] = "Utföra alla åtgärder för första gången Installera";
 $text['description-ft-install']['uk-ua'] = "Виконайте всі дії для першого встановлення";
 $text['description-ft-install']['tr-tr'] = "İlk Kez Kurulum için tüm eylemleri gerçekleştirin";
-$text['description-ft-install']['zh-cn'] = "执行首次安装的所有操作";
+$text['description-ft-install']['zh-cn'] = "执行首次安装所需的全部操作";
 $text['description-ft-install']['ja-jp'] = "初回インストールのすべてのアクションを実行する";
 $text['description-ft-install']['ko-kr'] = "처음 설치에 대한 모든 작업 수행";
 
@@ -158,7 +158,7 @@ $text['label-add-switch']['ru-ru'] = "Добавить новый переклю
 $text['label-add-switch']['sv-se'] = "Lägg till en ny switch";
 $text['label-add-switch']['uk-ua'] = "Додайте новий перемикач";
 $text['label-add-switch']['tr-tr'] = "Yeni bir anahtar ekle";
-$text['label-add-switch']['zh-cn'] = "添加一个新的开关";
+$text['label-add-switch']['zh-cn'] = "添加交换机";
 $text['label-add-switch']['ja-jp'] = "新しいスイッチを追加する";
 $text['label-add-switch']['ko-kr'] = "새 스위치 추가";
 
@@ -239,7 +239,7 @@ $text['label-event_port']['ru-ru'] = "Порт";
 $text['label-event_port']['sv-se'] = "Port";
 $text['label-event_port']['uk-ua'] = "Порт";
 $text['label-event_port']['tr-tr'] = "Liman";
-$text['label-event_port']['zh-cn'] = "港口";
+$text['label-event_port']['zh-cn'] = "端口";
 $text['label-event_port']['ja-jp'] = "ポート";
 $text['label-event_port']['ko-kr'] = "포트";
 
@@ -320,7 +320,7 @@ $text['label-port']['ru-ru'] = "Порт";
 $text['label-port']['sv-se'] = "Port";
 $text['label-port']['uk-ua'] = "Порт";
 $text['label-port']['tr-tr'] = "Liman";
-$text['label-port']['zh-cn'] = "港口";
+$text['label-port']['zh-cn'] = "端口";
 $text['label-port']['ja-jp'] = "ポート";
 $text['label-port']['ko-kr'] = "포트";
 
@@ -347,7 +347,7 @@ $text['label-path']['ru-ru'] = "Путь";
 $text['label-path']['sv-se'] = "Sökväg";
 $text['label-path']['uk-ua'] = "шлях";
 $text['label-path']['tr-tr'] = "Yol";
-$text['label-path']['zh-cn'] = "小路";
+$text['label-path']['zh-cn'] = "路径";
 $text['label-path']['ja-jp'] = "道";
 $text['label-path']['ko-kr'] = "길";
 
@@ -374,7 +374,7 @@ $text['label-host']['ru-ru'] = "Хост";
 $text['label-host']['sv-se'] = "Värd";
 $text['label-host']['uk-ua'] = "Хост";
 $text['label-host']['tr-tr'] = "Ev sahibi";
-$text['label-host']['zh-cn'] = "主持人";
+$text['label-host']['zh-cn'] = "主机";
 $text['label-host']['ja-jp'] = "ホスト";
 $text['label-host']['ko-kr'] = "주인";
 
@@ -430,7 +430,7 @@ $text['label-driver']['ru-ru'] = "Драйвер";
 $text['label-driver']['sv-se'] = "Drivrutin";
 $text['label-driver']['uk-ua'] = "Драйвер";
 $text['label-driver']['tr-tr'] = "Sürücü";
-$text['label-driver']['zh-cn'] = "司机";
+$text['label-driver']['zh-cn'] = "驱动程序";
 $text['label-driver']['ja-jp'] = "運転者";
 $text['label-driver']['ko-kr'] = "운전사";
 
@@ -592,7 +592,7 @@ $text['header-installing']['ru-ru'] = "Выполнение установки";
 $text['header-installing']['sv-se'] = "Exekvera Installera";
 $text['header-installing']['uk-ua'] = "Виконання встановлення";
 $text['header-installing']['tr-tr'] = "Yükleme yürütülüyor";
-$text['header-installing']['zh-cn'] = "执行安装";
+$text['header-installing']['zh-cn'] = "正在安装";
 $text['header-installing']['ja-jp'] = "インストールの実行";
 $text['header-installing']['ko-kr'] = "설치 실행";
 
@@ -619,7 +619,7 @@ $text['description-event_host']['ru-ru'] = "Введите имя хоста с�
 $text['description-event_host']['sv-se'] = "Ange händelsen uttag värdnamn eller IP-adress.";
 $text['description-event_host']['uk-ua'] = "Введіть ім’я хоста або IP-адресу сокета події.";
 $text['description-event_host']['tr-tr'] = "Olay soketi ana bilgisayar adını veya IP adresini girin.";
-$text['description-event_host']['zh-cn'] = "输入事件套接字主机名或 IP 地址。";
+$text['description-event_host']['zh-cn'] = "输入事件套接字的主机名或 IP 地址。";
 $text['description-event_host']['ja-jp'] = "イベントソケットのホスト名またはIPアドレスを入力します。";
 $text['description-event_host']['ko-kr'] = "이벤트 소켓 호스트 이름 또는 IP 주소를 입력하십시오.";
 
@@ -646,7 +646,7 @@ $text['description-event_port']['ru-ru'] = "Введите номер порта
 $text['description-event_port']['sv-se'] = "Ange händelsen socket portnummer.";
 $text['description-event_port']['uk-ua'] = "Введіть номер порту сокета події.";
 $text['description-event_port']['tr-tr'] = "Olay soketi bağlantı noktası numarasını girin.";
-$text['description-event_port']['zh-cn'] = "输入事件套接字端口号。";
+$text['description-event_port']['zh-cn'] = "输入事件套接字的端口号。";
 $text['description-event_port']['ja-jp'] = "イベントソケットのポート番号を入力します。";
 $text['description-event_port']['ko-kr'] = "이벤트 소켓 포트 번호를 입력하십시오.";
 
@@ -673,7 +673,7 @@ $text['description-event_password']['ru-ru'] = "Введите пароль со
 $text['description-event_password']['sv-se'] = "Ange händelsen uttag lösenord.";
 $text['description-event_password']['uk-ua'] = "Введіть пароль сокета події.";
 $text['description-event_password']['tr-tr'] = "Olay soketi şifresini girin.";
-$text['description-event_password']['zh-cn'] = "输入事件套接字密码。";
+$text['description-event_password']['zh-cn'] = "输入事件套接字的密码。";
 $text['description-event_password']['ja-jp'] = "イベントソケットのパスワードを入力します。";
 $text['description-event_password']['ko-kr'] = "이벤트 소켓 암호를 입력하십시오.";
 
@@ -781,7 +781,7 @@ $text['description-path']['ru-ru'] = "Введите путь к файлу ба
 $text['description-path']['sv-se'] = "Ange databasens sökväg (gäller endast SQLite).";
 $text['description-path']['uk-ua'] = "Введіть шлях до файлу бази даних (лише SQLite).";
 $text['description-path']['tr-tr'] = "Veritabanı dosyası yolunu girin (yalnızca SQLite).";
-$text['description-path']['zh-cn'] = "输入数据库文件路径（仅限 SQLite）。";
+$text['description-path']['zh-cn'] = "输入数据库文件路径（仅适用于 SQLite）。";
 $text['description-path']['ja-jp'] = "データベース ファイル パスを入力します (SQLite のみ)。";
 $text['description-path']['ko-kr'] = "데이터베이스 파일 경로를 입력합니다(SQLite만 해당).";
 
@@ -916,7 +916,7 @@ $text['description-install']['ru-ru'] = "Выберите действие ни�
 $text['description-install']['sv-se'] = "Välj de åtgärder nedan som du vill utföra.";
 $text['description-install']['uk-ua'] = "Виберіть дію нижче, яку ви хочете виконати.";
 $text['description-install']['tr-tr'] = "Aşağıdan gerçekleştirmek istediğiniz eylemi seçin.";
-$text['description-install']['zh-cn'] = "在下方选择您要执行的操作。";
+$text['description-install']['zh-cn'] = "在下方选择要执行的操作。";
 $text['description-install']['ja-jp'] = "実行したいアクションを以下から選択してください。";
 $text['description-install']['ko-kr'] = "수행하려는 작업을 아래에서 선택하십시오.";
 
@@ -997,7 +997,7 @@ $text['description-select_language']['ru-ru'] = "Пожалуйста, выбе�
 $text['description-select_language']['sv-se'] = "Välj det språk du vill använda";
 $text['description-select_language']['uk-ua'] = "Будь ласка, виберіть мову, яку ви хочете використовувати";
 $text['description-select_language']['tr-tr'] = "Lütfen kullanmak istediğiniz dili seçin";
-$text['description-select_language']['zh-cn'] = "请选择您要使用的语言";
+$text['description-select_language']['zh-cn'] = "请选择要使用的语言。";
 $text['description-select_language']['ja-jp'] = "使用したい言語を選択してください";
 $text['description-select_language']['ko-kr'] = "사용하실 언어를 선택해주세요";
 

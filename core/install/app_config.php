@@ -7,8 +7,8 @@
 		$apps[$x]['subcategory'] = "";
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Install the fusionPBX system or add new switches";
-		$apps[$x]['description']['en-gb'] = "Install the fusionPBX system or add new switches";
+		$apps[$x]['description']['en-us'] = "Install FusionPBX or add new switches.";
+		$apps[$x]['description']['en-gb'] = "Install FusionPBX or add new switches.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Installiere das FusionPBX System oder füge neue Switches hinzu.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -28,6 +28,7 @@
 		$apps[$x]['description']['ru-ru'] = "Установка системы fuisionPBX или добавление новых коммутаторов";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "安装 FusionPBX 或添加交换机。";
 
 	//permission details
 		//$y=0;

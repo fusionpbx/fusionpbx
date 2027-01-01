@@ -23,7 +23,7 @@ $text['title-extensions']['ru-ru'] = "Продления";
 $text['title-extensions']['sv-se'] = "Anknytningar";
 $text['title-extensions']['uk-ua'] = "Розширення";
 $text['title-extensions']['tr-tr'] = "Uzantılar";
-$text['title-extensions']['zh-cn'] = "扩展";
+$text['title-extensions']['zh-cn'] = "分机";
 $text['title-extensions']['ja-jp'] = "拡張機能";
 $text['title-extensions']['ko-kr'] = "확장 프로그램";
 
@@ -77,7 +77,7 @@ $text['title-extension_import']['ru-ru'] = "Импорт расширений";
 $text['title-extension_import']['sv-se'] = "Tilläggsimport";
 $text['title-extension_import']['uk-ua'] = "Розширення імпорту";
 $text['title-extension_import']['tr-tr'] = "Uzantı İçe Aktarma";
-$text['title-extension_import']['zh-cn'] = "扩展导入";
+$text['title-extension_import']['zh-cn'] = "导入分机";
 $text['title-extension_import']['ja-jp'] = "拡張機能のインポート";
 $text['title-extension_import']['ko-kr'] = "확장 프로그램 가져오기";
 
@@ -104,7 +104,7 @@ $text['title-extension_export']['ru-ru'] = "Экспорт расширения"
 $text['title-extension_export']['sv-se'] = "Export av tillägg";
 $text['title-extension_export']['uk-ua'] = "Експорт розширення";
 $text['title-extension_export']['tr-tr'] = "Uzantı Dışa Aktarma";
-$text['title-extension_export']['zh-cn'] = "扩展导出";
+$text['title-extension_export']['zh-cn'] = "导出分机";
 $text['title-extension_export']['ja-jp'] = "拡張機能のエクスポート";
 $text['title-extension_export']['ko-kr'] = "확장 내보내기";
 
@@ -131,7 +131,7 @@ $text['title-extension-edit']['ru-ru'] = "Внутренний Номер";
 $text['title-extension-edit']['sv-se'] = "Förlängning";
 $text['title-extension-edit']['uk-ua'] = "Розширення";
 $text['title-extension-edit']['tr-tr'] = "Eklenti";
-$text['title-extension-edit']['zh-cn'] = "扩大";
+$text['title-extension-edit']['zh-cn'] = "分机";
 $text['title-extension-edit']['ja-jp'] = "拡大";
 $text['title-extension-edit']['ko-kr'] = "확대";
 
@@ -158,7 +158,7 @@ $text['title-extension-add']['ru-ru'] = "Добавить Внутренний �
 $text['title-extension-add']['sv-se'] = "Lägg Till Anknytning";
 $text['title-extension-add']['uk-ua'] = "Додавання розширення";
 $text['title-extension-add']['tr-tr'] = "Uzantı Ekle";
-$text['title-extension-add']['zh-cn'] = "分机添加";
+$text['title-extension-add']['zh-cn'] = "添加分机";
 $text['title-extension-add']['ja-jp'] = "拡張機能の追加";
 $text['title-extension-add']['ko-kr'] = "확장자 추가";
 
@@ -239,7 +239,7 @@ $text['option-voicemail_file_listen']['ru-ru'] = "Ссылка для просл
 $text['option-voicemail_file_listen']['sv-se'] = "Lyssna-länk (Måste Logga In)";
 $text['option-voicemail_file_listen']['uk-ua'] = "Посилання на прослуховування (Входити обов’язково)";
 $text['option-voicemail_file_listen']['tr-tr'] = "Dinleme Bağlantısı (Giriş Gerekli)";
-$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需要登录）";
+$text['option-voicemail_file_listen']['zh-cn'] = "收听链接（需登录）";
 $text['option-voicemail_file_listen']['ja-jp'] = "リッスンリンク (ログインが必要)";
 $text['option-voicemail_file_listen']['ko-kr'] = "듣기 링크(로그인 필요)";
 
@@ -320,7 +320,7 @@ $text['message-number_alias']['ru-ru'] = "Введите новый альтер
 $text['message-number_alias']['sv-se'] = "Fyll i det nya Nummer Alias...";
 $text['message-number_alias']['uk-ua'] = "Введіть новий псевдонім номера...";
 $text['message-number_alias']['tr-tr'] = "Yeni Numara Takma Adını girin...";
-$text['message-number_alias']['zh-cn'] = "输入新号码别名...";
+$text['message-number_alias']['zh-cn'] = "输入新的号码别名…";
 $text['message-number_alias']['ja-jp'] = "新しい番号エイリアスを入力してください...";
 $text['message-number_alias']['ko-kr'] = "새 번호 별칭을 입력하세요...";
 
@@ -347,7 +347,7 @@ $text['message-maximum_extensions']['ru-ru'] = "Максимальное кол�
 $text['message-maximum_extensions']['sv-se'] = "Maximum Antal Anknytningar:";
 $text['message-maximum_extensions']['uk-ua'] = "Максимальна кількість розширень";
 $text['message-maximum_extensions']['tr-tr'] = "Maksimum Uzantılar:";
-$text['message-maximum_extensions']['zh-cn'] = "最大扩展：";
+$text['message-maximum_extensions']['zh-cn'] = "分机数量上限：";
 $text['message-maximum_extensions']['ja-jp'] = "最大延長数:";
 $text['message-maximum_extensions']['ko-kr'] = "최대 확장:";
 
@@ -374,7 +374,7 @@ $text['message-extension']['ru-ru'] = "Введите новый Внутрен�
 $text['message-extension']['sv-se'] = "Fyll i den nya Anknytningen...";
 $text['message-extension']['uk-ua'] = "Введіть нове розширення";
 $text['message-extension']['tr-tr'] = "Yeni Uzantıyı girin...";
-$text['message-extension']['zh-cn'] = "输入新的分机...";
+$text['message-extension']['zh-cn'] = "输入新分机号…";
 $text['message-extension']['ja-jp'] = "新しい拡張子を入力してください...";
 $text['message-extension']['ko-kr'] = "새 확장명 입력...";
 
@@ -401,7 +401,7 @@ $text['label-voicemail_password']['ru-ru'] = "Пароль Голосовой П
 $text['label-voicemail_password']['sv-se'] = "Röstbrevlåda Lösenord";
 $text['label-voicemail_password']['uk-ua'] = "Пароль на голосову пошту";
 $text['label-voicemail_password']['tr-tr'] = "Sesli Posta Şifresi";
-$text['label-voicemail_password']['zh-cn'] = "语音信箱密码";
+$text['label-voicemail_password']['zh-cn'] = "话音信箱密码";
 $text['label-voicemail_password']['ja-jp'] = "ボイスメールのパスワード";
 $text['label-voicemail_password']['ko-kr'] = "음성 메일 비밀번호";
 
@@ -428,7 +428,7 @@ $text['label-voicemail_mail_to']['ru-ru'] = "Голосовая почта на 
 $text['label-voicemail_mail_to']['sv-se'] = "Röstbrevlåda E-post Till";
 $text['label-voicemail_mail_to']['uk-ua'] = "Надсилати голосову пошту на E-Mail";
 $text['label-voicemail_mail_to']['tr-tr'] = "Sesli Posta Alıcısı";
-$text['label-voicemail_mail_to']['zh-cn'] = "语音信箱 邮件至";
+$text['label-voicemail_mail_to']['zh-cn'] = "留言收件地址";
 $text['label-voicemail_mail_to']['ja-jp'] = "ボイスメール メール宛先";
 $text['label-voicemail_mail_to']['ko-kr'] = "음성 메일 메일 대상";
 
@@ -455,7 +455,7 @@ $text['label-voicemail_local_after_email']['ru-ru'] = "Сообщение хра
 $text['label-voicemail_local_after_email']['sv-se'] = "Röstbrevlåda Behåll Lokalt";
 $text['label-voicemail_local_after_email']['uk-ua'] = "Залишати голосову пошту локально";
 $text['label-voicemail_local_after_email']['tr-tr'] = "Sesli Posta Yereli Koru";
-$text['label-voicemail_local_after_email']['zh-cn'] = "语音信箱保持本地";
+$text['label-voicemail_local_after_email']['zh-cn'] = "在本地保留留言";
 $text['label-voicemail_local_after_email']['ja-jp'] = "ボイスメールをローカルに保つ";
 $text['label-voicemail_local_after_email']['ko-kr'] = "음성 메일 로컬 유지";
 
@@ -482,7 +482,7 @@ $text['label-voicemail_transcription_enabled']['ru-ru'] = "Транскрипц�
 $text['label-voicemail_transcription_enabled']['sv-se'] = "Transkribering Aktiverad";
 $text['label-voicemail_transcription_enabled']['uk-ua'] = "Транскрипція Увімкнути";
 $text['label-voicemail_transcription_enabled']['tr-tr'] = "Transkripsiyon Etkinleştirildi";
-$text['label-voicemail_transcription_enabled']['zh-cn'] = "启用转录";
+$text['label-voicemail_transcription_enabled']['zh-cn'] = "启用转写";
 $text['label-voicemail_transcription_enabled']['ja-jp'] = "文字起こしが有効です";
 $text['label-voicemail_transcription_enabled']['ko-kr'] = "전사 활성화됨";
 
@@ -509,7 +509,7 @@ $text['label-voicemail_file']['ru-ru'] = "Файл Голосовой Почты
 $text['label-voicemail_file']['sv-se'] = "Röstbrevlåda Fil";
 $text['label-voicemail_file']['uk-ua'] = "Файл голосової пошти";
 $text['label-voicemail_file']['tr-tr'] = "Sesli Posta Dosyası";
-$text['label-voicemail_file']['zh-cn'] = "语音信箱文件";
+$text['label-voicemail_file']['zh-cn'] = "留言收听方式";
 $text['label-voicemail_file']['ja-jp'] = "ボイスメールファイル";
 $text['label-voicemail_file']['ko-kr'] = "음성 메일 파일";
 
@@ -536,7 +536,7 @@ $text['label-voicemail_enabled']['ru-ru'] = "Голосовая Почта Вк�
 $text['label-voicemail_enabled']['sv-se'] = "Röstbrevlåda Aktiverad";
 $text['label-voicemail_enabled']['uk-ua'] = "Голосову пошту включено";
 $text['label-voicemail_enabled']['tr-tr'] = "Sesli Posta Etkin";
-$text['label-voicemail_enabled']['zh-cn'] = "启用语音信箱";
+$text['label-voicemail_enabled']['zh-cn'] = "启用话音信箱";
 $text['label-voicemail_enabled']['ja-jp'] = "ボイスメールが有効になっています";
 $text['label-voicemail_enabled']['ko-kr'] = "음성 메일 사용";
 
@@ -563,7 +563,7 @@ $text['label-user_record_outbound']['ru-ru'] = "Исходящая";
 $text['label-user_record_outbound']['sv-se'] = "Utgående";
 $text['label-user_record_outbound']['uk-ua'] = "Вихідний";
 $text['label-user_record_outbound']['tr-tr'] = "Giden";
-$text['label-user_record_outbound']['zh-cn'] = "出站";
+$text['label-user_record_outbound']['zh-cn'] = "呼出";
 $text['label-user_record_outbound']['ja-jp'] = "アウトバウンド";
 $text['label-user_record_outbound']['ko-kr'] = "배 밖으로";
 
@@ -590,7 +590,7 @@ $text['label-user_record_none']['ru-ru'] = "Выключено";
 $text['label-user_record_none']['sv-se'] = "Inaktiverad";
 $text['label-user_record_none']['uk-ua'] = "Відключено";
 $text['label-user_record_none']['tr-tr'] = "Engelli";
-$text['label-user_record_none']['zh-cn'] = "残疾人";
+$text['label-user_record_none']['zh-cn'] = "不录音";
 $text['label-user_record_none']['ja-jp'] = "無効";
 $text['label-user_record_none']['ko-kr'] = "장애가 있는";
 
@@ -617,7 +617,7 @@ $text['label-user_record_local']['ru-ru'] = "Локальный";
 $text['label-user_record_local']['sv-se'] = "Lokal";
 $text['label-user_record_local']['uk-ua'] = "Локальний";
 $text['label-user_record_local']['tr-tr'] = "Yerel";
-$text['label-user_record_local']['zh-cn'] = "当地的";
+$text['label-user_record_local']['zh-cn'] = "本地";
 $text['label-user_record_local']['ja-jp'] = "地元";
 $text['label-user_record_local']['ko-kr'] = "현지의";
 
@@ -644,7 +644,7 @@ $text['label-user_record_inbound']['ru-ru'] = "Входяший";
 $text['label-user_record_inbound']['sv-se'] = "Inkommande";
 $text['label-user_record_inbound']['uk-ua'] = "Вхідний";
 $text['label-user_record_inbound']['tr-tr'] = "Gelen";
-$text['label-user_record_inbound']['zh-cn'] = "入境";
+$text['label-user_record_inbound']['zh-cn'] = "呼入";
 $text['label-user_record_inbound']['ja-jp'] = "インバウンド";
 $text['label-user_record_inbound']['ko-kr'] = "인바운드";
 
@@ -698,7 +698,7 @@ $text['label-user_record']['ru-ru'] = "Запись разговора";
 $text['label-user_record']['sv-se'] = "Spela In";
 $text['label-user_record']['uk-ua'] = "Запис розмов";
 $text['label-user_record']['tr-tr'] = "Kayıt";
-$text['label-user_record']['zh-cn'] = "记录";
+$text['label-user_record']['zh-cn'] = "录音";
 $text['label-user_record']['ja-jp'] = "記録";
 $text['label-user_record']['ko-kr'] = "기록";
 
@@ -779,7 +779,7 @@ $text['label-user_context']['ru-ru'] = "Контекст";
 $text['label-user_context']['sv-se'] = "Sammanhang";
 $text['label-user_context']['uk-ua'] = "Контекст";
 $text['label-user_context']['tr-tr'] = "Bağlam";
-$text['label-user_context']['zh-cn'] = "语境";
+$text['label-user_context']['zh-cn'] = "上下文";
 $text['label-user_context']['ja-jp'] = "コンテクスト";
 $text['label-user_context']['ko-kr'] = "문맥";
 
@@ -833,7 +833,7 @@ $text['label-toll_allow']['ru-ru'] = "Плата разрешена";
 $text['label-toll_allow']['sv-se'] = "Tull Tillåt";
 $text['label-toll_allow']['uk-ua'] = "Платний Дозволити";
 $text['label-toll_allow']['tr-tr'] = "Geçiş Ücreti İzin Ver";
-$text['label-toll_allow']['zh-cn'] = "通行费允许";
+$text['label-toll_allow']['zh-cn'] = "呼出权限";
 $text['label-toll_allow']['ja-jp'] = "有料道路許可";
 $text['label-toll_allow']['ko-kr'] = "통행료 허용";
 
@@ -887,7 +887,7 @@ $text['label-sip_force_expires']['ru-ru'] = "SIP Force Expires";
 $text['label-sip_force_expires']['sv-se'] = "SIP Force Expires";
 $text['label-sip_force_expires']['uk-ua'] = "СПИС Примушені Закінчується";
 $text['label-sip_force_expires']['tr-tr'] = "SIP Gücünün Süresi Sona Eriyor";
-$text['label-sip_force_expires']['zh-cn'] = "SIP 强制到期";
+$text['label-sip_force_expires']['zh-cn'] = "强制指定 SIP 注册有效期";
 $text['label-sip_force_expires']['ja-jp'] = "SIP 強制期限切れ";
 $text['label-sip_force_expires']['ko-kr'] = "SIP 강제 만료";
 
@@ -914,7 +914,7 @@ $text['label-sip_force_contact']['ru-ru'] = "SIP Force Contact";
 $text['label-sip_force_contact']['sv-se'] = "SIP Force Contact";
 $text['label-sip_force_contact']['uk-ua'] = "СПИС Контакти";
 $text['label-sip_force_contact']['tr-tr'] = "SIP kuvveti İletişim";
-$text['label-sip_force_contact']['zh-cn'] = "SIP 强制联系";
+$text['label-sip_force_contact']['zh-cn'] = "强制改写 SIP Contact";
 $text['label-sip_force_contact']['ja-jp'] = "SIP フォースコンタクト";
 $text['label-sip_force_contact']['ko-kr'] = "SIP 강제 접촉";
 
@@ -941,7 +941,7 @@ $text['label-sip_bypass_media']['ru-ru'] = "SIP Bypass Media";
 $text['label-sip_bypass_media']['sv-se'] = "SIP Bypass Media";
 $text['label-sip_bypass_media']['uk-ua'] = "СПИС Веб-камера";
 $text['label-sip_bypass_media']['tr-tr'] = "SIP Baypas Medyası";
-$text['label-sip_bypass_media']['zh-cn'] = "SIP旁路媒体";
+$text['label-sip_bypass_media']['zh-cn'] = "SIP 媒体直连";
 $text['label-sip_bypass_media']['ja-jp'] = "SIP バイパス メディア";
 $text['label-sip_bypass_media']['ko-kr'] = "SIP 바이패스 미디어";
 
@@ -968,7 +968,7 @@ $text['label-absolute_codec_string']['ru-ru'] = "Absolute Codec String";
 $text['label-absolute_codec_string']['sv-se'] = "Absolut Codec String";
 $text['label-absolute_codec_string']['uk-ua'] = "Абсолютний Codec String";
 $text['label-absolute_codec_string']['tr-tr'] = "Mutlak Codec Dizisi";
-$text['label-absolute_codec_string']['zh-cn'] = "绝对编解码器字符串";
+$text['label-absolute_codec_string']['zh-cn'] = "强制使用的编解码器列表";
 $text['label-absolute_codec_string']['ja-jp'] = "絶対コーデック文字列";
 $text['label-absolute_codec_string']['ko-kr'] = "절대 코덱 문자열";
 
@@ -995,7 +995,7 @@ $text['label-force_ping']['ru-ru'] = "Force ping";
 $text['label-force_ping']['sv-se'] = "Force ping";
 $text['label-force_ping']['uk-ua'] = "Примус пінг";
 $text['label-force_ping']['tr-tr'] = "Ping'i zorla";
-$text['label-force_ping']['zh-cn'] = "强制ping";
+$text['label-force_ping']['zh-cn'] = "强制探测可达性";
 $text['label-force_ping']['ja-jp'] = "強制ping";
 $text['label-force_ping']['ko-kr'] = "강제 핑";
 
@@ -1022,7 +1022,7 @@ $text['label-rewrite_tls_contact_port']['ru-ru'] = "Переписать Пор�
 $text['label-rewrite_tls_contact_port']['sv-se'] = "Rewrite TLS Contact Port";
 $text['label-rewrite_tls_contact_port']['uk-ua'] = "Зворотній зв'язок";
 $text['label-rewrite_tls_contact_port']['tr-tr'] = "TLS İletişim Bağlantı Noktasını Yeniden Yazın";
-$text['label-rewrite_tls_contact_port']['zh-cn'] = "重写 TLS 联系端口";
+$text['label-rewrite_tls_contact_port']['zh-cn'] = "改写 TLS Contact 端口";
 $text['label-rewrite_tls_contact_port']['ja-jp'] = "TLSコンタクトポートを書き換える";
 $text['label-rewrite_tls_contact_port']['ko-kr'] = "TLS 연락처 포트 재작성";
 
@@ -1049,7 +1049,7 @@ $text['label-rewrite_contact_ip_and_port_2']['ru-ru'] = "Переписать IP
 $text['label-rewrite_contact_ip_and_port_2']['sv-se'] = "Rewrite Contact IP and Port 2.0";
 $text['label-rewrite_contact_ip_and_port_2']['uk-ua'] = "Зворотній зв'язок IP і порт 2.0";
 $text['label-rewrite_contact_ip_and_port_2']['tr-tr'] = "İletişim IP'sini ve Bağlantı Noktası 2.0'ı Yeniden Yazın";
-$text['label-rewrite_contact_ip_and_port_2']['zh-cn'] = "重写联系IP和端口2.0";
+$text['label-rewrite_contact_ip_and_port_2']['zh-cn'] = "改写 Contact 的 IP 地址和端口（2.0）";
 $text['label-rewrite_contact_ip_and_port_2']['ja-jp'] = "連絡先 IP とポート 2.0 を書き換えます";
 $text['label-rewrite_contact_ip_and_port_2']['ko-kr'] = "연락처 IP 및 포트 2.0 재작성";
 
@@ -1076,12 +1076,12 @@ $text['label-rewrite_contact_ip_and_port']['ru-ru'] = "Переписать IP-�
 $text['label-rewrite_contact_ip_and_port']['sv-se'] = "Rewrite Contact IP and Port";
 $text['label-rewrite_contact_ip_and_port']['uk-ua'] = "Зворотній зв'язок IP і порт";
 $text['label-rewrite_contact_ip_and_port']['tr-tr'] = "İletişim IP'sini ve Bağlantı Noktasını Yeniden Yazın";
-$text['label-rewrite_contact_ip_and_port']['zh-cn'] = "重写联系人 IP 和端口";
+$text['label-rewrite_contact_ip_and_port']['zh-cn'] = "改写 Contact 的 IP 地址和端口";
 $text['label-rewrite_contact_ip_and_port']['ja-jp'] = "連絡先のIPとポートを書き換える";
 $text['label-rewrite_contact_ip_and_port']['ko-kr'] = "연락처 IP 및 포트 재작성";
 
-$text['label-range']['en-us'] = "Range";
-$text['label-range']['en-gb'] = "Range";
+$text['label-range']['en-us'] = "Number of Extensions";
+$text['label-range']['en-gb'] = "Number of Extensions";
 $text['label-range']['ar-eg'] = "النطاق";
 $text['label-range']['de-at'] = "Bereich";
 $text['label-range']['de-ch'] = "Bereich";
@@ -1103,7 +1103,7 @@ $text['label-range']['ru-ru'] = "Диапазон";
 $text['label-range']['sv-se'] = "Intervall";
 $text['label-range']['uk-ua'] = "Діапазон";
 $text['label-range']['tr-tr'] = "Menzil";
-$text['label-range']['zh-cn'] = "范围";
+$text['label-range']['zh-cn'] = "创建数量";
 $text['label-range']['ja-jp'] = "範囲";
 $text['label-range']['ko-kr'] = "범위";
 
@@ -1130,7 +1130,7 @@ $text['label-proxy_media']['ru-ru'] = "Proxy Media";
 $text['label-proxy_media']['sv-se'] = "Proxy Media";
 $text['label-proxy_media']['uk-ua'] = "Проксі Медіа";
 $text['label-proxy_media']['tr-tr'] = "Proxy medyası";
-$text['label-proxy_media']['zh-cn'] = "代理媒体";
+$text['label-proxy_media']['zh-cn'] = "媒体代理";
 $text['label-proxy_media']['ja-jp'] = "プロキシメディア";
 $text['label-proxy_media']['ko-kr'] = "프록시 미디어";
 
@@ -1157,7 +1157,7 @@ $text['label-provisioning']['ru-ru'] = "Автоконфигурация уст�
 $text['label-provisioning']['sv-se'] = "Enhet Provisionering";
 $text['label-provisioning']['uk-ua'] = "Надання приладів";
 $text['label-provisioning']['tr-tr'] = "Cihaz Sağlama";
-$text['label-provisioning']['zh-cn'] = "设备配置";
+$text['label-provisioning']['zh-cn'] = "设备自动配置";
 $text['label-provisioning']['ja-jp'] = "デバイスのプロビジョニング";
 $text['label-provisioning']['ko-kr'] = "장치 프로비저닝";
 
@@ -1211,7 +1211,7 @@ $text['label-caller_id']['ru-ru'] = "Идентификатор вызывающ
 $text['label-caller_id']['sv-se'] = "Nummerpresentation";
 $text['label-caller_id']['uk-ua'] = "Ідентифікатор абонента";
 $text['label-caller_id']['tr-tr'] = "Arayan kimliği";
-$text['label-caller_id']['zh-cn'] = "来电显示";
+$text['label-caller_id']['zh-cn'] = "主叫标识";
 $text['label-caller_id']['ja-jp'] = "発信者ID";
 $text['label-caller_id']['ko-kr'] = "거는 사람 확인";
 
@@ -1238,7 +1238,7 @@ $text['label-caller_id_number']['ru-ru'] = "Ідентифікатор абон�
 $text['label-caller_id_number']['sv-se'] = "Nummerpresentation";
 $text['label-caller_id_number']['uk-ua'] = "Код дзвінків";
 $text['label-caller_id_number']['tr-tr'] = "Arayan kimliği";
-$text['label-caller_id_number']['zh-cn'] = "来电显示";
+$text['label-caller_id_number']['zh-cn'] = "主叫标识";
 $text['label-caller_id_number']['ja-jp'] = "発信者ID";
 $text['label-caller_id_number']['ko-kr'] = "거는 사람 확인";
 
@@ -1265,7 +1265,7 @@ $text['label-outbound_caller_id_number']['ru-ru'] = "Исходящий номе
 $text['label-outbound_caller_id_number']['sv-se'] = "Utgående nummer";
 $text['label-outbound_caller_id_number']['uk-ua'] = "Вихідний номер";
 $text['label-outbound_caller_id_number']['tr-tr'] = "Çıkan Numara";
-$text['label-outbound_caller_id_number']['zh-cn'] = "外拨号码";
+$text['label-outbound_caller_id_number']['zh-cn'] = "呼出主叫号码";
 $text['label-outbound_caller_id_number']['ja-jp'] = "発信番号";
 $text['label-outbound_caller_id_number']['ko-kr'] = "발신 번호";
 
@@ -1292,7 +1292,7 @@ $text['label-outbound_caller_id_name']['ru-ru'] = "Исходящее имя";
 $text['label-outbound_caller_id_name']['sv-se'] = "Utgående namn";
 $text['label-outbound_caller_id_name']['uk-ua'] = "Вихідне ім'я";
 $text['label-outbound_caller_id_name']['tr-tr'] = "Çıkan Ad";
-$text['label-outbound_caller_id_name']['zh-cn'] = "外拨名称";
+$text['label-outbound_caller_id_name']['zh-cn'] = "呼出主叫名称";
 $text['label-outbound_caller_id_name']['ja-jp'] = "発信名";
 $text['label-outbound_caller_id_name']['ko-kr'] = "발신 이름";
 
@@ -1319,7 +1319,7 @@ $text['label-outbound_cid_name']['ru-ru'] = "Идентификатор (Caller 
 $text['label-outbound_cid_name']['sv-se'] = "Utgående namnpresentation";
 $text['label-outbound_cid_name']['uk-ua'] = "Вихідний CID Ім'я";
 $text['label-outbound_cid_name']['tr-tr'] = "Giden Adı";
-$text['label-outbound_cid_name']['zh-cn'] = "出站 CID 名称";
+$text['label-outbound_cid_name']['zh-cn'] = "呼出主叫名称";
 $text['label-outbound_cid_name']['ja-jp'] = "アウトバウンド CID 名";
 $text['label-outbound_cid_name']['ko-kr'] = "아웃바운드 CID 이름";
 
@@ -1346,7 +1346,7 @@ $text['label-outbound_cid_number']['ru-ru'] = "Идентификатор (Calle
 $text['label-outbound_cid_number']['sv-se'] = "Utgående namnpresentation";
 $text['label-outbound_cid_number']['uk-ua'] = "Вихідний CID Ім'я";
 $text['label-outbound_cid_number']['tr-tr'] = "Giden Numara";
-$text['label-outbound_cid_number']['zh-cn'] = "出站 CID 名称";
+$text['label-outbound_cid_number']['zh-cn'] = "呼出主叫号码";
 $text['label-outbound_cid_number']['ja-jp'] = "アウトバウンド CID 名";
 $text['label-outbound_cid_number']['ko-kr'] = "아웃바운드 CID 이름";
 
@@ -1400,7 +1400,7 @@ $text['label-nibble_account']['ru-ru'] = "Nibble Account";
 $text['label-nibble_account']['sv-se'] = "Nibble Konto";
 $text['label-nibble_account']['uk-ua'] = "Nibble акаунт";
 $text['label-nibble_account']['tr-tr'] = "Nibble Hesabı";
-$text['label-nibble_account']['zh-cn'] = "蚕食账户";
+$text['label-nibble_account']['zh-cn'] = "Nibblebill 计费账户";
 $text['label-nibble_account']['ja-jp'] = "ニブルアカウント";
 $text['label-nibble_account']['ko-kr'] = "니블 계정";
 
@@ -1427,7 +1427,7 @@ $text['label-mwi_account']['ru-ru'] = "MWI Account";
 $text['label-mwi_account']['sv-se'] = "MWI Konto";
 $text['label-mwi_account']['uk-ua'] = "Обліковий запис";
 $text['label-mwi_account']['tr-tr'] = "MWI Hesabı";
-$text['label-mwi_account']['zh-cn'] = "MWI账户";
+$text['label-mwi_account']['zh-cn'] = "留言等待指示（MWI）账户";
 $text['label-mwi_account']['ja-jp'] = "MWI アカウント";
 $text['label-mwi_account']['ko-kr'] = "MWI 계정";
 
@@ -1481,7 +1481,7 @@ $text['label-line']['ru-ru'] = "Линия";
 $text['label-line']['sv-se'] = "Linje";
 $text['label-line']['uk-ua'] = "Лінія";
 $text['label-line']['tr-tr'] = "Astar";
-$text['label-line']['zh-cn'] = "线";
+$text['label-line']['zh-cn'] = "线路";
 $text['label-line']['ja-jp'] = "ライン";
 $text['label-line']['ko-kr'] = "선";
 
@@ -1508,7 +1508,7 @@ $text['label-max_registrations']['ru-ru'] = "Максимальное колич
 $text['label-max_registrations']['sv-se'] = "Max registreringar";
 $text['label-max_registrations']['uk-ua'] = "Макс реєстрацій";
 $text['label-max_registrations']['tr-tr'] = "Maksimum Kayıt";
-$text['label-max_registrations']['zh-cn'] = "最大注册";
+$text['label-max_registrations']['zh-cn'] = "注册数上限";
 $text['label-max_registrations']['ja-jp'] = "最大登録数";
 $text['label-max_registrations']['ko-kr'] = "최대 등록";
 
@@ -1535,7 +1535,7 @@ $text['label-limit_max']['ru-ru'] = "Максимальное количеств
 $text['label-limit_max']['sv-se'] = "Max Begränsning";
 $text['label-limit_max']['uk-ua'] = "Ліміт Макс";
 $text['label-limit_max']['tr-tr'] = "Maksimum Sınır";
-$text['label-limit_max']['zh-cn'] = "限制最大值";
+$text['label-limit_max']['zh-cn'] = "并发呼出上限";
 $text['label-limit_max']['ja-jp'] = "リミットマックス";
 $text['label-limit_max']['ko-kr'] = "최대 한도";
 
@@ -1562,7 +1562,7 @@ $text['label-limit_destination']['ru-ru'] = "Альтернативный ном
 $text['label-limit_destination']['sv-se'] = "Begränsad Destination";
 $text['label-limit_destination']['uk-ua'] = "Призначення платежу";
 $text['label-limit_destination']['tr-tr'] = "Hedefi Sınırla";
-$text['label-limit_destination']['zh-cn'] = "限制目的地";
+$text['label-limit_destination']['zh-cn'] = "超限目的地";
 $text['label-limit_destination']['ja-jp'] = "目的地を制限する";
 $text['label-limit_destination']['ko-kr'] = "목적지 제한";
 
@@ -1616,7 +1616,7 @@ $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -1643,7 +1643,7 @@ $text['label-emergency_caller_id_number']['ru-ru'] = "Номер экстрен�
 $text['label-emergency_caller_id_number']['sv-se'] = "Nödnummer";
 $text['label-emergency_caller_id_number']['uk-ua'] = "Номер екстреного виклику";
 $text['label-emergency_caller_id_number']['tr-tr'] = "Acil Durum Numarası";
-$text['label-emergency_caller_id_number']['zh-cn'] = "紧急号码";
+$text['label-emergency_caller_id_number']['zh-cn'] = "紧急呼叫主叫号码";
 $text['label-emergency_caller_id_number']['ja-jp'] = "緊急通報番号";
 $text['label-emergency_caller_id_number']['ko-kr'] = "긴급 번호";
 
@@ -1670,7 +1670,7 @@ $text['label-emergency_caller_id_name']['ru-ru'] = "Имя экстренног�
 $text['label-emergency_caller_id_name']['sv-se'] = "Nödnamn";
 $text['label-emergency_caller_id_name']['uk-ua'] = "Ім'я екстреного виклику";
 $text['label-emergency_caller_id_name']['tr-tr'] = "Acil Durum Adı";
-$text['label-emergency_caller_id_name']['zh-cn'] = "紧急名称";
+$text['label-emergency_caller_id_name']['zh-cn'] = "紧急呼叫主叫名称";
 $text['label-emergency_caller_id_name']['ja-jp'] = "緊急通報名";
 $text['label-emergency_caller_id_name']['ko-kr'] = "긴급 이름";
 
@@ -1724,7 +1724,7 @@ $text['label-effective_caller_id_number']['ru-ru'] = "Внутренний но�
 $text['label-effective_caller_id_number']['sv-se'] = "Internt nummer";
 $text['label-effective_caller_id_number']['uk-ua'] = "Внутрішній номер";
 $text['label-effective_caller_id_number']['tr-tr'] = "Dahili Numara";
-$text['label-effective_caller_id_number']['zh-cn'] = "内部号码";
+$text['label-effective_caller_id_number']['zh-cn'] = "内部主叫号码";
 $text['label-effective_caller_id_number']['ja-jp'] = "内線番号";
 $text['label-effective_caller_id_number']['ko-kr'] = "내선 번호";
 
@@ -1751,7 +1751,7 @@ $text['label-effective_caller_id_name']['ru-ru'] = "Внутреннее имя"
 $text['label-effective_caller_id_name']['sv-se'] = "Internt namn";
 $text['label-effective_caller_id_name']['uk-ua'] = "Внутрішнє ім'я";
 $text['label-effective_caller_id_name']['tr-tr'] = "Dahili Ad";
-$text['label-effective_caller_id_name']['zh-cn'] = "内部名称";
+$text['label-effective_caller_id_name']['zh-cn'] = "内部主叫名称";
 $text['label-effective_caller_id_name']['ja-jp'] = "内線名";
 $text['label-effective_caller_id_name']['ko-kr'] = "내선 이름";
 
@@ -1778,7 +1778,7 @@ $text['label-effective_cid_name']['ru-ru'] = "Эффективный идент�
 $text['label-effective_cid_name']['sv-se'] = "Faktisk Namnpresentation";
 $text['label-effective_cid_name']['uk-ua'] = "Ефективна клітка Ім'я";
 $text['label-effective_cid_name']['tr-tr'] = "Geçerli Müşteri Kimliği Adı";
-$text['label-effective_cid_name']['zh-cn'] = "有效的 CID 名称";
+$text['label-effective_cid_name']['zh-cn'] = "内部主叫名称";
 $text['label-effective_cid_name']['ja-jp'] = "有効な CID 名";
 $text['label-effective_cid_name']['ko-kr'] = "효과적인 CID 이름";
 
@@ -1805,7 +1805,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1832,7 +1832,7 @@ $text['label-directory_visible']['ru-ru'] = "Видимый каталог";
 $text['label-directory_visible']['sv-se'] = "Synlig I Katalog";
 $text['label-directory_visible']['uk-ua'] = "Каталог Visible";
 $text['label-directory_visible']['tr-tr'] = "Dizin Görünür";
-$text['label-directory_visible']['zh-cn'] = "目录可见";
+$text['label-directory_visible']['zh-cn'] = "在电话簿中列出姓名";
 $text['label-directory_visible']['ja-jp'] = "ディレクトリが表示可能";
 $text['label-directory_visible']['ko-kr'] = "디렉토리 표시";
 
@@ -1859,12 +1859,12 @@ $text['label-directory_full_name']['ru-ru'] = "Полное имя катало�
 $text['label-directory_full_name']['sv-se'] = "Hela Namnet I Katalog";
 $text['label-directory_full_name']['uk-ua'] = "Повна назва каталогу";
 $text['label-directory_full_name']['tr-tr'] = "Dizin Tam Adı";
-$text['label-directory_full_name']['zh-cn'] = "目录全名";
+$text['label-directory_full_name']['zh-cn'] = "电话簿全名";
 $text['label-directory_full_name']['ja-jp'] = "ディレクトリのフルネーム";
 $text['label-directory_full_name']['ko-kr'] = "디렉터리 전체 이름";
 
-$text['label-directory_exten_visible']['en-us'] = "Directory Extension Visible";
-$text['label-directory_exten_visible']['en-gb'] = "Directory Extension Visible";
+$text['label-directory_exten_visible']['en-us'] = "Announce Extension Number";
+$text['label-directory_exten_visible']['en-gb'] = "Announce Extension Number";
 $text['label-directory_exten_visible']['ar-eg'] = "ملحق الدليل مرئي";
 $text['label-directory_exten_visible']['de-at'] = "Nebenstelle im Verzeichnis sichtbar";
 $text['label-directory_exten_visible']['de-ch'] = "Nebenstelle im Verzeichnis sichtbar";
@@ -1886,7 +1886,7 @@ $text['label-directory_exten_visible']['ru-ru'] = "Расширение види
 $text['label-directory_exten_visible']['sv-se'] = "Fullständigt Namn I Katalogen";
 $text['label-directory_exten_visible']['uk-ua'] = "Розширення каталогу Visible";
 $text['label-directory_exten_visible']['tr-tr'] = "Dizin Uzantısı Görünür";
-$text['label-directory_exten_visible']['zh-cn'] = "目录扩展可见";
+$text['label-directory_exten_visible']['zh-cn'] = "播报分机号";
 $text['label-directory_exten_visible']['ja-jp'] = "ディレクトリ拡張子が表示されます";
 $text['label-directory_exten_visible']['ko-kr'] = "디렉토리 확장자 표시";
 
@@ -1967,7 +1967,7 @@ $text['label-device_address']['ru-ru'] = "Адреса";
 $text['label-device_address']['sv-se'] = "adress";
 $text['label-device_address']['uk-ua'] = "Адреса";
 $text['label-device_address']['tr-tr'] = "Adres";
-$text['label-device_address']['zh-cn'] = "地址";
+$text['label-device_address']['zh-cn'] = "设备地址";
 $text['label-device_address']['ja-jp'] = "アドレス";
 $text['label-device_address']['ko-kr'] = "주소";
 
@@ -2048,7 +2048,7 @@ $text['label-description']['ru-ru'] = "Описание";
 $text['label-description']['sv-se'] = "Beskrivning";
 $text['label-description']['tr-tr'] = "Tanım";
 $text['label-description']['uk-ua'] = "Опис";
-$text['label-description']['zh-cn'] = "描述";
+$text['label-description']['zh-cn'] = "说明";
 $text['label-description']['ja-jp'] = "説明";
 $text['label-description']['ko-kr'] = "설명";
 
@@ -2102,7 +2102,7 @@ $text['label-call_timeout']['ru-ru'] = "Тайм-аут вызова";
 $text['label-call_timeout']['sv-se'] = "Call Timeout";
 $text['label-call_timeout']['uk-ua'] = "Час відправлення";
 $text['label-call_timeout']['tr-tr'] = "Arama Zaman Aşımı";
-$text['label-call_timeout']['zh-cn'] = "呼叫超时";
+$text['label-call_timeout']['zh-cn'] = "呼叫超时时间";
 $text['label-call_timeout']['ja-jp'] = "通話タイムアウト";
 $text['label-call_timeout']['ko-kr'] = "통화 시간 초과";
 
@@ -2129,7 +2129,7 @@ $text['label-call_screen_enabled']['ru-ru'] = "Экран вызова";
 $text['label-call_screen_enabled']['sv-se'] = "Call Screen";
 $text['label-call_screen_enabled']['uk-ua'] = "Дзвоните до екрану";
 $text['label-call_screen_enabled']['tr-tr'] = "Arama Ekranı";
-$text['label-call_screen_enabled']['zh-cn'] = "呼叫屏幕";
+$text['label-call_screen_enabled']['zh-cn'] = "呼叫筛选";
 $text['label-call_screen_enabled']['ja-jp'] = "通話画面";
 $text['label-call_screen_enabled']['ko-kr'] = "화면 호출";
 
@@ -2183,7 +2183,7 @@ $text['label-bypass_media_after_bridge']['ru-ru'] = "Bypass Media After Bridge";
 $text['label-bypass_media_after_bridge']['sv-se'] = "Bypass Media After Bridge";
 $text['label-bypass_media_after_bridge']['uk-ua'] = "Bypass Медіа після мосту";
 $text['label-bypass_media_after_bridge']['tr-tr'] = "Köprüden Sonra Medyayı Atla";
-$text['label-bypass_media_after_bridge']['zh-cn'] = "桥接后旁路媒体";
+$text['label-bypass_media_after_bridge']['zh-cn'] = "桥接后媒体直连";
 $text['label-bypass_media_after_bridge']['ja-jp'] = "ブリッジ後のメディアをバイパスする";
 $text['label-bypass_media_after_bridge']['ko-kr'] = "브리지 후 미디어 우회";
 
@@ -2210,12 +2210,12 @@ $text['label-bypass_media']['ru-ru'] = "Обходной носитель";
 $text['label-bypass_media']['sv-se'] = "Bypass Media";
 $text['label-bypass_media']['uk-ua'] = "Веб-камера";
 $text['label-bypass_media']['tr-tr'] = "Medyayı Atla";
-$text['label-bypass_media']['zh-cn'] = "旁路媒体";
+$text['label-bypass_media']['zh-cn'] = "媒体直连";
 $text['label-bypass_media']['ja-jp'] = "メディアをバイパスする";
 $text['label-bypass_media']['ko-kr'] = "미디어 우회";
 
-$text['label-billing_warning']['en-us'] = "Billing is installed, please take note you need to have enough balance to create extensions.";
-$text['label-billing_warning']['en-gb'] = "Billing is installed, please take note you need to have enough balance to create extensions.";
+$text['label-billing_warning']['en-us'] = "The billing application is installed. Make sure you have sufficient funds to create extensions.";
+$text['label-billing_warning']['en-gb'] = "The billing application is installed. Make sure you have sufficient funds to create extensions.";
 $text['label-billing_warning']['ar-eg'] = "تم تركيب المصاريف، رجاءً أحيط علماً بأنّه يجب أن يكون لديك توازن كاف لخلق التمديدات.";
 $text['label-billing_warning']['de-at'] = "Das Rechnungsmodul ist installiert. Bitte beachten Sie, dass Sie genug Guthaben benötigen um Nebenstellen anlegen zu können.";
 $text['label-billing_warning']['de-ch'] = "Das Rechnungsmodul ist installiert. Bitte beachten Sie, dass Sie genug Guthaben benötigen um Nebenstellen anlegen zu können.";
@@ -2237,7 +2237,7 @@ $text['label-billing_warning']['ru-ru'] = "Установлена оплата, 
 $text['label-billing_warning']['sv-se'] = "Fakturerings program är installerat, tänk på att du måste ha rätt balans för att kunna skapa anknytningar.";
 $text['label-billing_warning']['uk-ua'] = "Зареєструйтеся, будь ласка, зверніть увагу, що потрібно мати достатній баланс для створення розширень.";
 $text['label-billing_warning']['tr-tr'] = "Faturalandırma kuruldu. Uzantı oluşturmak için yeterli bakiyenizin olması gerektiğini lütfen unutmayın.";
-$text['label-billing_warning']['zh-cn'] = "计费已安装，请注意您需要有足够的余额才能创建扩展。";
+$text['label-billing_warning']['zh-cn'] = "已安装计费应用，请确保账户余额足以创建分机。";
 $text['label-billing_warning']['ja-jp'] = "課金がインストールされています。拡張機能を作成するには十分な残高が必要であることに注意してください。";
 $text['label-billing_warning']['ko-kr'] = "결제가 설치되었습니다. 광고 확장을 만들려면 잔액이 충분해야 합니다.";
 
@@ -2264,7 +2264,7 @@ $text['label-auth_acl']['ru-ru'] = "Список контроля доступа
 $text['label-auth_acl']['sv-se'] = "Auth ACL";
 $text['label-auth_acl']['uk-ua'] = "Аути ACL";
 $text['label-auth_acl']['tr-tr'] = "Kimlik Doğrulama ACL'si";
-$text['label-auth_acl']['zh-cn'] = "授权访问控制列表";
+$text['label-auth_acl']['zh-cn'] = "认证访问控制列表（ACL）";
 $text['label-auth_acl']['ja-jp'] = "認証ACL";
 $text['label-auth_acl']['ko-kr'] = "인증 ACL";
 
@@ -2291,7 +2291,7 @@ $text['label-accountcode']['ru-ru'] = "Код Учетной Записи";
 $text['label-accountcode']['sv-se'] = "Kontokod";
 $text['label-accountcode']['uk-ua'] = "Код рахунку";
 $text['label-accountcode']['tr-tr'] = "Hesap kodu";
-$text['label-accountcode']['zh-cn'] = "帐户代码";
+$text['label-accountcode']['zh-cn'] = "计费代码";
 $text['label-accountcode']['ja-jp'] = "口座番号";
 $text['label-accountcode']['ko-kr'] = "계정 코드";
 
@@ -2318,7 +2318,7 @@ $text['label-registered']['ru-ru'] = "Зарегистрировано";
 $text['label-registered']['sv-se'] = "Registrerad";
 $text['label-registered']['uk-ua'] = "Реєстрація";
 $text['label-registered']['tr-tr'] = "Kayıtlı";
-$text['label-registered']['zh-cn'] = "挂号的";
+$text['label-registered']['zh-cn'] = "已注册";
 $text['label-registered']['ja-jp'] = "登録済み";
 $text['label-registered']['ko-kr'] = "등기";
 
@@ -2345,7 +2345,7 @@ $text['label-unregistered']['ru-ru'] = "Незарегистрированный
 $text['label-unregistered']['sv-se'] = "Oregistrerad";
 $text['label-unregistered']['uk-ua'] = "Незареєстрований";
 $text['label-unregistered']['tr-tr'] = "Kayıtlı değil";
-$text['label-unregistered']['zh-cn'] = "未註冊";
+$text['label-unregistered']['zh-cn'] = "未注册";
 $text['label-unregistered']['ja-jp'] = "未登録";
 $text['label-unregistered']['ko-kr'] = "미등록";
 
@@ -2372,7 +2372,7 @@ $text['label-registrations']['ru-ru'] = "Регистрации SIP";
 $text['label-registrations']['sv-se'] = "Registreringar";
 $text['label-registrations']['uk-ua'] = "Реєстрації";
 $text['label-registrations']['tr-tr'] = "Kayıtlar";
-$text['label-registrations']['zh-cn'] = "登记";
+$text['label-registrations']['zh-cn'] = "注册信息";
 $text['label-registrations']['ja-jp'] = "登録";
 $text['label-registrations']['ko-kr'] = "등록";
 
@@ -2453,7 +2453,7 @@ $text['label-extension_and_voicemail']['ru-ru'] = "Внутренний номе
 $text['label-extension_and_voicemail']['sv-se'] = "Anknytning Röstbrevlåda";
 $text['label-extension_and_voicemail']['uk-ua'] = "Розширення (Extention), Голосова пошта";
 $text['label-extension_and_voicemail']['tr-tr'] = "uzatma ve sesmail";
-$text['label-extension_and_voicemail']['zh-cn'] = "分机和语音信箱";
+$text['label-extension_and_voicemail']['zh-cn'] = "分机和话音信箱";
 $text['label-extension_and_voicemail']['ja-jp'] = "内線番号とボイスメール";
 $text['label-extension_and_voicemail']['ko-kr'] = "내선 및 음성 메일";
 
@@ -2480,7 +2480,7 @@ $text['label-defined']['ru-ru'] = "Определенный";
 $text['label-defined']['sv-se'] = "Definierad";
 $text['label-defined']['uk-ua'] = "Визначений";
 $text['label-defined']['tr-tr'] = "tanımlı";
-$text['label-defined']['zh-cn'] = "定义";
+$text['label-defined']['zh-cn'] = "已定义";
 $text['label-defined']['ja-jp'] = "定義済み";
 $text['label-defined']['ko-kr'] = "한정된";
 
@@ -2507,7 +2507,7 @@ $text['label-undefined']['ru-ru'] = "Неопределенный";
 $text['label-undefined']['sv-se'] = "Odefinierad";
 $text['label-undefined']['uk-ua'] = "Невизначено";
 $text['label-undefined']['tr-tr'] = "Tanımsız";
-$text['label-undefined']['zh-cn'] = "不明确的";
+$text['label-undefined']['zh-cn'] = "未定义";
 $text['label-undefined']['ja-jp'] = "未定義";
 $text['label-undefined']['ko-kr'] = "한정되지 않은";
 
@@ -2534,7 +2534,7 @@ $text['label-extension_only']['ru-ru'] = "Внутренний номер";
 $text['label-extension_only']['sv-se'] = "Endast förlängning";
 $text['label-extension_only']['uk-ua'] = "Розширення (Extention)";
 $text['label-extension_only']['tr-tr'] = "Sadece uzatma Sadece";
-$text['label-extension_only']['zh-cn'] = "仅限分机";
+$text['label-extension_only']['zh-cn'] = "仅分机";
 $text['label-extension_only']['ja-jp'] = "内線のみ";
 $text['label-extension_only']['ko-kr'] = "내선 전용";
 
@@ -2563,8 +2563,8 @@ $text['label-extension_type']['zh-cn'] = "类型";
 $text['label-extension_type']['ja-jp'] = "タイプ";
 $text['label-extension_type']['ko-kr'] = "유형";
 
-$text['description-extension_type']['en-us'] = "Select Default to enable registration or to disable registration select Virtual.";
-$text['description-extension_type']['en-gb'] = "Select Default to enable registration or to disable registration select Virtual.";
+$text['description-extension_type']['en-us'] = "Select Default to allow registration or Virtual to prevent registration.";
+$text['description-extension_type']['en-gb'] = "Select Default to allow registration or Virtual to prevent registration.";
 $text['description-extension_type']['ar-eg'] = "حدد افتراضي لتمكين التسجيل أو لتعطيل التسجيل حدد افتراضي.";
 $text['description-extension_type']['de-at'] = "Wählen Sie „Standard“, um die Registrierung zu aktivieren, oder wählen Sie „Virtuell“, um die Registrierung zu deaktivieren.";
 $text['description-extension_type']['de-ch'] = "Wählen Sie „Standard“, um die Registrierung zu aktivieren, oder wählen Sie „Virtuell“, um die Registrierung zu deaktivieren.";
@@ -2586,7 +2586,7 @@ $text['description-extension_type']['ru-ru'] = "Выберите «По умол
 $text['description-extension_type']['sv-se'] = "Välj Standard för att aktivera registrering eller för att inaktivera registrering välj Virtual.";
 $text['description-extension_type']['uk-ua'] = "Виберіть За замовчуванням, щоб увімкнути реєстрацію, або щоб вимкнути реєстрацію, виберіть Віртуальний.";
 $text['description-extension_type']['tr-tr'] = "Kaydı etkinleştirmek için Varsayılan'ı seçin veya kaydı devre dışı bırakmak için Sanal'ı seçin.";
-$text['description-extension_type']['zh-cn'] = "选择“默认”以启用注册，或选择“虚拟”以禁用注册。";
+$text['description-extension_type']['zh-cn'] = "选择“默认”允许注册，选择“虚拟”禁止注册。";
 $text['description-extension_type']['ja-jp'] = "登録を有効にする場合は「デフォルト」を選択し、登録を無効にする場合は「仮想」を選択します。";
 $text['description-extension_type']['ko-kr'] = "기본값을 선택하여 등록을 활성화하거나 등록을 비활성화하려면 가상을 선택합니다.";
 
@@ -2613,7 +2613,7 @@ $text['label-generate']['ru-ru'] = "Создать";
 $text['label-generate']['sv-se'] = "Generera UUID";
 $text['label-generate']['uk-ua'] = "Генерувати UUID";
 $text['label-generate']['tr-tr'] = "oluştur UUID";
-$text['label-generate']['zh-cn'] = "產生";
+$text['label-generate']['zh-cn'] = "生成 UUID";
 $text['label-generate']['ja-jp'] = "生成";
 $text['label-generate']['ko-kr'] = "생성하다";
 
@@ -2640,7 +2640,7 @@ $text['label-characters']['ru-ru'] = "символов";
 $text['label-characters']['sv-se'] = "Tecken";
 $text['label-characters']['uk-ua'] = "персонажі";
 $text['label-characters']['tr-tr'] = "Geçersiz Şifre Uzunluğu";
-$text['label-characters']['zh-cn'] = "密码长度无效";
+$text['label-characters']['zh-cn'] = "长度无效";
 $text['label-characters']['ja-jp'] = "無効なパスワードの長さ";
 $text['label-characters']['ko-kr'] = "잘못된 비밀번호 길이";
 
@@ -2775,7 +2775,7 @@ $text['header-extensions']['ru-ru'] = "Внутренние Номера";
 $text['header-extensions']['sv-se'] = "Anknytningar";
 $text['header-extensions']['uk-ua'] = "Розширення";
 $text['header-extensions']['tr-tr'] = "Uzantılar";
-$text['header-extensions']['zh-cn'] = "扩展";
+$text['header-extensions']['zh-cn'] = "分机";
 $text['header-extensions']['ja-jp'] = "拡張機能";
 $text['header-extensions']['ko-kr'] = "확장 프로그램";
 
@@ -2802,7 +2802,7 @@ $text['header-extension_import']['ru-ru'] = "Импорт расширений";
 $text['header-extension_import']['sv-se'] = "Tilläggsimport";
 $text['header-extension_import']['uk-ua'] = "Імпорт розширення";
 $text['header-extension_import']['tr-tr'] = "Uzantı İçe Aktarma";
-$text['header-extension_import']['zh-cn'] = "扩展导入";
+$text['header-extension_import']['zh-cn'] = "导入分机";
 $text['header-extension_import']['ja-jp'] = "拡張機能のインポート";
 $text['header-extension_import']['ko-kr'] = "확장 프로그램 가져오기";
 
@@ -2829,7 +2829,7 @@ $text['header-extension_export']['ru-ru'] = "Экспорт расширения
 $text['header-extension_export']['sv-se'] = "Export av tillägg";
 $text['header-extension_export']['uk-ua'] = "Експорт розширення";
 $text['header-extension_export']['tr-tr'] = "Uzantı Dışa Aktarma";
-$text['header-extension_export']['zh-cn'] = "扩展导出";
+$text['header-extension_export']['zh-cn'] = "导出分机";
 $text['header-extension_export']['ja-jp'] = "拡張機能のエクスポート";
 $text['header-extension_export']['ko-kr'] = "확장 내보내기";
 
@@ -2856,7 +2856,7 @@ $text['header-extension-edit']['ru-ru'] = "Внутренний Номер";
 $text['header-extension-edit']['sv-se'] = "Anknytning";
 $text['header-extension-edit']['uk-ua'] = "Розширення";
 $text['header-extension-edit']['tr-tr'] = "Eklenti";
-$text['header-extension-edit']['zh-cn'] = "扩大";
+$text['header-extension-edit']['zh-cn'] = "分机";
 $text['header-extension-edit']['ja-jp'] = "拡大";
 $text['header-extension-edit']['ko-kr'] = "확대";
 
@@ -2883,7 +2883,7 @@ $text['header-extension-add']['ru-ru'] = "Добавить Внутренний 
 $text['header-extension-add']['sv-se'] = "Lägg Till Anknytning";
 $text['header-extension-add']['uk-ua'] = "Додавання розширення";
 $text['header-extension-add']['tr-tr'] = "Uzantı Ekle";
-$text['header-extension-add']['zh-cn'] = "分机添加";
+$text['header-extension-add']['zh-cn'] = "添加分机";
 $text['header-extension-add']['ja-jp'] = "拡張機能の追加";
 $text['header-extension-add']['ko-kr'] = "확장자 추가";
 
@@ -2910,7 +2910,7 @@ $text['description-voicemail_password']['ru-ru'] = "Введите номер Г
 $text['description-voicemail_password']['sv-se'] = "Ange det numeriska röstbrevlåde-lösenordet här.";
 $text['description-voicemail_password']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-voicemail_password']['tr-tr'] = "Sayısal sesli posta şifresini buraya girin.";
-$text['description-voicemail_password']['zh-cn'] = "在此处输入数字语音信箱密码。";
+$text['description-voicemail_password']['zh-cn'] = "输入话音信箱的数字密码。";
 $text['description-voicemail_password']['ja-jp'] = "ここに数値のボイスメール パスワードを入力します。";
 $text['description-voicemail_password']['ko-kr'] = "여기에 숫자 음성사서함 암호를 입력합니다.";
 
@@ -2937,7 +2937,7 @@ $text['description-voicemail_mail_to']['ru-ru'] = "Введите адрес э�
 $text['description-voicemail_mail_to']['sv-se'] = "Ange e-postadressen som röstbrevet ska skickas till (valfritt). Flera adresser kan separeras med kommatecken.";
 $text['description-voicemail_mail_to']['uk-ua'] = "Введіть адресу електронної пошти для надсилання голосової пошти (необов’язково). Декілька адрес можна розділити комами.";
 $text['description-voicemail_mail_to']['tr-tr'] = "Sesli mesajın gönderileceği e-posta adresini girin (isteğe bağlı). Birden fazla adres virgülle ayrılabilir.";
-$text['description-voicemail_mail_to']['zh-cn'] = "输入要发送语音邮件的电子邮件地址（可选）。多个地址可用逗号分隔。";
+$text['description-voicemail_mail_to']['zh-cn'] = "输入接收留言的邮箱地址（选填）。多个地址用英文逗号分隔。";
 $text['description-voicemail_mail_to']['ja-jp'] = "ボイスメールを送信するメールアドレスを入力してください（オプション）。複数のアドレスはコンマで区切ることができます。";
 $text['description-voicemail_mail_to']['ko-kr'] = "보이스메일을 보낼 이메일 주소를 입력하세요(선택 사항). 여러 개의 주소는 쉼표로 구분할 수 있습니다.";
 
@@ -2964,7 +2964,7 @@ $text['description-voicemail_local_after_email']['ru-ru'] = "Выберите, �
 $text['description-voicemail_local_after_email']['sv-se'] = "Välj om du vill behålla röstmeddelande i systemet efter att e-postmeddelandet skickats.";
 $text['description-voicemail_local_after_email']['uk-ua'] = "Виберіть, чи зберігати голосову пошту в системі після відправки повідомлення електронної пошти.";
 $text['description-voicemail_local_after_email']['tr-tr'] = "E-posta bildirimini gönderdikten sonra sesli postanın sistemde tutulup tutulmayacağını seçin.";
-$text['description-voicemail_local_after_email']['zh-cn'] = "选择发送电子邮件通知后是否将语音邮件保留在系统中。";
+$text['description-voicemail_local_after_email']['zh-cn'] = "选择发送邮件通知后是否在系统中保留留言。";
 $text['description-voicemail_local_after_email']['ja-jp'] = "電子メール通知の送信後にボイスメールをシステムに保持するかどうかを選択します。";
 $text['description-voicemail_local_after_email']['ko-kr'] = "이메일 알림을 보낸 후 시스템에 음성 메일을 유지할지 여부를 선택합니다.";
 
@@ -2991,7 +2991,7 @@ $text['description-voicemail_transcription_enabled']['ru-ru'] = "Выберит�
 $text['description-voicemail_transcription_enabled']['sv-se'] = "Välj om transcription är aktiverat för denna anknytning ";
 $text['description-voicemail_transcription_enabled']['uk-ua'] = "Виберіть, чи включена транскрипція голосової пошти для цього розширення";
 $text['description-voicemail_transcription_enabled']['tr-tr'] = "Bu uzantı için sesli mesajın metne dönüştürülmesinin etkin olup olmadığını seçin";
-$text['description-voicemail_transcription_enabled']['zh-cn'] = "选择是否为此分机启用语音邮件转录";
+$text['description-voicemail_transcription_enabled']['zh-cn'] = "选择是否为此分机启用留言转写。";
 $text['description-voicemail_transcription_enabled']['ja-jp'] = "この内線番号でボイスメールの文字起こしを有効にするかどうかを選択します";
 $text['description-voicemail_transcription_enabled']['ko-kr'] = "이 확장 프로그램에 음성 메일 녹음이 활성화되어 있는지 선택하십시오.";
 
@@ -3018,7 +3018,7 @@ $text['label-voicemail_transcription_prompt_enabled']['ru-ru'] = "Обработ
 $text['label-voicemail_transcription_prompt_enabled']['sv-se'] = "Anpassad Promptbehandling";
 $text['label-voicemail_transcription_prompt_enabled']['uk-ua'] = "Обробка користувацького запиту";
 $text['label-voicemail_transcription_prompt_enabled']['tr-tr'] = "Özel İstem İşleme";
-$text['label-voicemail_transcription_prompt_enabled']['zh-cn'] = "自定义提示处理";
+$text['label-voicemail_transcription_prompt_enabled']['zh-cn'] = "自定义提示词";
 $text['label-voicemail_transcription_prompt_enabled']['ja-jp'] = "カスタムプロンプト処理";
 $text['label-voicemail_transcription_prompt_enabled']['ko-kr'] = "사용자 지정 프롬프트 처리";
 
@@ -3045,7 +3045,7 @@ $text['description-voicemail_transcription_prompt_enabled']['ru-ru'] = "При �
 $text['description-voicemail_transcription_prompt_enabled']['sv-se'] = "När aktiverat skickas transkriptionen till den konfigurerade AI-leverantören med en anpassad prompt innan den inkluderas i röstmeddelandets e-post.";
 $text['description-voicemail_transcription_prompt_enabled']['uk-ua'] = "При увімкненні транскрипцію надсилають до налаштованого AI-провайдера з користувацьким запитом перед включенням до електронного листа голосової пошти.";
 $text['description-voicemail_transcription_prompt_enabled']['tr-tr'] = "Etkinleştirildiğinde, transkript sesli posta e-postasına eklenmeden önce özel bir istemle yapılandırılmış AI sağlayıcısına gönderilir.";
-$text['description-voicemail_transcription_prompt_enabled']['zh-cn'] = "启用后，转录文本将连同自定义提示一起发送至已配置的AI提供商，然后再包含在语音邮件电子邮件中。";
+$text['description-voicemail_transcription_prompt_enabled']['zh-cn'] = "启用后，系统会将转写文本和自定义提示词发送给已配置的 AI 服务提供商，再将处理结果写入留言邮件。";
 $text['description-voicemail_transcription_prompt_enabled']['ja-jp'] = "有効にすると、文字起こしがボイスメールメールに含まれる前に、カスタムプロンプトと共に設定されたAIプロバイダーに送信されます。";
 $text['description-voicemail_transcription_prompt_enabled']['ko-kr'] = "활성화하면 음성메일 이메일에 포함되기 전에 사용자 지정 프롬프트와 함께 구성된 AI 제공업체로 전사본이 전송됩니다.";
 
@@ -3072,7 +3072,7 @@ $text['label-voicemail_transcription_prompt']['ru-ru'] = "Запрос тран�
 $text['label-voicemail_transcription_prompt']['sv-se'] = "Transkriptionsprompt";
 $text['label-voicemail_transcription_prompt']['uk-ua'] = "Запит транскрипції";
 $text['label-voicemail_transcription_prompt']['tr-tr'] = "Transkripsiyon İstemi";
-$text['label-voicemail_transcription_prompt']['zh-cn'] = "转录提示";
+$text['label-voicemail_transcription_prompt']['zh-cn'] = "转写提示词";
 $text['label-voicemail_transcription_prompt']['ja-jp'] = "文字起こしプロンプト";
 $text['label-voicemail_transcription_prompt']['ko-kr'] = "전사 프롬프트";
 
@@ -3099,7 +3099,7 @@ $text['description-voicemail_transcription_prompt']['ru-ru'] = "Введите �
 $text['description-voicemail_transcription_prompt']['sv-se'] = "Ange promptmallen. Använd \${transcription} som platshållare för den råa transkriptionstexten. Om utelämnat läggs transkriptionen till efter prompten.";
 $text['description-voicemail_transcription_prompt']['uk-ua'] = "Введіть шаблон запиту. Використовуйте \${transcription} як заповнювач для необробленого тексту транскрипції. Якщо опущено, транскрипцію додають після запиту.";
 $text['description-voicemail_transcription_prompt']['tr-tr'] = "İstem şablonunu girin. Ham transkripsiyon metni için yer tutucu olarak \${transcription} kullanın. Atlanırsa, transkripsiyon istemden sonra eklenir.";
-$text['description-voicemail_transcription_prompt']['zh-cn'] = "输入提示模板。使用 \${transcription} 作为原始转录文本的占位符。如果省略，转录文本将附加在提示之后。";
+$text['description-voicemail_transcription_prompt']['zh-cn'] = "输入提示词模板。用 \${transcription} 表示原始转写文本。若省略此占位符，系统将把原始转写文本附在提示词后。";
 $text['description-voicemail_transcription_prompt']['ja-jp'] = "プロンプトテンプレートを入力してください。生の文字起こしテキストのプレースホルダーとして \${transcription} を使用してください。省略した場合、文字起こしはプロンプトの後に追加されます。";
 $text['description-voicemail_transcription_prompt']['ko-kr'] = "프롬프트 템플릿을 입력하세요. 원시 전사 텍스트의 자리 표시자로 \${transcription}을 사용하세요. 생략하면 전사본이 프롬프트 뒤에 추가됩니다.";
 
@@ -3126,7 +3126,7 @@ $text['description-voicemail_file']['ru-ru'] = "Выберите вариант 
 $text['description-voicemail_file']['sv-se'] = "Välj lyssningsalternativ som ska bifogas i e-postmeddelandet.";
 $text['description-voicemail_file']['uk-ua'] = "Виберіть варіант для прослуховування, щоб включити повідомлення електронної пошти.";
 $text['description-voicemail_file']['tr-tr'] = "E-posta bildirimine dahil edilecek bir dinleme seçeneği seçin.";
-$text['description-voicemail_file']['zh-cn'] = "选择要包含在电子邮件通知中的收听选项。";
+$text['description-voicemail_file']['zh-cn'] = "选择邮件通知中提供的留言收听方式。";
 $text['description-voicemail_file']['ja-jp'] = "電子メール通知に含めるリスニング オプションを選択します。";
 $text['description-voicemail_file']['ko-kr'] = "이메일 알림에 포함할 청취 옵션을 선택합니다.";
 
@@ -3153,12 +3153,12 @@ $text['description-voicemail_enabled']['ru-ru'] = "Включиь / Выключ
 $text['description-voicemail_enabled']['sv-se'] = "Aktivera/Inaktivera röstbrevlåda för denna anknytning.";
 $text['description-voicemail_enabled']['uk-ua'] = "Увімкнути / вимкнути голосову пошту для цього розширення.";
 $text['description-voicemail_enabled']['tr-tr'] = "Bu dahili hat için sesli mesajı etkinleştirin/devre dışı bırakın.";
-$text['description-voicemail_enabled']['zh-cn'] = "为此分机启用/禁用语音邮件。";
+$text['description-voicemail_enabled']['zh-cn'] = "启用或禁用此分机的话音信箱。";
 $text['description-voicemail_enabled']['ja-jp'] = "この内線番号のボイスメールを有効/無効にします。";
 $text['description-voicemail_enabled']['ko-kr'] = "이 내선에 대한 음성 메일을 활성화/비활성화합니다.";
 
-$text['description-user_record']['en-us'] = "Choose whether to record local, inbound, outbound, or all.";
-$text['description-user_record']['en-gb'] = "Choose whether to record local, inbound, outbound, or all.";
+$text['description-user_record']['en-us'] = "Choose whether to record local calls, inbound calls, outbound calls, or all calls.";
+$text['description-user_record']['en-gb'] = "Choose whether to record local calls, inbound calls, outbound calls, or all calls.";
 $text['description-user_record']['ar-eg'] = "اختر ما إذا كان سيسجل على الصعيد المحلي أو الداخلي أو الخارج أو كل شيء";
 $text['description-user_record']['de-at'] = "Wählen Sie ob lokale (local), ausgehende (outbound) oder alle (all) Gespräche aufgezeichnet werden sollen.";
 $text['description-user_record']['de-ch'] = "Wählen Sie ob lokale (local), ausgehende (outbound) oder alle (all) Gespräche aufgezeichnet werden sollen.";
@@ -3180,7 +3180,7 @@ $text['description-user_record']['ru-ru'] = "Укажите, следует ли
 $text['description-user_record']['sv-se'] = "Välj om lokala, inkommande, utgående eller alla samtal skall spelas in.";
 $text['description-user_record']['uk-ua'] = "Виберіть, чи записувати локальні, вхідні, вихідні або всі.";
 $text['description-user_record']['tr-tr'] = "Yerel, gelen, giden veya tümünün kaydedileceğini seçin.";
-$text['description-user_record']['zh-cn'] = "选择是记录本地、入站、出站还是全部。";
+$text['description-user_record']['zh-cn'] = "选择要录音的通话范围，可选本地、呼入、呼出或全部。";
 $text['description-user_record']['ja-jp'] = "ローカル、受信、送信、またはすべてを記録するかどうかを選択します。";
 $text['description-user_record']['ko-kr'] = "로컬, 인바운드, 아웃바운드 또는 모두를 녹음할지 여부를 선택합니다.";
 
@@ -3207,7 +3207,7 @@ $text['description-user_list']['ru-ru'] = "Назначьте пользоват
 $text['description-user_list']['sv-se'] = "Tilldela användare till denna anknytning.";
 $text['description-user_list']['uk-ua'] = "Призначте користувачів до цього розширення.";
 $text['description-user_list']['tr-tr'] = "Kullanıcıları bu uzantıya atayın.";
-$text['description-user_list']['zh-cn'] = "将用户分配给此分机。";
+$text['description-user_list']['zh-cn'] = "为此分机分配用户。";
 $text['description-user_list']['ja-jp'] = "ユーザーをこの拡張機能に割り当てます。";
 $text['description-user_list']['ko-kr'] = "이 확장에 사용자를 할당합니다.";
 
@@ -3234,7 +3234,7 @@ $text['description-user_context']['ru-ru'] = "Введите контекст д
 $text['description-user_context']['sv-se'] = "Ange 'user context' här.";
 $text['description-user_context']['uk-ua'] = "Введіть контекст користувача тут.";
 $text['description-user_context']['tr-tr'] = "Kullanıcı bağlamını buraya girin.";
-$text['description-user_context']['zh-cn'] = "在此处输入用户上下文。";
+$text['description-user_context']['zh-cn'] = "输入用户上下文。";
 $text['description-user_context']['ja-jp'] = "ここにユーザーコンテキストを入力します。";
 $text['description-user_context']['ko-kr'] = "여기에 사용자 컨텍스트를 입력하십시오.";
 
@@ -3261,12 +3261,12 @@ $text['description-toll_allow']['ru-ru'] = "Введите здесь досту
 $text['description-toll_allow']['sv-se'] = "Ange 'toll allow' värde här. (Exempel: domestic,international,local)";
 $text['description-toll_allow']['uk-ua'] = "Введіть значення тут. (Examples: внутрішній,міжнародний,локальний)";
 $text['description-toll_allow']['tr-tr'] = "İzin verilen geçiş ücreti değerini buraya girin. (Örnekler: yurtiçi, yurtdışı, yerel)";
-$text['description-toll_allow']['zh-cn'] = "在此处输入通行费允许值。 （示例：国内、国际、本地）";
+$text['description-toll_allow']['zh-cn'] = "设置呼出权限，多个值用英文逗号分隔，如 domestic,international,local。";
 $text['description-toll_allow']['ja-jp'] = "ここに通行許可値を入力します。 （例：国内、国際線、国内）";
 $text['description-toll_allow']['ko-kr'] = "여기에 통행료 허용 값을 입력합니다. (예: 국내, 국제, 지역)";
 
-$text['description-sip_force_expires']['en-us'] = "To prevent stale registrations SIP Force expires can override the client expire.";
-$text['description-sip_force_expires']['en-gb'] = "To prevent stale registrations SIP Force expires can override the client expire.";
+$text['description-sip_force_expires']['en-us'] = "To prevent stale registrations, use SIP Force Expires to override the registration interval requested by the client.";
+$text['description-sip_force_expires']['en-gb'] = "To prevent stale registrations, use SIP Force Expires to override the registration interval requested by the client.";
 $text['description-sip_force_expires']['ar-eg'] = "منع تسجيلات البيع القوة تنتهي يمكن أن تبطل مفعول الزبون";
 $text['description-sip_force_expires']['de-at'] = "Um abgelaufene Registrierungen zu vermeiden kann SIP 'Force expires' des Endgeräts hier überschrieben werden.";
 $text['description-sip_force_expires']['de-ch'] = "Um abgelaufene Registrierungen zu vermeiden kann SIP 'Force expires' des Endgeräts hier überschrieben werden.";
@@ -3288,7 +3288,7 @@ $text['description-sip_force_expires']['ru-ru'] = "Чтобы предотвра
 $text['description-sip_force_expires']['sv-se'] = "För att förhindra inaktuella registreringar ”SIP Force expires” kan åsidosätta ”klient expire”.";
 $text['description-sip_force_expires']['uk-ua'] = "Для запобігання реєстрації стебла SIP Примушені завершуються перевизначення клієнта.";
 $text['description-sip_force_expires']['tr-tr'] = "Eski kayıtların önlenmesi için SIP Force'un sona ermesi istemcinin sona ermesini geçersiz kılabilir.";
-$text['description-sip_force_expires']['zh-cn'] = "为了防止过时的注册，SIP 强制过期可以覆盖客户端过期。";
+$text['description-sip_force_expires']['zh-cn'] = "可强制指定 SIP 注册有效期，覆盖客户端设置，以免失效的注册记录长期保留。";
 $text['description-sip_force_expires']['ja-jp'] = "登録が古くならないようにするために、SIP の強制有効期限がクライアントの有効期限をオーバーライドできます。";
 $text['description-sip_force_expires']['ko-kr'] = "오래된 등록을 방지하기 위해 SIP 강제 만료는 클라이언트 만료를 재정의할 수 있습니다.";
 
@@ -3315,7 +3315,7 @@ $text['description-sip_force_contact']['ru-ru'] = "Выберите, следу�
 $text['description-sip_force_contact']['sv-se'] = "Välj om 'contact port' skall skrivas om eller om både 'contact IP och Port' skall skrivas om.";
 $text['description-sip_force_contact']['uk-ua'] = "Виберіть, чи переписати контактний порт, або перезаписати як контактний IP і порт.";
 $text['description-sip_force_contact']['tr-tr'] = "İletişim bağlantı noktasını yeniden yazmayı veya hem iletişim IP'sini hem de bağlantı noktasını yeniden yazmayı seçin.";
-$text['description-sip_force_contact']['zh-cn'] = "选择是重写联系端口，还是同时重写联系 IP 和端口。";
+$text['description-sip_force_contact']['zh-cn'] = "选择仅改写 Contact 端口，或同时改写 Contact 的 IP 地址和端口。";
 $text['description-sip_force_contact']['ja-jp'] = "連絡先ポートを書き換えるか、連絡先 IP とポートの両方を書き換えるかを選択します。";
 $text['description-sip_force_contact']['ko-kr'] = "연락처 포트를 다시 쓸지 또는 연락처 IP와 포트를 모두 다시 쓸지 선택합니다.";
 
@@ -3342,12 +3342,12 @@ $text['description-sip_bypass_media']['ru-ru'] = "Выберите режим п
 $text['description-sip_bypass_media']['sv-se'] = "Välj om media strömmen skall skickas 'point to point' eller i 'ransparent proxy mode'.";
 $text['description-sip_bypass_media']['uk-ua'] = "Виберіть, чи відправте точку потоку медіа на точку або в прозорому режимі проксі.";
 $text['description-sip_bypass_media']['tr-tr'] = "Medya akış noktasını noktadan noktaya mı yoksa şeffaf proxy modunda mı göndereceğinizi seçin.";
-$text['description-sip_bypass_media']['zh-cn'] = "选择是点对点发送媒体流还是透明代理模式。";
+$text['description-sip_bypass_media']['zh-cn'] = "选择媒体流在两端之间直接传输，还是通过透明代理传输。";
 $text['description-sip_bypass_media']['ja-jp'] = "メディア ストリームをポイントツーポイントで送信するか、透過プロキシ モードで送信するかを選択します。";
 $text['description-sip_bypass_media']['ko-kr'] = "미디어 스트림을 지점 간 또는 투명 프록시 모드로 보낼지 여부를 선택합니다.";
 
-$text['description-range']['en-us'] = "Enter the number of extensions to create. Increments each extension by 1.";
-$text['description-range']['en-gb'] = "Enter the number of extensions to create. Increments each extension by 1.";
+$text['description-range']['en-us'] = "Select the number of extensions to create. Each extension number increases by 1.";
+$text['description-range']['en-gb'] = "Select the number of extensions to create. Each extension number increases by 1.";
 $text['description-range']['ar-eg'] = "أدخل عدد الامتدادات المراد إنشاؤها. يزيد كل امتداد بمقدار 1.";
 $text['description-range']['de-at'] = "Geben Sie die Anzahl der Nebenstellen an, die angelegt werden sollen. Nebenstellen werden automatisch um 1 erhöht.";
 $text['description-range']['de-ch'] = "Geben Sie die Anzahl der Nebenstellen an, die angelegt werden sollen. Nebenstellen werden automatisch um 1 erhöht.";
@@ -3369,7 +3369,7 @@ $text['description-range']['ru-ru'] = "Введите число создава�
 $text['description-range']['sv-se'] = "Ange hur många anknytningar som skall skapas. Adderar 1 på varje anknytning.";
 $text['description-range']['uk-ua'] = "Введіть кількість розширень для створення. Заняття кожного розширення на 1.";
 $text['description-range']['tr-tr'] = "Oluşturulacak uzantı sayısını girin. Her uzantıyı 1 artırır.";
-$text['description-range']['zh-cn'] = "输入要创建的分机数量。 每个分机加 1。";
+$text['description-range']['zh-cn'] = "选择要创建的分机数量，分机号从起始号码起依次加 1。";
 $text['description-range']['ja-jp'] = "作成する拡張機能の数を入力します。 各拡張子を 1 ずつ増やします。";
 $text['description-range']['ko-kr'] = "생성할 확장 번호를 입력합니다. 각 확장자를 1씩 증가시킵니다.";
 
@@ -3396,7 +3396,7 @@ $text['description-provisioning']['ru-ru'] = "Выберите устройст�
 $text['description-provisioning']['sv-se'] = "Välj en enhet och linje nummer att tilldela till denna anknytning.";
 $text['description-provisioning']['uk-ua'] = "Виберіть пристрій і номер рядка, щоб призначити цей розширення.";
 $text['description-provisioning']['tr-tr'] = "Bu dahili numaraya atanacak cihazı ve hat numarasını seçin.";
-$text['description-provisioning']['zh-cn'] = "选择要分配给此分机的设备和线路号码。";
+$text['description-provisioning']['zh-cn'] = "选择要分配给此分机的设备和线路编号。";
 $text['description-provisioning']['ja-jp'] = "この内線に割り当てるデバイスと回線番号を選択します。";
 $text['description-provisioning']['ko-kr'] = "이 내선에 할당할 장치와 회선 번호를 선택하십시오.";
 
@@ -3423,7 +3423,7 @@ $text['description-password']['ru-ru'] = "Введите пароль здесь
 $text['description-password']['sv-se'] = "Fyll i lösenord.";
 $text['description-password']['uk-ua'] = "Введіть пароль тут.";
 $text['description-password']['tr-tr'] = "Şifreyi buraya girin.";
-$text['description-password']['zh-cn'] = "在此处输入密码。";
+$text['description-password']['zh-cn'] = "输入密码。";
 $text['description-password']['ja-jp'] = "ここにパスワードを入力します。";
 $text['description-password']['ko-kr'] = "여기에 비밀번호를 입력하세요.";
 
@@ -3450,7 +3450,7 @@ $text['description-outbound_caller_id_number-select']['ru-ru'] = "Выберит
 $text['description-outbound_caller_id_number-select']['sv-se'] = "Välj det externa (publikt) nummervisningen här.";
 $text['description-outbound_caller_id_number-select']['uk-ua'] = "Виберіть зовнішній (громадський) ідентифікаційний номер.";
 $text['description-outbound_caller_id_number-select']['tr-tr'] = "Harici (genel) arayan kimlik numarasını seçin.";
-$text['description-outbound_caller_id_number-select']['zh-cn'] = "选择外部（公共）来电显示号码。";
+$text['description-outbound_caller_id_number-select']['zh-cn'] = "选择对外显示的主叫号码。";
 $text['description-outbound_caller_id_number-select']['ja-jp'] = "外部 (公衆) 発信者 ID 番号を選択します。";
 $text['description-outbound_caller_id_number-select']['ko-kr'] = "외부(공개) 발신자 ID 번호를 선택합니다.";
 
@@ -3477,7 +3477,7 @@ $text['description-outbound_caller_id_number-custom']['ru-ru'] = "Введите
 $text['description-outbound_caller_id_number-custom']['sv-se'] = "Ange det externa (publikt) nummervisningen här.";
 $text['description-outbound_caller_id_number-custom']['uk-ua'] = "Введіть тут зовнішній (публічний) ідентифікаційний номер абонента.";
 $text['description-outbound_caller_id_number-custom']['tr-tr'] = "Harici (genel) arayanın kimlik numarasını buraya girin.";
-$text['description-outbound_caller_id_number-custom']['zh-cn'] = "在此处输入外部（公共）来电显示号码。";
+$text['description-outbound_caller_id_number-custom']['zh-cn'] = "输入对外显示的主叫号码。";
 $text['description-outbound_caller_id_number-custom']['ja-jp'] = "ここに外部 (公衆) 発信者 ID 番号を入力します。";
 $text['description-outbound_caller_id_number-custom']['ko-kr'] = "여기에 외부(공개) 발신자 ID 번호를 입력합니다.";
 
@@ -3504,7 +3504,7 @@ $text['description-outbound_caller_id_name-select']['ru-ru'] = "Выберите
 $text['description-outbound_caller_id_name-select']['sv-se'] = "Välj det externa (publikt) namnvisningen här.";
 $text['description-outbound_caller_id_name-select']['uk-ua'] = "Виберіть зовнішній (громадський) ім'я абонента.";
 $text['description-outbound_caller_id_name-select']['tr-tr'] = "Harici (genel) arayan kimliği adını seçin.";
-$text['description-outbound_caller_id_name-select']['zh-cn'] = "选择外部（公共）来电显示名称。";
+$text['description-outbound_caller_id_name-select']['zh-cn'] = "选择对外显示的主叫名称。";
 $text['description-outbound_caller_id_name-select']['ja-jp'] = "外部 (パブリック) 発信者 ID 名を選択します。";
 $text['description-outbound_caller_id_name-select']['ko-kr'] = "외부(공개) 발신자 ID 이름을 선택합니다.";
 
@@ -3531,7 +3531,7 @@ $text['description-outbound_caller_id_name-custom']['ru-ru'] = "Введите �
 $text['description-outbound_caller_id_name-custom']['sv-se'] = "Ange det externa (publikt) namnvisningen här.";
 $text['description-outbound_caller_id_name-custom']['uk-ua'] = "Введіть тут ім’я зовнішнього (загальнодоступного) ідентифікатора абонента.";
 $text['description-outbound_caller_id_name-custom']['tr-tr'] = "Harici (genel) arayan kimliği adını buraya girin.";
-$text['description-outbound_caller_id_name-custom']['zh-cn'] = "在此处输入外部（公共）来电显示名称。";
+$text['description-outbound_caller_id_name-custom']['zh-cn'] = "输入对外显示的主叫名称。";
 $text['description-outbound_caller_id_name-custom']['ja-jp'] = "ここに外部 (パブリック) 発信者 ID 名を入力します。";
 $text['description-outbound_caller_id_name-custom']['ko-kr'] = "여기에 외부(공용) 발신자 ID 이름을 입력합니다.";
 
@@ -3558,7 +3558,7 @@ $text['description-number_alias']['ru-ru'] = "Добавочный номер. �
 $text['description-number_alias']['sv-se'] = "Om anknytningen är numerisk då är nummer alias valfritt.";
 $text['description-number_alias']['uk-ua'] = "Якщо розширення є числом, то кількість псевдонімів необов'язково.";
 $text['description-number_alias']['tr-tr'] = "Uzantı sayısal ise, numara takma adı isteğe bağlıdır.";
-$text['description-number_alias']['zh-cn'] = "如果延期是数字,如果扩展名是数字，则数字别名是可选的。";
+$text['description-number_alias']['zh-cn'] = "如果分机号为纯数字，号码别名可留空。";
 $text['description-number_alias']['ja-jp'] = "拡張子が数値の場合、数値エイリアスはオプションです。";
 $text['description-number_alias']['ko-kr'] = "내선 번호가 숫자인 경우 숫자 별칭은 선택 사항입니다.";
 
@@ -3585,12 +3585,12 @@ $text['description-nibble_account']['ru-ru'] = "Введите номер уче
 $text['description-nibble_account']['sv-se'] = "Ange konto nummer för 'nibblebill' som skall användas.";
 $text['description-nibble_account']['uk-ua'] = "Введіть номер рахунку для використання nibblebill.";
 $text['description-nibble_account']['tr-tr'] = "Nibblebill'in kullanacağı hesap numarasını girin.";
-$text['description-nibble_account']['zh-cn'] = "输入nibblebill要使用的账号。";
+$text['description-nibble_account']['zh-cn'] = "输入 Nibblebill 使用的计费账号。";
 $text['description-nibble_account']['ja-jp'] = "nibblebill が使用するアカウント番号を入力します。";
 $text['description-nibble_account']['ko-kr'] = "니블빌이 사용할 계좌번호를 입력하세요.";
 
-$text['description-mwi_account']['en-us'] = "MWI Account with user@domain of the voicemail to monitor.";
-$text['description-mwi_account']['en-gb'] = "MWI Account with user@domain of the voicemail to monitor.";
+$text['description-mwi_account']['en-us'] = "Enter the MWI account in user@domain format for the mailbox you want to monitor.";
+$text['description-mwi_account']['en-gb'] = "Enter the MWI account in user@domain format for the mailbox you want to monitor.";
 $text['description-mwi_account']['ar-eg'] = "حساب MWI مع نطاق @ user للبريد الصوتي المراد مراقبته..";
 $text['description-mwi_account']['de-at'] = "MWI-Konto mit Benutzer@Domäne der zu überwachenden Voicemail.";
 $text['description-mwi_account']['de-ch'] = "MWI-Konto mit Benutzer@Domäne der zu überwachenden Voicemail.";
@@ -3612,7 +3612,7 @@ $text['description-mwi_account']['ru-ru'] = "MWI Учетная Запись use
 $text['description-mwi_account']['sv-se'] = "MWI konto med user@domain för den röstbrevlåda som skall monitoreras.";
 $text['description-mwi_account']['uk-ua'] = "Мотор Обліковий запис з користувачем@доменом голосової пошти для моніторингу.";
 $text['description-mwi_account']['tr-tr'] = "İzlenecek sesli mesajın user@domain'ine sahip MWI Hesabı.";
-$text['description-mwi_account']['zh-cn'] = "具有要监控的语音邮件的 user@domain 的 MWI 帐户。";
+$text['description-mwi_account']['zh-cn'] = "以 user@domain 格式输入要监视的话音信箱的 MWI 账户。";
 $text['description-mwi_account']['ja-jp'] = "監視するボイスメールの user@domain を持つ MWI アカウント。";
 $text['description-mwi_account']['ko-kr'] = "모니터링할 음성 메일의 user@domain이 있는 MWI 계정.";
 
@@ -3639,12 +3639,12 @@ $text['description-absolute_codec_string']['ru-ru'] = "Последовател�
 $text['description-absolute_codec_string']['sv-se'] = "Absolut Codec String för anknytningen";
 $text['description-absolute_codec_string']['uk-ua'] = "Абсолютний Codec String для розширення";
 $text['description-absolute_codec_string']['tr-tr'] = "Uzantı için Mutlak Codec Dizesi";
-$text['description-absolute_codec_string']['zh-cn'] = "扩展的绝对编解码器字符串";
+$text['description-absolute_codec_string']['zh-cn'] = "指定此分机强制使用的编解码器列表。";
 $text['description-absolute_codec_string']['ja-jp'] = "拡張子の絶対コーデック文字列";
 $text['description-absolute_codec_string']['ko-kr'] = "확장에 대한 절대 코덱 문자열";
 
-$text['description-force_ping']['en-us'] = "Use OPTIONS to detect if extension is reacheable";
-$text['description-force_ping']['en-gb'] = "Use OPTIONS to detect if extension is reacheable";
+$text['description-force_ping']['en-us'] = "Use SIP OPTIONS requests to check whether the extension is reachable.";
+$text['description-force_ping']['en-gb'] = "Use SIP OPTIONS requests to check whether the extension is reachable.";
 $text['description-force_ping']['ar-eg'] = "استخدام خيارات للكشف إذا كان التمديد يمكن الوصول إليه";
 $text['description-force_ping']['de-at'] = "Verwende diese Option um zu prüfen, ob die Nebenstelle ereichbar ist.";
 $text['description-force_ping']['de-ch'] = "Verwende diese Option um zu prüfen, ob die Nebenstelle ereichbar ist.";
@@ -3666,7 +3666,7 @@ $text['description-force_ping']['ru-ru'] = "Использовать OPTIONS, ч
 $text['description-force_ping']['sv-se'] = "Använd OPTIONS för att avgöra om anknytningen är nåbar";
 $text['description-force_ping']['uk-ua'] = "Використовуйте OPTIONS для виявлення, якщо розширення досягається";
 $text['description-force_ping']['tr-tr'] = "Uzantının erişilebilir olup olmadığını tespit etmek için OPTIONS'ı kullanın";
-$text['description-force_ping']['zh-cn'] = "使用 OPTIONS 检测扩展是否可达";
+$text['description-force_ping']['zh-cn'] = "使用 SIP OPTIONS 请求检测分机是否可达。";
 $text['description-force_ping']['ja-jp'] = "OPTIONS を使用して内線番号が到達可能かどうかを検出する";
 $text['description-force_ping']['ko-kr'] = "OPTIONS를 사용하여 내선 번호에 연결할 수 있는지 감지";
 
@@ -3693,7 +3693,7 @@ $text['description-missed_call']['ru-ru'] = "Выберите тип уведо�
 $text['description-missed_call']['sv-se'] = "Välj typ anmälan, och ange lämplig destination.";
 $text['description-missed_call']['uk-ua'] = "Виберіть тип повідомлення, і ввести відповідний пункт призначення.";
 $text['description-missed_call']['tr-tr'] = "Bildirim türünü seçin ve uygun hedefi girin.";
-$text['description-missed_call']['zh-cn'] = "选择通知类型，并输入适当的目的地。";
+$text['description-missed_call']['zh-cn'] = "选择通知类型，并输入相应的接收地址。";
 $text['description-missed_call']['ja-jp'] = "通知の種類を選択し、適切な宛先を入力します。";
 $text['description-missed_call']['ko-kr'] = "알림 유형을 선택하고 적절한 대상을 입력합니다.";
 
@@ -3720,7 +3720,7 @@ $text['description-max_registrations']['ru-ru'] = "Введите максима
 $text['description-max_registrations']['sv-se'] = "Ange maximalt tillåtna samtidiga registreringar.";
 $text['description-max_registrations']['uk-ua'] = "Введіть максимальну кількість одночасних реєстрацій.";
 $text['description-max_registrations']['tr-tr'] = "İzin verilen maksimum eşzamanlı kayıt sayısını girin.";
-$text['description-max_registrations']['zh-cn'] = "输入允许的最大并发注册数。";
+$text['description-max_registrations']['zh-cn'] = "输入允许同时注册的终端数上限。";
 $text['description-max_registrations']['ja-jp'] = "許可される同時登録の最大数を入力します。";
 $text['description-max_registrations']['ko-kr'] = "허용되는 최대 동시 등록을 입력합니다.";
 
@@ -3747,12 +3747,12 @@ $text['description-limit_max']['ru-ru'] = "Введите максимально
 $text['description-limit_max']['sv-se'] = "Ange max antal utgående samtal för denna anknytning.";
 $text['description-limit_max']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-limit_max']['tr-tr'] = "İzin verilen maksimum eşzamanlı giden arama sayısını girin.";
-$text['description-limit_max']['zh-cn'] = "输入允许的最大并发出站呼叫数。";
+$text['description-limit_max']['zh-cn'] = "输入允许同时呼出的通话数上限。";
 $text['description-limit_max']['ja-jp'] = "許可される同時アウトバウンド コールの最大数を入力します。";
 $text['description-limit_max']['ko-kr'] = "허용되는 최대 동시 발신 통화 수를 입력합니다.";
 
-$text['description-limit_destination']['en-us'] = "Enter the destination to send the calls when the max number of outgoing calls has been reached.";
-$text['description-limit_destination']['en-gb'] = "Enter the destination to send the calls when the max number of outgoing calls has been reached.";
+$text['description-limit_destination']['en-us'] = "Enter the destination for calls that exceed the outbound call limit.";
+$text['description-limit_destination']['en-gb'] = "Enter the destination for calls that exceed the outbound call limit.";
 $text['description-limit_destination']['ar-eg'] = "أدخل المقصد لإرسال المكالمات عندما يتم الوصول إلى أكبر عدد من المكالمات";
 $text['description-limit_destination']['de-at'] = "Geben Sie das Ziel an, wohin der Anruf geleitet werden soll, falls die maximale Anzahl ausgehender Gespräche erreicht wurde.";
 $text['description-limit_destination']['de-ch'] = "Geben Sie das Ziel an, wohin der Anruf geleitet werden soll, falls die maximale Anzahl ausgehender Gespräche erreicht wurde.";
@@ -3774,7 +3774,7 @@ $text['description-limit_destination']['ru-ru'] = "Введите получат
 $text['description-limit_destination']['sv-se'] = "Ange destination dit samtal skickas när max antal utgående samtals gränsen har nåtts.";
 $text['description-limit_destination']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-limit_destination']['tr-tr'] = "Maksimum giden çağrı sayısına ulaşıldığında çağrıların gönderileceği hedefi girin.";
-$text['description-limit_destination']['zh-cn'] = "当达到最大拨出呼叫数时，输入发送呼叫的目的地。";
+$text['description-limit_destination']['zh-cn'] = "输入并发呼出数达到上限时的呼叫目的地。";
 $text['description-limit_destination']['ja-jp'] = "発信通話の最大数に達した場合に通話を送信する宛先を入力します。";
 $text['description-limit_destination']['ko-kr'] = "최대 발신 통화 수에 도달했을 때 통화를 보낼 대상을 입력합니다.";
 
@@ -3801,7 +3801,7 @@ $text['description-hold_music']['ru-ru'] = "Выберите мелодию Му
 $text['description-hold_music']['sv-se'] = "Välj MOH Kategori här.";
 $text['description-hold_music']['uk-ua'] = "Виберіть MOH Категорія тут.";
 $text['description-hold_music']['tr-tr'] = "MOH Kategorisini buradan seçin.";
-$text['description-hold_music']['zh-cn'] = "在此处选择 MOH 类别。";
+$text['description-hold_music']['zh-cn'] = "选择保持音乐（MOH）类别。";
 $text['description-hold_music']['ja-jp'] = "ここで MOH カテゴリを選択します。";
 $text['description-hold_music']['ko-kr'] = "여기에서 MOH 범주를 선택합니다.";
 
@@ -3828,7 +3828,7 @@ $text['description-extensions']['ru-ru'] = "Используйте это для
 $text['description-extensions']['sv-se'] = "Använd detta för att konfigurera dina SIP anknytningar.";
 $text['description-extensions']['uk-ua'] = "Використовуйте це, щоб налаштувати розширення SIP.";
 $text['description-extensions']['tr-tr'] = "SIP uzantılarınızı yapılandırmak için bunu kullanın.";
-$text['description-extensions']['zh-cn'] = "使用它来配置您的 SIP 分机。";
+$text['description-extensions']['zh-cn'] = "配置 SIP 分机。";
 $text['description-extensions']['ja-jp'] = "これを使用して SIP 拡張機能を構成します。";
 $text['description-extensions']['ko-kr'] = "이를 사용하여 SIP 확장을 구성합니다.";
 
@@ -3855,7 +3855,7 @@ $text['description-extension']['ru-ru'] = "Введите буквенно-ци�
 $text['description-extension']['sv-se'] = "Tilldela anknytning och linje nummer till enheten.";
 $text['description-extension']['uk-ua'] = "Введіть alphanumeric розширення. Налаштування за замовчуванням дозволяє 2 - 15 цифрових розширень.";
 $text['description-extension']['tr-tr'] = "Alfasayısal uzantıyı girin. Varsayılan konfigürasyon 2 - 15 haneli dahili numaralara izin verir.";
-$text['description-extension']['zh-cn'] = "输入字母数字扩展名。 默认配置允许 2 - 15 位扩展。";
+$text['description-extension']['zh-cn'] = "输入由字母或数字组成的分机号。默认配置允许使用 2 至 15 位数字的分机号。";
 $text['description-extension']['ja-jp'] = "英数字の内線番号を入力します。 デフォルト設定では、2 ～ 15 桁の内線番号が許可されます。";
 $text['description-extension']['ko-kr'] = "영숫자 확장자를 입력합니다. 기본 구성은 2 - 15자리 내선을 허용합니다.";
 
@@ -3882,7 +3882,7 @@ $text['description-enabled']['ru-ru'] = "Установите статус Вн�
 $text['description-enabled']['sv-se'] = "Välj status på denna standardinställning.";
 $text['description-enabled']['uk-ua'] = "Встановити статус розширення.";
 $text['description-enabled']['tr-tr'] = "Uzantının durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "设置扩展的状态。";
+$text['description-enabled']['zh-cn'] = "设置分机的启用状态。";
 $text['description-enabled']['ja-jp'] = "拡張機能のステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "확장 상태를 설정합니다.";
 
@@ -3909,7 +3909,7 @@ $text['description-emergency_caller_id_number']['ru-ru'] = "Введите ид�
 $text['description-emergency_caller_id_number']['sv-se'] = "Ange nummer som skall visas vid nödsamtal.";
 $text['description-emergency_caller_id_number']['uk-ua'] = "Введіть тут ідентифікаційний номер екстреного абонента.";
 $text['description-emergency_caller_id_number']['tr-tr'] = "Acil durum arayan kimlik numarasını buraya girin.";
-$text['description-emergency_caller_id_number']['zh-cn'] = "在此处输入紧急来电显示号码。";
+$text['description-emergency_caller_id_number']['zh-cn'] = "输入紧急呼叫使用的主叫号码。";
 $text['description-emergency_caller_id_number']['ja-jp'] = "ここに緊急発信者 ID 番号を入力します。";
 $text['description-emergency_caller_id_number']['ko-kr'] = "여기에 긴급 발신자 ID 번호를 입력하세요.";
 
@@ -3936,7 +3936,7 @@ $text['description-emergency_caller_id_number-select']['ru-ru'] = "Введит�
 $text['description-emergency_caller_id_number-select']['sv-se'] = "Ange nummer som skall visas vid nödsamtal.";
 $text['description-emergency_caller_id_number-select']['uk-ua'] = "Виберіть номер ідентифікатора аварійного дзвінка.";
 $text['description-emergency_caller_id_number-select']['tr-tr'] = "Acil durum arayan kimlik numarasını seçin.";
-$text['description-emergency_caller_id_number-select']['zh-cn'] = "选择紧急来电显示号码。";
+$text['description-emergency_caller_id_number-select']['zh-cn'] = "选择紧急呼叫使用的主叫号码。";
 $text['description-emergency_caller_id_number-select']['ja-jp'] = "緊急発信者番号を選択します。";
 $text['description-emergency_caller_id_number-select']['ko-kr'] = "긴급 발신자 ID 번호를 선택합니다.";
 
@@ -3963,7 +3963,7 @@ $text['description-emergency_caller_id_name']['ru-ru'] = "Введите иде�
 $text['description-emergency_caller_id_name']['sv-se'] = "Ange namn som skall visas vid nödsamtal.";
 $text['description-emergency_caller_id_name']['uk-ua'] = "Введіть тут ім’я екстреного абонента.";
 $text['description-emergency_caller_id_name']['tr-tr'] = "Acil durum arayan kimliği adını buraya girin.";
-$text['description-emergency_caller_id_name']['zh-cn'] = "在此处输入紧急来电显示名称。";
+$text['description-emergency_caller_id_name']['zh-cn'] = "输入紧急呼叫使用的主叫名称。";
 $text['description-emergency_caller_id_name']['ja-jp'] = "ここに緊急発信者ID名を入力します。";
 $text['description-emergency_caller_id_name']['ko-kr'] = "여기에 긴급 발신자 ID 이름을 입력하세요.";
 
@@ -3990,7 +3990,7 @@ $text['description-emergency_caller_id_name-select']['ru-ru'] = "Введите 
 $text['description-emergency_caller_id_name-select']['sv-se'] = "Ange namn som skall visas vid nödsamtal.";
 $text['description-emergency_caller_id_name-select']['uk-ua'] = "Виберіть ім'я ідентифікатора аварійного дзвінка.";
 $text['description-emergency_caller_id_name-select']['tr-tr'] = "Acil durum arayan kimliği adını seçin.";
-$text['description-emergency_caller_id_name-select']['zh-cn'] = "选择紧急来电显示名称。";
+$text['description-emergency_caller_id_name-select']['zh-cn'] = "选择紧急呼叫使用的主叫名称。";
 $text['description-emergency_caller_id_name-select']['ja-jp'] = "緊急発信者ID名を選択します。";
 $text['description-emergency_caller_id_name-select']['ko-kr'] = "긴급 발신자 ID 이름을 선택합니다.";
 
@@ -4017,7 +4017,7 @@ $text['description-effective_caller_id_number']['ru-ru'] = "Введите вн�
 $text['description-effective_caller_id_number']['sv-se'] = "Ange numret som skall visas internt.";
 $text['description-effective_caller_id_number']['uk-ua'] = "Введіть тут внутрішній ідентифікаційний номер абонента.";
 $text['description-effective_caller_id_number']['tr-tr'] = "Dahili arayanın kimlik numarasını buraya girin.";
-$text['description-effective_caller_id_number']['zh-cn'] = "在此输入内部来电显示号码。";
+$text['description-effective_caller_id_number']['zh-cn'] = "输入内部通话使用的主叫号码。";
 $text['description-effective_caller_id_number']['ja-jp'] = "ここに内線発信者番号を入力します。";
 $text['description-effective_caller_id_number']['ko-kr'] = "여기에 내부 발신자 ID 번호를 입력합니다.";
 
@@ -4044,12 +4044,12 @@ $text['description-effective_caller_id_name']['ru-ru'] = "Введите вну�
 $text['description-effective_caller_id_name']['sv-se'] = "Ange namn som skall visas internt.";
 $text['description-effective_caller_id_name']['uk-ua'] = "Введіть тут ім’я внутрішнього ідентифікатора абонента.";
 $text['description-effective_caller_id_name']['tr-tr'] = "Dahili arayan kimliği adını buraya girin.";
-$text['description-effective_caller_id_name']['zh-cn'] = "在此处输入内部来电显示名称。";
+$text['description-effective_caller_id_name']['zh-cn'] = "输入内部通话使用的主叫名称。";
 $text['description-effective_caller_id_name']['ja-jp'] = "ここに内部発信者 ID 名を入力します。";
 $text['description-effective_caller_id_name']['ko-kr'] = "여기에 내부 발신자 ID 이름을 입력합니다.";
 
-$text['description-directory_visible']['en-us'] = "Select whether to hide the name from the directory.";
-$text['description-directory_visible']['en-gb'] = "Select whether to hide the name from the directory.";
+$text['description-directory_visible']['en-us'] = "Choose whether to list this name in the directory.";
+$text['description-directory_visible']['en-gb'] = "Choose whether to list this name in the directory.";
 $text['description-directory_visible']['ar-eg'] = "اختيار ما إذا كان لإخفاء الاسم من الدليل.";
 $text['description-directory_visible']['de-at'] = "Wählen Sie ob der Name im Verzeichnis angegeben werden soll.";
 $text['description-directory_visible']['de-ch'] = "Wählen Sie ob der Name im Verzeichnis angegeben werden soll.";
@@ -4071,7 +4071,7 @@ $text['description-directory_visible']['ru-ru'] = "Выберите, следу�
 $text['description-directory_visible']['sv-se'] = "Välj om namnet inte skall visas i katalogen.";
 $text['description-directory_visible']['uk-ua'] = "Виберіть, чи сховати ім'я з каталогу.";
 $text['description-directory_visible']['tr-tr'] = "Adın dizinden gizlenip gizlenmeyeceğini seçin.";
-$text['description-directory_visible']['zh-cn'] = "选择是否从目录中隐藏姓名。";
+$text['description-directory_visible']['zh-cn'] = "选择是否在企业电话簿中列出此分机的姓名。";
 $text['description-directory_visible']['ja-jp'] = "ディレクトリに名前を非表示にするかどうかを選択します。";
 $text['description-directory_visible']['ko-kr'] = "디렉터리에서 이름을 숨길지 여부를 선택합니다.";
 
@@ -4098,12 +4098,12 @@ $text['description-directory_full_name']['ru-ru'] = "Введите имя, а �
 $text['description-directory_full_name']['sv-se'] = "Ange förnamn följt av efternamn.";
 $text['description-directory_full_name']['uk-ua'] = "Введіть ім'я користувача, яке зазначене вище.";
 $text['description-directory_full_name']['tr-tr'] = "Adı ve ardından soyadını girin.";
-$text['description-directory_full_name']['zh-cn'] = "输入名字，然后输入姓氏。";
+$text['description-directory_full_name']['zh-cn'] = "先输入名，再输入姓。";
 $text['description-directory_full_name']['ja-jp'] = "名、姓の順に入力します。";
 $text['description-directory_full_name']['ko-kr'] = "이름 다음에 성을 입력하십시오.";
 
-$text['description-directory_exten_visible']['en-us'] = "Select whether announce the extension when calling the directory.";
-$text['description-directory_exten_visible']['en-gb'] = "Select whether announce the extension when calling the directory.";
+$text['description-directory_exten_visible']['en-us'] = "Choose whether the directory announces the extension number to callers.";
+$text['description-directory_exten_visible']['en-gb'] = "Choose whether the directory announces the extension number to callers.";
 $text['description-directory_exten_visible']['ar-eg'] = "إختارْ ما إذا يُعلنُ التمديدَ عندما يَدْعو الدليلَ.";
 $text['description-directory_exten_visible']['de-at'] = "Geben Sie an, ob die Nebenstelle beim Aufruf des Verzeichnises angekündigt werden soll.";
 $text['description-directory_exten_visible']['de-ch'] = "Geben Sie an, ob die Nebenstelle beim Aufruf des Verzeichnises angekündigt werden soll.";
@@ -4125,12 +4125,12 @@ $text['description-directory_exten_visible']['ru-ru'] = "Выберите, сл�
 $text['description-directory_exten_visible']['sv-se'] = "Välj om anknytningen skall anges när katalogen rings upp.";
 $text['description-directory_exten_visible']['uk-ua'] = "Опишіть, будь ласка, будь ласка, зв'яжіться з нами.";
 $text['description-directory_exten_visible']['tr-tr'] = "Dizini çağırırken dahili hattın duyurulup duyurulmadığını seçin.";
-$text['description-directory_exten_visible']['zh-cn'] = "选择呼叫目录时是否播报分机。";
+$text['description-directory_exten_visible']['zh-cn'] = "选择通过企业电话簿查询时是否播报分机号。";
 $text['description-directory_exten_visible']['ja-jp'] = "電話をかけるときに内線をアナウンスするかどうかを選択します。";
 $text['description-directory_exten_visible']['ko-kr'] = "디렉토리를 호출할 때 내선을 알릴지 여부를 선택합니다.";
 
-$text['description-dial_string']['en-us'] = "Location of the endpoint.";
-$text['description-dial_string']['en-gb'] = "Location of the endpoint.";
+$text['description-dial_string']['en-us'] = "Enter the dial string used to reach this endpoint.";
+$text['description-dial_string']['en-gb'] = "Enter the dial string used to reach this endpoint.";
 $text['description-dial_string']['ar-eg'] = "موقع نقطة النهاية";
 $text['description-dial_string']['de-at'] = "Standort des Endgeräts";
 $text['description-dial_string']['de-ch'] = "des EndgerStandortäts";
@@ -4152,7 +4152,7 @@ $text['description-dial_string']['ru-ru'] = "Местоположение кон
 $text['description-dial_string']['sv-se'] = "Plats för enheten.";
 $text['description-dial_string']['uk-ua'] = "Розташування кінцевої точки.";
 $text['description-dial_string']['tr-tr'] = "Uç noktanın konumu.";
-$text['description-dial_string']['zh-cn'] = "端点的位置。";
+$text['description-dial_string']['zh-cn'] = "输入用于呼叫此终端的拨号字符串。";
 $text['description-dial_string']['ja-jp'] = "エンドポイントの場所。";
 $text['description-dial_string']['ko-kr'] = "끝점의 위치입니다.";
 
@@ -4179,7 +4179,7 @@ $text['description-cidr']['ru-ru'] = "Введите допустимые адр
 $text['description-cidr']['sv-se'] = "Ange tillåtna adress/intervall i CIDR-notation (kommaseparerad).";
 $text['description-cidr']['uk-ua'] = "Введіть дозволені адреси/ранжування в позначення CIDR (кома розділені).";
 $text['description-cidr']['tr-tr'] = "İzin verilen adresi/aralıkları CIDR gösterimiyle (virgülle ayrılmış) girin.";
-$text['description-cidr']['zh-cn'] = "以 CIDR 表示法（逗号分隔）输入允许的地址/范围。";
+$text['description-cidr']['zh-cn'] = "以 CIDR 格式输入允许访问的地址或地址段，多个条目用英文逗号分隔。";
 $text['description-cidr']['ja-jp'] = "許可されるアドレス/範囲を CIDR 表記 (カンマ区切り) で入力します。";
 $text['description-cidr']['ko-kr'] = "허용되는 주소/범위를 CIDR 표기법(쉼표로 구분)으로 입력하세요.";
 
@@ -4206,7 +4206,7 @@ $text['description-call_timeout']['ru-ru'] = "Введите время звон
 $text['description-call_timeout']['sv-se'] = "Ange ringtiden (fördröjning i sekunder) innan du skickar ett samtal till röstbrevlådan.";
 $text['description-call_timeout']['uk-ua'] = "Введіть час кільця (викладайте за секундами) перед відправкою дзвінка на голосову пошту.";
 $text['description-call_timeout']['tr-tr'] = "Aramayı sesli postaya göndermeden önce çalma süresini (saniye cinsinden gecikme) girin.";
-$text['description-call_timeout']['zh-cn'] = "在将呼叫发送到语音信箱之前输入响铃时间（以秒为单位的延迟）。";
+$text['description-call_timeout']['zh-cn'] = "输入转入话音信箱前的振铃时长，单位为秒。";
 $text['description-call_timeout']['ja-jp'] = "通話をボイスメールに送信するまでの呼び出し時間 (秒単位の遅延) を入力します。";
 $text['description-call_timeout']['ko-kr'] = "음성 메일로 전화를 보내기 전에 벨소리 시간(초 단위 지연)을 입력합니다.";
 
@@ -4233,7 +4233,7 @@ $text['description-call_screen_enabled']['ru-ru'] = "Укажите, следу�
 $text['description-call_screen_enabled']['sv-se'] = "Välj om du vill aktivera eller inaktivera call screening.";
 $text['description-call_screen_enabled']['uk-ua'] = "Виберіть, чи ввімкнути або вимкнути екранування дзвінків.";
 $text['description-call_screen_enabled']['tr-tr'] = "Çağrı filtrelemeyi etkinleştirmeyi veya devre dışı bırakmayı seçin.";
-$text['description-call_screen_enabled']['zh-cn'] = "选择是启用还是禁用呼叫筛选。";
+$text['description-call_screen_enabled']['zh-cn'] = "选择是否启用呼叫筛选。";
 $text['description-call_screen_enabled']['ja-jp'] = "通話スクリーニングを有効にするか無効にするかを選択します。";
 $text['description-call_screen_enabled']['ko-kr'] = "통화 선택을 활성화할지 비활성화할지 선택합니다.";
 
@@ -4260,7 +4260,7 @@ $text['description-call_group']['ru-ru'] = "Войдите в группу по�
 $text['description-call_group']['sv-se'] = "Ange användarens ring grupp här. Grupper som är tillgängliga från start: sales, support, billing.";
 $text['description-call_group']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації. Групи, доступні за замовчуванням: продаж, підтримка, зарахування.";
 $text['description-call_group']['tr-tr'] = "Kullanıcı çağrı grubunu buraya girin. Varsayılan olarak kullanılabilen gruplar: satış, destek, faturalandırma.";
-$text['description-call_group']['zh-cn'] = "在此输入用户呼叫组。 默认可用的组：销售、支持、计费。";
+$text['description-call_group']['zh-cn'] = "输入用户所属的呼叫组。默认可用组为 sales、support 和 billing。";
 $text['description-call_group']['ja-jp'] = "ここにユーザー通話グループを入力します。 デフォルトで利用可能なグループ: 販売、サポート、請求。";
 $text['description-call_group']['ko-kr'] = "여기에 사용자 호출 그룹을 입력합니다. 기본적으로 사용 가능한 그룹: 판매, 지원, 청구.";
 
@@ -4287,7 +4287,7 @@ $text['description-auth_acl']['ru-ru'] = "Введите ACL для провер
 $text['description-auth_acl']['sv-se'] = "Ange Auth ACL här.";
 $text['description-auth_acl']['uk-ua'] = "Введіть тут ACL авторизації.";
 $text['description-auth_acl']['tr-tr'] = "Kimlik Doğrulama ACL'sini buraya girin.";
-$text['description-auth_acl']['zh-cn'] = "在此处输入 Auth ACL。";
+$text['description-auth_acl']['zh-cn'] = "输入认证访问控制列表（ACL）。";
 $text['description-auth_acl']['ja-jp'] = "ここに認証 ACL を入力します。";
 $text['description-auth_acl']['ko-kr'] = "여기에 인증 ACL을 입력합니다.";
 
@@ -4314,7 +4314,7 @@ $text['description-accountcode']['ru-ru'] = "Введите здесь код с
 $text['description-accountcode']['sv-se'] = "Ange 'account code' här.";
 $text['description-accountcode']['uk-ua'] = "Введіть код облікового запису тут.";
 $text['description-accountcode']['tr-tr'] = "Hesap kodunu buraya girin.";
-$text['description-accountcode']['zh-cn'] = "在此处输入帐户代码。";
+$text['description-accountcode']['zh-cn'] = "输入计费代码。";
 $text['description-accountcode']['ja-jp'] = "ここにアカウントコードを入力します。";
 $text['description-accountcode']['ko-kr'] = "여기에 계정 코드를 입력하세요.";
 
@@ -4341,7 +4341,7 @@ $text['description-extension_export']['ru-ru'] = "Выберите поля, к�
 $text['description-extension_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-extension_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-extension_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-extension_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-extension_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-extension_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-extension_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
 
@@ -4426,7 +4426,7 @@ $text['header-caller_id']['ru-ru'] = "Определитель номера";
 $text['header-caller_id']['sv-se'] = "Avsendar-ID";
 $text['header-caller_id']['uk-ua'] = "Ідентифікатор абонента";
 $text['header-caller_id']['tr-tr'] = "Arayan Kimliği";
-$text['header-caller_id']['zh-cn'] = "主叫号码";
+$text['header-caller_id']['zh-cn'] = "主叫标识";
 $text['header-caller_id']['ja-jp'] = "発信者番号";
 $text['header-caller_id']['ko-kr'] = "발신자 ID";
 
@@ -4453,7 +4453,7 @@ $text['header-directory']['ru-ru'] = "Каталог";
 $text['header-directory']['sv-se'] = "Katalog";
 $text['header-directory']['uk-ua'] = "Довідник";
 $text['header-directory']['tr-tr'] = "Rehber";
-$text['header-directory']['zh-cn'] = "电话簿";
+$text['header-directory']['zh-cn'] = "企业电话簿";
 $text['header-directory']['ja-jp'] = "ディレクトリ";
 $text['header-directory']['ko-kr'] = "전화번호부";
 
@@ -4561,7 +4561,7 @@ $text['header-voicemail_notifications']['ru-ru'] = "Голосовая почт�
 $text['header-voicemail_notifications']['sv-se'] = "Röstbrevlåda & aviseringar";
 $text['header-voicemail_notifications']['uk-ua'] = "Голосова пошта та сповіщення";
 $text['header-voicemail_notifications']['tr-tr'] = "Sesli mesaj ve bildirimler";
-$text['header-voicemail_notifications']['zh-cn'] = "语音信箱与通知";
+$text['header-voicemail_notifications']['zh-cn'] = "话音信箱与通知";
 $text['header-voicemail_notifications']['ja-jp'] = "ボイスメールと通知";
 $text['header-voicemail_notifications']['ko-kr'] = "음성사서함 및 알림";
 
@@ -4588,7 +4588,7 @@ $text['header-voicemail']['ru-ru'] = "Голосовая почта";
 $text['header-voicemail']['sv-se'] = "Röstbrevlåda";
 $text['header-voicemail']['uk-ua'] = "Голосова пошта";
 $text['header-voicemail']['tr-tr'] = "Sesli mesaj";
-$text['header-voicemail']['zh-cn'] = "语音信箱";
+$text['header-voicemail']['zh-cn'] = "话音信箱";
 $text['header-voicemail']['ja-jp'] = "ボイスメール";
 $text['header-voicemail']['ko-kr'] = "음성사서함";
 
@@ -4642,7 +4642,7 @@ $text['header-devices_provisioning']['ru-ru'] = "Настройка устрой
 $text['header-devices_provisioning']['sv-se'] = "Enhetsprovisionering";
 $text['header-devices_provisioning']['uk-ua'] = "Налаштування пристроїв";
 $text['header-devices_provisioning']['tr-tr'] = "Cihaz yapılandırması";
-$text['header-devices_provisioning']['zh-cn'] = "设备配置";
+$text['header-devices_provisioning']['zh-cn'] = "设备自动配置";
 $text['header-devices_provisioning']['ja-jp'] = "デバイスプロビジョニング";
 $text['header-devices_provisioning']['ko-kr'] = "장치 프로비저닝";
 
@@ -4723,7 +4723,7 @@ $text['header-advanced']['ru-ru'] = "Продвинутый";
 $text['header-advanced']['sv-se'] = "Avancerat";
 $text['header-advanced']['uk-ua'] = "Додатково";
 $text['header-advanced']['tr-tr'] = "Gelişmiş";
-$text['header-advanced']['zh-cn'] = "先进的";
+$text['header-advanced']['zh-cn'] = "高级";
 $text['header-advanced']['ja-jp'] = "高度";
 $text['header-advanced']['ko-kr'] = "고급의";
 
@@ -4834,7 +4834,7 @@ $text['template-subject_default']['ru-ru'] = 'Пропущенный вызов 
 $text['template-subject_default']['sv-se'] = 'Missat samtal från ${caller_id_name} <${caller_id_number}>';
 $text['template-subject_default']['uk-ua'] = 'Пропущений виклик від ${caller_id_name} <${caller_id_number}>';
 $text['template-subject_default']['tr-tr'] = '${caller_id_name} <${caller_id_number}> tarafından cevapsız arama';
-$text['template-subject_default']['zh-cn'] = '来自 ${caller_id_name} <${caller_id_number}> 的未接来电';
+$text['template-subject_default']['zh-cn'] = '未接来电：${caller_id_name} <${caller_id_number}>';
 $text['template-subject_default']['ja-jp'] = '${caller_id_name} <${caller_id_number}> からの不在着信';
 $text['template-subject_default']['ko-kr'] = '${caller_id_name} <${caller_id_number}> 님의 부재중 전화';
 $text['template-subject_default']['ek-gr'] = 'Missed Call from ${caller_id_name} <${caller_id_number}>';
@@ -4890,7 +4890,7 @@ $text['template-default_intro']['ru-ru'] = 'У вас есть пропущен�
 $text['template-default_intro']['sv-se'] = 'Du har ett misslat samtal från ${caller_id_name}.';
 $text['template-default_intro']['uk-ua'] = 'У вас є пропущений виклик від ${caller_id_name}.';
 $text['template-default_intro']['tr-tr'] = '${caller_id_name} tarafından cevapsız bir aramanız var.';
-$text['template-default_intro']['zh-cn'] = '您有一通来自 ${caller_id_name} 的未接来电。';
+$text['template-default_intro']['zh-cn'] = '您有来自 ${caller_id_name} 的未接来电。';
 $text['template-default_intro']['ja-jp'] = '${caller_id_name} からの不在着信があります。';
 $text['template-default_intro']['ko-kr'] = '${caller_id_name} 님의 부재중 전화가 있었습니다.';
 $text['template-default_intro']['ek-gr'] = 'You missed a call from ${caller_id_name}.';
@@ -4918,7 +4918,7 @@ $text['template-default_from']['ru-ru'] = 'Отправитель';
 $text['template-default_from']['sv-se'] = 'Avsändare';
 $text['template-default_from']['uk-ua'] = 'Відправник';
 $text['template-default_from']['tr-tr'] = 'Gönderen';
-$text['template-default_from']['zh-cn'] = '发件人';
+$text['template-default_from']['zh-cn'] = '主叫方';
 $text['template-default_from']['ja-jp'] = '差出人';
 $text['template-default_from']['ko-kr'] = '보낸 사람';
 $text['template-default_from']['ek-gr'] = 'From';
@@ -4946,7 +4946,7 @@ $text['template-default_called']['ru-ru'] = 'Звонок';
 $text['template-default_called']['sv-se'] = 'Ringt';
 $text['template-default_called']['uk-ua'] = 'Дзвінок';
 $text['template-default_called']['tr-tr'] = 'Aranan';
-$text['template-default_called']['zh-cn'] = '已拨打';
+$text['template-default_called']['zh-cn'] = '被叫号码';
 $text['template-default_called']['ja-jp'] = '発信先';
 $text['template-default_called']['ko-kr'] = '수신 번호';
 $text['template-default_called']['ek-gr'] = 'Called';
@@ -5002,7 +5002,7 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';
 $text['template-footer']['ek-gr'] = 'This is an automated notification from your phone system.';
@@ -5030,7 +5030,7 @@ $text['template-default_txt']['ru-ru'] = 'Пропущенный вызов от
 $text['template-default_txt']['sv-se'] = 'Missat samtal från ${caller_id_name} <${caller_id_number}> till ${sip_to_user} ankning ${dialed_user}';
 $text['template-default_txt']['uk-ua'] = 'Пропущений виклик від ${caller_id_name} <${caller_id_number}> на ${sip_to_user} внутрішній ${dialed_user}';
 $text['template-default_txt']['tr-tr'] = '${caller_id_name} <${caller_id_number}> tarafından ${sip_to_user} dahili ${dialed_user} aranan cevapsız arama';
-$text['template-default_txt']['zh-cn'] = '来自 ${caller_id_name} <${caller_id_number}> 的未接来电，拨叫 ${sip_to_user} 分机 ${dialed_user}';
+$text['template-default_txt']['zh-cn'] = '未接来电：主叫方 ${caller_id_name} <${caller_id_number}>，被叫号码 ${sip_to_user}，目标分机 ${dialed_user}。';
 $text['template-default_txt']['ja-jp'] = '${caller_id_name} <${caller_id_number}> からの不在着信、${sip_to_user} 内線 ${dialed_user} あて';
 $text['template-default_txt']['ko-kr'] = '${caller_id_name} <${caller_id_number}> 님의 부재중 전화, ${sip_to_user} 내선 ${dialed_user} 호출';
 $text['template-default_txt']['ek-gr'] = 'Missed Call from ${caller_id_name} <${caller_id_number}> to ${sip_to_user} ext ${dialed_user}';

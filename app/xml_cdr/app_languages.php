@@ -23,7 +23,7 @@ $text['title2']['ru-ru'] = "Сведения о вызове";
 $text['title2']['sv-se'] = "Samtalsdetaljer";
 $text['title2']['uk-ua'] = "Деталі дзвінка";
 $text['title2']['tr-tr'] = "Arama Ayrıntıları";
-$text['title2']['zh-cn'] = "扩展摘要";
+$text['title2']['zh-cn'] = "呼叫详情";
 $text['title2']['ja-jp'] = "拡張機能の概要";
 $text['title2']['ko-kr'] = "확장 요약";
 
@@ -50,7 +50,7 @@ $text['title-extension_summary']['ru-ru'] = "По всем номерам";
 $text['title-extension_summary']['sv-se'] = "Anknytnings Summering";
 $text['title-extension_summary']['uk-ua'] = "Резюме розширення";
 $text['title-extension_summary']['tr-tr'] = "Uzantı Özeti";
-$text['title-extension_summary']['zh-cn'] = "扩展摘要";
+$text['title-extension_summary']['zh-cn'] = "分机汇总";
 $text['title-extension_summary']['ja-jp'] = "拡張機能の概要";
 $text['title-extension_summary']['ko-kr'] = "확장 요약";
 
@@ -77,7 +77,7 @@ $text['title']['ru-ru'] = "Детализация Вызовов";
 $text['title']['sv-se'] = "Detaljerad Samtalsinformation";
 $text['title']['uk-ua'] = "Параметри облікового запису";
 $text['title']['tr-tr'] = "Çağrı Detay Kayıtları";
-$text['title']['zh-cn'] = "通话详情记录";
+$text['title']['zh-cn'] = "呼叫详单";
 $text['title']['ja-jp'] = "通話詳細記録";
 $text['title']['ko-kr'] = "통화 내역 기록";
 
@@ -104,7 +104,7 @@ $text['title-call_detail_records']['ru-ru'] = "Детализация Вызов
 $text['title-call_detail_records']['sv-se'] = "Detaljerad Samtalsinformation";
 $text['title-call_detail_records']['uk-ua'] = "Параметри облікового запису";
 $text['title-call_detail_records']['tr-tr'] = "Çağrı Detay Kayıtları";
-$text['title-call_detail_records']['zh-cn'] = "通话详情记录";
+$text['title-call_detail_records']['zh-cn'] = "呼叫详单";
 $text['title-call_detail_records']['ja-jp'] = "通話詳細記録";
 $text['title-call_detail_records']['ko-kr'] = "통화 내역 기록";
 
@@ -131,7 +131,7 @@ $text['title-call-statistics']['ru-ru'] = "Статистика вызовов";
 $text['title-call-statistics']['sv-se'] = "Detaljerad Samtals-statistik";
 $text['title-call-statistics']['uk-ua'] = "Статистика детального запису дзвінків";
 $text['title-call-statistics']['tr-tr'] = "Çağrı Detay Kayıt İstatistikleri";
-$text['title-call-statistics']['zh-cn'] = "通话详情记录统计";
+$text['title-call-statistics']['zh-cn'] = "呼叫详单统计";
 $text['title-call-statistics']['ja-jp'] = "通話詳細記録の統計";
 $text['title-call-statistics']['ko-kr'] = "통화 세부 기록 통계";
 
@@ -158,7 +158,7 @@ $text['title-call_detail_records_archive']['ru-ru'] = "Детализация В
 $text['title-call_detail_records_archive']['sv-se'] = "Detaljerad Samtalsinformation archív";
 $text['title-call_detail_records_archive']['uk-ua'] = "Параметри облікового запису архів";
 $text['title-call_detail_records_archive']['tr-tr'] = "Çağrı Detay Kayıtları Arşivi";
-$text['title-call_detail_records_archive']['zh-cn'] = "呼叫详细记录存档";
+$text['title-call_detail_records_archive']['zh-cn'] = "呼叫详单归档";
 $text['title-call_detail_records_archive']['ja-jp'] = "通話詳細記録のアーカイブ";
 $text['title-call_detail_records_archive']['ko-kr'] = "통화 세부 기록 아카이브";
 
@@ -239,7 +239,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -265,7 +265,7 @@ $text['label-volume']['ru-ru'] = "Объем";
 $text['label-volume']['sv-se'] = "Volym";
 $text['label-volume']['uk-ua'] = "Об'єм";
 $text['label-volume']['tr-tr'] = "Birim";
-$text['label-volume']['zh-cn'] = "体积";
+$text['label-volume']['zh-cn'] = "呼叫量";
 $text['label-volume']['ja-jp'] = "ボリューム";
 $text['label-volume']['ko-kr'] = "용량";
 
@@ -346,7 +346,7 @@ $text['label-end']['ru-ru'] = "Конец";
 $text['label-end']['sv-se'] = "Slut";
 $text['label-end']['uk-ua'] = "Кінець";
 $text['label-end']['tr-tr'] = "Son";
-$text['label-end']['zh-cn'] = "结尾";
+$text['label-end']['zh-cn'] = "结束时间";
 $text['label-end']['ja-jp'] = "終わり";
 $text['label-end']['ko-kr'] = "끝";
 
@@ -373,7 +373,7 @@ $text['label-download']['ru-ru'] = "Номер";
 $text['label-download']['sv-se'] = "Nummer";
 $text['label-download']['uk-ua'] = "Скачати";
 $text['label-download']['tr-tr'] = "Sayı";
-$text['label-download']['zh-cn'] = "数字";
+$text['label-download']['zh-cn'] = "号码";
 $text['label-download']['ja-jp'] = "番号";
 $text['label-download']['ko-kr'] = "숫자";
 
@@ -481,7 +481,7 @@ $text['label-calls-per-minute']['ru-ru'] = "Вызовов в минуту";
 $text['label-calls-per-minute']['sv-se'] = "Samtal Per Minut";
 $text['label-calls-per-minute']['uk-ua'] = "Дзвінки за хвилину";
 $text['label-calls-per-minute']['tr-tr'] = "Dakika Başına Arama Sayısı";
-$text['label-calls-per-minute']['zh-cn'] = "每分钟通话次数";
+$text['label-calls-per-minute']['zh-cn'] = "每分钟呼叫数";
 $text['label-calls-per-minute']['ja-jp'] = "1分あたりの通話数";
 $text['label-calls-per-minute']['ko-kr'] = "분당 통화";
 
@@ -589,7 +589,7 @@ $text['option-this_week']['ru-ru'] = "На этой неделе";
 $text['option-this_week']['sv-se'] = "Denna Månaden";
 $text['option-this_week']['uk-ua'] = "Цього тижня";
 $text['option-this_week']['tr-tr'] = "Bu hafta";
-$text['option-this_week']['zh-cn'] = "本星期";
+$text['option-this_week']['zh-cn'] = "本周";
 $text['option-this_week']['ja-jp'] = "今週";
 $text['option-this_week']['ko-kr'] = "이번 주";
 
@@ -616,7 +616,7 @@ $text['option-this_month']['ru-ru'] = "В этом месяце";
 $text['option-this_month']['sv-se'] = "Denna Månaden";
 $text['option-this_month']['uk-ua'] = "Цього місяця";
 $text['option-this_month']['tr-tr'] = "Bu ay";
-$text['option-this_month']['zh-cn'] = "这个月";
+$text['option-this_month']['zh-cn'] = "本月";
 $text['option-this_month']['ja-jp'] = "今月";
 $text['option-this_month']['ko-kr'] = "이번 달";
 
@@ -670,7 +670,7 @@ $text['option-last_hour']['ru-ru'] = "За последний час";
 $text['option-last_hour']['sv-se'] = "Senaste Timman";
 $text['option-last_hour']['uk-ua'] = "За останню годину";
 $text['option-last_hour']['tr-tr'] = "Son saat";
-$text['option-last_hour']['zh-cn'] = "上一个小时";
+$text['option-last_hour']['zh-cn'] = "最近一小时";
 $text['option-last_hour']['ja-jp'] = "最後の時間";
 $text['option-last_hour']['ko-kr'] = "지난 시간";
 
@@ -724,7 +724,7 @@ $text['message-preparing_download']['ru-ru'] = "Подготовка файла 
 $text['message-preparing_download']['sv-se'] = "Förbereder fil för nedladdning, VG vänta...";
 $text['message-preparing_download']['uk-ua'] = "Підготовка файлу для завантаження,  зачекайте, будь ласка...";
 $text['message-preparing_download']['tr-tr'] = "Dosya indirilmeye hazırlanıyor, lütfen bekleyin...";
-$text['message-preparing_download']['zh-cn'] = "正在准备下载文件，请稍候...";
+$text['message-preparing_download']['zh-cn'] = "正在准备下载文件，请稍候…";
 $text['message-preparing_download']['ja-jp'] = "ファイルのダウンロードを準備しています。お待ちください...";
 $text['message-preparing_download']['ko-kr'] = "다운로드할 파일을 준비 중입니다. 잠시만 기다려 주십시오...";
 
@@ -751,7 +751,7 @@ $text['label-write_codec']['ru-ru'] = "Кодек Записи";
 $text['label-write_codec']['sv-se'] = "Write Codec";
 $text['label-write_codec']['uk-ua'] = "Кодеки запису";
 $text['label-write_codec']['tr-tr'] = "Codec Yaz";
-$text['label-write_codec']['zh-cn'] = "编写编解码器";
+$text['label-write_codec']['zh-cn'] = "发送编解码器";
 $text['label-write_codec']['ja-jp'] = "書き込みコーデック";
 $text['label-write_codec']['ko-kr'] = "코덱 쓰기";
 
@@ -886,7 +886,7 @@ $text['label-tta']['ru-ru'] = "Время ответить";
 $text['label-tta']['sv-se'] = "TTA";
 $text['label-tta']['uk-ua'] = "Час відповідати";
 $text['label-tta']['tr-tr'] = "TTA";
-$text['label-tta']['zh-cn'] = "TTA";
+$text['label-tta']['zh-cn'] = "应答时延（TTA）";
 $text['label-tta']['ja-jp'] = "TTA";
 $text['label-tta']['ko-kr'] = "TTA";
 
@@ -913,7 +913,7 @@ $text['label-pdd']['ru-ru'] = "Задержка после набора";
 $text['label-pdd']['sv-se'] = "PDD";
 $text['label-pdd']['uk-ua'] = "Затримка після набору";
 $text['label-pdd']['tr-tr'] = "PDD";
-$text['label-pdd']['zh-cn'] = "PDD";
+$text['label-pdd']['zh-cn'] = "拨号后时延（PDD）";
 $text['label-pdd']['ja-jp'] = "PDD";
 $text['label-pdd']['ko-kr'] = "PDD";
 
@@ -940,7 +940,7 @@ $text['label-mos']['ru-ru'] = "Средняя оценка мнений";
 $text['label-mos']['sv-se'] = "MOS";
 $text['label-mos']['uk-ua'] = "Середня оцінка думки";
 $text['label-mos']['tr-tr'] = "MOS";
-$text['label-mos']['zh-cn'] = "MOS";
+$text['label-mos']['zh-cn'] = "平均意见得分（MOS）";
 $text['label-mos']['ja-jp'] = "MOS";
 $text['label-mos']['ko-kr'] = "MOS";
 
@@ -967,7 +967,7 @@ $text['label-total']['ru-ru'] = "Всего";
 $text['label-total']['sv-se'] = "Totalt";
 $text['label-total']['uk-ua'] = "Всього";
 $text['label-total']['tr-tr'] = "Toplam";
-$text['label-total']['zh-cn'] = "全部的";
+$text['label-total']['zh-cn'] = "总计";
 $text['label-total']['ja-jp'] = "合計";
 $text['label-total']['ko-kr'] = "총";
 
@@ -1021,7 +1021,7 @@ $text['label-to']['ru-ru'] = "До";
 $text['label-to']['sv-se'] = "Till";
 $text['label-to']['uk-ua'] = "До";
 $text['label-to']['tr-tr'] = "İle";
-$text['label-to']['zh-cn'] = "到";
+$text['label-to']['zh-cn'] = "结束时间";
 $text['label-to']['ja-jp'] = "に";
 $text['label-to']['ko-kr'] = "에게";
 
@@ -1048,7 +1048,7 @@ $text['label-summary']['ru-ru'] = "Сводка";
 $text['label-summary']['sv-se'] = "Summa";
 $text['label-summary']['uk-ua'] = "Резюме";
 $text['label-summary']['tr-tr'] = "Özet";
-$text['label-summary']['zh-cn'] = "概括";
+$text['label-summary']['zh-cn'] = "摘要";
 $text['label-summary']['ja-jp'] = "まとめ";
 $text['label-summary']['ko-kr'] = "요약";
 
@@ -1075,7 +1075,7 @@ $text['label-call_flow_summary']['ru-ru'] = "Сводка потока вызо�
 $text['label-call_flow_summary']['sv-se'] = "Sammanfattning av samtalsflöde";
 $text['label-call_flow_summary']['uk-ua'] = "Sammanfattning av samtalsflöde";
 $text['label-call_flow_summary']['tr-tr'] = "Çağrı Akışı Özeti";
-$text['label-call_flow_summary']['zh-cn'] = "呼叫流程摘要";
+$text['label-call_flow_summary']['zh-cn'] = "呼叫流程概览";
 $text['label-call_flow_summary']['ja-jp'] = "コールフローの概要";
 $text['label-call_flow_summary']['ko-kr'] = "통화 흐름 요약";
 
@@ -1102,7 +1102,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -1129,7 +1129,7 @@ $text['label-disposition']['ru-ru'] = "Расположение";
 $text['label-disposition']['sv-se'] = "Disposition";
 $text['label-disposition']['uk-ua'] = "Розміщення";
 $text['label-disposition']['tr-tr'] = "Düzenleme";
-$text['label-disposition']['zh-cn'] = "处理";
+$text['label-disposition']['zh-cn'] = "处理结果";
 $text['label-disposition']['ja-jp'] = "処分";
 $text['label-disposition']['ko-kr'] = "처분";
 
@@ -1156,7 +1156,7 @@ $text['label-call_disposition']['ru-ru'] = "Результат звонка";
 $text['label-call_disposition']['sv-se'] = "Anropshantering";
 $text['label-call_disposition']['uk-ua'] = "Результат дзвінка";
 $text['label-call_disposition']['tr-tr'] = "Arayüz sonucu";
-$text['label-call_disposition']['zh-cn'] = "通话处理";
+$text['label-call_disposition']['zh-cn'] = "呼叫处理结果";
 $text['label-call_disposition']['ja-jp'] = "通話処理";
 $text['label-call_disposition']['ko-kr'] = "통화 처리";
 
@@ -1183,7 +1183,7 @@ $text['label-start_range']['ru-ru'] = "Начало";
 $text['label-start_range']['sv-se'] = "Intervall start";
 $text['label-start_range']['uk-ua'] = "Стартовий діапазон";
 $text['label-start_range']['tr-tr'] = "Başlangıç Aralığı";
-$text['label-start_range']['zh-cn'] = "起始范围";
+$text['label-start_range']['zh-cn'] = "开始时间范围";
 $text['label-start_range']['ja-jp'] = "開始範囲";
 $text['label-start_range']['ko-kr'] = "시작 범위";
 
@@ -1210,7 +1210,7 @@ $text['label-start_date_time']['ru-ru'] = "Старт Дата/Время";
 $text['label-start_date_time']['sv-se'] = "Start Datum/Tid";
 $text['label-start_date_time']['uk-ua'] = "Дата/час початку";
 $text['label-start_date_time']['tr-tr'] = "Başlangıç Tarihi/Saati";
-$text['label-start_date_time']['zh-cn'] = "开始日期/时间";
+$text['label-start_date_time']['zh-cn'] = "开始日期和时间";
 $text['label-start_date_time']['ja-jp'] = "開始日時";
 $text['label-start_date_time']['ko-kr'] = "시작 날짜/시간";
 
@@ -1237,7 +1237,7 @@ $text['label-start']['ru-ru'] = "Старт";
 $text['label-start']['sv-se'] = "Starta";
 $text['label-start']['uk-ua'] = "Запустити";
 $text['label-start']['tr-tr'] = "Başlangıç";
-$text['label-start']['zh-cn'] = "开始";
+$text['label-start']['zh-cn'] = "开始时间";
 $text['label-start']['ja-jp'] = "始める";
 $text['label-start']['ko-kr'] = "시작";
 
@@ -1264,7 +1264,7 @@ $text['label-source']['ru-ru'] = "Источник";
 $text['label-source']['sv-se'] = "Källa";
 $text['label-source']['uk-ua'] = "Джерело";
 $text['label-source']['tr-tr'] = "Kaynak";
-$text['label-source']['zh-cn'] = "来源";
+$text['label-source']['zh-cn'] = "源号码";
 $text['label-source']['ja-jp'] = "ソース";
 $text['label-source']['ko-kr'] = "원천";
 
@@ -1318,7 +1318,7 @@ $text['label-remote_media_ip']['ru-ru'] = "Удаленный IP-адрес му
 $text['label-remote_media_ip']['sv-se'] = "Remote Media IP";
 $text['label-remote_media_ip']['uk-ua'] = "IP віддаленого носія";
 $text['label-remote_media_ip']['tr-tr'] = "Uzak Medya IP'si";
-$text['label-remote_media_ip']['zh-cn'] = "远程媒体IP";
+$text['label-remote_media_ip']['zh-cn'] = "远端媒体 IP 地址";
 $text['label-remote_media_ip']['ja-jp'] = "リモートメディアIP";
 $text['label-remote_media_ip']['ko-kr'] = "원격 미디어 IP";
 
@@ -1345,7 +1345,7 @@ $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
 $text['label-recording']['tr-tr'] = "Kayıt";
-$text['label-recording']['zh-cn'] = "记录";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "録音";
 $text['label-recording']['ko-kr'] = "녹음";
 
@@ -1372,7 +1372,7 @@ $text['label-read_codec']['ru-ru'] = "Чтение кодека";
 $text['label-read_codec']['sv-se'] = "Read Codec";
 $text['label-read_codec']['uk-ua'] = "Читайте кодек";
 $text['label-read_codec']['tr-tr'] = "Codec'i Oku";
-$text['label-read_codec']['zh-cn'] = "读取编解码器";
+$text['label-read_codec']['zh-cn'] = "接收编解码器";
 $text['label-read_codec']['ja-jp'] = "コーデックの読み取り";
 $text['label-read_codec']['ko-kr'] = "코덱 읽기";
 
@@ -1453,7 +1453,7 @@ $text['label-play']['ru-ru'] = "Воспроизведение";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -1480,7 +1480,7 @@ $text['label-phoneip']['ru-ru'] = "Телефон IP";
 $text['label-phoneip']['sv-se'] = "Telefon IP";
 $text['label-phoneip']['uk-ua'] = "IP телефону";
 $text['label-phoneip']['tr-tr'] = "Telefon IP'si";
-$text['label-phoneip']['zh-cn'] = "手机IP";
+$text['label-phoneip']['zh-cn'] = "话机 IP 地址";
 $text['label-phoneip']['ja-jp'] = "電話のIP";
 $text['label-phoneip']['ko-kr'] = "전화 IP";
 
@@ -1534,7 +1534,7 @@ $text['label-outbound_duration']['ru-ru'] = "Продолжительность 
 $text['label-outbound_duration']['sv-se'] = "Utgående samtalstid";
 $text['label-outbound_duration']['uk-ua'] = "Вихідна тривалість";
 $text['label-outbound_duration']['tr-tr'] = "Giden Süre";
-$text['label-outbound_duration']['zh-cn'] = "出境时长";
+$text['label-outbound_duration']['zh-cn'] = "呼出时长";
 $text['label-outbound_duration']['ja-jp'] = "アウトバウンド期間";
 $text['label-outbound_duration']['ko-kr'] = "아웃바운드 기간";
 
@@ -1561,7 +1561,7 @@ $text['label-outbound_calls']['ru-ru'] = "Исходящих вызовов";
 $text['label-outbound_calls']['sv-se'] = "Utgående samtal";
 $text['label-outbound_calls']['uk-ua'] = "Вихідні дзвінки";
 $text['label-outbound_calls']['tr-tr'] = "Giden aramalar";
-$text['label-outbound_calls']['zh-cn'] = "外呼";
+$text['label-outbound_calls']['zh-cn'] = "呼出次数";
 $text['label-outbound_calls']['ja-jp'] = "アウトバウンドコール";
 $text['label-outbound_calls']['ko-kr'] = "발신 전화";
 
@@ -1588,7 +1588,7 @@ $text['label-outbound']['ru-ru'] = "Исходящие";
 $text['label-outbound']['sv-se'] = "Utgående";
 $text['label-outbound']['uk-ua'] = "Вихідний";
 $text['label-outbound']['tr-tr'] = "Giden";
-$text['label-outbound']['zh-cn'] = "出站";
+$text['label-outbound']['zh-cn'] = "呼出";
 $text['label-outbound']['ja-jp'] = "アウトバウンド";
 $text['label-outbound']['ko-kr'] = "배 밖으로";
 
@@ -1642,7 +1642,7 @@ $text['label-number']['ru-ru'] = "Номер";
 $text['label-number']['sv-se'] = "Nummer";
 $text['label-number']['uk-ua'] = "Номер";
 $text['label-number']['tr-tr'] = "Sayı";
-$text['label-number']['zh-cn'] = "数字";
+$text['label-number']['zh-cn'] = "号码";
 $text['label-number']['ja-jp'] = "番号";
 $text['label-number']['ko-kr'] = "숫자";
 
@@ -1696,7 +1696,7 @@ $text['label-mos_score']['ru-ru'] = "MOS Score";
 $text['label-mos_score']['sv-se'] = "MOS Värde";
 $text['label-mos_score']['uk-ua'] = "Середня оцінка думки";
 $text['label-mos_score']['tr-tr'] = "MOS Puanı";
-$text['label-mos_score']['zh-cn'] = "MOS分数";
+$text['label-mos_score']['zh-cn'] = "MOS 评分";
 $text['label-mos_score']['ja-jp'] = "MOSスコア";
 $text['label-mos_score']['ko-kr'] = "MOS 점수";
 
@@ -1723,7 +1723,7 @@ $text['label-mos_score-1']['ru-ru'] = "Плохо";
 $text['label-mos_score-1']['sv-se'] = "Jätte Dålig";
 $text['label-mos_score-1']['uk-ua'] = "поганий";
 $text['label-mos_score-1']['tr-tr'] = "Kötü";
-$text['label-mos_score-1']['zh-cn'] = "坏的";
+$text['label-mos_score-1']['zh-cn'] = "很差";
 $text['label-mos_score-1']['ja-jp'] = "悪い";
 $text['label-mos_score-1']['ko-kr'] = "나쁜";
 
@@ -1750,7 +1750,7 @@ $text['label-mos_score-2']['ru-ru'] = "Бедные";
 $text['label-mos_score-2']['sv-se'] = "Dålig";
 $text['label-mos_score-2']['uk-ua'] = "бідних";
 $text['label-mos_score-2']['tr-tr'] = "Fakir";
-$text['label-mos_score-2']['zh-cn'] = "贫穷的";
+$text['label-mos_score-2']['zh-cn'] = "较差";
 $text['label-mos_score-2']['ja-jp'] = "貧しい";
 $text['label-mos_score-2']['ko-kr'] = "가난한";
 
@@ -1777,7 +1777,7 @@ $text['label-mos_score-3']['ru-ru'] = "Справедливая";
 $text['label-mos_score-3']['sv-se'] = "Ganska Bra";
 $text['label-mos_score-3']['uk-ua'] = "чесний";
 $text['label-mos_score-3']['tr-tr'] = "Adil";
-$text['label-mos_score-3']['zh-cn'] = "公平的";
+$text['label-mos_score-3']['zh-cn'] = "一般";
 $text['label-mos_score-3']['ja-jp'] = "公平";
 $text['label-mos_score-3']['ko-kr'] = "공정한";
 
@@ -1804,7 +1804,7 @@ $text['label-mos_score-4']['ru-ru'] = "Хорошо";
 $text['label-mos_score-4']['sv-se'] = "Bra";
 $text['label-mos_score-4']['uk-ua'] = "добре";
 $text['label-mos_score-4']['tr-tr'] = "İyi";
-$text['label-mos_score-4']['zh-cn'] = "好的";
+$text['label-mos_score-4']['zh-cn'] = "良好";
 $text['label-mos_score-4']['ja-jp'] = "良い";
 $text['label-mos_score-4']['ko-kr'] = "좋은";
 
@@ -1831,7 +1831,7 @@ $text['label-mos_score-5']['ru-ru'] = "Отлично";
 $text['label-mos_score-5']['sv-se'] = "Utmärkt";
 $text['label-mos_score-5']['uk-ua'] = "відмінно";
 $text['label-mos_score-5']['tr-tr'] = "Harika";
-$text['label-mos_score-5']['zh-cn'] = "出色的";
+$text['label-mos_score-5']['zh-cn'] = "优秀";
 $text['label-mos_score-5']['ja-jp'] = "素晴らしい";
 $text['label-mos_score-5']['ko-kr'] = "훌륭한";
 
@@ -1858,7 +1858,7 @@ $text['label-name']['ru-ru'] = "Имя";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -1885,7 +1885,7 @@ $text['label-missed']['ru-ru'] = "Пропущено";
 $text['label-missed']['sv-se'] = "Missade";
 $text['label-missed']['uk-ua'] = "Пропущений";
 $text['label-missed']['tr-tr'] = "Kaçırıldı";
-$text['label-missed']['zh-cn'] = "逃した";
+$text['label-missed']['zh-cn'] = "未接";
 $text['label-missed']['ja-jp'] = "逃した";
 $text['label-missed']['ko-kr'] = "놓친";
 
@@ -1912,7 +1912,7 @@ $text['label-local']['ru-ru'] = "Локальный";
 $text['label-local']['sv-se'] = "Lokal";
 $text['label-local']['uk-ua'] = "Локальний";
 $text['label-local']['tr-tr'] = "Yerel";
-$text['label-local']['zh-cn'] = "当地的";
+$text['label-local']['zh-cn'] = "本地";
 $text['label-local']['ja-jp'] = "地元";
 $text['label-local']['ko-kr'] = "현지의";
 
@@ -1939,7 +1939,7 @@ $text['label-include_internal']['ru-ru'] = "Включить внутренни�
 $text['label-include_internal']['sv-se'] = "Inkludera Interna";
 $text['label-include_internal']['uk-ua'] = "Включити внутрішні";
 $text['label-include_internal']['tr-tr'] = "Dahili Dahil Et";
-$text['label-include_internal']['zh-cn'] = "包括内部";
+$text['label-include_internal']['zh-cn'] = "包含内部通话";
 $text['label-include_internal']['ja-jp'] = "内部を含む";
 $text['label-include_internal']['ko-kr'] = "내부 포함";
 
@@ -1966,7 +1966,7 @@ $text['label-inbound_duration']['ru-ru'] = "Продолжительность �
 $text['label-inbound_duration']['sv-se'] = "Inkommande samtalstid";
 $text['label-inbound_duration']['uk-ua'] = "Тривалість входу";
 $text['label-inbound_duration']['tr-tr'] = "Gelen Süre";
-$text['label-inbound_duration']['zh-cn'] = "入境时长";
+$text['label-inbound_duration']['zh-cn'] = "呼入时长";
 $text['label-inbound_duration']['ja-jp'] = "インバウンド期間";
 $text['label-inbound_duration']['ko-kr'] = "인바운드 기간";
 
@@ -1993,7 +1993,7 @@ $text['label-inbound_calls']['ru-ru'] = "Входящих вызовов";
 $text['label-inbound_calls']['sv-se'] = "Inkommande samtal";
 $text['label-inbound_calls']['uk-ua'] = "Вхідні дзвінки";
 $text['label-inbound_calls']['tr-tr'] = "Gelen çağrılar";
-$text['label-inbound_calls']['zh-cn'] = "来电";
+$text['label-inbound_calls']['zh-cn'] = "呼入次数";
 $text['label-inbound_calls']['ja-jp'] = "着信通話";
 $text['label-inbound_calls']['ko-kr'] = "인바운드 통화";
 
@@ -2020,7 +2020,7 @@ $text['label-inbound']['ru-ru'] = "Входящие";
 $text['label-inbound']['sv-se'] = "Inkommande";
 $text['label-inbound']['uk-ua'] = "Вихідний";
 $text['label-inbound']['tr-tr'] = "Gelen";
-$text['label-inbound']['zh-cn'] = "入境";
+$text['label-inbound']['zh-cn'] = "呼入";
 $text['label-inbound']['ja-jp'] = "インバウンド";
 $text['label-inbound']['ko-kr'] = "인바운드";
 
@@ -2047,7 +2047,7 @@ $text['label-hangup_cause']['ru-ru'] = "Причина отбоя";
 $text['label-hangup_cause']['sv-se'] = "Hangup Orsak";
 $text['label-hangup_cause']['uk-ua'] = "Hangup Причина";
 $text['label-hangup_cause']['tr-tr'] = "Kapatma Nedeni";
-$text['label-hangup_cause']['zh-cn'] = "挂断原因";
+$text['label-hangup_cause']['zh-cn'] = "挂机原因";
 $text['label-hangup_cause']['ja-jp'] = "ハングアップの原因";
 $text['label-hangup_cause']['ko-kr'] = "전화 끊기 원인";
 
@@ -2074,7 +2074,7 @@ $text['label-from']['ru-ru'] = "От";
 $text['label-from']['sv-se'] = "Från";
 $text['label-from']['uk-ua'] = "Від";
 $text['label-from']['tr-tr'] = "İtibaren";
-$text['label-from']['zh-cn'] = "从";
+$text['label-from']['zh-cn'] = "开始时间";
 $text['label-from']['ja-jp'] = "から";
 $text['label-from']['ko-kr'] = "에서";
 
@@ -2101,7 +2101,7 @@ $text['label-failed']['ru-ru'] = "Ошибка";
 $text['label-failed']['sv-se'] = "Misslyckad";
 $text['label-failed']['uk-ua'] = "Не вдалося";
 $text['label-failed']['tr-tr'] = "Arızalı";
-$text['label-failed']['zh-cn'] = "失败的";
+$text['label-failed']['zh-cn'] = "失败";
 $text['label-failed']['ja-jp'] = "失敗した";
 $text['label-failed']['ko-kr'] = "실패한";
 
@@ -2128,7 +2128,7 @@ $text['label-extensions']['ru-ru'] = "Внутренние номера";
 $text['label-extensions']['sv-se'] = "Anknytningar";
 $text['label-extensions']['uk-ua'] = "Розширення";
 $text['label-extensions']['tr-tr'] = "Eklentiler";
-$text['label-extensions']['zh-cn'] = "扩展";
+$text['label-extensions']['zh-cn'] = "分机";
 $text['label-extensions']['ja-jp'] = "拡大";
 $text['label-extensions']['ko-kr'] = "확장";
 
@@ -2155,7 +2155,7 @@ $text['label-ext']['ru-ru'] = "Вну";
 $text['label-ext']['sv-se'] = "Ank";
 $text['label-ext']['uk-ua'] = "Роз";
 $text['label-ext']['tr-tr'] = "Dahili.";
-$text['label-ext']['zh-cn'] = "分机。";
+$text['label-ext']['zh-cn'] = "分机";
 $text['label-ext']['ja-jp'] = "内線";
 $text['label-ext']['ko-kr'] = "내선";
 
@@ -2182,7 +2182,7 @@ $text['label-end_stamp']['ru-ru'] = "Конец";
 $text['label-end_stamp']['sv-se'] = "Slut";
 $text['label-end_stamp']['uk-ua'] = "Кінець";
 $text['label-end_stamp']['tr-tr'] = "Son";
-$text['label-end_stamp']['zh-cn'] = "结尾";
+$text['label-end_stamp']['zh-cn'] = "结束时间";
 $text['label-end_stamp']['ja-jp'] = "終わり";
 $text['label-end_stamp']['ko-kr'] = "끝";
 
@@ -2209,7 +2209,7 @@ $text['label-end_range']['ru-ru'] = "Окончание";
 $text['label-end_range']['sv-se'] = "Intervall Slut";
 $text['label-end_range']['uk-ua'] = "Кінцевий діапазон";
 $text['label-end_range']['tr-tr'] = "Bitiş Aralığı";
-$text['label-end_range']['zh-cn'] = "结束范围";
+$text['label-end_range']['zh-cn'] = "结束时间范围";
 $text['label-end_range']['ja-jp'] = "終了範囲";
 $text['label-end_range']['ko-kr'] = "종료 범위";
 
@@ -2236,7 +2236,7 @@ $text['label-end_date_time']['ru-ru'] = "Конечная дата/время";
 $text['label-end_date_time']['sv-se'] = "Slut Datum/Tid";
 $text['label-end_date_time']['uk-ua'] = "Дата/час завершення";
 $text['label-end_date_time']['tr-tr'] = "Bitiş Tarihi/Saati";
-$text['label-end_date_time']['zh-cn'] = "结束日期/时间";
+$text['label-end_date_time']['zh-cn'] = "结束日期和时间";
 $text['label-end_date_time']['ja-jp'] = "終了日時";
 $text['label-end_date_time']['ko-kr'] = "종료 날짜/시간";
 
@@ -2263,7 +2263,7 @@ $text['label-duration']['ru-ru'] = "Продолжительность";
 $text['label-duration']['sv-se'] = "Samtalstid";
 $text['label-duration']['uk-ua'] = "Тривалість";
 $text['label-duration']['tr-tr'] = "Süre";
-$text['label-duration']['zh-cn'] = "期间";
+$text['label-duration']['zh-cn'] = "时长";
 $text['label-duration']['ja-jp'] = "間隔";
 $text['label-duration']['ko-kr'] = "지속";
 
@@ -2344,7 +2344,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -2452,7 +2452,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Context";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -2506,7 +2506,7 @@ $text['label-cancelled']['ru-ru'] = "Отменено";
 $text['label-cancelled']['sv-se'] = "Avbröts";
 $text['label-cancelled']['uk-ua'] = "скасовано";
 $text['label-cancelled']['tr-tr'] = "İptal edildi";
-$text['label-cancelled']['zh-cn'] = "取消";
+$text['label-cancelled']['zh-cn'] = "已取消";
 $text['label-cancelled']['ja-jp'] = "キャンセル";
 $text['label-cancelled']['ko-kr'] = "취소 된";
 
@@ -2533,7 +2533,7 @@ $text['label-caller_id']['ru-ru'] = "Anruferidentifikation";
 $text['label-caller_id']['sv-se'] = "Anruferidentifikation";
 $text['label-caller_id']['uk-ua'] = "Ідентифікація абонента";
 $text['label-caller_id']['tr-tr'] = "Arayan kimliği";
-$text['label-caller_id']['zh-cn'] = "来电显示";
+$text['label-caller_id']['zh-cn'] = "主叫标识";
 $text['label-caller_id']['ja-jp'] = "発信者ID";
 $text['label-caller_id']['ko-kr'] = "거는 사람 확인";
 
@@ -2560,7 +2560,7 @@ $text['label-caller_id_name']['ru-ru'] = "CID Имя";
 $text['label-caller_id_name']['sv-se'] = "CID Namn";
 $text['label-caller_id_name']['uk-ua'] = "CID Ім’я";
 $text['label-caller_id_name']['tr-tr'] = "Arayanın Adı";
-$text['label-caller_id_name']['zh-cn'] = "来电者姓名";
+$text['label-caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-caller_id_name']['ja-jp'] = "発信者名";
 $text['label-caller_id_name']['ko-kr'] = "발신자 이름";
 
@@ -2587,7 +2587,7 @@ $text['label-caller_id_number']['ru-ru'] = "CID номера";
 $text['label-caller_id_number']['sv-se'] = "CID, Nummer";
 $text['label-caller_id_number']['uk-ua'] = "CID Номер";
 $text['label-caller_id_number']['tr-tr'] = "Arayanın Numarası";
-$text['label-caller_id_number']['zh-cn'] = "来电号码";
+$text['label-caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-caller_id_number']['ko-kr'] = "발신자 번호";
 
@@ -2614,7 +2614,7 @@ $text['label-outbound_caller_id_number']['ru-ru'] = "Идентификатор 
 $text['label-outbound_caller_id_number']['sv-se'] = "Utgående nummerpresentation";
 $text['label-outbound_caller_id_number']['uk-ua'] = "Вихідний номер ідентифікатора абонента";
 $text['label-outbound_caller_id_number']['tr-tr'] = "Giden Arayanın Kimlik Numarası";
-$text['label-outbound_caller_id_number']['zh-cn'] = "外拨来电显示号码";
+$text['label-outbound_caller_id_number']['zh-cn'] = "呼出主叫号码";
 $text['label-outbound_caller_id_number']['ja-jp'] = "発信者ID番号";
 $text['label-outbound_caller_id_number']['ko-kr'] = "아웃바운드 발신자 ID 번호";
 
@@ -2641,7 +2641,7 @@ $text['label-outbound_caller_id_name']['ru-ru'] = "Идентификатор (C
 $text['label-outbound_caller_id_name']['sv-se'] = "Utgående namnpresentation";
 $text['label-outbound_caller_id_name']['uk-ua'] = "Ім'я користувача";
 $text['label-outbound_caller_id_name']['tr-tr'] = "Giden Arayan Kimliği Adı";
-$text['label-outbound_caller_id_name']['zh-cn'] = "出站来电显示名称";
+$text['label-outbound_caller_id_name']['zh-cn'] = "呼出主叫名称";
 $text['label-outbound_caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-outbound_caller_id_name']['ko-kr'] = "아웃바운드 발신자 ID 이름";
 
@@ -2668,12 +2668,12 @@ $text['label-caller_destination']['ru-ru'] = "Вызывающий абонен�
 $text['label-caller_destination']['sv-se'] = "Uppringarens destination";
 $text['label-caller_destination']['uk-ua'] = "Пункт призначення абонента";
 $text['label-caller_destination']['tr-tr'] = "Arayanın Hedefi";
-$text['label-caller_destination']['zh-cn'] = "来电目的地";
+$text['label-caller_destination']['zh-cn'] = "原被叫号码";
 $text['label-caller_destination']['ja-jp'] = "発信者の宛先";
 $text['label-caller_destination']['ko-kr'] = "발신자 대상";
 
-$text['label-call-statistics-description']['en-us'] = "Call Detail Records Statics summarize the call information.";
-$text['label-call-statistics-description']['en-gb'] = "Call Detail Records Statics summarize the call information.";
+$text['label-call-statistics-description']['en-us'] = "Call detail record statistics summarize call information.";
+$text['label-call-statistics-description']['en-gb'] = "Call detail record statistics summarise call information.";
 $text['label-call-statistics-description']['ar-eg'] = "سجلات تفاصيل المكالمة الإحصائية تلخص معلومات المكالمة.";
 $text['label-call-statistics-description']['de-at'] = "Anruf Statistiken fassen alle Anrufinformationen zusammen.";
 $text['label-call-statistics-description']['de-ch'] = "Anruf Statistiken fassen alle Anrufinformationen zusammen.";
@@ -2695,7 +2695,7 @@ $text['label-call-statistics-description']['ru-ru'] = "Обобщенная ин
 $text['label-call-statistics-description']['sv-se'] = "Detaljerad Samtals-statistik summerar samtalsinformationen.";
 $text['label-call-statistics-description']['uk-ua'] = "Записи подробиць дзвінка Статика підсумовує інформацію про дзвінок.";
 $text['label-call-statistics-description']['tr-tr'] = "Arama Ayrıntı Kayıtları Statikleri, arama bilgilerini özetler.";
-$text['label-call-statistics-description']['zh-cn'] = "Call Detail Records Statics 总结了呼叫信息。";
+$text['label-call-statistics-description']['zh-cn'] = "呼叫详单统计汇总各项呼叫信息。";
 $text['label-call-statistics-description']['ja-jp'] = "通話詳細レコード 統計により通話情報が要約されます。";
 $text['label-call-statistics-description']['ko-kr'] = "Call Detail Records 정적은 통화 정보를 요약합니다.";
 
@@ -2722,7 +2722,7 @@ $text['label-call-flow-5']['ru-ru'] = "Поток вызовов: время";
 $text['label-call-flow-5']['sv-se'] = "Samtals Flöden: Tider";
 $text['label-call-flow-5']['uk-ua'] = "Потік викликів: разів";
 $text['label-call-flow-5']['tr-tr'] = "Çağrı Akışı: Times";
-$text['label-call-flow-5']['zh-cn'] = "通话流程：次数";
+$text['label-call-flow-5']['zh-cn'] = "呼叫流程：时间";
 $text['label-call-flow-5']['ja-jp'] = "コールフロー: 回";
 $text['label-call-flow-5']['ko-kr'] = "통화 흐름: 시간";
 
@@ -2749,7 +2749,7 @@ $text['label-call-flow-4']['ru-ru'] = "Поток вызовов: профиль
 $text['label-call-flow-4']['sv-se'] = "Samtals Flöden: Samtals Profil";
 $text['label-call-flow-4']['uk-ua'] = "Потік викликів: профіль абонента";
 $text['label-call-flow-4']['tr-tr'] = "Çağrı Akışı: Arayan Profili";
-$text['label-call-flow-4']['zh-cn'] = "呼叫流程：来电者资料";
+$text['label-call-flow-4']['zh-cn'] = "呼叫流程：主叫信息";
 $text['label-call-flow-4']['ja-jp'] = "通話フロー: 発信者プロファイル";
 $text['label-call-flow-4']['ko-kr'] = "통화 흐름: 발신자 프로필";
 
@@ -2776,7 +2776,7 @@ $text['label-call-flow-3']['ru-ru'] = "Поток вызовов: расшире
 $text['label-call-flow-3']['sv-se'] = "Samtals Flöden: Anknytning: Applikation";
 $text['label-call-flow-3']['uk-ua'] = "Потік викликів: Розширення: Програма";
 $text['label-call-flow-3']['tr-tr'] = "Çağrı Akışı: Dahili Hat: Başvuru";
-$text['label-call-flow-3']['zh-cn'] = "呼叫流程：分机：应用程序";
+$text['label-call-flow-3']['zh-cn'] = "呼叫流程：拨号计划应用";
 $text['label-call-flow-3']['ja-jp'] = "コール フロー: 内線番号: アプリケーション";
 $text['label-call-flow-3']['ko-kr'] = "통화 흐름: 내선 번호: 애플리케이션";
 
@@ -2803,7 +2803,7 @@ $text['label-call-flow-2']['ru-ru'] = "Поток вызова: внутренн
 $text['label-call-flow-2']['sv-se'] = "Samtals Flöden: Anknytning: Attribut";
 $text['label-call-flow-2']['uk-ua'] = "Потік викликів: Розширення: Атрибути";
 $text['label-call-flow-2']['tr-tr'] = "Çağrı Akışı: Dahili Hat: Nitelikler";
-$text['label-call-flow-2']['zh-cn'] = "呼叫流程：分机：属性";
+$text['label-call-flow-2']['zh-cn'] = "呼叫流程：拨号计划条目属性";
 $text['label-call-flow-2']['ja-jp'] = "コールフロー: 拡張子: 属性";
 $text['label-call-flow-2']['ko-kr'] = "통화 흐름: 내선: 속성";
 
@@ -2911,7 +2911,7 @@ $text['label-busy']['ru-ru'] = "Занято";
 $text['label-busy']['sv-se'] = "Upptagen";
 $text['label-busy']['uk-ua'] = "Зайнято";
 $text['label-busy']['tr-tr'] = "Meşgul";
-$text['label-busy']['zh-cn'] = "忙碌的";
+$text['label-busy']['zh-cn'] = "忙";
 $text['label-busy']['ja-jp'] = "忙しい";
 $text['label-busy']['ko-kr'] = "바쁘다";
 
@@ -2938,7 +2938,7 @@ $text['label-bridge_uuid']['ru-ru'] = "UUID Моста";
 $text['label-bridge_uuid']['sv-se'] = "Bridge UUID";
 $text['label-bridge_uuid']['uk-ua'] = "UUID мосту";
 $text['label-bridge_uuid']['tr-tr'] = "Köprü UUID'si";
-$text['label-bridge_uuid']['zh-cn'] = "桥UUID";
+$text['label-bridge_uuid']['zh-cn'] = "桥接 UUID";
 $text['label-bridge_uuid']['ja-jp'] = "ブリッジUUID";
 $text['label-bridge_uuid']['ko-kr'] = "브리지 UUID";
 
@@ -2965,7 +2965,7 @@ $text['label-billsec']['ru-ru'] = "Биллинг секунд";
 $text['label-billsec']['sv-se'] = "Debitering Sekunder";
 $text['label-billsec']['uk-ua'] = "Білл Секунди";
 $text['label-billsec']['tr-tr'] = "Fatura Saniyesi";
-$text['label-billsec']['zh-cn'] = "比尔秒";
+$text['label-billsec']['zh-cn'] = "计费秒数";
 $text['label-billsec']['ja-jp'] = "ビルセコンド";
 $text['label-billsec']['ko-kr'] = "빌 초";
 
@@ -2992,7 +2992,7 @@ $text['label-b-leg']['ru-ru'] = "B-часть";
 $text['label-b-leg']['sv-se'] = "B-part";
 $text['label-b-leg']['uk-ua'] = "В-нога";
 $text['label-b-leg']['tr-tr'] = "B-bacak";
-$text['label-b-leg']['zh-cn'] = "B型腿";
+$text['label-b-leg']['zh-cn'] = "B 段";
 $text['label-b-leg']['ja-jp'] = "B 脚";
 $text['label-b-leg']['ko-kr'] = "B-다리";
 
@@ -3019,7 +3019,7 @@ $text['label-average']['ru-ru'] = "В среднем";
 $text['label-average']['sv-se'] = "Medel";
 $text['label-average']['uk-ua'] = "Середній";
 $text['label-average']['tr-tr'] = "Ortalama";
-$text['label-average']['zh-cn'] = "平均的";
+$text['label-average']['zh-cn'] = "平均值";
 $text['label-average']['ja-jp'] = "平均";
 $text['label-average']['ko-kr'] = "평균";
 
@@ -3046,7 +3046,7 @@ $text['label-application-log']['ru-ru'] = "Лог Приложений";
 $text['label-application-log']['sv-se'] = "Apllikations Log";
 $text['label-application-log']['uk-ua'] = "Журнал додатків";
 $text['label-application-log']['tr-tr'] = "Uygulama Günlüğü";
-$text['label-application-log']['zh-cn'] = "申请记录";
+$text['label-application-log']['zh-cn'] = "应用日志";
 $text['label-application-log']['ja-jp'] = "アプリケーションログ";
 $text['label-application-log']['ko-kr'] = "애플리케이션 로그";
 
@@ -3073,7 +3073,7 @@ $text['label-answered']['ru-ru'] = "Отвечено";
 $text['label-answered']['sv-se'] = "Besvarad";
 $text['label-answered']['uk-ua'] = "відповів";
 $text['label-answered']['tr-tr'] = "Yanıtlandı";
-$text['label-answered']['zh-cn'] = "已回答";
+$text['label-answered']['zh-cn'] = "已应答";
 $text['label-answered']['ja-jp'] = "答えた";
 $text['label-answered']['ko-kr'] = "대답했다";
 
@@ -3100,7 +3100,7 @@ $text['label-answered_inbound']['ru-ru'] = "Входящий вызов отве
 $text['label-answered_inbound']['sv-se'] = "Inkommande Samtals Svar";
 $text['label-answered_inbound']['uk-ua'] = "Вхідний дзвінок відповів";
 $text['label-answered_inbound']['tr-tr'] = "Gelen Cevaplandırıldı";
-$text['label-answered_inbound']['zh-cn'] = "呼入接听";
+$text['label-answered_inbound']['zh-cn'] = "呼入已应答";
 $text['label-answered_inbound']['ja-jp'] = "着信応答";
 $text['label-answered_inbound']['ko-kr'] = "수신 응답";
 
@@ -3127,7 +3127,7 @@ $text['label-answered_outbound']['ru-ru'] = "Исходящий вызов от�
 $text['label-answered_outbound']['sv-se'] = "Utgående Samtals Svar";
 $text['label-answered_outbound']['uk-ua'] = "Вихідний дзвінок відповів";
 $text['label-answered_outbound']['tr-tr'] = "Giden Cevaplandırıldı";
-$text['label-answered_outbound']['zh-cn'] = "呼出接听";
+$text['label-answered_outbound']['zh-cn'] = "呼出已应答";
 $text['label-answered_outbound']['ja-jp'] = "発信応答";
 $text['label-answered_outbound']['ko-kr'] = "발신 응답";
 
@@ -3154,7 +3154,7 @@ $text['label-no_answer']['ru-ru'] = "Нет ответа";
 $text['label-no_answer']['sv-se'] = "Inget svar";
 $text['label-no_answer']['uk-ua'] = "Без відповіді";
 $text['label-no_answer']['tr-tr'] = "Cevapsız";
-$text['label-no_answer']['zh-cn'] = "没有答案";
+$text['label-no_answer']['zh-cn'] = "无应答";
 $text['label-no_answer']['ja-jp'] = "答えはありません";
 $text['label-no_answer']['ko-kr'] = "답변 없음";
 
@@ -3181,7 +3181,7 @@ $text['label-missed']['ru-ru'] = "Пропущщеные";
 $text['label-missed']['sv-se'] = "Missat";
 $text['label-missed']['uk-ua'] = "Пропущений";
 $text['label-missed']['tr-tr'] = "Kaçırıldı";
-$text['label-missed']['zh-cn'] = "错过了";
+$text['label-missed']['zh-cn'] = "未接";
 $text['label-missed']['ja-jp'] = "逃した";
 $text['label-missed']['ko-kr'] = "놓친";
 
@@ -3208,7 +3208,7 @@ $text['label-parked']['ru-ru'] = "Припаркован";
 $text['label-parked']['sv-se'] = "Parkerad";
 $text['label-parked']['uk-ua'] = "Припаркований";
 $text['label-parked']['tr-tr'] = "Park edilmiş";
-$text['label-parked']['zh-cn'] = "停放";
+$text['label-parked']['zh-cn'] = "已驻留";
 $text['label-parked']['ja-jp'] = "駐車中";
 $text['label-parked']['ko-kr'] = "주차됨";
 
@@ -3235,7 +3235,7 @@ $text['label-routed']['ru-ru'] = "Направленный";
 $text['label-routed']['sv-se'] = "Dirigerad";
 $text['label-routed']['uk-ua'] = "Розбитий";
 $text['label-routed']['tr-tr'] = "Yönlendirildi";
-$text['label-routed']['zh-cn'] = "路由";
+$text['label-routed']['zh-cn'] = "已路由";
 $text['label-routed']['ja-jp'] = "ルーティング済み";
 $text['label-routed']['ko-kr'] = "라우팅됨";
 
@@ -3262,7 +3262,7 @@ $text['label-unparked']['ru-ru'] = "Не припаркован";
 $text['label-unparked']['sv-se'] = "Oparkerad";
 $text['label-unparked']['uk-ua'] = "Неприпаркований";
 $text['label-unparked']['tr-tr'] = "Park edilmemiş";
-$text['label-unparked']['zh-cn'] = "未停车";
+$text['label-unparked']['zh-cn'] = "已取回驻留呼叫";
 $text['label-unparked']['ja-jp'] = "駐車していない";
 $text['label-unparked']['ko-kr'] = "주차되지 않음";
 
@@ -3289,7 +3289,7 @@ $text['label-wait']['ru-ru'] = "Ждать";
 $text['label-wait']['sv-se'] = "Vänta";
 $text['label-wait']['uk-ua'] = "Чакувати";
 $text['label-wait']['tr-tr'] = "Bekle";
-$text['label-wait']['zh-cn'] = "等待";
+$text['label-wait']['zh-cn'] = "等候时长";
 $text['label-wait']['ja-jp'] = "待つ";
 $text['label-wait']['ko-kr'] = "기다리다";
 
@@ -3316,7 +3316,7 @@ $text['label-waited']['ru-ru'] = "Ждал";
 $text['label-waited']['sv-se'] = "Väntade";
 $text['label-waited']['uk-ua'] = "Чекав";
 $text['label-waited']['tr-tr'] = "Bekledi";
-$text['label-waited']['zh-cn'] = "等待";
+$text['label-waited']['zh-cn'] = "已等候";
 $text['label-waited']['ja-jp'] = "待った";
 $text['label-waited']['ko-kr'] = "기다렸다";
 
@@ -3343,7 +3343,7 @@ $text['label-voicemail']['ru-ru'] = "Голосовая почта";
 $text['label-voicemail']['sv-se'] = "Röstbrevlåda";
 $text['label-voicemail']['uk-ua'] = "Голосова пошта";
 $text['label-voicemail']['tr-tr'] = "Sesli mesaj";
-$text['label-voicemail']['zh-cn'] = "语音信箱";
+$text['label-voicemail']['zh-cn'] = "话音信箱";
 $text['label-voicemail']['ja-jp'] = "ボイスメール";
 $text['label-voicemail']['ko-kr'] = "음성사서함";
 
@@ -3370,7 +3370,7 @@ $text['label-answer_range']['ru-ru'] = "Отвечен";
 $text['label-answer_range']['sv-se'] = "Svarstid";
 $text['label-answer_range']['uk-ua'] = "Діапазон відповідей";
 $text['label-answer_range']['tr-tr'] = "Cevap Aralığı";
-$text['label-answer_range']['zh-cn'] = "答案范围";
+$text['label-answer_range']['zh-cn'] = "应答时间范围";
 $text['label-answer_range']['ja-jp'] = "回答範囲";
 $text['label-answer_range']['ko-kr'] = "답변 범위";
 
@@ -3397,7 +3397,7 @@ $text['label-answer']['ru-ru'] = "Ответ";
 $text['label-answer']['sv-se'] = "Besvarat";
 $text['label-answer']['uk-ua'] = "Відповідь";
 $text['label-answer']['tr-tr'] = "Cevap";
-$text['label-answer']['zh-cn'] = "回答";
+$text['label-answer']['zh-cn'] = "应答";
 $text['label-answer']['ja-jp'] = "答え";
 $text['label-answer']['ko-kr'] = "答え";
 
@@ -3423,7 +3423,7 @@ $text['label-asr']['ru-ru'] = "ASR";
 $text['label-asr']['sv-se'] = "ASR";
 $text['label-asr']['uk-ua'] = "ASR";
 $text['label-asr']['tr-tr'] = "ASR";
-$text['label-asr']['zh-cn'] = "ASR";
+$text['label-asr']['zh-cn'] = "应答占用比（ASR）";
 $text['label-asr']['ja-jp'] = "ASR";
 $text['label-asr']['ko-kr'] = "ASR";
 
@@ -3450,7 +3450,7 @@ $text['label-aloc']['ru-ru'] = "ALOC";
 $text['label-aloc']['sv-se'] = "ALOC";
 $text['label-aloc']['uk-ua'] = "ALOC";
 $text['label-aloc']['tr-tr'] = "ALOC";
-$text['label-aloc']['zh-cn'] = "ALOC";
+$text['label-aloc']['zh-cn'] = "平均通话时长（ALOC）";
 $text['label-aloc']['ja-jp'] = "ALOC";
 $text['label-aloc']['ko-kr'] = "ALOC";
 
@@ -3477,7 +3477,7 @@ $text['label-accountcode']['ru-ru'] = "Учетный код";
 $text['label-accountcode']['sv-se'] = "Account Code";
 $text['label-accountcode']['uk-ua'] = "رمز الحساب";
 $text['label-accountcode']['tr-tr'] = "Hesap kodu";
-$text['label-accountcode']['zh-cn'] = "帐户代码";
+$text['label-accountcode']['zh-cn'] = "计费代码";
 $text['label-accountcode']['ja-jp'] = "口座番号";
 $text['label-accountcode']['ko-kr'] = "계정 코드";
 
@@ -3504,7 +3504,7 @@ $text['label-a-leg']['ru-ru'] = "A-часть";
 $text['label-a-leg']['sv-se'] = "A-part";
 $text['label-a-leg']['uk-ua'] = "А-нога";
 $text['label-a-leg']['tr-tr'] = "Bacak";
-$text['label-a-leg']['zh-cn'] = "一条腿";
+$text['label-a-leg']['zh-cn'] = "A 段";
 $text['label-a-leg']['ja-jp'] = "足";
 $text['label-a-leg']['ko-kr'] = "다리";
 
@@ -3531,7 +3531,7 @@ $text['label-order']['ru-ru'] = "Заказ";
 $text['label-order']['sv-se'] = "Ordning";
 $text['label-order']['uk-ua'] = "порядок";
 $text['label-order']['tr-tr'] = "Emir";
-$text['label-order']['zh-cn'] = "命令";
+$text['label-order']['zh-cn'] = "排序方式";
 $text['label-order']['ja-jp'] = "注文";
 $text['label-order']['ko-kr'] = "주문하다";
 
@@ -3558,7 +3558,7 @@ $text['label-custom_cdr_fields']['ru-ru'] = "Обычай";
 $text['label-custom_cdr_fields']['sv-se'] = "Beställnings";
 $text['label-custom_cdr_fields']['uk-ua'] = "Custom";
 $text['label-custom_cdr_fields']['tr-tr'] = "Gelenek";
-$text['label-custom_cdr_fields']['zh-cn'] = "风俗";
+$text['label-custom_cdr_fields']['zh-cn'] = "自定义";
 $text['label-custom_cdr_fields']['ja-jp'] = "カスタム";
 $text['label-custom_cdr_fields']['ko-kr'] = "관습";
 
@@ -3585,7 +3585,7 @@ $text['label-minimum']['ru-ru'] = "Минимум";
 $text['label-minimum']['sv-se'] = "Minimum";
 $text['label-minimum']['uk-ua'] = "мінімум";
 $text['label-minimum']['tr-tr'] = "Asgari";
-$text['label-minimum']['zh-cn'] = "最低限度";
+$text['label-minimum']['zh-cn'] = "最小值";
 $text['label-minimum']['ja-jp'] = "最小";
 $text['label-minimum']['ko-kr'] = "최저한의";
 
@@ -3612,7 +3612,7 @@ $text['label-maximum']['ru-ru'] = "Максимум";
 $text['label-maximum']['sv-se'] = "Maximal";
 $text['label-maximum']['uk-ua'] = "Максимум";
 $text['label-maximum']['tr-tr'] = "Maksimum";
-$text['label-maximum']['zh-cn'] = "最大限度";
+$text['label-maximum']['zh-cn'] = "最大值";
 $text['label-maximum']['ja-jp'] = "最大";
 $text['label-maximum']['ko-kr'] = "최고";
 
@@ -3697,8 +3697,8 @@ $text['label-call_center_queue']['zh-cn'] = "呼叫中心队列";
 $text['label-call_center_queue']['ja-jp'] = "コールセンターのキュー";
 $text['label-call_center_queue']['ko-kr'] = "콜센터 대기열";
 
-$text['description_search']['en-us'] = "Destination and Caller ID (CID) Name fields support the use of an <i>asterisk</i> ('*') as a wildcard character.";
-$text['description_search']['en-gb'] = "Destination and Caller ID (CID) Name fields support the use of an <i>asterisk</i> ('*') as a wildcard character.";
+$text['description_search']['en-us'] = "The caller ID name, caller ID number, original called number, and destination fields support an <i>asterisk</i> ('*') as a wildcard.";
+$text['description_search']['en-gb'] = "The caller ID name, caller ID number, original called number, and destination fields support an <i>asterisk</i> ('*') as a wildcard.";
 $text['description_search']['ar-eg'] = "يدعم حقلا الوجهة واسم تعريف المتصل استخدام علامة النجمة كحرف بدل.";
 $text['description_search']['de-at'] = "Info: Ziel und Anruferkennung (CID) Namesfelder unterstützen die Verwendung von Stern ('*') als Wildcard Zeichen.";
 $text['description_search']['de-ch'] = "Info: Ziel und Anruferkennung (CID) Namesfelder unterstützen die Verwendung von Stern ('*') als Wildcard Zeichen.";
@@ -3720,7 +3720,7 @@ $text['description_search']['ru-ru'] = "<u>Заметка</u>: Поля 'Ист�
 $text['description_search']['sv-se'] = "Notera : Källa, Destination och Nummerpresentation ( CID ) Namn fält stödjer användningen av en asterisk ( ' * ' ) som jokertecken.";
 $text['description_search']['uk-ua'] = "De velden Destination en Caller Identification Name ondersteunen het gebruik van een sterretje als jokerteken.";
 $text['description_search']['tr-tr'] = "<u>Not</u>: Hedef ve Arayan Kimliği (CID) Adı alanları, joker karakter olarak <i>yıldız işareti</i> ('*') kullanımını destekler.";
-$text['description_search']['zh-cn'] = "<u>注意</u>：目的地和来电显示 (CID) 名称字段支持使用<i>星号</i>（'*'）作为通配符。";
+$text['description_search']['zh-cn'] = "主叫名称、主叫号码、原被叫号码和目的地字段均可使用<i>星号</i>（*）作为通配符。";
 $text['description_search']['ja-jp'] = "<u>注</u>: 宛先および発信者 ID (CID) 名フィールドでは、ワイルドカード文字として<i>アスタリスク</i> (「*」) の使用がサポートされています。";
 $text['description_search']['ko-kr'] = "<u>참고</u>: 목적지 및 발신자 ID(CID) 이름 필드는 <i>별표</i>('*')를 와일드카드 문자로 사용할 수 있도록 지원합니다.";
 
@@ -3747,7 +3747,7 @@ $text['description-details']['ru-ru'] = "Подробный просмотр в�
 $text['description-details']['sv-se'] = "En detaljerad vy av samtalet och information kring samtalet. Informationen innehåller presentation av namn och nummer, channel data, Samtalsvariabler, samtalsflöden, tidsinformation och andra nyttiga samtalsdetaljer.";
 $text['description-details']['uk-ua'] = "Змінні викликів, потік викликів, інформація про час та інші корисні деталі викликів.";
 $text['description-details']['tr-tr'] = "Çağrının ayrıntılı görünümü ve buna ilişkin tüm bilgiler. Bilgiler Arayan Kimliği Adını ve Numarasını, kanal verilerini, çağrı değişkenlerini, çağrı akışını, zamanlama bilgilerini ve diğer yararlı çağrı ayrıntılarını içerir.";
-$text['description-details']['zh-cn'] = "呼叫的详细视图和所有相关信息。 这些信息包含来电显示名称和号码、信道数据、呼叫变量、呼叫流程、计时信息和其他有用的呼叫详细信息。";
+$text['description-details']['zh-cn'] = "查看本次呼叫的主叫名称和号码、通道数据、呼叫变量、呼叫流程及各阶段时间等详细信息。";
 $text['description-details']['ja-jp'] = "通話とそれに関するすべての情報の詳細ビュー。 この情報には、発信者 ID の名前と番号、チャネル データ、通話変数、通話フロー、タイミング情報、その他の有用な通話の詳細が含まれます。";
 $text['description-details']['ko-kr'] = "통화에 대한 자세한 보기 및 통화와 관련된 모든 정보. 이 정보에는 발신자 ID 이름 및 번호, 채널 데이터, 통화 변수, 통화 흐름, 타이밍 정보 및 기타 유용한 통화 세부 정보가 포함됩니다.";
 
@@ -3774,7 +3774,7 @@ $text['description']['ru-ru'] = "Подробные сведения о вызо
 $text['description']['sv-se'] = "Detaljerad Samtalsinformation (CDR) är detaljerad information från samtalen. Informationen innehåller källa, destination, samtalstid, och annan nyttig information. Använd fälten för att filtrera fram det önskade resultatet. Sedan visa samtalen i listan eller hämta dem med knappen Export.";
 $text['description']['uk-ua'] = "Call Detail Records – це детальна інформація про дзвінки. Інформація містить джерело, пункт призначення, тривалість та інші корисні відомості про виклик. Використовуйте поля, щоб відфільтрувати інформацію для конкретних записів викликів, які потрібні. Записи в списку викликів можна зберегти локально за допомогою кнопки Експорт.";
 $text['description']['tr-tr'] = "Çağrı Ayrıntı Kayıtları (CDR'ler), çağrılara ilişkin ayrıntılı bilgilerdir. Bilgiler kaynak, hedef, süre ve diğer yararlı arama ayrıntılarını içerir. İstenilen belirli arama kayıtlarına ilişkin bilgileri filtrelemek için alanları kullanın. Arama listesindeki kayıtlar, Dışa Aktar düğmesi kullanılarak yerel olarak kaydedilebilir.";
-$text['description']['zh-cn'] = "呼叫详细记录 (CDR) 是有关呼叫的详细信息。 该信息包含来源、目的地、持续时间和其他有用的呼叫详细信息。 使用这些字段来过滤所需的特定呼叫记录的信息。 通话清单中的记录可以使用“导出”按钮保存在本地。";
+$text['description']['zh-cn'] = "呼叫详单（CDR）记录呼叫来源、目的地、时长等信息。可按字段筛选所需记录，单击“导出”将列表保存到本地。";
 $text['description']['ja-jp'] = "通話詳細レコード (CDR) は、通話に関する詳細情報です。 この情報には、発信元、宛先、継続時間、その他の有用な通話の詳細が含まれます。 フィールドを使用して、必要な特定の通話レコードの情報をフィルタリングします。 通話リストの記録は、[エクスポート] ボタンを使用してローカルに保存できます。";
 $text['description']['ko-kr'] = "CDR(Call Detail Record)은 통화에 대한 자세한 정보입니다. 이 정보에는 소스, 대상, 기간 및 기타 유용한 통화 세부 정보가 포함됩니다. 필드를 사용하여 원하는 특정 통화 기록에 대한 정보를 필터링합니다. 통화 목록의 기록은 내보내기 버튼을 사용하여 로컬로 저장할 수 있습니다.";
 
@@ -3801,7 +3801,7 @@ $text['description-tta']['ru-ru'] = "Время ответа";
 $text['description-tta']['sv-se'] = "Dags att svara";
 $text['description-tta']['uk-ua'] = "час відповіді";
 $text['description-tta']['tr-tr'] = "Cevaplama Zamanı";
-$text['description-tta']['zh-cn'] = "回答时间";
+$text['description-tta']['zh-cn'] = "从发起呼叫到应答所用的时间";
 $text['description-tta']['ja-jp'] = "答えるまでの時間";
 $text['description-tta']['ko-kr'] = "대답할 시간";
 
@@ -3828,7 +3828,7 @@ $text['description-pdd']['ru-ru'] = "Задержка после набора н
 $text['description-pdd']['sv-se'] = "Sänd fördröjning";
 $text['description-pdd']['uk-ua'] = "Повідомлення затримки набору";
 $text['description-pdd']['tr-tr'] = "Arama Sonrası Gecikme";
-$text['description-pdd']['zh-cn'] = "拨号后延迟";
+$text['description-pdd']['zh-cn'] = "拨号后时延";
 $text['description-pdd']['ja-jp'] = "ダイヤル後の遅延";
 $text['description-pdd']['ko-kr'] = "다이얼 후 지연";
 
@@ -3881,12 +3881,12 @@ $text['description-volume']['ru-ru'] = "Входящий, исходящий и 
 $text['description-volume']['sv-se'] = "Inkommande, Utgående och Lokalt";
 $text['description-volume']['uk-ua'] = "Вхідний, Вихідний та Місцевий";
 $text['description-volume']['tr-tr'] = "Gelen, Giden ve Yerel";
-$text['description-volume']['zh-cn'] = "入站，出站和本地";
+$text['description-volume']['zh-cn'] = "呼入、呼出和本地呼叫";
 $text['description-volume']['ja-jp'] = "着信、発信およびローカル";
 $text['description-volume']['ko-kr'] = "들어오는 것, 나가는 것 및 로컬";
 
-$text['description-calls-per-minute']['en-us'] = "Average minutes / Calls per minute answered";
-$text['description-calls-per-minute']['en-gb'] = "Average minutes / Calls per minute answered";
+$text['description-calls-per-minute']['en-us'] = "Calls per minute / Answered calls per minute";
+$text['description-calls-per-minute']['en-gb'] = "Calls per minute / Answered calls per minute";
 $text['description-calls-per-minute']['ar-eg'] = "الدقائق المتوسطة / المكالمات المنقولة في الدقيقة";
 $text['description-calls-per-minute']['de-at'] = "Durchschnittliche Minuten / Anrufe pro Minute beantwortet";
 $text['description-calls-per-minute']['de-ch'] = "Durchschnittliche Minuten / Anrufe pro Minute bearbeitet";
@@ -3907,7 +3907,7 @@ $text['description-calls-per-minute']['ru-ru'] = "Среднее количес�
 $text['description-calls-per-minute']['sv-se'] = "Genomsnittliga minuter / Samtal svarade per minut";
 $text['description-calls-per-minute']['uk-ua'] = " Середні хвилини / Виклики, відповідені за хвилину";
 $text['description-calls-per-minute']['tr-tr'] = "Ortalama Dakika / Dakikada Cevaplanan Çağrılar";
-$text['description-calls-per-minute']['zh-cn'] = "平均分钟数 / 每分钟接听的电话数";
+$text['description-calls-per-minute']['zh-cn'] = "每分钟呼叫数／每分钟应答呼叫数";
 $text['description-calls-per-minute']['ja-jp'] = "平均分 / 分 당応答した通話数";
 $text['description-calls-per-minute']['ko-kr'] = "평균 분 / 분당 대답된 통화 수";
 
@@ -3933,7 +3933,7 @@ $text['description-asr']['ru-ru'] = "Отношение отвеченных в�
 $text['description-asr']['sv-se'] = "Picks-up-procent (andel av besvarade samtal)";
 $text['description-asr']['uk-ua'] = "Ступінь відповідей (%)";
 $text['description-asr']['tr-tr'] = "Cevaplanma Denemesi Oranı (%)";
-$text['description-asr']['zh-cn'] = "接通率（% 接通的呼叫）";
+$text['description-asr']['zh-cn'] = "应答占用比（已应答呼叫所占百分比）";
 $text['description-asr']['ja-jp'] = "回答試行率（応答した通話の割合）%";
 $text['description-asr']['ko-kr'] = "응답률 (%의 통화가 응답됨)";
 
@@ -3987,7 +3987,7 @@ $text['button-archive']['ru-ru'] = "архив";
 $text['button-archive']['sv-se'] = "archív";
 $text['button-archive']['uk-ua'] = "архів";
 $text['button-archive']['tr-tr'] = "Arşiv";
-$text['button-archive']['zh-cn'] = "档案";
+$text['button-archive']['zh-cn'] = "归档";
 $text['button-archive']['ja-jp'] = "アーカイブ";
 $text['button-archive']['ko-kr'] = "보관소";
 
@@ -4041,7 +4041,7 @@ $text['button-statistics']['ru-ru'] = "Статистика";
 $text['button-statistics']['sv-se'] = "Statistik";
 $text['button-statistics']['uk-ua'] = "Статистика";
 $text['button-statistics']['tr-tr'] = "İstatistik";
-$text['button-statistics']['zh-cn'] = "统计数据";
+$text['button-statistics']['zh-cn'] = "统计";
 $text['button-statistics']['ja-jp'] = "統計";
 $text['button-statistics']['ko-kr'] = "통계";
 
@@ -4095,7 +4095,7 @@ $text['button-extension_summary']['ru-ru'] = "По всем номерам";
 $text['button-extension_summary']['sv-se'] = "Anknytnings Summering";
 $text['button-extension_summary']['uk-ua'] = "Резюме розширення";
 $text['button-extension_summary']['tr-tr'] = "Uzantı Özeti";
-$text['button-extension_summary']['zh-cn'] = "扩展摘要";
+$text['button-extension_summary']['zh-cn'] = "分机汇总";
 $text['button-extension_summary']['ja-jp'] = "拡張機能の概要";
 $text['button-extension_summary']['ko-kr'] = "확장 요약";
 
@@ -4149,7 +4149,7 @@ $text['button-advanced_search']['ru-ru'] = "Расширенный поиск";
 $text['button-advanced_search']['sv-se'] = "Avancerad";
 $text['button-advanced_search']['uk-ua'] = "Просунутий";
 $text['button-advanced_search']['tr-tr'] = "Gelişmiş";
-$text['button-advanced_search']['zh-cn'] = "先进的";
+$text['button-advanced_search']['zh-cn'] = "高级搜索";
 $text['button-advanced_search']['ja-jp'] = "高度";
 $text['button-advanced_search']['ko-kr'] = "고급의";
 
@@ -4201,7 +4201,7 @@ $text['label-codec_read']['ro-ro'] = "Citiți Codec";
 $text['label-codec_read']['ru-ru'] = "Чтение кодека";
 $text['label-codec_read']['sv-se'] = "Läs Codec";
 $text['label-codec_read']['uk-ua'] = "Читайте кодек";
-$text['label-codec_read']['zh-cn'] = "读取编解码器";
+$text['label-codec_read']['zh-cn'] = "接收编解码器";
 $text['label-codec_read']['ja-jp'] = "コーデックの読み取り";
 $text['label-codec_read']['ko-kr'] = "코덱 읽기";
 
@@ -4227,7 +4227,7 @@ $text['label-codec_write']['ro-ro'] = "Scrieți Codec";
 $text['label-codec_write']['ru-ru'] = "Написать кодек";
 $text['label-codec_write']['sv-se'] = "Skriv codec";
 $text['label-codec_write']['uk-ua'] = "Напишіть кодек";
-$text['label-codec_write']['zh-cn'] = "写入编解码器";
+$text['label-codec_write']['zh-cn'] = "发送编解码器";
 $text['label-codec_write']['ja-jp'] = "コーデックの書き込み";
 $text['label-codec_write']['ko-kr'] = "코덱 쓰기";
 
@@ -4280,7 +4280,7 @@ $text['label-ring_group']['ru-ru'] = "Группа вызовов";
 $text['label-ring_group']['sv-se'] = "Ringgrupper";
 $text['label-ring_group']['uk-ua'] = "Групи";
 $text['label-ring_group']['tr-tr'] = "Yüzük Grubu";
-$text['label-ring_group']['zh-cn'] = "环组";
+$text['label-ring_group']['zh-cn'] = "振铃组";
 $text['label-ring_group']['ja-jp'] = "リンググループ";
 $text['label-ring_group']['ko-kr'] = "링 그룹";
 
@@ -4307,7 +4307,7 @@ $text['label-ivr_menu']['ru-ru'] = "Голосовое Меню (IVR)";
 $text['label-ivr_menu']['sv-se'] = "Knappvalsmeny";
 $text['label-ivr_menu']['uk-ua'] = "IVR меню";
 $text['label-ivr_menu']['tr-tr'] = "IVR Menüsü";
-$text['label-ivr_menu']['zh-cn'] = "IVR 菜单";
+$text['label-ivr_menu']['zh-cn'] = "交互式话音应答（IVR）菜单";
 $text['label-ivr_menu']['ja-jp'] = "IVRメニュー";
 $text['label-ivr_menu']['ko-kr'] = "IVR 메뉴";
 
@@ -4334,6 +4334,18 @@ $text['label-speaker']['ru-ru'] = "Динамик";
 $text['label-speaker']['sv-se'] = "Högtalare";
 $text['label-speaker']['uk-ua'] = "Спікер";
 $text['label-speaker']['tr-tr'] = "Hoparlör";
-$text['label-speaker']['zh-cn'] = "扬声器";
+$text['label-speaker']['zh-cn'] = "说话人";
 $text['label-speaker']['ja-jp'] = "スピーカー";
 $text['label-speaker']['ko-kr'] = "스피커";
+
+$text['label-record-not-found']['en-us'] = "Record Not Found";
+$text['label-record-not-found']['en-gb'] = "Record Not Found";
+$text['label-record-not-found']['zh-cn'] = "未找到通话记录";
+
+$text['text-record-not-found']['en-us'] = "The requested call record could not be found, may have been deleted, or you do not have permission to view it in this domain.";
+$text['text-record-not-found']['en-gb'] = "The requested call record could not be found, may have been deleted, or you do not have permission to view it in this domain.";
+$text['text-record-not-found']['zh-cn'] = "未找到请求的通话记录。记录可能已删除，或您无权在此域中查看该记录。";
+
+$text['label-xml-cdr-details']['en-us'] = "Call Details";
+$text['label-xml-cdr-details']['en-gb'] = "Call Details";
+$text['label-xml-cdr-details']['zh-cn'] = "呼叫详情";

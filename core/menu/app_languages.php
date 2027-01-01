@@ -23,7 +23,7 @@ $text['title-menus']['ru-ru'] = "Управление меню";
 $text['title-menus']['sv-se'] = "Meny Inställningar";
 $text['title-menus']['uk-ua'] = "Менеджер меню";
 $text['title-menus']['tr-tr'] = "Menü Yöneticisi";
-$text['title-menus']['zh-cn'] = "菜单管理器";
+$text['title-menus']['zh-cn'] = "菜单管理";
 $text['title-menus']['ja-jp'] = "メニューマネージャー";
 $text['title-menus']['ko-kr'] = "메뉴 관리자";
 
@@ -104,7 +104,7 @@ $text['label-menu_name']['ru-ru'] = "Название";
 $text['label-menu_name']['sv-se'] = "Namn";
 $text['label-menu_name']['uk-ua'] = "Назва";
 $text['label-menu_name']['tr-tr'] = "İsim";
-$text['label-menu_name']['zh-cn'] = "姓名";
+$text['label-menu_name']['zh-cn'] = "名称";
 $text['label-menu_name']['ja-jp'] = "名前";
 $text['label-menu_name']['ko-kr'] = "이름";
 
@@ -158,7 +158,7 @@ $text['label-menu_description']['ru-ru'] = "Описание";
 $text['label-menu_description']['sv-se'] = "Beskrivning";
 $text['label-menu_description']['uk-ua'] = "Опис";
 $text['label-menu_description']['tr-tr'] = "Tanım";
-$text['label-menu_description']['zh-cn'] = "描述";
+$text['label-menu_description']['zh-cn'] = "说明";
 $text['label-menu_description']['ja-jp'] = "説明";
 $text['label-menu_description']['ko-kr'] = "설명";
 
@@ -266,7 +266,7 @@ $text['message-update']['ru-ru'] = "Обновление завершено";
 $text['message-update']['sv-se'] = "Uppdatering Klar";
 $text['message-update']['uk-ua'] = "Оновлення завершено";
 $text['message-update']['tr-tr'] = "Güncelleme tamamlandı";
-$text['message-update']['zh-cn'] = "更新完成";
+$text['message-update']['zh-cn'] = "已更新";
 $text['message-update']['ja-jp'] = "アップデートが完了しました";
 $text['message-update']['ko-kr'] = "업데이트 완료";
 
@@ -293,7 +293,7 @@ $text['message-moved_up']['ru-ru'] = "Пункт перемещен вверх";
 $text['message-moved_up']['sv-se'] = "Objekt flyttat upp";
 $text['message-moved_up']['uk-ua'] = "Елемент переміщено вгору";
 $text['message-moved_up']['tr-tr'] = "Öğe Yukarı Taşındı";
-$text['message-moved_up']['zh-cn'] = "项目上升";
+$text['message-moved_up']['zh-cn'] = "菜单项已上移";
 $text['message-moved_up']['ja-jp'] = "アイテムが上昇しました";
 $text['message-moved_up']['ko-kr'] = "항목이 올라 갔다";
 
@@ -320,7 +320,7 @@ $text['message-moved_down']['ru-ru'] = "Предмет сдвинулся вни
 $text['message-moved_down']['sv-se'] = "Objektet flyttat ned";
 $text['message-moved_down']['uk-ua'] = "Елемент переміщено вниз";
 $text['message-moved_down']['tr-tr'] = "Öğe Aşağı Taşındı";
-$text['message-moved_down']['zh-cn'] = "项目向下移动";
+$text['message-moved_down']['zh-cn'] = "菜单项已下移";
 $text['message-moved_down']['ja-jp'] = "アイテムが下に移動しました";
 $text['message-moved_down']['ko-kr'] = "항목이 아래로 이동했습니다";
 
@@ -401,7 +401,7 @@ $text['label-parent_menu']['ru-ru'] = "Родительское меню";
 $text['label-parent_menu']['sv-se'] = "Modermeny";
 $text['label-parent_menu']['uk-ua'] = "Батьківське меню";
 $text['label-parent_menu']['tr-tr'] = "Ebeveyn Menüsü";
-$text['label-parent_menu']['zh-cn'] = "父菜单";
+$text['label-parent_menu']['zh-cn'] = "上级菜单";
 $text['label-parent_menu']['ja-jp'] = "親メニュー";
 $text['label-parent_menu']['ko-kr'] = "부모 메뉴";
 
@@ -428,7 +428,7 @@ $text['label-name']['ru-ru'] = "Название";
 $text['label-name']['sv-se'] = "Namn";
 $text['label-name']['uk-ua'] = "Назва";
 $text['label-name']['tr-tr'] = "İsim";
-$text['label-name']['zh-cn'] = "姓名";
+$text['label-name']['zh-cn'] = "名称";
 $text['label-name']['ja-jp'] = "名前";
 $text['label-name']['ko-kr'] = "이름";
 
@@ -455,7 +455,7 @@ $text['label-menu_order']['ru-ru'] = "Заказ";
 $text['label-menu_order']['sv-se'] = "Ordning";
 $text['label-menu_order']['uk-ua'] = "порядок";
 $text['label-menu_order']['tr-tr'] = "Emir";
-$text['label-menu_order']['zh-cn'] = "命令";
+$text['label-menu_order']['zh-cn'] = "顺序";
 $text['label-menu_order']['ja-jp'] = "オーダー";
 $text['label-menu_order']['ko-kr'] = "注文";
 
@@ -590,12 +590,12 @@ $text['label-groups']['ru-ru'] = "Группы";
 $text['label-groups']['sv-se'] = "Grupper";
 $text['label-groups']['uk-ua'] = "Групи";
 $text['label-groups']['tr-tr'] = "Gruplar";
-$text['label-groups']['zh-cn'] = "团体";
+$text['label-groups']['zh-cn'] = "用户组";
 $text['label-groups']['ja-jp'] = "グループ";
 $text['label-groups']['ko-kr'] = "그룹";
 
-$text['label-category']['en-us'] = "Target";
-$text['label-category']['en-gb'] = "Target";
+$text['label-category']['en-us'] = "Link Type";
+$text['label-category']['en-gb'] = "Link Type";
 $text['label-category']['ar-eg'] = "هدف";
 $text['label-category']['de-at'] = "Ziel";
 $text['label-category']['de-ch'] = "Ziel";
@@ -617,7 +617,7 @@ $text['label-category']['ru-ru'] = "Цель";
 $text['label-category']['sv-se'] = "KMäl";
 $text['label-category']['uk-ua'] = "Цільова";
 $text['label-category']['tr-tr'] = "Hedef";
-$text['label-category']['zh-cn'] = "目标";
+$text['label-category']['zh-cn'] = "链接类型";
 $text['label-category']['ja-jp'] = "ターゲット";
 $text['label-category']['ko-kr'] = "표적";
 
@@ -644,7 +644,7 @@ $text['header-menus']['ru-ru'] = "Управление меню";
 $text['header-menus']['sv-se'] = "Meny Inställningar";
 $text['header-menus']['uk-ua'] = "Менеджер меню";
 $text['header-menus']['tr-tr'] = "Menü Yöneticisi";
-$text['header-menus']['zh-cn'] = "菜单管理器";
+$text['header-menus']['zh-cn'] = "菜单管理";
 $text['header-menus']['ja-jp'] = "メニューマネージャー";
 $text['header-menus']['ko-kr'] = "메뉴 관리자";
 
@@ -752,7 +752,7 @@ $text['description-title']['ru-ru'] = "Описание";
 $text['description-title']['sv-se'] = "Beskrivning";
 $text['description-title']['uk-ua'] = "Опис";
 $text['description-title']['tr-tr'] = "Tanım";
-$text['description-title']['zh-cn'] = "描述";
+$text['description-title']['zh-cn'] = "说明";
 $text['description-title']['ja-jp'] = "説明";
 $text['description-title']['ko-kr'] = "설명";
 
@@ -779,7 +779,7 @@ $text['description-protected']['ru-ru'] = "Включите это, чтобы �
 $text['description-protected']['sv-se'] = "Aktivera för att skydda menyalternativet från att tas bort med 'Återställ Standard'.";
 $text['description-protected']['uk-ua'] = "Цей параметр використовується для захисту пункту меню від видалення після  'Відновити значення за замовчуванням».";
 $text['description-protected']['tr-tr'] = "Menü öğesinin 'Varsayılanı Geri Yükle' tarafından kaldırılmasını önlemek için bunu etkinleştirin.";
-$text['description-protected']['zh-cn'] = "启用此项以保护菜单项不被“恢复默认值”删除。";
+$text['description-protected']['zh-cn'] = "启用后，恢复默认设置时将保留此菜单项。";
 $text['description-protected']['ja-jp'] = "これを有効にすると、メニュー項目が「デフォルトに戻す」によって削除されないように保護できます。";
 $text['description-protected']['ko-kr'] = "'기본값 복원'으로 메뉴 항목이 제거되지 않도록 하려면 이 옵션을 활성화하십시오.";
 
@@ -806,7 +806,7 @@ $text['description-parent_menu']['ru-ru'] = "Описание";
 $text['description-parent_menu']['sv-se'] = "Beskrivning";
 $text['description-parent_menu']['uk-ua'] = "Опис";
 $text['description-parent_menu']['tr-tr'] = "Tanım";
-$text['description-parent_menu']['zh-cn'] = "描述";
+$text['description-parent_menu']['zh-cn'] = "说明";
 $text['description-parent_menu']['ja-jp'] = "説明";
 $text['description-parent_menu']['ko-kr'] = "설명";
 
@@ -833,7 +833,7 @@ $text['description-name']['ru-ru'] = "Введите название меню."
 $text['description-name']['sv-se'] = "Skriv in namnet på menyn.";
 $text['description-name']['uk-ua'] = "Введіть назву меню";
 $text['description-name']['tr-tr'] = "Menünün adını girin.";
-$text['description-name']['zh-cn'] = "输入菜单的名称。";
+$text['description-name']['zh-cn'] = "输入菜单名称。";
 $text['description-name']['ja-jp'] = "メニューの名前を入力します。";
 $text['description-name']['ko-kr'] = "메뉴의 이름을 입력합니다.";
 
@@ -860,7 +860,7 @@ $text['description-menus']['ru-ru'] = "Используется для наст�
 $text['description-menus']['sv-se'] = "Används för att anpassa en eller flera menyer.";
 $text['description-menus']['uk-ua'] = "Використовується для налаштування одного або декількох меню.";
 $text['description-menus']['tr-tr'] = "Bir veya daha fazla menüyü özelleştirmek için kullanılır.";
-$text['description-menus']['zh-cn'] = "用于自定义一个或多个菜单。";
+$text['description-menus']['zh-cn'] = "自定义一个或多个菜单。";
 $text['description-menus']['ja-jp'] = "1 つ以上のメニューをカスタマイズするために使用されます。";
 $text['description-menus']['ko-kr'] = "하나 이상의 메뉴를 사용자 정의하는 데 사용됩니다.";
 
@@ -887,7 +887,7 @@ $text['description-menu_order']['ru-ru'] = "Описание";
 $text['description-menu_order']['sv-se'] = "Beskrivning";
 $text['description-menu_order']['uk-ua'] = "Опис";
 $text['description-menu_order']['tr-tr'] = "Tanım";
-$text['description-menu_order']['zh-cn'] = "描述";
+$text['description-menu_order']['zh-cn'] = "说明";
 $text['description-menu_order']['ja-jp'] = "説明";
 $text['description-menu_order']['ko-kr'] = "설명";
 
@@ -914,7 +914,7 @@ $text['description-menu_item-edit']['ru-ru'] = "Описание";
 $text['description-menu_item-edit']['sv-se'] = "Beskrivning";
 $text['description-menu_item-edit']['uk-ua'] = "Опис";
 $text['description-menu_item-edit']['tr-tr'] = "Tanım";
-$text['description-menu_item-edit']['zh-cn'] = "描述";
+$text['description-menu_item-edit']['zh-cn'] = "说明";
 $text['description-menu_item-edit']['ja-jp'] = "説明";
 $text['description-menu_item-edit']['ko-kr'] = "설명";
 
@@ -941,7 +941,7 @@ $text['description-menu_item-add']['ru-ru'] = "Описание";
 $text['description-menu_item-add']['sv-se'] = "Beskrivning";
 $text['description-menu_item-add']['uk-ua'] = "Опис";
 $text['description-menu_item-add']['tr-tr'] = "Tanım";
-$text['description-menu_item-add']['zh-cn'] = "描述";
+$text['description-menu_item-add']['zh-cn'] = "说明";
 $text['description-menu_item-add']['ja-jp'] = "説明";
 $text['description-menu_item-add']['ko-kr'] = "설명";
 
@@ -968,7 +968,7 @@ $text['description-menu']['ru-ru'] = "Используется для настр
 $text['description-menu']['sv-se'] = "Används för att anpassa en eller flera menyer.";
 $text['description-menu']['uk-ua'] = "Використовується для налаштування одного або декількох меню.";
 $text['description-menu']['tr-tr'] = "Bir veya daha fazla menüyü özelleştirmek için kullanılır.";
-$text['description-menu']['zh-cn'] = "用于自定义一个或多个菜单。";
+$text['description-menu']['zh-cn'] = "自定义一个或多个菜单。";
 $text['description-menu']['ja-jp'] = "つ以上のメニューをカスタマイズするために使用されます。";
 $text['description-menu']['ko-kr'] = "하나 이상의 메뉴를 사용자 정의하는 데 사용됩니다.";
 
@@ -995,7 +995,7 @@ $text['description-link']['ru-ru'] = "Описание";
 $text['description-link']['sv-se'] = "Beskrivning";
 $text['description-link']['uk-ua'] = "Опис";
 $text['description-link']['tr-tr'] = "Tanım";
-$text['description-link']['zh-cn'] = "描述";
+$text['description-link']['zh-cn'] = "说明";
 $text['description-link']['ja-jp'] = "説明";
 $text['description-link']['ko-kr'] = "설명";
 
@@ -1022,7 +1022,7 @@ $text['description-language']['ru-ru'] = "Введите язык.";
 $text['description-language']['sv-se'] = "Väl språk";
 $text['description-language']['uk-ua'] = "Введіть мову.";
 $text['description-language']['tr-tr'] = "Dili girin.";
-$text['description-language']['zh-cn'] = "进入语言。";
+$text['description-language']['zh-cn'] = "输入语言代码。";
 $text['description-language']['ja-jp'] = "言語を入力してください。";
 $text['description-language']['ko-kr'] = "언어를 입력하세요.";
 
@@ -1049,7 +1049,7 @@ $text['description-groups']['ru-ru'] = "Описание";
 $text['description-groups']['sv-se'] = "Beskrivning";
 $text['description-groups']['uk-ua'] = "Опис";
 $text['description-groups']['tr-tr'] = "Tanım";
-$text['description-groups']['zh-cn'] = "描述";
+$text['description-groups']['zh-cn'] = "说明";
 $text['description-groups']['ja-jp'] = "説明";
 $text['description-groups']['ko-kr'] = "설명";
 
@@ -1076,7 +1076,7 @@ $text['description-description']['ru-ru'] = "Введите описание, е
 $text['description-description']['sv-se'] = "Fyll i en beskrivning, om nödvändigt.";
 $text['description-description']['uk-ua'] = "Введіть опис, якщо це необхідно.";
 $text['description-description']['tr-tr'] = "İsterseniz bir açıklama girin.";
-$text['description-description']['zh-cn'] = "如果需要，输入描述。";
+$text['description-description']['zh-cn'] = "可按需输入说明。";
 $text['description-description']['ja-jp'] = "必要に応じて、説明を入力してください。";
 $text['description-description']['ko-kr'] = "설명을 입력하면 원하는 경우.";
 
@@ -1103,7 +1103,7 @@ $text['description-category']['ru-ru'] = "Описание";
 $text['description-category']['sv-se'] = "Beskrivning";
 $text['description-category']['uk-ua'] = "Опис";
 $text['description-category']['tr-tr'] = "Tanım";
-$text['description-category']['zh-cn'] = "描述";
+$text['description-category']['zh-cn'] = "说明";
 $text['description-category']['ja-jp'] = "説明";
 $text['description-category']['ko-kr'] = "설명";
 
@@ -1130,7 +1130,7 @@ $text['button-restore_default']['ru-ru'] = "Восстановить значе�
 $text['button-restore_default']['sv-se'] = "Återställ Standard";
 $text['button-restore_default']['uk-ua'] = "Відновити значення за замовчуванням";
 $text['button-restore_default']['tr-tr'] = "Varsayılana döndür";
-$text['button-restore_default']['zh-cn'] = "恢复默认";
+$text['button-restore_default']['zh-cn'] = "恢复默认设置";
 $text['button-restore_default']['ja-jp'] = "デフォルトを復元する";
 $text['button-restore_default']['ko-kr'] = "기본값 복원";
 
@@ -1157,7 +1157,7 @@ $text['button-restore_all']['ru-ru'] = "Восстановить все";
 $text['button-restore_all']['sv-se'] = "Återställ Allt";
 $text['button-restore_all']['uk-ua'] = "Відновити все";
 $text['button-restore_all']['tr-tr'] = "Her şeyi eski haline getir";
-$text['button-restore_all']['zh-cn'] = "恢复所有";
+$text['button-restore_all']['zh-cn'] = "全部恢复";
 $text['button-restore_all']['ja-jp'] = "すべての復元";
 $text['button-restore_all']['ko-kr'] = "전부 복구";
 
@@ -1184,7 +1184,7 @@ $text['button-move_up']['ru-ru'] = "Переместить вверх";
 $text['button-move_up']['sv-se'] = "Flytta Upp";
 $text['button-move_up']['uk-ua'] = "Перемістити вгору";
 $text['button-move_up']['tr-tr'] = "Yukarı Taşı";
-$text['button-move_up']['zh-cn'] = "提升";
+$text['button-move_up']['zh-cn'] = "上移";
 $text['button-move_up']['ja-jp'] = "上に移動";
 $text['button-move_up']['ko-kr'] = "이동";
 
@@ -1238,7 +1238,7 @@ $text['confirm-restore']['ru-ru'] = "Вы собираетесь восстан�
 $text['confirm-restore']['sv-se'] = "Du håller på att återställa alla <i>oskyddade</i> objekt på den här menyn.";
 $text['confirm-restore']['uk-ua'] = "Ви збираєтеся відновити всі <i>незахищені</i> елементи цього меню.";
 $text['confirm-restore']['tr-tr'] = "Bu menüdeki tüm <i>korumasız</i> öğeleri geri yüklemek üzeresiniz.";
-$text['confirm-restore']['zh-cn'] = "您将要恢复此菜单上所有<i>未受保护</i> 的项目。";
+$text['confirm-restore']['zh-cn'] = "即将恢复此菜单中所有<i>未受保护</i>的菜单项。";
 $text['confirm-restore']['ja-jp'] = "このメニュー上のすべての<i>保護されていない</i>項目を復元しようとしています。";
 $text['confirm-restore']['ko-kr'] = "이 메뉴에서 모든 <i>보호되지 않은</i> 항목을 복원하려고 합니다.";
 

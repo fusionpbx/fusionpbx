@@ -49,7 +49,7 @@ $text['title-operator_panel']['ru-ru'] = "Панель Оператора";
 $text['title-operator_panel']['sv-se'] = "Telefonist Panel";
 $text['title-operator_panel']['uk-ua'] = "Оператори";
 $text['title-operator_panel']['tr-tr'] = "Operatör Paneli";
-$text['title-operator_panel']['zh-cn'] = "操作面板";
+$text['title-operator_panel']['zh-cn'] = "话务台";
 $text['title-operator_panel']['ja-jp'] = "オペレーターパネル";
 $text['title-operator_panel']['ko-kr'] = "운영자 패널";
 
@@ -184,7 +184,7 @@ $text['label-tab_calls']['ru-ru'] = "Вызовы";
 $text['label-tab_calls']['sv-se'] = "Samtal";
 $text['label-tab_calls']['uk-ua'] = "Дзвінки";
 $text['label-tab_calls']['tr-tr'] = "Aramalar";
-$text['label-tab_calls']['zh-cn'] = "通话";
+$text['label-tab_calls']['zh-cn'] = "呼叫";
 $text['label-tab_calls']['ja-jp'] = "通話";
 $text['label-tab_calls']['ko-kr'] = "통화";
 
@@ -211,7 +211,7 @@ $text['label-tab_conferences']['ru-ru'] = "Конференции";
 $text['label-tab_conferences']['sv-se'] = "Konferenser";
 $text['label-tab_conferences']['uk-ua'] = "Конференції";
 $text['label-tab_conferences']['tr-tr'] = "Konferanslar";
-$text['label-tab_conferences']['zh-cn'] = "会议";
+$text['label-tab_conferences']['zh-cn'] = "电话会议";
 $text['label-tab_conferences']['ja-jp'] = "会議";
 $text['label-tab_conferences']['ko-kr'] = "회의";
 
@@ -238,7 +238,7 @@ $text['label-tab_agents']['ru-ru'] = "Агенты";
 $text['label-tab_agents']['sv-se'] = "Agenter";
 $text['label-tab_agents']['uk-ua'] = "Агенти";
 $text['label-tab_agents']['tr-tr'] = "Ajanlar";
-$text['label-tab_agents']['zh-cn'] = "代理";
+$text['label-tab_agents']['zh-cn'] = "座席";
 $text['label-tab_agents']['ja-jp'] = "エージェント";
 $text['label-tab_agents']['ko-kr'] = "에이전트";
 
@@ -292,7 +292,7 @@ $text['label-call_group']['ru-ru'] = "Группа";
 $text['label-call_group']['sv-se'] = "Grupp";
 $text['label-call_group']['uk-ua'] = "Група";
 $text['label-call_group']['tr-tr'] = "Grup";
-$text['label-call_group']['zh-cn'] = "组";
+$text['label-call_group']['zh-cn'] = "呼叫组";
 $text['label-call_group']['ja-jp'] = "グループ";
 $text['label-call_group']['ko-kr'] = "그룹";
 
@@ -427,7 +427,7 @@ $text['label-call_direction']['ru-ru'] = "Направление вызова";
 $text['label-call_direction']['sv-se'] = "Samtalsriktning";
 $text['label-call_direction']['uk-ua'] = "Напрямок виклику";
 $text['label-call_direction']['tr-tr'] = "Arama Yönü";
-$text['label-call_direction']['zh-cn'] = "通话方向";
+$text['label-call_direction']['zh-cn'] = "呼叫方向";
 $text['label-call_direction']['ja-jp'] = "通話方向";
 $text['label-call_direction']['ko-kr'] = "통화 방향";
 
@@ -454,7 +454,7 @@ $text['label-parked_calls']['ru-ru'] = "Припарковано";
 $text['label-parked_calls']['sv-se'] = "Parkerat";
 $text['label-parked_calls']['uk-ua'] = "Припарковано";
 $text['label-parked_calls']['tr-tr'] = "Park edilmiş";
-$text['label-parked_calls']['zh-cn'] = "已停泊";
+$text['label-parked_calls']['zh-cn'] = "已驻留";
 $text['label-parked_calls']['ja-jp'] = "保留中";
 $text['label-parked_calls']['ko-kr'] = "주차됨";
 
@@ -481,18 +481,21 @@ $text['label-no_parked_calls']['ru-ru'] = "Нет припаркованных �
 $text['label-no_parked_calls']['sv-se'] = "Inga parkerade samtal";
 $text['label-no_parked_calls']['uk-ua'] = "Немає припаркованих дзвінків";
 $text['label-no_parked_calls']['tr-tr'] = "Park edilmiş arama yok";
-$text['label-no_parked_calls']['zh-cn'] = "没有已停泊通话";
+$text['label-no_parked_calls']['zh-cn'] = "没有已驻留的呼叫";
 $text['label-no_parked_calls']['ja-jp'] = "保留中の通話はありません";
 $text['label-no_parked_calls']['ko-kr'] = "주차된 통화 없음";
 
 $text['label-parking_lot']['en-us'] = "Parking Lot";
 $text['label-parking_lot']['en-gb'] = "Parking Lot";
+$text['label-parking_lot']['zh-cn'] = "呼叫驻留区";
 
 $text['label-parked_by']['en-us'] = "Parked By";
 $text['label-parked_by']['en-gb'] = "Parked By";
+$text['label-parked_by']['zh-cn'] = "驻留发起方";
 
 $text['label-original_destination']['en-us'] = "Original Destination";
 $text['label-original_destination']['en-gb'] = "Original Destination";
+$text['label-original_destination']['zh-cn'] = "原目的地";
 
 $text['label-recording']['en-us'] = "Recording";
 $text['label-recording']['en-gb'] = "Recording";
@@ -517,7 +520,7 @@ $text['label-recording']['ru-ru'] = "Запись";
 $text['label-recording']['sv-se'] = "Inspelning";
 $text['label-recording']['uk-ua'] = "Запис";
 $text['label-recording']['tr-tr'] = "Kayıt";
-$text['label-recording']['zh-cn'] = "记录";
+$text['label-recording']['zh-cn'] = "录音";
 $text['label-recording']['ja-jp'] = "録音";
 $text['label-recording']['ko-kr'] = "녹음";
 
@@ -577,44 +580,63 @@ $text['label-eavesdrop']['ko-kr'] = "듣기";
 
 $text['label-choose_action']['en-us'] = "Choose Action";
 $text['label-choose_action']['en-gb'] = "Choose Action";
+$text['label-choose_action']['zh-cn'] = "选择操作";
 $text['label-ringing_action_desc']['en-us'] = "Extension {target} is ringing. What would you like to do from {source}?";
 $text['label-ringing_action_desc']['en-gb'] = "Extension {target} is ringing. What would you like to do from {source}?";
+$text['label-ringing_action_desc']['zh-cn'] = "分机 {target} 正在振铃。要从分机 {source} 执行什么操作？";
 $text['button-intercept']['en-us'] = "Intercept";
 $text['button-intercept']['en-gb'] = "Intercept";
+$text['button-intercept']['zh-cn'] = "代接";
 $text['button-call']['en-us'] = "Call";
 $text['button-call']['en-gb'] = "Call";
+$text['button-call']['zh-cn'] = "呼叫";
 $text['button-call_voicemail']['en-us'] = "Call Voicemail";
 $text['button-call_voicemail']['en-gb'] = "Call Voicemail";
+$text['button-call_voicemail']['zh-cn'] = "呼叫话音信箱";
 $text['button-reject']['en-us'] = "Reject";
 $text['button-reject']['en-gb'] = "Reject";
-$text['button-hangup_caller']['en-us'] = "Hangup Caller";
-$text['button-hangup_caller']['en-gb'] = "Hangup Caller";
+$text['button-reject']['zh-cn'] = "拒接";
+$text['button-hangup_caller']['en-us'] = "Hang Up Caller";
+$text['button-hangup_caller']['en-gb'] = "Hang Up Caller";
+$text['button-hangup_caller']['zh-cn'] = "挂断主叫方通话";
 $text['label-confirm_hangup_caller']['en-us'] = "Hang up the caller?";
 $text['label-confirm_hangup_caller']['en-gb'] = "Hang up the caller?";
+$text['label-confirm_hangup_caller']['zh-cn'] = "确定要挂断主叫方的通话吗？";
 
 $text['label-transfer_mode']['en-us'] = "Transfer";
 $text['label-transfer_mode']['en-gb'] = "Transfer";
+$text['label-transfer_mode']['zh-cn'] = "转接方式";
 $text['label-transfer_mode_title']['en-us'] = "Default transfer type used when transferring calls";
 $text['label-transfer_mode_title']['en-gb'] = "Default transfer type used when transferring calls";
+$text['label-transfer_mode_title']['zh-cn'] = "转接通话时默认使用的转接方式";
 $text['label-blind_transfer']['en-us'] = "Blind";
 $text['label-blind_transfer']['en-gb'] = "Blind";
+$text['label-blind_transfer']['zh-cn'] = "盲转";
 $text['label-blind_transfer_title']['en-us'] = "Blind transfer: immediately connect the call to the destination";
 $text['label-blind_transfer_title']['en-gb'] = "Blind transfer: immediately connect the call to the destination";
-$text['label-attended_transfer']['en-us'] = "Conference";
-$text['label-attended_transfer']['en-gb'] = "Conference";
-$text['label-attended_transfer_title']['en-us'] = "Conference transfer: destination is called while the caller is still connected; also called a warm transfer";
-$text['label-attended_transfer_title']['en-gb'] = "Conference transfer: destination is called while the caller is still connected; also called a warm transfer";
+$text['label-blind_transfer_title']['zh-cn'] = "盲转：立即将通话接至目的地。";
+$text['label-attended_transfer']['en-us'] = "Attended Transfer";
+$text['label-attended_transfer']['en-gb'] = "Attended Transfer";
+$text['label-attended_transfer']['zh-cn'] = "咨询转接";
+$text['label-attended_transfer_title']['en-us'] = "Attended transfer: call the destination first, then complete or cancel the transfer.";
+$text['label-attended_transfer_title']['en-gb'] = "Attended transfer: call the destination first, then complete or cancel the transfer.";
+$text['label-attended_transfer_title']['zh-cn'] = "咨询转接：先呼叫目的地，再选择完成或取消转接。";
 
-$text['label-consulting_with']['en-us'] = "Consulting with";
-$text['label-consulting_with']['en-gb'] = "Consulting with";
+$text['label-consulting_with']['en-us'] = "Consulting with {dest}...";
+$text['label-consulting_with']['en-gb'] = "Consulting with {dest}...";
+$text['label-consulting_with']['zh-cn'] = "正在咨询 {dest}…";
 $text['message-transfer_completed']['en-us'] = "Transfer completed";
 $text['message-transfer_completed']['en-gb'] = "Transfer completed";
+$text['message-transfer_completed']['zh-cn'] = "转接完成";
 $text['message-transfer_cancelled']['en-us'] = "Transfer cancelled";
 $text['message-transfer_cancelled']['en-gb'] = "Transfer cancelled";
+$text['message-transfer_cancelled']['zh-cn'] = "已取消转接";
 $text['button-complete_transfer']['en-us'] = "Complete Transfer";
 $text['button-complete_transfer']['en-gb'] = "Complete Transfer";
+$text['button-complete_transfer']['zh-cn'] = "完成转接";
 $text['button-cancel_transfer']['en-us'] = "Cancel";
 $text['button-cancel_transfer']['en-gb'] = "Cancel";
+$text['button-cancel_transfer']['zh-cn'] = "取消转接";
 
 $text['label-hangup']['en-us'] = "Hangup";
 $text['label-hangup']['en-gb'] = "Hangup";
@@ -639,7 +661,7 @@ $text['label-hangup']['ru-ru'] = "Повесить трубку";
 $text['label-hangup']['sv-se'] = "Lägg på";
 $text['label-hangup']['uk-ua'] = "Покласти слухавку";
 $text['label-hangup']['tr-tr'] = "Kapat";
-$text['label-hangup']['zh-cn'] = "挂断";
+$text['label-hangup']['zh-cn'] = "挂机";
 $text['label-hangup']['ja-jp'] = "切断";
 $text['label-hangup']['ko-kr'] = "끊기";
 
@@ -720,7 +742,7 @@ $text['label-destination']['ru-ru'] = "Назначение";
 $text['label-destination']['sv-se'] = "Destination";
 $text['label-destination']['uk-ua'] = "Призначення";
 $text['label-destination']['tr-tr'] = "Hedef";
-$text['label-destination']['zh-cn'] = "目标";
+$text['label-destination']['zh-cn'] = "目的地";
 $text['label-destination']['ja-jp'] = "宛先";
 $text['label-destination']['ko-kr'] = "대상";
 
@@ -774,7 +796,7 @@ $text['label-status_available']['ru-ru'] = "Доступен";
 $text['label-status_available']['sv-se'] = "Tillgänglig";
 $text['label-status_available']['uk-ua'] = "Доступний";
 $text['label-status_available']['tr-tr'] = "Müsait";
-$text['label-status_available']['zh-cn'] = "可用";
+$text['label-status_available']['zh-cn'] = "就绪";
 $text['label-status_available']['ja-jp'] = "利用可能";
 $text['label-status_available']['ko-kr'] = "사용 가능";
 
@@ -801,7 +823,7 @@ $text['label-status_available_on_demand']['ru-ru'] = "По запросу";
 $text['label-status_available_on_demand']['sv-se'] = "På begäran";
 $text['label-status_available_on_demand']['uk-ua'] = "На вимогу";
 $text['label-status_available_on_demand']['tr-tr'] = "İsteğe bağlı";
-$text['label-status_available_on_demand']['zh-cn'] = "按需";
+$text['label-status_available_on_demand']['zh-cn'] = "按需接听";
 $text['label-status_available_on_demand']['ja-jp'] = "オンデマンド";
 $text['label-status_available_on_demand']['ko-kr'] = "온디맨드";
 
@@ -828,7 +850,7 @@ $text['label-status_on_break']['ru-ru'] = "На перерыве";
 $text['label-status_on_break']['sv-se'] = "På paus";
 $text['label-status_on_break']['uk-ua'] = "На перерві";
 $text['label-status_on_break']['tr-tr'] = "Molada";
-$text['label-status_on_break']['zh-cn'] = "休息中";
+$text['label-status_on_break']['zh-cn'] = "小休";
 $text['label-status_on_break']['ja-jp'] = "休憩中";
 $text['label-status_on_break']['ko-kr'] = "휴식 중";
 
@@ -855,7 +877,7 @@ $text['label-status_do_not_disturb']['ru-ru'] = "Не беспокоить";
 $text['label-status_do_not_disturb']['sv-se'] = "Stör ej";
 $text['label-status_do_not_disturb']['uk-ua'] = "Не турбувати";
 $text['label-status_do_not_disturb']['tr-tr'] = "Rahatsız Etmeyin";
-$text['label-status_do_not_disturb']['zh-cn'] = "请勿打扰";
+$text['label-status_do_not_disturb']['zh-cn'] = "免打扰";
 $text['label-status_do_not_disturb']['ja-jp'] = "取り込み中";
 $text['label-status_do_not_disturb']['ko-kr'] = "방해 금지";
 
@@ -882,7 +904,7 @@ $text['label-status_logged_out']['ru-ru'] = "Вышел";
 $text['label-status_logged_out']['sv-se'] = "Utloggad";
 $text['label-status_logged_out']['uk-ua'] = "Вийшов";
 $text['label-status_logged_out']['tr-tr'] = "Çıkış yapıldı";
-$text['label-status_logged_out']['zh-cn'] = "已注销";
+$text['label-status_logged_out']['zh-cn'] = "已签出";
 $text['label-status_logged_out']['ja-jp'] = "ログアウト";
 $text['label-status_logged_out']['ko-kr'] = "로그아웃";
 
@@ -909,7 +931,7 @@ $text['label-status_logged_out_or_unknown']['ru-ru'] = "Вышел / Неизв�
 $text['label-status_logged_out_or_unknown']['sv-se'] = "Utloggad / Okänd";
 $text['label-status_logged_out_or_unknown']['uk-ua'] = "Вийшов / Невідомо";
 $text['label-status_logged_out_or_unknown']['tr-tr'] = "Çıkış yapıldı / Bilinmiyor";
-$text['label-status_logged_out_or_unknown']['zh-cn'] = "已注销 / 未知";
+$text['label-status_logged_out_or_unknown']['zh-cn'] = "已签出或状态未知";
 $text['label-status_logged_out_or_unknown']['ja-jp'] = "ログアウト / 不明";
 $text['label-status_logged_out_or_unknown']['ko-kr'] = "로그아웃 / 알 수 없음";
 
@@ -936,7 +958,7 @@ $text['label-status_on_demand']['ru-ru'] = "Доступен (по запрос�
 $text['label-status_on_demand']['sv-se'] = "Tillgänglig (på begäran)";
 $text['label-status_on_demand']['uk-ua'] = "Доступний (на вимогу)";
 $text['label-status_on_demand']['tr-tr'] = "Müsait (isteğe bağlı)";
-$text['label-status_on_demand']['zh-cn'] = "可用（按需）";
+$text['label-status_on_demand']['zh-cn'] = "就绪（按需接听）";
 $text['label-status_on_demand']['ja-jp'] = "利用可能（オンデマンド）";
 $text['label-status_on_demand']['ko-kr'] = "사용 가능(온디맨드)";
 
@@ -963,7 +985,7 @@ $text['label-refresh_pause']['ru-ru'] = "Пауза";
 $text['label-refresh_pause']['sv-se'] = "Paus";
 $text['label-refresh_pause']['uk-ua'] = "Пауза";
 $text['label-refresh_pause']['tr-tr'] = "Duraklat";
-$text['label-refresh_pause']['zh-cn'] = "暂停";
+$text['label-refresh_pause']['zh-cn'] = "暂停刷新";
 $text['label-refresh_pause']['ja-jp'] = "一時停止";
 $text['label-refresh_pause']['ko-kr'] = "일시 중지";
 
@@ -1044,7 +1066,7 @@ $text['label-participant-pin']['ru-ru'] = "PIN";
 $text['label-participant-pin']['sv-se'] = "PIN";
 $text['label-participant-pin']['uk-ua'] = "PIN";
 $text['label-participant-pin']['tr-tr'] = "PIN";
-$text['label-participant-pin']['zh-cn'] = "PIN";
+$text['label-participant-pin']['zh-cn'] = "PIN 码";
 $text['label-participant-pin']['ja-jp'] = "PIN";
 $text['label-participant-pin']['ko-kr'] = "PIN";
 
@@ -1071,7 +1093,7 @@ $text['label-member-count']['ru-ru'] = "Количество участнико�
 $text['label-member-count']['sv-se'] = "Antal Deltagare";
 $text['label-member-count']['uk-ua'] = "Кількість учасиків";
 $text['label-member-count']['tr-tr'] = "Üye Sayısı";
-$text['label-member-count']['zh-cn'] = "会员人数";
+$text['label-member-count']['zh-cn'] = "成员";
 $text['label-member-count']['ja-jp'] = "メンバー数";
 $text['label-member-count']['ko-kr'] = "회원 수";
 
@@ -1098,7 +1120,7 @@ $text['button-view']['ru-ru'] = "Просмотр";
 $text['button-view']['sv-se'] = "Visa";
 $text['button-view']['uk-ua'] = "Переглянути";
 $text['button-view']['tr-tr'] = "Görüş";
-$text['button-view']['zh-cn'] = "看法";
+$text['button-view']['zh-cn'] = "查看";
 $text['button-view']['ja-jp'] = "意見";
 $text['button-view']['ko-kr'] = "보다";
 
@@ -1126,7 +1148,7 @@ $text['label-no_conferences']['ru-ru'] = "Нет активных конфере
 $text['label-no_conferences']['sv-se'] = "Inga aktiva konferenser";
 $text['label-no_conferences']['uk-ua'] = "Немає активних конференцій";
 $text['label-no_conferences']['tr-tr'] = "Etkin konferans yok";
-$text['label-no_conferences']['zh-cn'] = "无活动会议";
+$text['label-no_conferences']['zh-cn'] = "当前没有正在进行的会议";
 $text['label-no_conferences']['ja-jp'] = "アクティブな会議がない";
 $text['label-no_conferences']['ko-kr'] = "활성 회의 없음";
 
@@ -1180,7 +1202,7 @@ $text['label-agent']['ru-ru'] = "Оператор";
 $text['label-agent']['sv-se'] = "Agent";
 $text['label-agent']['uk-ua'] = "Оператор";
 $text['label-agent']['tr-tr'] = "Agent";
-$text['label-agent']['zh-cn'] = "代理人";
+$text['label-agent']['zh-cn'] = "座席";
 $text['label-agent']['ja-jp'] = "エージェント";
 $text['label-agent']['ko-kr'] = "대리인";
 
@@ -1207,7 +1229,7 @@ $text['label-agent_status']['ru-ru'] = "Статус";
 $text['label-agent_status']['sv-se'] = "Status";
 $text['label-agent_status']['uk-ua'] = "Статус";
 $text['label-agent_status']['tr-tr'] = "Durum";
-$text['label-agent_status']['zh-cn'] = "状态";
+$text['label-agent_status']['zh-cn'] = "座席状态";
 $text['label-agent_status']['ja-jp'] = "ステータス";
 $text['label-agent_status']['ko-kr'] = "상태";
 
@@ -1234,7 +1256,7 @@ $text['label-agent_state']['ru-ru'] = "Состояние";
 $text['label-agent_state']['sv-se'] = "Status";
 $text['label-agent_state']['uk-ua'] = "Стан";
 $text['label-agent_state']['tr-tr'] = "Durum";
-$text['label-agent_state']['zh-cn'] = "状态";
+$text['label-agent_state']['zh-cn'] = "呼叫状态";
 $text['label-agent_state']['ja-jp'] = "状態";
 $text['label-agent_state']['ko-kr'] = "상태";
 
@@ -1261,7 +1283,7 @@ $text['label-calls_answered']['ru-ru'] = "Ответленные Вызовы";
 $text['label-calls_answered']['sv-se'] = "Besvarade Samtal";
 $text['label-calls_answered']['uk-ua'] = "Відповіді Дзвінків";
 $text['label-calls_answered']['tr-tr'] = "Yanıtlanan Aramalar";
-$text['label-calls_answered']['zh-cn'] = "应答的通话";
+$text['label-calls_answered']['zh-cn'] = "已应答呼叫数";
 $text['label-calls_answered']['ja-jp'] = "応答された通話";
 $text['label-calls_answered']['ko-kr'] = "응답된 통화";
 
@@ -1315,7 +1337,7 @@ $text['label-last_status_change']['ru-ru'] = "Последнее Изменен�
 $text['label-last_status_change']['sv-se'] = "Senaste Statusändring";
 $text['label-last_status_change']['uk-ua'] = "Остання Зміна Статусу";
 $text['label-last_status_change']['tr-tr'] = "Son Durum Değişikliği";
-$text['label-last_status_change']['zh-cn'] = "最后状态变化";
+$text['label-last_status_change']['zh-cn'] = "上次状态变更";
 $text['label-last_status_change']['ja-jp'] = "最後のステータス変更";
 $text['label-last_status_change']['ko-kr'] = "마지막 상태 변경";
 
@@ -1342,7 +1364,7 @@ $text['label-no_agents']['ru-ru'] = "Агенты не найдены";
 $text['label-no_agents']['sv-se'] = "Inga agenter hittades";
 $text['label-no_agents']['uk-ua'] = "Агенти не знайдені";
 $text['label-no_agents']['tr-tr'] = "Ajan bulunamadı";
-$text['label-no_agents']['zh-cn'] = "未找到代理";
+$text['label-no_agents']['zh-cn'] = "未找到座席";
 $text['label-no_agents']['ja-jp'] = "エージェントが見つかりません";
 $text['label-no_agents']['ko-kr'] = "에이전트를 찾을 수 없습니다";
 
@@ -1369,7 +1391,7 @@ $text['label-supervisor_view']['ru-ru'] = "Вид Супервизора";
 $text['label-supervisor_view']['sv-se'] = "Supervisorvyn";
 $text['label-supervisor_view']['uk-ua'] = "Перегляд Супервізора";
 $text['label-supervisor_view']['tr-tr'] = "Denetmen Görünümü";
-$text['label-supervisor_view']['zh-cn'] = "监督视图";
+$text['label-supervisor_view']['zh-cn'] = "主管视图";
 $text['label-supervisor_view']['ja-jp'] = "スーパーバイザービュー";
 $text['label-supervisor_view']['ko-kr'] = "감독자 보기";
 
@@ -1396,7 +1418,7 @@ $text['label-agent_view']['ru-ru'] = "Вид Агента";
 $text['label-agent_view']['sv-se'] = "Agentvy";
 $text['label-agent_view']['uk-ua'] = "Перегляд Агента";
 $text['label-agent_view']['tr-tr'] = "Temsilci Görünümü";
-$text['label-agent_view']['zh-cn'] = "代理视图";
+$text['label-agent_view']['zh-cn'] = "座席视图";
 $text['label-agent_view']['ja-jp'] = "エージェントビュー";
 $text['label-agent_view']['ko-kr'] = "에이전트 보기";
 
@@ -1423,7 +1445,7 @@ $text['label-queue_count']['ru-ru'] = "Звонящие в очереди";
 $text['label-queue_count']['sv-se'] = "Anropare i Kö";
 $text['label-queue_count']['uk-ua'] = "Абоненти у черзі";
 $text['label-queue_count']['tr-tr'] = "Sıradaki Arayanlar";
-$text['label-queue_count']['zh-cn'] = "队列中的来电";
+$text['label-queue_count']['zh-cn'] = "排队人数";
 $text['label-queue_count']['ja-jp'] = "キュー内の通話者";
 $text['label-queue_count']['ko-kr'] = "대기열의 발신자";
 
@@ -1451,7 +1473,7 @@ $text['label-all_queues']['ru-ru'] = "Все очереди";
 $text['label-all_queues']['sv-se'] = "Alla köer";
 $text['label-all_queues']['uk-ua'] = "Всі черги";
 $text['label-all_queues']['tr-tr'] = "Tüm Sıralar";
-$text['label-all_queues']['zh-cn'] = "所有队列";
+$text['label-all_queues']['zh-cn'] = "全部队列";
 $text['label-all_queues']['ja-jp'] = "すべてのキュー";
 $text['label-all_queues']['ko-kr'] = "모든 대기열";
 
@@ -1505,7 +1527,7 @@ $text['agent_status-available']['ru-ru'] = "Доступно";
 $text['agent_status-available']['sv-se'] = "Tillgänglig";
 $text['agent_status-available']['uk-ua'] = "Доступний";
 $text['agent_status-available']['tr-tr'] = "Kullanılabilir";
-$text['agent_status-available']['zh-cn'] = "可用";
+$text['agent_status-available']['zh-cn'] = "就绪";
 $text['agent_status-available']['ja-jp'] = "利用可能";
 $text['agent_status-available']['ko-kr'] = "사용 가능";
 
@@ -1532,7 +1554,7 @@ $text['agent_status-available_on_demand']['ru-ru'] = "Доступно (по з�
 $text['agent_status-available_on_demand']['sv-se'] = "Tillgänglig (på begäran)";
 $text['agent_status-available_on_demand']['uk-ua'] = "Доступний (за запитом)";
 $text['agent_status-available_on_demand']['tr-tr'] = "Kullanılabilir (talep üzerine)";
-$text['agent_status-available_on_demand']['zh-cn'] = "可用（按需）";
+$text['agent_status-available_on_demand']['zh-cn'] = "就绪（按需接听）";
 $text['agent_status-available_on_demand']['ja-jp'] = "利用可能（オンデマンド）";
 $text['agent_status-available_on_demand']['ko-kr'] = "사용 가능(온디맨드)";
 
@@ -1559,7 +1581,7 @@ $text['agent_status-on_break']['ru-ru'] = "Перерыв";
 $text['agent_status-on_break']['sv-se'] = "Paus";
 $text['agent_status-on_break']['uk-ua'] = "В паузі";
 $text['agent_status-on_break']['tr-tr'] = "Mola";
-$text['agent_status-on_break']['zh-cn'] = "休息中";
+$text['agent_status-on_break']['zh-cn'] = "小休";
 $text['agent_status-on_break']['ja-jp'] = "休憩中";
 $text['agent_status-on_break']['ko-kr'] = "쉬는 시간";
 
@@ -1586,7 +1608,7 @@ $text['agent_status-do_not_disturb']['ru-ru'] = "Не беспокоить";
 $text['agent_status-do_not_disturb']['sv-se'] = "Stör ej";
 $text['agent_status-do_not_disturb']['uk-ua'] = "Не турбувати";
 $text['agent_status-do_not_disturb']['tr-tr'] = "Rahatsız Etmeyin";
-$text['agent_status-do_not_disturb']['zh-cn'] = "请勿打扰";
+$text['agent_status-do_not_disturb']['zh-cn'] = "免打扰";
 $text['agent_status-do_not_disturb']['ja-jp'] = "邪魔しないでください";
 $text['agent_status-do_not_disturb']['ko-kr'] = "방해하지 마";
 
@@ -1613,7 +1635,7 @@ $text['agent_status-logged_out']['ru-ru'] = "Вышел из системы";
 $text['agent_status-logged_out']['sv-se'] = "Utloggad";
 $text['agent_status-logged_out']['uk-ua'] = "Вийшов з системи";
 $text['agent_status-logged_out']['tr-tr'] = "Çıkış Yapıldı";
-$text['agent_status-logged_out']['zh-cn'] = "已注销";
+$text['agent_status-logged_out']['zh-cn'] = "已签出";
 $text['agent_status-logged_out']['ja-jp'] = "ログアウト";
 $text['agent_status-logged_out']['ko-kr'] = "로그아웃됨";
 
@@ -1640,7 +1662,7 @@ $text['agent_state-waiting']['ru-ru'] = "Ожидание";
 $text['agent_state-waiting']['sv-se'] = "Väntar";
 $text['agent_state-waiting']['uk-ua'] = "Очікування";
 $text['agent_state-waiting']['tr-tr'] = "Beklemek";
-$text['agent_state-waiting']['zh-cn'] = "等待";
+$text['agent_state-waiting']['zh-cn'] = "等待中";
 $text['agent_state-waiting']['ja-jp'] = "待っている";
 $text['agent_state-waiting']['ko-kr'] = "대기 중";
 
@@ -1667,7 +1689,7 @@ $text['agent_state-receiving']['ru-ru'] = "Принимает";
 $text['agent_state-receiving']['sv-se'] = "Tar emot";
 $text['agent_state-receiving']['uk-ua'] = "Приймає";
 $text['agent_state-receiving']['tr-tr'] = "Alıyor";
-$text['agent_state-receiving']['zh-cn'] = "接听中";
+$text['agent_state-receiving']['zh-cn'] = "来电待接";
 $text['agent_state-receiving']['ja-jp'] = "受信中";
 $text['agent_state-receiving']['ko-kr'] = "수신 중";
 
@@ -1721,7 +1743,7 @@ $text['agent_state-wrap_up_time']['ru-ru'] = "Завершение";
 $text['agent_state-wrap_up_time']['sv-se'] = "Avslut";
 $text['agent_state-wrap_up_time']['uk-ua'] = "Завершення";
 $text['agent_state-wrap_up_time']['tr-tr'] = "Tamamlama";
-$text['agent_state-wrap_up_time']['zh-cn'] = "收尾";
+$text['agent_state-wrap_up_time']['zh-cn'] = "话后处理";
 $text['agent_state-wrap_up_time']['ja-jp'] = "後処理";
 $text['agent_state-wrap_up_time']['ko-kr'] = "마무리";
 
@@ -1775,7 +1797,7 @@ $text['message-action_success']['ru-ru'] = "Действие успешно вы
 $text['message-action_success']['sv-se'] = "Åtgärden slutfördes";
 $text['message-action_success']['uk-ua'] = "Дію успішно виконано";
 $text['message-action_success']['tr-tr'] = "İşlem başarıyla tamamlandı";
-$text['message-action_success']['zh-cn'] = "操作成功完成";
+$text['message-action_success']['zh-cn'] = "操作成功";
 $text['message-action_success']['ja-jp'] = "操作が正常に完了しました";
 $text['message-action_success']['ko-kr'] = "작업이 성공적으로 완료되었습니다";
 
@@ -1808,6 +1830,7 @@ $text['message-action_failed']['ko-kr'] = "작업에 실패했습니다";
 
 $text['label-dial_number']['en-us'] = "Dial a Number";
 $text['label-dial_number']['en-gb'] = "Dial a Number";
+$text['label-dial_number']['zh-cn'] = "拨打号码";
 
 $text['message-permission_denied']['en-us'] = "Permission denied";
 $text['message-permission_denied']['en-gb'] = "Permission denied";
@@ -1832,6 +1855,192 @@ $text['message-permission_denied']['ru-ru'] = "Доступ запрещен";
 $text['message-permission_denied']['sv-se'] = "Åtkomst nekad";
 $text['message-permission_denied']['uk-ua'] = "Доступ заборонено";
 $text['message-permission_denied']['tr-tr'] = "İzin reddedildi";
-$text['message-permission_denied']['zh-cn'] = "权限被拒绝";
+$text['message-permission_denied']['zh-cn'] = "权限不足";
 $text['message-permission_denied']['ja-jp'] = "権限が拒否されました";
 $text['message-permission_denied']['ko-kr'] = "권한이 거부되었습니다";
+
+$text['tab-extensions']['en-us'] = "Extensions";
+$text['tab-extensions']['en-gb'] = "Extensions";
+$text['tab-extensions']['zh-cn'] = "分机";
+
+$text['tab-calls'] = $text['label-tab_calls'];
+
+$text['tab-conferences']['en-us'] = "Conferences";
+$text['tab-conferences']['en-gb'] = "Conferences";
+$text['tab-conferences']['zh-cn'] = "电话会议";
+
+$text['tab-agents']['en-us'] = "Agents";
+$text['tab-agents']['en-gb'] = "Agents";
+$text['tab-agents']['zh-cn'] = "座席";
+
+$text['label-connecting']['en-us'] = "Connecting...";
+$text['label-connecting']['en-gb'] = "Connecting...";
+$text['label-connecting']['zh-cn'] = "正在连接…";
+
+$text['button-transfer']['en-us'] = "Transfer";
+$text['button-transfer']['en-gb'] = "Transfer";
+$text['button-transfer']['zh-cn'] = "转接";
+
+$text['label-on_call']['en-us'] = "On Call";
+$text['label-on_call']['en-gb'] = "On Call";
+$text['label-on_call']['zh-cn'] = "通话中";
+
+$text['label-caller_id']['en-us'] = "Caller ID";
+$text['label-caller_id']['en-gb'] = "Caller ID";
+$text['label-caller_id']['zh-cn'] = "主叫标识";
+
+$text['label-duration']['en-us'] = "Duration";
+$text['label-duration']['en-gb'] = "Duration";
+$text['label-duration']['zh-cn'] = "时长";
+
+$text['label-no_calls_active']['en-us'] = "No active calls.";
+$text['label-no_calls_active']['en-gb'] = "No active calls.";
+$text['label-no_calls_active']['zh-cn'] = "当前没有进行中的呼叫";
+
+$text['label-state']['en-us'] = "State";
+$text['label-state']['en-gb'] = "State";
+$text['label-state']['zh-cn'] = "呼叫状态";
+
+$text['button-hangup']['en-us'] = "Hangup";
+$text['button-hangup']['en-gb'] = "Hangup";
+$text['button-hangup']['zh-cn'] = "挂机";
+
+$text['button-eavesdrop']['zh-cn'] = "监听";
+
+$text['button-whisper']['zh-cn'] = "耳语";
+
+$text['button-barge']['zh-cn'] = "强插";
+
+$text['button-record']['en-us'] = "Record";
+$text['button-record']['en-gb'] = "Record";
+$text['button-record']['zh-cn'] = "录音";
+
+$text['label-drag_to_rearrange']['en-us'] = "Drag to rearrange panel";
+$text['label-drag_to_rearrange']['en-gb'] = "Drag to rearrange panel";
+$text['label-drag_to_rearrange']['zh-cn'] = "拖动以调整面板位置";
+
+$text['label-no_conferences_active']['en-us'] = "No active conferences.";
+$text['label-no_conferences_active']['en-gb'] = "No active conferences.";
+$text['label-no_conferences_active']['zh-cn'] = "当前没有正在进行的会议";
+
+$text['label-members']['en-us'] = "members";
+$text['label-members']['en-gb'] = "members";
+$text['label-members']['zh-cn'] = "名与会者";
+
+$text['label-member_id']['en-us'] = "ID";
+$text['label-member_id']['en-gb'] = "ID";
+$text['label-member_id']['zh-cn'] = "成员 ID";
+
+$text['label-flags']['en-us'] = "Flags";
+$text['label-flags']['en-gb'] = "Flags";
+$text['label-flags']['zh-cn'] = "状态标志";
+
+$text['label-talking']['en-us'] = "Talking";
+$text['label-talking']['en-gb'] = "Talking";
+$text['label-talking']['zh-cn'] = "正在发言";
+
+$text['label-muted']['en-us'] = "Muted";
+$text['label-muted']['en-gb'] = "Muted";
+$text['label-muted']['zh-cn'] = "已静音";
+
+$text['label-deaf']['en-us'] = "Deaf";
+$text['label-deaf']['en-gb'] = "Deaf";
+$text['label-deaf']['zh-cn'] = "已禁止收听";
+
+$text['label-floor']['en-us'] = "Floor";
+$text['label-floor']['en-gb'] = "Floor";
+$text['label-floor']['zh-cn'] = "拥有发言权";
+
+$text['label-moderator']['en-us'] = "Moderator";
+$text['label-moderator']['en-gb'] = "Moderator";
+$text['label-moderator']['zh-cn'] = "主持人";
+
+$text['button-unmute']['en-us'] = "Unmute";
+$text['button-unmute']['en-gb'] = "Unmute";
+$text['button-unmute']['zh-cn'] = "取消静音";
+
+$text['button-mute']['en-us'] = "Mute";
+$text['button-mute']['en-gb'] = "Mute";
+$text['button-mute']['zh-cn'] = "静音";
+
+$text['button-undeaf']['en-us'] = "Undeaf";
+$text['button-undeaf']['en-gb'] = "Undeaf";
+$text['button-undeaf']['zh-cn'] = "恢复收听";
+
+$text['button-deaf']['en-us'] = "Deaf";
+$text['button-deaf']['en-gb'] = "Deaf";
+$text['button-deaf']['zh-cn'] = "禁止收听";
+
+$text['label-energy']['en-us'] = "Energy";
+$text['label-energy']['en-gb'] = "Energy";
+$text['label-energy']['zh-cn'] = "音频能量";
+
+$text['label-volume']['en-us'] = "Volume";
+$text['label-volume']['en-gb'] = "Volume";
+$text['label-volume']['zh-cn'] = "音量";
+
+$text['label-gain']['en-us'] = "Gain";
+$text['label-gain']['en-gb'] = "Gain";
+$text['label-gain']['zh-cn'] = "增益";
+
+$text['label-last_call']['en-us'] = "Last Call";
+$text['label-last_call']['en-gb'] = "Last Call";
+$text['label-last_call']['zh-cn'] = "上次通话开始时间";
+
+$text['label-confirm_hangup']['en-us'] = "Hang up this call?";
+$text['label-confirm_hangup']['en-gb'] = "Hang up this call?";
+$text['label-confirm_hangup']['zh-cn'] = "确定要挂断此通话吗？";
+
+$text['label-your_extension']['zh-cn'] = "请输入您的分机号码：";
+
+$text['label-destination_required']['en-us'] = "Please enter a destination.";
+$text['label-destination_required']['en-gb'] = "Please enter a destination.";
+$text['label-destination_required']['zh-cn'] = "请输入目的地。";
+
+$text['label-call_intercepted']['en-us'] = "Call intercepted";
+$text['label-call_intercepted']['en-gb'] = "Call intercepted";
+$text['label-call_intercepted']['zh-cn'] = "已代接呼叫";
+
+$text['message-monitor_extension_on_call']['en-us'] = "Cannot monitor from an extension that is already on this call.";
+$text['message-monitor_extension_on_call']['en-gb'] = "Cannot monitor from an extension that is already on this call.";
+$text['message-monitor_extension_on_call']['zh-cn'] = "该分机已参与此通话，无法用于监听。";
+
+$text['label-do_not_disturb']['en-us'] = "Do Not Disturb";
+$text['label-do_not_disturb']['en-gb'] = "Do Not Disturb";
+$text['label-do_not_disturb']['zh-cn'] = "免打扰";
+
+$text['label-voicemail']['en-us'] = "Voicemail";
+$text['label-voicemail']['en-gb'] = "Voicemail";
+$text['label-voicemail']['zh-cn'] = "话音信箱";
+
+$text['label-from']['en-us'] = "From";
+$text['label-from']['en-gb'] = "From";
+$text['label-from']['zh-cn'] = "来自";
+
+$text['label-ringing']['en-us'] = "Ringing…";
+$text['label-ringing']['en-gb'] = "Ringing…";
+$text['label-ringing']['zh-cn'] = "振铃中…";
+
+$text['label-on_hold']['en-us'] = "On Hold";
+$text['label-on_hold']['en-gb'] = "On Hold";
+$text['label-on_hold']['zh-cn'] = "保持中";
+
+$text['label-status_registered']['en-us'] = "Registered";
+$text['label-status_registered']['en-gb'] = "Registered";
+$text['label-status_registered']['zh-cn'] = "已注册";
+
+$text['label-dial']['en-us'] = "Dial";
+$text['label-dial']['en-gb'] = "Dial";
+$text['label-dial']['zh-cn'] = "拨号";
+
+$text['label-no_extensions']['en-us'] = "No extensions found.";
+$text['label-no_extensions']['en-gb'] = "No extensions found.";
+$text['label-no_extensions']['zh-cn'] = "未找到分机";
+
+$text['label-my_extensions']['en-us'] = "My Extensions";
+$text['label-my_extensions']['en-gb'] = "My Extensions";
+$text['label-my_extensions']['zh-cn'] = "我的分机";
+
+$text['label-extension_unavailable']['en-us'] = "Destination extension is unavailable.";
+$text['label-extension_unavailable']['en-gb'] = "Destination extension is unavailable.";
+$text['label-extension_unavailable']['zh-cn'] = "目的分机不可用。";

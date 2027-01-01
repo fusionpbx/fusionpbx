@@ -50,7 +50,7 @@ $text['title-module_edit']['ru-ru'] = "Редавктор Модулей";
 $text['title-module_edit']['sv-se'] = "Editera Modul";
 $text['title-module_edit']['uk-ua'] = "Редагування модуля";
 $text['title-module_edit']['tr-tr'] = "Modül Düzenleme";
-$text['title-module_edit']['zh-cn'] = "模块编辑";
+$text['title-module_edit']['zh-cn'] = "编辑模块";
 $text['title-module_edit']['ja-jp'] = "モジュール編集";
 $text['title-module_edit']['ko-kr'] = "모듈 편집";
 
@@ -77,7 +77,7 @@ $text['title-module_add']['ru-ru'] = "Добавить Модуль";
 $text['title-module_add']['sv-se'] = "Lägg Till Modul";
 $text['title-module_add']['uk-ua'] = "Додавання модуля";
 $text['title-module_add']['tr-tr'] = "Modül Ekle";
-$text['title-module_add']['zh-cn'] = "模块添加";
+$text['title-module_add']['zh-cn'] = "添加模块";
 $text['title-module_add']['ja-jp'] = "モジュールの追加";
 $text['title-module_add']['ko-kr'] = "모듈 추가";
 
@@ -131,7 +131,7 @@ $text['label-none']['ru-ru'] = "Никто";
 $text['label-none']['sv-se'] = "Ingen";
 $text['label-none']['uk-ua'] = "Ні";
 $text['label-none']['tr-tr'] = "Hiçbiri";
-$text['label-none']['zh-cn'] = "没有任何";
+$text['label-none']['zh-cn'] = "无";
 $text['label-none']['ja-jp'] = "なし";
 $text['label-none']['ko-kr'] = "없음";
 
@@ -158,7 +158,7 @@ $text['label-stopped']['ru-ru'] = "Остановлено";
 $text['label-stopped']['sv-se'] = "Stoppad";
 $text['label-stopped']['uk-ua'] = "Зупинено";
 $text['label-stopped']['tr-tr'] = "Durduruldu";
-$text['label-stopped']['zh-cn'] = "停止";
+$text['label-stopped']['zh-cn'] = "已停止";
 $text['label-stopped']['ja-jp'] = "停止";
 $text['label-stopped']['ko-kr'] = "중지됨";
 
@@ -212,7 +212,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Стан";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -239,7 +239,7 @@ $text['label-start']['ru-ru'] = "Старт";
 $text['label-start']['sv-se'] = "Starta";
 $text['label-start']['uk-ua'] = "Запустити";
 $text['label-start']['tr-tr'] = "Başlangıç";
-$text['label-start']['zh-cn'] = "开始";
+$text['label-start']['zh-cn'] = "启动";
 $text['label-start']['ja-jp'] = "始める";
 $text['label-start']['ko-kr'] = "시작";
 
@@ -266,7 +266,7 @@ $text['label-running']['ru-ru'] = "Запущено";
 $text['label-running']['sv-se'] = "Löpning";
 $text['label-running']['uk-ua'] = "Запущено";
 $text['label-running']['tr-tr'] = "Koşma";
-$text['label-running']['zh-cn'] = "跑步";
+$text['label-running']['zh-cn'] = "运行中";
 $text['label-running']['ja-jp'] = "ランニング";
 $text['label-running']['ko-kr'] = "달리기";
 
@@ -347,7 +347,7 @@ $text['label-message']['ru-ru'] = "Уведомление";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
 $text['label-message']['tr-tr'] = "İleti";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "消息";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -428,7 +428,7 @@ $text['label-action']['ru-ru'] = "Действие";
 $text['label-action']['sv-se'] = "Åtgärd";
 $text['label-action']['uk-ua'] = "Дія";
 $text['label-action']['tr-tr'] = "Aksiyon";
-$text['label-action']['zh-cn'] = "行动";
+$text['label-action']['zh-cn'] = "操作";
 $text['label-action']['ja-jp'] = "アクション";
 $text['label-action']['ko-kr'] = "행동";
 
@@ -455,7 +455,7 @@ $text['label-other']['ru-ru'] = "Другие";
 $text['label-other']['sv-se'] = "Annat...";
 $text['label-other']['uk-ua'] = "Інше";
 $text['label-other']['tr-tr'] = "Diğer...";
-$text['label-other']['zh-cn'] = "其他";
+$text['label-other']['zh-cn'] = "其他…";
 $text['label-other']['ja-jp'] = "その他";
 $text['label-other']['ko-kr'] = "다른";
 
@@ -509,7 +509,7 @@ $text['header-module_edit']['ru-ru'] = "Редактировать Модуль"
 $text['header-module_edit']['sv-se'] = "Editera Modul";
 $text['header-module_edit']['uk-ua'] = "Редагування модуля";
 $text['header-module_edit']['tr-tr'] = "Modül Düzenleme";
-$text['header-module_edit']['zh-cn'] = "模块编辑";
+$text['header-module_edit']['zh-cn'] = "编辑模块";
 $text['header-module_edit']['ja-jp'] = "モジュール編集";
 $text['header-module_edit']['ko-kr'] = "모듈 편집";
 
@@ -536,7 +536,7 @@ $text['header-module_add']['ru-ru'] = "Добавить Модуль";
 $text['header-module_add']['sv-se'] = "Lägg Till Modul";
 $text['header-module_add']['uk-ua'] = "Додавання модуля";
 $text['header-module_add']['tr-tr'] = "Modül Ekle";
-$text['header-module_add']['zh-cn'] = "模块添加";
+$text['header-module_add']['zh-cn'] = "添加模块";
 $text['header-module_add']['ja-jp'] = "モジュールの追加";
 $text['header-module_add']['ko-kr'] = "모듈 추가";
 
@@ -563,7 +563,7 @@ $text['description-modules']['ru-ru'] = "Модули расширяют воз�
 $text['description-modules']['sv-se'] = "Moduler utökar funktionerna i systemet. Använd den här sidan för att aktivera eller inaktivera moduler.";
 $text['description-modules']['uk-ua'] = "Модулі розширюють можливості системи. Використовуйте цю сторінку, щоб включити або відключити модулі.";
 $text['description-modules']['tr-tr'] = "Modules extend the features of the system. Use this page to enable or disable modules.";
-$text['description-modules']['zh-cn'] = "模块扩展了系统的功能。 使用此页面启用或禁用模块。";
+$text['description-modules']['zh-cn'] = "模块可扩展系统功能。在此页面启用或禁用模块。";
 $text['description-modules']['ja-jp'] = "モジュールはシステムの機能を拡張します。 このページを使用してモジュールを有効または無効にします。";
 $text['description-modules']['ko-kr'] = "모듈은 시스템의 기능을 확장합니다. 이 페이지를 사용하여 모듈을 활성화하거나 비활성화합니다.";
 
@@ -590,7 +590,7 @@ $text['error-event-socket']['ru-ru'] = "Подключение к сокету �
 $text['error-event-socket']['sv-se'] = "Kontakten till 'Event Socket' misslyckades.";
 $text['error-event-socket']['uk-ua'] = "Помилка підключення до сокета подій";
 $text['error-event-socket']['tr-tr'] = "Olay Soketine bağlantı başarısız oldu.";
-$text['error-event-socket']['zh-cn'] = "与事件套接字的连接失败。";
+$text['error-event-socket']['zh-cn'] = "连接事件套接字失败。";
 $text['error-event-socket']['ja-jp'] = "イベントソケットへの接続に失敗しました。";
 $text['error-event-socket']['ko-kr'] = "이벤트 소켓에 연결하지 못했습니다.";
 
@@ -617,7 +617,7 @@ $text['message-module_started']['ru-ru'] = "Загрузка Модулей";
 $text['message-module_started']['sv-se'] = "Ladda Modul";
 $text['message-module_started']['uk-ua'] = "Завантажити модуль";
 $text['message-module_started']['tr-tr'] = "Modül(ler) Başlatıldı";
-$text['message-module_started']['zh-cn'] = "模块开始";
+$text['message-module_started']['zh-cn'] = "模块已启动";
 $text['message-module_started']['ja-jp'] = "モジュールが開始されました";
 $text['message-module_started']['ko-kr'] = "모듈 시작됨";
 
@@ -671,7 +671,7 @@ $text['message-added_new_modules']['ru-ru'] = "Добавлены новые м�
 $text['message-added_new_modules']['sv-se'] = "Nya moduler har lagts till";
 $text['message-added_new_modules']['uk-ua'] = "Додано нові модулі";
 $text['message-added_new_modules']['tr-tr'] = "Yeni Modüller Eklendi";
-$text['message-added_new_modules']['zh-cn'] = "添加了新模块";
+$text['message-added_new_modules']['zh-cn'] = "已添加新模块";
 $text['message-added_new_modules']['ja-jp'] = "新しいモジュールが追加されました";
 $text['message-added_new_modules']['ko-kr'] = "새로운 모듈이 추가되었습니다";
 
@@ -698,7 +698,7 @@ $text['confirm-start_modules']['ru-ru'] = "Вы уверены, что хоти�
 $text['confirm-start_modules']['sv-se'] = "Är du säker på att du vill STARTA de här modulerna?";
 $text['confirm-start_modules']['uk-ua'] = "Ви впевнені, що бажаєте ЗАПУСТИТИ ці модулі?";
 $text['confirm-start_modules']['tr-tr'] = "Bu modülleri BAŞLATMAK istediğinizden emin misiniz?";
-$text['confirm-start_modules']['zh-cn'] = "您确定要开始这些模块吗？";
+$text['confirm-start_modules']['zh-cn'] = "确定要启动这些模块吗？";
 $text['confirm-start_modules']['ja-jp'] = "これらのモジュールを開始してもよろしいですか?";
 $text['confirm-start_modules']['ko-kr'] = "이 모듈을 시작하시겠습니까?";
 
@@ -725,7 +725,14 @@ $text['confirm-stop_modules']['ru-ru'] = "Вы уверены, что хотит
 $text['confirm-stop_modules']['sv-se'] = "Är du säker på att du vill STOPPA dessa moduler?";
 $text['confirm-stop_modules']['uk-ua'] = "Ви впевнені, що бажаєте ЗУПИНИТИ ці модулі?";
 $text['confirm-stop_modules']['tr-tr'] = "Bu modülleri DURDURMAK istediğinizden emin misiniz?";
-$text['confirm-stop_modules']['zh-cn'] = "您确定要停止这些模块吗？";
+$text['confirm-stop_modules']['zh-cn'] = "确定要停止这些模块吗？";
 $text['confirm-stop_modules']['ja-jp'] = "これらのモジュールを停止してもよろしいですか?";
 $text['confirm-stop_modules']['ko-kr'] = "이 모듈을 중지하시겠습니까?";
 
+$text['message-invalid_module_name']['en-us'] = "Invalid Module Name";
+$text['message-invalid_module_name']['en-gb'] = "Invalid Module Name";
+$text['message-invalid_module_name']['zh-cn'] = "模块名称无效";
+
+$text['message-invalid_module_order']['en-us'] = "Invalid Module Order";
+$text['message-invalid_module_order']['en-gb'] = "Invalid Module Order";
+$text['message-invalid_module_order']['zh-cn'] = "模块顺序无效";

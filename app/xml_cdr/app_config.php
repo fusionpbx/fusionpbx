@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Записи о вызовах с полной детализацией.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "记录呼叫详细信息的呼叫详单。";
 
 	//permission details
 		$y=0;

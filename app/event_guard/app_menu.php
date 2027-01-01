@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Защитник событий";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Event Guard";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Охорона подій";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "事件守卫";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "注册防护";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "イベントガード";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "이벤트 가드";
 	$apps[$x]['menu'][$y]['uuid'] = "e80a81ae-7894-4003-9c0a-6df56c8148eb";

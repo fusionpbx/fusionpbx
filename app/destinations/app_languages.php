@@ -23,7 +23,7 @@ $text['title-destinations']['ru-ru'] = "Направления";
 $text['title-destinations']['sv-se'] = "Destinationer";
 $text['title-destinations']['uk-ua'] = "Номери";
 $text['title-destinations']['tr-tr'] = "Destinasyonlar";
-$text['title-destinations']['zh-cn'] = "目的地";
+$text['title-destinations']['zh-cn'] = "呼叫目的地";
 $text['title-destinations']['ja-jp'] = "行き先";
 $text['title-destinations']['ko-kr'] = "목적지";
 
@@ -131,7 +131,7 @@ $text['title-destination_import']['ru-ru'] = "Импорт";
 $text['title-destination_import']['sv-se'] = "Importera";
 $text['title-destination_import']['uk-ua'] = "Імпортувати";
 $text['title-destination_import']['tr-tr'] = "Hedef İçe Aktarma";
-$text['title-destination_import']['zh-cn'] = "目的地进口";
+$text['title-destination_import']['zh-cn'] = "导入呼叫目的地";
 $text['title-destination_import']['ja-jp'] = "宛先インポート";
 $text['title-destination_import']['ko-kr'] = "대상 가져오기";
 
@@ -159,7 +159,7 @@ $text['title-destination_export']['ru-ru'] = "Экспорт";
 $text['title-destination_export']['sv-se'] = "Export";
 $text['title-destination_export']['uk-ua'] = "Експортувати";
 $text['title-destination_export']['tr-tr'] = "Hedef Dışa Aktarma";
-$text['title-destination_export']['zh-cn'] = "目的地出口";
+$text['title-destination_export']['zh-cn'] = "导出呼叫目的地";
 $text['title-destination_export']['ja-jp'] = "宛先エクスポート";
 $text['title-destination_export']['ko-kr'] = "대상 내보내기";
 
@@ -186,7 +186,7 @@ $text['title-destination_summary']['ru-ru'] = "Сводная информаци
 $text['title-destination_summary']['sv-se'] = "Destinationssammanfattning";
 $text['title-destination_summary']['uk-ua'] = "Резюме призначення";
 $text['title-destination_summary']['tr-tr'] = "Hedef Özeti";
-$text['title-destination_summary']['zh-cn'] = "目的地概要";
+$text['title-destination_summary']['zh-cn'] = "目的地汇总";
 $text['title-destination_summary']['ja-jp'] = "目的地の概要";
 $text['title-destination_summary']['ko-kr'] = "목적지 요약";
 
@@ -213,7 +213,7 @@ $text['title-destination_map']['ru-ru'] = "Карта направлений";
 $text['title-destination_map']['sv-se'] = "Målkarta";
 $text['title-destination_map']['uk-ua'] = "Карта напрямків";
 $text['title-destination_map']['tr-tr'] = "Yerler Haritası";
-$text['title-destination_map']['zh-cn'] = "目的地地图";
+$text['title-destination_map']['zh-cn'] = "目的地一览";
 $text['title-destination_map']['ja-jp'] = "目的地マップ";
 $text['title-destination_map']['ko-kr'] = "목적지 지도";
 
@@ -240,7 +240,7 @@ $text['button-outbound']['ru-ru'] = "Исходящий";
 $text['button-outbound']['sv-se'] = "Utgående";
 $text['button-outbound']['uk-ua'] = "Вихідний";
 $text['button-outbound']['tr-tr'] = "Giden";
-$text['button-outbound']['zh-cn'] = "出站";
+$text['button-outbound']['zh-cn'] = "呼出";
 $text['button-outbound']['ja-jp'] = "アウトバウンド";
 $text['button-outbound']['ko-kr'] = "배 밖으로";
 
@@ -267,7 +267,7 @@ $text['button-inbound']['ru-ru'] = "Входящий";
 $text['button-inbound']['sv-se'] = "Inkommande";
 $text['button-inbound']['uk-ua'] = "Вхідний";
 $text['button-inbound']['tr-tr'] = "Gelen";
-$text['button-inbound']['zh-cn'] = "入境";
+$text['button-inbound']['zh-cn'] = "呼入";
 $text['button-inbound']['ja-jp'] = "インバウンド";
 $text['button-inbound']['ko-kr'] = "인바운드";
 
@@ -294,7 +294,7 @@ $text['select-global']['ru-ru'] = "Глобальный";
 $text['select-global']['sv-se'] = "Global";
 $text['select-global']['uk-ua'] = "Глобальний";
 $text['select-global']['tr-tr'] = "Küresel";
-$text['select-global']['zh-cn'] = "全球的";
+$text['select-global']['zh-cn'] = "全局";
 $text['select-global']['ja-jp'] = "グローバル";
 $text['select-global']['ko-kr'] = "글로벌";
 
@@ -321,7 +321,7 @@ $text['option-inbound']['ru-ru'] = "Входящий";
 $text['option-inbound']['sv-se'] = "Inkommande";
 $text['option-inbound']['uk-ua'] = "Вхідний";
 $text['option-inbound']['tr-tr'] = "Gelen";
-$text['option-inbound']['zh-cn'] = "入境";
+$text['option-inbound']['zh-cn'] = "呼入";
 $text['option-inbound']['ja-jp'] = "インバウンド";
 $text['option-inbound']['ko-kr'] = "인바운드";
 
@@ -348,7 +348,7 @@ $text['option-outbound']['ru-ru'] = "Исходящий";
 $text['option-outbound']['sv-se'] = "Utgående";
 $text['option-outbound']['uk-ua'] = "Вихідний";
 $text['option-outbound']['tr-tr'] = "Giden";
-$text['option-outbound']['zh-cn'] = "出站";
+$text['option-outbound']['zh-cn'] = "呼出";
 $text['option-outbound']['ja-jp'] = "アウトバウンド";
 $text['option-outbound']['ko-kr'] = "배 밖으로";
 
@@ -375,7 +375,7 @@ $text['option-local']['ru-ru'] = "Местные";
 $text['option-local']['sv-se'] = "Lokalt";
 $text['option-local']['uk-ua'] = "Головна";
 $text['option-local']['tr-tr'] = "Yerel";
-$text['option-local']['zh-cn'] = "当地的";
+$text['option-local']['zh-cn'] = "本地";
 $text['option-local']['ja-jp'] = "地元";
 $text['option-local']['ko-kr'] = "현지의";
 
@@ -402,7 +402,7 @@ $text['button-local']['ru-ru'] = "Местные";
 $text['button-local']['sv-se'] = "Lokalt";
 $text['button-local']['uk-ua'] = "Головна";
 $text['button-local']['tr-tr'] = "Yerel";
-$text['button-local']['zh-cn'] = "当地的";
+$text['button-local']['zh-cn'] = "本地";
 $text['button-local']['ja-jp'] = "地元";
 $text['button-local']['ko-kr'] = "현지의";
 
@@ -429,7 +429,7 @@ $text['button-map']['ru-ru'] = "Карта";
 $text['button-map']['sv-se'] = "Karta";
 $text['button-map']['uk-ua'] = "Карта";
 $text['button-map']['tr-tr'] = "Harita";
-$text['button-map']['zh-cn'] = "地图";
+$text['button-map']['zh-cn'] = "目的地一览";
 $text['button-map']['ja-jp'] = "地図";
 $text['button-map']['ko-kr'] = "지도";
 
@@ -456,7 +456,7 @@ $text['message-maximum_destinations']['ru-ru'] = "Максимальное ко�
 $text['message-maximum_destinations']['sv-se'] = "Max Antal Destinationer";
 $text['message-maximum_destinations']['uk-ua'] = "Максимум номерів:";
 $text['message-maximum_destinations']['tr-tr'] = "Maksimum Varış Noktaları:";
-$text['message-maximum_destinations']['zh-cn'] = "最大目的地：";
+$text['message-maximum_destinations']['zh-cn'] = "目的地数量上限：";
 $text['message-maximum_destinations']['ja-jp'] = "最大宛先数:";
 $text['message-maximum_destinations']['ko-kr'] = "최대 목적지:";
 
@@ -537,7 +537,7 @@ $text['label-monthly_price_buy']['ru-ru'] = "Месячный тариф пок�
 $text['label-monthly_price_buy']['sv-se'] = "Inköpspris / Månad";
 $text['label-monthly_price_buy']['uk-ua'] = "Щомісячна ціна купівлі";
 $text['label-monthly_price_buy']['tr-tr'] = "Aylık alış fiyatı";
-$text['label-monthly_price_buy']['zh-cn'] = "每月买入价";
+$text['label-monthly_price_buy']['zh-cn'] = "每月购入价";
 $text['label-monthly_price_buy']['ja-jp'] = "毎月の購入価格";
 $text['label-monthly_price_buy']['ko-kr'] = "월간 구매 가격";
 
@@ -564,7 +564,7 @@ $text['label-monthly_price']['ru-ru'] = "Месячный тариф прода�
 $text['label-monthly_price']['sv-se'] = "Säljpris / Månad";
 $text['label-monthly_price']['uk-ua'] = "Щомісячна ціна продажу";
 $text['label-monthly_price']['tr-tr'] = "Aylık satış fiyatı";
-$text['label-monthly_price']['zh-cn'] = "每月售价";
+$text['label-monthly_price']['zh-cn'] = "每月销售价";
 $text['label-monthly_price']['ja-jp'] = "月額販売価格";
 $text['label-monthly_price']['ko-kr'] = "월 판매 가격";
 
@@ -618,7 +618,7 @@ $text['label-destinations']['ru-ru'] = "Направления";
 $text['label-destinations']['sv-se'] = "Destinationer";
 $text['label-destinations']['uk-ua'] = "Номери";
 $text['label-destinations']['tr-tr'] = "Destinasyonlar";
-$text['label-destinations']['zh-cn'] = "目的地";
+$text['label-destinations']['zh-cn'] = "呼叫目的地";
 $text['label-destinations']['ja-jp'] = "目的地";
 $text['label-destinations']['ko-kr'] = "목적지";
 
@@ -699,7 +699,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -753,7 +753,7 @@ $text['label-destination_country_code']['ru-ru'] = "Код страны";
 $text['label-destination_country_code']['sv-se'] = "landskod";
 $text['label-destination_country_code']['uk-ua'] = "Код країни";
 $text['label-destination_country_code']['tr-tr'] = "Ülke kodu";
-$text['label-destination_country_code']['zh-cn'] = "国家代码";
+$text['label-destination_country_code']['zh-cn'] = "国际电话区号";
 $text['label-destination_country_code']['ja-jp'] = "国コード";
 $text['label-destination_country_code']['ko-kr'] = "국가 코드";
 
@@ -780,7 +780,7 @@ $text['label-destination_prefix']['ru-ru'] = "Префикс";
 $text['label-destination_prefix']['sv-se'] = "Prefix";
 $text['label-destination_prefix']['uk-ua'] = "Префікс";
 $text['label-destination_prefix']['tr-tr'] = "Önek";
-$text['label-destination_prefix']['zh-cn'] = "字首";
+$text['label-destination_prefix']['zh-cn'] = "前缀";
 $text['label-destination_prefix']['ja-jp'] = "プレフィックス";
 $text['label-destination_prefix']['ko-kr'] = "접두사";
 
@@ -807,7 +807,7 @@ $text['label-destination_trunk_prefix']['ru-ru'] = "Приставка";
 $text['label-destination_trunk_prefix']['sv-se'] = "Trunk Prefix";
 $text['label-destination_trunk_prefix']['uk-ua'] = "Префікс";
 $text['label-destination_trunk_prefix']['tr-tr'] = "Gövde Öneki";
-$text['label-destination_trunk_prefix']['zh-cn'] = "中继前缀";
+$text['label-destination_trunk_prefix']['zh-cn'] = "长途字冠";
 $text['label-destination_trunk_prefix']['ja-jp'] = "トランクプレフィックス";
 $text['label-destination_trunk_prefix']['ko-kr'] = "트렁크 접두사";
 
@@ -861,7 +861,7 @@ $text['label-destination_number']['ru-ru'] = "Направление";
 $text['label-destination_number']['sv-se'] = "Destination";
 $text['label-destination_number']['uk-ua'] = "Номер";
 $text['label-destination_number']['tr-tr'] = "Varış noktası";
-$text['label-destination_number']['zh-cn'] = "目的地";
+$text['label-destination_number']['zh-cn'] = "目的号码";
 $text['label-destination_number']['ja-jp'] = "行き先";
 $text['label-destination_number']['ko-kr'] = "목적지";
 
@@ -888,7 +888,7 @@ $text['label-destination_condition_field']['ru-ru'] = "Состояние";
 $text['label-destination_condition_field']['sv-se'] = "Villkor";
 $text['label-destination_condition_field']['uk-ua'] = "Стан";
 $text['label-destination_condition_field']['tr-tr'] = "Durum";
-$text['label-destination_condition_field']['zh-cn'] = "健康）状况";
+$text['label-destination_condition_field']['zh-cn'] = "匹配字段";
 $text['label-destination_condition_field']['ja-jp'] = "状態";
 $text['label-destination_condition_field']['ko-kr'] = "상태";
 
@@ -915,7 +915,7 @@ $text['label-destination_enabled']['ru-ru'] = "Включено";
 $text['label-destination_enabled']['sv-se'] = "Aktiverad";
 $text['label-destination_enabled']['uk-ua'] = "Включено";
 $text['label-destination_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-destination_enabled']['zh-cn'] = "启用";
+$text['label-destination_enabled']['zh-cn'] = "已启用";
 $text['label-destination_enabled']['ja-jp'] = "有効";
 $text['label-destination_enabled']['ko-kr'] = "사용";
 
@@ -942,7 +942,7 @@ $text['label-destination_description']['ru-ru'] = "Описание";
 $text['label-destination_description']['sv-se'] = "Beskrivning";
 $text['label-destination_description']['uk-ua'] = "Опис";
 $text['label-destination_description']['tr-tr'] = "Tanım";
-$text['label-destination_description']['zh-cn'] = "描述";
+$text['label-destination_description']['zh-cn'] = "说明";
 $text['label-destination_description']['ja-jp'] = "説明";
 $text['label-destination_description']['ko-kr'] = "설명";
 
@@ -969,7 +969,7 @@ $text['label-destination_context']['ru-ru'] = "Контекст";
 $text['label-destination_context']['sv-se'] = "Context";
 $text['label-destination_context']['uk-ua'] = "Контекст";
 $text['label-destination_context']['tr-tr'] = "Bağlam";
-$text['label-destination_context']['zh-cn'] = "语境";
+$text['label-destination_context']['zh-cn'] = "上下文";
 $text['label-destination_context']['ja-jp'] = "コンテクスト";
 $text['label-destination_context']['ko-kr'] = "문맥";
 
@@ -996,7 +996,7 @@ $text['label-destination_cid_name_prefix']['ru-ru'] = "Префикс имени
 $text['label-destination_cid_name_prefix']['sv-se'] = "Caller ID Namn Prefix ";
 $text['label-destination_cid_name_prefix']['uk-ua'] = "Caller ID Префікс імені";
 $text['label-destination_cid_name_prefix']['tr-tr'] = "Arayanın Kimliği Adı Öneki";
-$text['label-destination_cid_name_prefix']['zh-cn'] = "来电显示名称前缀";
+$text['label-destination_cid_name_prefix']['zh-cn'] = "主叫名称前缀";
 $text['label-destination_cid_name_prefix']['ja-jp'] = "発信者ID名プレフィックス";
 $text['label-destination_cid_name_prefix']['ko-kr'] = "발신자 ID 이름 접두사";
 
@@ -1023,7 +1023,7 @@ $text['label-destination_caller_id_name']['ru-ru'] = "Имя идентифик�
 $text['label-destination_caller_id_name']['sv-se'] = "Caller ID Namn";
 $text['label-destination_caller_id_name']['uk-ua'] = "Caller ID Ім’я";
 $text['label-destination_caller_id_name']['tr-tr'] = "Arayanın Kimliği Adı";
-$text['label-destination_caller_id_name']['zh-cn'] = "来电显示名称";
+$text['label-destination_caller_id_name']['zh-cn'] = "主叫名称";
 $text['label-destination_caller_id_name']['ja-jp'] = "発信者ID名";
 $text['label-destination_caller_id_name']['ko-kr'] = "발신자 ID 이름";
 
@@ -1050,7 +1050,7 @@ $text['label-destination_caller_id_number']['ru-ru'] = "Префикс номе�
 $text['label-destination_caller_id_number']['sv-se'] = "Caller ID Nummer";
 $text['label-destination_caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['label-destination_caller_id_number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['label-destination_caller_id_number']['zh-cn'] = "来电显示号码";
+$text['label-destination_caller_id_number']['zh-cn'] = "主叫号码";
 $text['label-destination_caller_id_number']['ja-jp'] = "発信者番号";
 $text['label-destination_caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -1131,7 +1131,7 @@ $text['label-destination_distinctive_ring']['ru-ru'] = "Отличительны
 $text['label-destination_distinctive_ring']['sv-se'] = "Distinkt Ringning";
 $text['label-destination_distinctive_ring']['uk-ua'] = "Дитинктивне кільце";
 $text['label-destination_distinctive_ring']['tr-tr'] = "Ayırt Edici Yüzük";
-$text['label-destination_distinctive_ring']['zh-cn'] = "特色戒指";
+$text['label-destination_distinctive_ring']['zh-cn'] = "区别振铃";
 $text['label-destination_distinctive_ring']['ja-jp'] = "特徴的なリング";
 $text['label-destination_distinctive_ring']['ko-kr'] = "독특한 반지";
 
@@ -1158,7 +1158,7 @@ $text['label-destination_ringback']['ru-ru'] = "Контроль посылки 
 $text['label-destination_ringback']['sv-se'] = "Ring Tillbaka";
 $text['label-destination_ringback']['uk-ua'] = "Кільце назад";
 $text['label-destination_ringback']['tr-tr'] = "Geri Çal";
-$text['label-destination_ringback']['zh-cn'] = "回电";
+$text['label-destination_ringback']['zh-cn'] = "回铃音";
 $text['label-destination_ringback']['ja-jp'] = "リングバック";
 $text['label-destination_ringback']['ko-kr'] = "링백";
 
@@ -1185,7 +1185,7 @@ $text['label-destination_record']['ru-ru'] = "Запись";
 $text['label-destination_record']['sv-se'] = "Spela In";
 $text['label-destination_record']['uk-ua'] = "Запис";
 $text['label-destination_record']['tr-tr'] = "Kayıt";
-$text['label-destination_record']['zh-cn'] = "记录";
+$text['label-destination_record']['zh-cn'] = "录音";
 $text['label-destination_record']['ja-jp'] = "記録";
 $text['label-destination_record']['ko-kr'] = "기록";
 
@@ -1212,7 +1212,7 @@ $text['label-account_code']['ru-ru'] = "Код Учетной Записи";
 $text['label-account_code']['sv-se'] = "Account Code";
 $text['label-account_code']['uk-ua'] = "Код облікового запису";
 $text['label-account_code']['tr-tr'] = "Hesap kodu";
-$text['label-account_code']['zh-cn'] = "帐户代码";
+$text['label-account_code']['zh-cn'] = "计费代码";
 $text['label-account_code']['ja-jp'] = "口座番号";
 $text['label-account_code']['ko-kr'] = "계정 코드";
 
@@ -1239,7 +1239,7 @@ $text['label-destination_conditions']['ru-ru'] = "Условия";
 $text['label-destination_conditions']['sv-se'] = "Betingelser";
 $text['label-destination_conditions']['uk-ua'] = "Умови";
 $text['label-destination_conditions']['tr-tr'] = "Koşullar";
-$text['label-destination_conditions']['zh-cn'] = "状况";
+$text['label-destination_conditions']['zh-cn'] = "条件";
 $text['label-destination_conditions']['ja-jp'] = "条件";
 $text['label-destination_conditions']['ko-kr'] = "정황";
 
@@ -1293,7 +1293,7 @@ $text['option-caller_id_number']['ru-ru'] = "Идентификационный 
 $text['option-caller_id_number']['sv-se'] = "Caller ID Nummer";
 $text['option-caller_id_number']['uk-ua'] = "Caller ID Номер";
 $text['option-caller_id_number']['tr-tr'] = "Arayanın Kimlik Numarası";
-$text['option-caller_id_number']['zh-cn'] = "来电显示号码";
+$text['option-caller_id_number']['zh-cn'] = "主叫号码";
 $text['option-caller_id_number']['ja-jp'] = "発信者番号";
 $text['option-caller_id_number']['ko-kr'] = "발신자 ID 번호";
 
@@ -1320,7 +1320,7 @@ $text['option-caller_id_number_prefix']['ru-ru'] = "Идентификацион
 $text['option-caller_id_number_prefix']['sv-se'] = "Caller ID Nummer (Börjar med)";
 $text['option-caller_id_number_prefix']['uk-ua'] = "Caller ID Номер (Починається з)";
 $text['option-caller_id_number_prefix']['tr-tr'] = "Arayanın Kimlik Numarası (İle başlar)";
-$text['option-caller_id_number_prefix']['zh-cn'] = "来电显示号码 （以。。开始）";
+$text['option-caller_id_number_prefix']['zh-cn'] = "主叫号码前缀";
 $text['option-caller_id_number_prefix']['ja-jp'] = "発信者番号 (始まり)";
 $text['option-caller_id_number_prefix']['ko-kr'] = "발신자 ID 번호 (다음으로 시작)";
 
@@ -1347,7 +1347,7 @@ $text['label-destination_actions']['ru-ru'] = "Действия";
 $text['label-destination_actions']['sv-se'] = "Åtgärder";
 $text['label-destination_actions']['uk-ua'] = "Дії";
 $text['label-destination_actions']['tr-tr'] = "Hareketler";
-$text['label-destination_actions']['zh-cn'] = "动作";
+$text['label-destination_actions']['zh-cn'] = "操作";
 $text['label-destination_actions']['ja-jp'] = "行動";
 $text['label-destination_actions']['ko-kr'] = "행위";
 
@@ -1374,7 +1374,7 @@ $text['label-usage']['ru-ru'] = "Использование";
 $text['label-usage']['sv-se'] = "Användning";
 $text['label-usage']['uk-ua'] = "Проживання";
 $text['label-usage']['tr-tr'] = "Kullanım";
-$text['label-usage']['zh-cn'] = "用法";
+$text['label-usage']['zh-cn'] = "用途";
 $text['label-usage']['ja-jp'] = "使用法";
 $text['label-usage']['ko-kr'] = "용법";
 
@@ -1401,7 +1401,7 @@ $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
 $text['label-voice']['tr-tr'] = "Ses";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "话音";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -1455,7 +1455,7 @@ $text['label-text']['ru-ru'] = "Текст";
 $text['label-text']['sv-se'] = "Text";
 $text['label-text']['uk-ua'] = "Текст";
 $text['label-text']['tr-tr'] = "Metin";
-$text['label-text']['zh-cn'] = "文本";
+$text['label-text']['zh-cn'] = "短信";
 $text['label-text']['ja-jp'] = "文章";
 $text['label-text']['ko-kr'] = "텍스트";
 
@@ -1482,7 +1482,7 @@ $text['label-emergency']['ru-ru'] = "Идентификатор (Caller ID) им
 $text['label-emergency']['sv-se'] = "Nöd Namnpresentation";
 $text['label-emergency']['uk-ua'] = "Аварійна";
 $text['label-emergency']['tr-tr'] = "Acil durum";
-$text['label-emergency']['zh-cn'] = "紧急情况";
+$text['label-emergency']['zh-cn'] = "紧急呼叫";
 $text['label-emergency']['ja-jp'] = "緊急";
 $text['label-emergency']['ko-kr'] = "비상";
 
@@ -1509,7 +1509,7 @@ $text['header-destinations']['ru-ru'] = "Направления";
 $text['header-destinations']['sv-se'] = "Destinationer";
 $text['header-destinations']['uk-ua'] = "Номери";
 $text['header-destinations']['tr-tr'] = "Destinasyonlar";
-$text['header-destinations']['zh-cn'] = "目的地";
+$text['header-destinations']['zh-cn'] = "呼叫目的地";
 $text['header-destinations']['ja-jp'] = "目的地";
 $text['header-destinations']['ko-kr'] = "목적지";
 
@@ -1590,7 +1590,7 @@ $text['header-destination_import']['ru-ru'] = "Импорт";
 $text['header-destination_import']['sv-se'] = "Importera";
 $text['header-destination_import']['uk-ua'] = "Імпортувати";
 $text['header-destination_import']['tr-tr'] = "Hedef İçe Aktarma";
-$text['header-destination_import']['zh-cn'] = "目的地进口";
+$text['header-destination_import']['zh-cn'] = "导入呼叫目的地";
 $text['header-destination_import']['ja-jp'] = "宛先インポート";
 $text['header-destination_import']['ko-kr'] = "대상 가져오기";
 
@@ -1618,12 +1618,12 @@ $text['header-destination_export']['ru-ru'] = "Экспорт";
 $text['header-destination_export']['sv-se'] = "Export";
 $text['header-destination_export']['uk-ua'] = "Експортувати";
 $text['header-destination_export']['tr-tr'] = "Hedef Dışa Aktarma";
-$text['header-destination_export']['zh-cn'] = "目的地出口";
+$text['header-destination_export']['zh-cn'] = "导出呼叫目的地";
 $text['header-destination_export']['ja-jp'] = "宛先エクスポート";
 $text['header-destination_export']['ko-kr'] = "대상 내보내기";
 
-$text['description-destination_import']['en-us'] = "Upload delimitted data to add multiple destinations.";
-$text['description-destination_import']['en-gb'] = "Upload delimitted data to add multiple destinations.";
+$text['description-destination_import']['en-us'] = "Upload delimited data to add multiple destinations.";
+$text['description-destination_import']['en-gb'] = "Upload delimited data to add multiple destinations.";
 $text['description-destination_import']['ar-eg'] = "تحميل بيانات محدودة لإضافة وجهات متعددة.";
 $text['description-destination_import']['de-at'] = "Laden Sie begrenzte Daten hoch, um mehrere Ziele hinzuzufügen.";
 $text['description-destination_import']['de-ch'] = "Laden Sie begrenzte Daten hoch, um mehrere Ziele hinzuzufügen.";
@@ -1645,7 +1645,7 @@ $text['description-destination_import']['ru-ru'] = "Загрузка выклю�
 $text['description-destination_import']['sv-se'] = "Ladda upp delimiterade data för att lägga till flera destinationer.";
 $text['description-destination_import']['uk-ua'] = "Завантажуйте видалені дані, щоб додати кілька місць.";
 $text['description-destination_import']['tr-tr'] = "Birden fazla hedef eklemek için sınırlandırılmış verileri yükleyin.";
-$text['description-destination_import']['zh-cn'] = "上传分隔数据以添加多个目的地。";
+$text['description-destination_import']['zh-cn'] = "上传以分隔符分隔的数据，批量添加呼叫目的地。";
 $text['description-destination_import']['ja-jp'] = "複数の宛先を追加するには、区切られたデータをアップロードします。";
 $text['description-destination_import']['ko-kr'] = "여러 목적지를 추가하려면 구분된 데이터를 업로드하세요.";
 
@@ -1673,7 +1673,7 @@ $text['description-destination_export']['ru-ru'] = "Выберите поля, �
 $text['description-destination_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-destination_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-destination_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-destination_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-destination_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-destination_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-destination_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
 
@@ -1700,7 +1700,7 @@ $text['description-monthly_price_buy']['ru-ru'] = "Введите ежемеся
 $text['description-monthly_price_buy']['sv-se'] = "Ange pris per månad som du betalar för denna destination (endast vid inkommande)";
 $text['description-monthly_price_buy']['uk-ua'] = "Введіть щомісячний тариф, який оплачуєте за цей номер (тільки для вхідних)";
 $text['description-monthly_price_buy']['tr-tr'] = "Bu varış noktası için ödeyeceğiniz aylık ücreti girin (yalnızca gelirken)";
-$text['description-monthly_price_buy']['zh-cn'] = "输入您为此目的地支付的月度价格（仅在入境时）";
+$text['description-monthly_price_buy']['zh-cn'] = "输入每月为此目的地支付的费用（仅适用于呼入）。";
 $text['description-monthly_price_buy']['ja-jp'] = "この目的地に対して支払う月額料金を入力してください (受信時のみ)";
 $text['description-monthly_price_buy']['ko-kr'] = "이 목적지에 대해 지불하는 월별 요금을 입력하세요(인바운드인 경우에만).";
 
@@ -1727,7 +1727,7 @@ $text['description-monthly_price']['ru-ru'] = "Введите месячную �
 $text['description-monthly_price']['sv-se'] = "Ange pris per månad till kund för denna destination (endast vid inkommande)";
 $text['description-monthly_price']['uk-ua'] = "Введіть щомісячний тариф для абонентів за цей номер (тільки для вхідних)";
 $text['description-monthly_price']['tr-tr'] = "Bu varış noktası için faturalandırılacak aylık fiyatı girin (yalnızca geldiğinizde)";
-$text['description-monthly_price']['zh-cn'] = "输入此目的地的月度价格（仅在入境时）";
+$text['description-monthly_price']['zh-cn'] = "输入每月向客户收取的此目的地费用（仅适用于呼入）。";
 $text['description-monthly_price']['ja-jp'] = "この宛先に対して請求する月額料金を入力してください (受信時のみ)";
 $text['description-monthly_price']['ko-kr'] = "이 목적지에 대해 청구할 월별 요금을 입력하세요(인바운드인 경우에만).";
 
@@ -1781,7 +1781,7 @@ $text['description-providers']['ru-ru'] = "Назначьте это место 
 $text['description-providers']['sv-se'] = "Tilldela denna destination till en leverantör.";
 $text['description-providers']['uk-ua'] = "Призначте цей пункт для провайдера.";
 $text['description-providers']['tr-tr'] = "Bu hedefi bir sağlayıcıya atayın.";
-$text['description-providers']['zh-cn'] = "将此目的地分配给提供商。";
+$text['description-providers']['zh-cn'] = "将此目的地分配给服务提供商。";
 $text['description-providers']['ja-jp'] = "この宛先をプロバイダーに割り当てます。";
 $text['description-providers']['ko-kr'] = "이 대상을 공급자에게 할당합니다.";
 
@@ -1835,7 +1835,7 @@ $text['description-destinations']['ru-ru'] = "Входящие адресаты 
 $text['description-destinations']['sv-se'] = "Inkommande destinationer är DID / DDI , DNIS eller Alias för inkommande samtal.";
 $text['description-destinations']['uk-ua'] = "Вхідні номери можуть бути таких типів: DID/DDI, DNIS або Alias  для вхідних дзвінків";
 $text['description-destinations']['tr-tr'] = "Gelen hedefler, gelen aramalar için DID/DDI, DNIS veya Takma Addır.";
-$text['description-destinations']['zh-cn'] = "入站目的地是入站呼叫的 DID/DDI、DNIS 或别名。";
+$text['description-destinations']['zh-cn'] = "呼入目的地可以是直拨号码（DID/DDI）、被叫号码识别服务（DNIS）提供的号码或呼入别名。";
 $text['description-destinations']['ja-jp'] = "受信宛先は、受信通話の DID/DDI、DNIS、またはエイリアスです。";
 $text['description-destinations']['ko-kr'] = "인바운드 대상은 DID/DDI, DNIS 또는 인바운드 통화의 별칭입니다.";
 
@@ -1862,7 +1862,7 @@ $text['description-destination_map']['ru-ru'] = "Карта назначений
 $text['description-destination_map']['sv-se'] = "Destinationskartan är en lista över alla definierade destinationer som till exempel extensioner, röstbrevlådor, ringgrupp, IVR-menyer, konferenser och mer.";
 $text['description-destination_map']['uk-ua'] = "Карта призначень — це список усіх визначених призначень, таких як розширення, голосові поштові скриньки, група дзвінків, меню IVR, конференції та багато іншого.";
 $text['description-destination_map']['tr-tr'] = "Hedef haritası, uzantılar, sesli postalar, arama grubu, IVR menüleri, konferanslar ve daha fazlası gibi tanımlanmış tüm hedeflerin listesidir.";
-$text['description-destination_map']['zh-cn'] = "目的地图是所有已定义目的地的列表，例如扩展、语音信箱、呼叫组、IVR菜单、会议和更多。";
+$text['description-destination_map']['zh-cn'] = "目的地一览列出已设置的所有呼叫目的地，包括分机、话音信箱、振铃组、IVR 菜单和电话会议等。";
 $text['description-destination_map']['ja-jp'] = "目的地マップは、拡張、音声メール、リンググループ、IVRメニュー、会議など、定義されたすべての目的地のリストです。";
 $text['description-destination_map']['ko-kr'] = "목적지 맵은 확장, 음성 메일, 링 그룹, IVR 메뉴, 회의 등 정의된 모든 목적지의 목록입니다.";
 
@@ -1916,12 +1916,12 @@ $text['description-destination_number']['ru-ru'] = "Введите номер н
 $text['description-destination_number']['sv-se'] = "Ange destinationen.";
 $text['description-destination_number']['uk-ua'] = "Введіть номер";
 $text['description-destination_number']['tr-tr'] = "Enter the destination.";
-$text['description-destination_number']['zh-cn'] = "输入目的地。";
+$text['description-destination_number']['zh-cn'] = "输入目的号码。";
 $text['description-destination_number']['ja-jp'] = "目的地を入力します。";
 $text['description-destination_number']['ko-kr'] = "목적지를 입력하세요.";
 
-$text['description-destination_condition_field']['en-us'] = "Enter the destination condition.";
-$text['description-destination_condition_field']['en-gb'] = "Enter the destination condition.";
+$text['description-destination_condition_field']['en-us'] = "Enter the name of the field to match against the destination number.";
+$text['description-destination_condition_field']['en-gb'] = "Enter the name of the field to match against the destination number.";
 $text['description-destination_condition_field']['ar-eg'] = "أدخلي حالة المقصد";
 $text['description-destination_condition_field']['de-at'] = "Geben Sie die Bestimmungsbedingung ein.";
 $text['description-destination_condition_field']['de-ch'] = "Geben Sie die Bestimmungsbedingung ein.";
@@ -1943,7 +1943,7 @@ $text['description-destination_condition_field']['ru-ru'] = "Введите ус
 $text['description-destination_condition_field']['sv-se'] = "Ange destinationsförhållandet.";
 $text['description-destination_condition_field']['uk-ua'] = "Введіть стан призначення.";
 $text['description-destination_condition_field']['tr-tr'] = "Hedef koşulunu girin.";
-$text['description-destination_condition_field']['zh-cn'] = "输入目的地条件。";
+$text['description-destination_condition_field']['zh-cn'] = "输入用于匹配目的号码的字段名。";
 $text['description-destination_condition_field']['ja-jp'] = "目的地の条件を入力します。";
 $text['description-destination_condition_field']['ko-kr'] = "대상 조건을 입력합니다.";
 
@@ -1970,7 +1970,7 @@ $text['description-destination_country_code']['ru-ru'] = "Введите код 
 $text['description-destination_country_code']['sv-se'] = "Ange landskoden.";
 $text['description-destination_country_code']['uk-ua'] = "Введіть код країни.";
 $text['description-destination_country_code']['tr-tr'] = "Ülke kodunu girin.";
-$text['description-destination_country_code']['zh-cn'] = "输入国家代码。";
+$text['description-destination_country_code']['zh-cn'] = "输入国际电话区号。";
 $text['description-destination_country_code']['ja-jp'] = "国コードを入力します。";
 $text['description-destination_country_code']['ko-kr'] = "국가 코드를 입력합니다.";
 
@@ -1997,7 +1997,7 @@ $text['description-destination_trunk_prefix']['ru-ru'] = "Введите пре�
 $text['description-destination_trunk_prefix']['sv-se'] = "Ange trunk prefixet.";
 $text['description-destination_trunk_prefix']['uk-ua'] = "Введіть префікс багажника.";
 $text['description-destination_trunk_prefix']['tr-tr'] = "Ana hat önekini girin.";
-$text['description-destination_trunk_prefix']['zh-cn'] = "输入中继前缀。";
+$text['description-destination_trunk_prefix']['zh-cn'] = "输入长途字冠。";
 $text['description-destination_trunk_prefix']['ja-jp'] = "トランクのプレフィックスを入力します。";
 $text['description-destination_trunk_prefix']['ko-kr'] = "트렁크 접두사를 입력합니다.";
 
@@ -2051,7 +2051,7 @@ $text['description-destination_enabled']['ru-ru'] = "Установите тек
 $text['description-destination_enabled']['sv-se'] = "Ange den nuvarande statusen för denna destination.";
 $text['description-destination_enabled']['uk-ua'] = "Виберіть поточний статус для номера";
 $text['description-destination_enabled']['tr-tr'] = "Bu hedefin mevcut durumunu ayarlayın.";
-$text['description-destination_enabled']['zh-cn'] = "设置此目的地的当前状态。";
+$text['description-destination_enabled']['zh-cn'] = "设置此目的地的启用状态。";
 $text['description-destination_enabled']['ja-jp'] = "この宛先の現在のステータスを設定します。";
 $text['description-destination_enabled']['ko-kr'] = "이 대상의 현재 상태를 설정합니다.";
 
@@ -2078,7 +2078,7 @@ $text['description-destination_description']['ru-ru'] = "Введите опис
 $text['description-destination_description']['sv-se'] = "Ange en beskrivning för denna destination (frivillig).";
 $text['description-destination_description']['uk-ua'] = "Введіть опис для номера (не обов’язково)";
 $text['description-destination_description']['tr-tr'] = "Bu hedef için bir açıklama girin (isteğe bağlı).";
-$text['description-destination_description']['zh-cn'] = "输入此目的地的描述（可选）。";
+$text['description-destination_description']['zh-cn'] = "输入目的地说明（选填）。";
 $text['description-destination_description']['ja-jp'] = "この宛先の説明を入力します (オプション)。";
 $text['description-destination_description']['ko-kr'] = "이 목적지에 대한 설명을 입력하십시오(선택사항).";
 
@@ -2132,7 +2132,7 @@ $text['description-destination_cid_name_prefix']['ru-ru'] = "Задайте пр
 $text['description-destination_cid_name_prefix']['sv-se'] = "Ange ett prefix för Caller ID Namn.";
 $text['description-destination_cid_name_prefix']['uk-ua'] = "Введіть префікс для імені Caller ID";
 $text['description-destination_cid_name_prefix']['tr-tr'] = "Arayanın kimliği adına bir önek ayarlayın.";
-$text['description-destination_cid_name_prefix']['zh-cn'] = "在来电显示名称上设置前缀。";
+$text['description-destination_cid_name_prefix']['zh-cn'] = "为主叫名称设置前缀。";
 $text['description-destination_cid_name_prefix']['ja-jp'] = "発信者ID名にプレフィックスを設定します。";
 $text['description-destination_cid_name_prefix']['ko-kr'] = "발신자 ID 이름에 접두사를 설정합니다.";
 
@@ -2159,7 +2159,7 @@ $text['description-destination_caller_id_number']['ru-ru'] = "Введите и�
 $text['description-destination_caller_id_number']['sv-se'] = "Ange Caller ID Nummer.";
 $text['description-destination_caller_id_number']['uk-ua'] = "Введіть номер Caller ID";
 $text['description-destination_caller_id_number']['tr-tr'] = "Arayanın kimlik numarasını girin.";
-$text['description-destination_caller_id_number']['zh-cn'] = "输入来电显示号码。";
+$text['description-destination_caller_id_number']['zh-cn'] = "输入主叫号码。";
 $text['description-destination_caller_id_number']['ja-jp'] = "発信者番号を入力します。";
 $text['description-destination_caller_id_number']['ko-kr'] = "발신자 ID 번호를 입력합니다.";
 
@@ -2186,7 +2186,7 @@ $text['description-destination_caller_id_name']['ru-ru'] = "Введите им�
 $text['description-destination_caller_id_name']['sv-se'] = "Ange Caller ID Namn.";
 $text['description-destination_caller_id_name']['uk-ua'] = "Введіть ім’я  Caller ID";
 $text['description-destination_caller_id_name']['tr-tr'] = "Arayan kimliği adını girin.";
-$text['description-destination_caller_id_name']['zh-cn'] = "输入来电显示名称。";
+$text['description-destination_caller_id_name']['zh-cn'] = "输入主叫名称。";
 $text['description-destination_caller_id_name']['ja-jp'] = "発信者ID名を入力します。";
 $text['description-destination_caller_id_name']['ko-kr'] = "발신자 ID 이름을 입력합니다.";
 
@@ -2213,7 +2213,7 @@ $text['description-destination_conditions']['ru-ru'] = "Добавить доп�
 $text['description-destination_conditions']['sv-se'] = "Lägg till ytterligare villkor.";
 $text['description-destination_conditions']['uk-ua'] = "Додати додаткові умови.";
 $text['description-destination_conditions']['tr-tr'] = "Koşul eşleşiyorsa eylemi gerçekleştirin.";
-$text['description-destination_conditions']['zh-cn'] = "添加附加条件。";
+$text['description-destination_conditions']['zh-cn'] = "满足条件时执行此操作。";
 $text['description-destination_conditions']['ja-jp'] = "追加の条件を追加します。";
 $text['description-destination_conditions']['ko-kr'] = "추가 조건을 추가합니다.";
 
@@ -2267,7 +2267,7 @@ $text['description-group']['ru-ru'] = "Назначьте пункт назна�
 $text['description-group']['sv-se'] = "Tilldela destinationen till en grupp.";
 $text['description-group']['uk-ua'] = "Призначте призначення до групи.";
 $text['description-group']['tr-tr'] = "Hedefi bir gruba atayın.";
-$text['description-group']['zh-cn'] = "将目的地分配给一个组。";
+$text['description-group']['zh-cn'] = "将目的地分配给用户组。";
 $text['description-group']['ja-jp'] = "宛先をグループに割り当てます。";
 $text['description-group']['ko-kr'] = "대상을 그룹에 할당합니다.";
 
@@ -2298,8 +2298,8 @@ $text['description-destination_order']['zh-cn'] = "选择顺序。";
 $text['description-destination_order']['ja-jp'] = "注文を選択します。";
 $text['description-destination_order']['ko-kr'] = "주문을 선택합니다.";
 
-$text['description-carrier']['en-us'] = "Enter the carrier name. This is use to keep track incase billing";
-$text['description-carrier']['en-gb'] = "Enter the carrier name. This is use to keep track incase billing";
+$text['description-carrier']['en-us'] = "Enter the carrier name for billing purposes.";
+$text['description-carrier']['en-gb'] = "Enter the carrier name for billing purposes.";
 $text['description-carrier']['ar-eg'] = "أدخل اسم الناقل هذا هو استخدام لتتبع فواتير في حالة";
 $text['description-carrier']['de-at'] = "Geben Sie den Providernamen an. Dies wird für das Abrechnungsmodul verwendet.";
 $text['description-carrier']['de-ch'] = "Geben Sie den Providernamen an. Dies wird für das Abrechnungsmodul verwendet.";
@@ -2321,7 +2321,7 @@ $text['description-carrier']['ru-ru'] = "Введите имя оператор�
 $text['description-carrier']['sv-se'] = "Ange operatörens namn. Detta används för att hålla reda på debitering.";
 $text['description-carrier']['uk-ua'] = "Введіть назву оператора. Використовується для тарифікації";
 $text['description-carrier']['tr-tr'] = "Operatör adını girin. Bu, olası faturalandırmayı takip etmek için kullanılır";
-$text['description-carrier']['zh-cn'] = "输入承运人名称。 这是用来跟踪柜面计费";
+$text['description-carrier']['zh-cn'] = "输入运营商名称，便于计费时核对。";
 $text['description-carrier']['ja-jp'] = "通信事業者名を入力します。 これは請求の場合に追跡するために使用されます";
 $text['description-carrier']['ko-kr'] = "통신사 이름을 입력하세요. 청구를 추적하는 데 사용됩니다.";
 
@@ -2348,7 +2348,7 @@ $text['description-destination_hold_music']['ru-ru'] = "Выберите мел�
 $text['description-destination_hold_music']['sv-se'] = "Välj MOH Kategori här.";
 $text['description-destination_hold_music']['uk-ua'] = "Виберіть MOH Категорія тут.";
 $text['description-destination_hold_music']['tr-tr'] = "MOH Kategorisini buradan seçin.";
-$text['description-destination_hold_music']['zh-cn'] = "在此处选择 MOH 类别。";
+$text['description-destination_hold_music']['zh-cn'] = "选择保持音乐（MOH）类别。";
 $text['description-destination_hold_music']['ja-jp'] = "ここで MOH カテゴリを選択します。";
 $text['description-destination_hold_music']['ko-kr'] = "여기에서 MOH 범주를 선택합니다.";
 
@@ -2375,7 +2375,7 @@ $text['description-destination_distinctive_ring']['ru-ru'] = "Выберите �
 $text['description-destination_distinctive_ring']['sv-se'] = "Välj ett ljud för den distinkta ringningen.";
 $text['description-destination_distinctive_ring']['uk-ua'] = "Виберіть звук для відмінного кільця.";
 $text['description-destination_distinctive_ring']['tr-tr'] = "Ayırt edici bir zil sesi için bir ses seçin.";
-$text['description-destination_distinctive_ring']['zh-cn'] = "为独特的铃声选择一种声音。";
+$text['description-destination_distinctive_ring']['zh-cn'] = "选择区别振铃使用的铃声。";
 $text['description-destination_distinctive_ring']['ja-jp'] = "特徴的な呼び出し音を選択します。";
 $text['description-destination_distinctive_ring']['ko-kr'] = "독특한 벨소리에 대한 사운드를 선택합니다.";
 
@@ -2402,7 +2402,7 @@ $text['description-destination_ringback']['ru-ru'] = "Определяет, чт
 $text['description-destination_ringback']['sv-se'] = "Definierar vad inringande kommer att höra under tiden som destinationen rings upp.";
 $text['description-destination_ringback']['uk-ua'] = "Захищаючи те, що дзвоник почнеться в той час як називається пункт призначення.";
 $text['description-destination_ringback']['tr-tr'] = "Hedef aranırken arayanın ne duyacağını tanımlar.";
-$text['description-destination_ringback']['zh-cn'] = "定义呼叫目的地时呼叫者将听到的内容。";
+$text['description-destination_ringback']['zh-cn'] = "设置等待被叫方应答时主叫方听到的声音。";
 $text['description-destination_ringback']['ja-jp'] = "宛先への通話中に発信者に聞こえる内容を定義します。";
 $text['description-destination_ringback']['ko-kr'] = "목적지가 호출되는 동안 발신자가 듣게 될 내용을 정의합니다.";
 
@@ -2429,7 +2429,7 @@ $text['description-destination_record']['ru-ru'] = "Сохранить запи�
 $text['description-destination_record']['sv-se'] = "Spara inspelningen.";
 $text['description-destination_record']['uk-ua'] = "Збережіть запис.";
 $text['description-destination_record']['tr-tr'] = "Kaydı kaydedin.";
-$text['description-destination_record']['zh-cn'] = "保存录音。";
+$text['description-destination_record']['zh-cn'] = "选择是否对呼入此号码的通话录音。";
 $text['description-destination_record']['ja-jp'] = "録音を保存します。";
 $text['description-destination_record']['ko-kr'] = "녹음을 저장합니다.";
 
@@ -2456,7 +2456,7 @@ $text['description-account_code']['ru-ru'] = "Введите код учетно
 $text['description-account_code']['sv-se'] = "Ange 'account code'.";
 $text['description-account_code']['uk-ua'] = "Введіть код облікового запису";
 $text['description-account_code']['tr-tr'] = "Hesap kodunu girin.";
-$text['description-account_code']['zh-cn'] = "输入帐户代码。";
+$text['description-account_code']['zh-cn'] = "输入计费代码。";
 $text['description-account_code']['ja-jp'] = "アカウントコードを入力してください。";
 $text['description-account_code']['ko-kr'] = "계정 코드를 입력하세요.";
 
@@ -2483,12 +2483,12 @@ $text['description-usage']['ru-ru'] = "Установите, как будет �
 $text['description-usage']['sv-se'] = "Ange hur destinationen kommer att användas.";
 $text['description-usage']['uk-ua'] = "Встановити, як буде використовуватися пункт призначення.";
 $text['description-usage']['tr-tr'] = "Hedefin nasıl kullanılacağını ayarlayın.";
-$text['description-usage']['zh-cn'] = "设置目的地的使用方式。";
+$text['description-usage']['zh-cn'] = "设置此目的地的用途。";
 $text['description-usage']['ja-jp'] = "宛先の使用方法を設定します。";
 $text['description-usage']['ko-kr'] = "대상이 사용되는 방식을 설정합니다.";
 
-$text['description-destination_email']['en-us'] = "Choose whether to send SMS and MMS messages to User's email";
-$text['description-destination_email']['en-gb'] = "Choose whether to send SMS and MMS messages to User's email";
+$text['description-destination_email']['en-us'] = "Choose whether to forward SMS and MMS messages to the user's email address.";
+$text['description-destination_email']['en-gb'] = "Choose whether to forward SMS and MMS messages to the user's email address.";
 $text['description-destination_email']['ar-eg'] = "اختر ما إذا كنت ترغب في إرسال رسائل SMS و MMS إلى بريد المستخدم الإلكتروني";
 $text['description-destination_email']['de-at'] = "Wählen Sie, ob SMS- und MMS-Nachrichten an die E-Mail des Benutzers gesendet werden sollen";
 $text['description-destination_email']['de-ch'] = "Wählen Sie, ob SMS- und MMS-Nachrichten an die E-Mail des Benutzers gesendet werden sollen";
@@ -2510,12 +2510,12 @@ $text['description-destination_email']['ru-ru'] = "Выберите, хотит�
 $text['description-destination_email']['sv-se'] = "Välj om du vill skicka SMS- och MMS-meddelanden till användarens e-post";
 $text['description-destination_email']['uk-ua'] = "Виберіть, чи хочете ви надсилати SMS і MMS повідомлення на електронну пошту користувача";
 $text['description-destination_email']['tr-tr'] = "Kullanıcının e-posta adresine SMS ve MMS mesajları gönderilip gönderilmeyeceğini seçin";
-$text['description-destination_email']['zh-cn'] = "选择是否将SMS和MMS消息发送到用户的电子邮件";
+$text['description-destination_email']['zh-cn'] = "选择是否将短信（SMS）和彩信（MMS）转发到用户邮箱。";
 $text['description-destination_email']['ja-jp'] = "ユーザーのメールにSMSおよびMMSメッセージを送信するかどうかを選択してください";
 $text['description-destination_email']['ko-kr'] = "사용자 이메일로 SMS 및 MMS 메시지를 보낼지 선택하세요";
 
-$text['billing-warning']['en-us'] = "If you are using fusionpbx billing application, make sure to add accountcode and carrier variables.";
-$text['billing-warning']['en-gb'] = "If you are using fusionpbx billing application, make sure to add accountcode and carrier variables.";
+$text['billing-warning']['en-us'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
+$text['billing-warning']['en-gb'] = "If you use the FusionPBX billing application, make sure to add the accountcode and carrier variables.";
 $text['billing-warning']['ar-eg'] = "إذا كنت تستخدم تطبيق فواتير الدمج، تأكد من إضافة رمز الحساب والمتغيرات الناقلة.";
 $text['billing-warning']['de-at'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account-Code und Betreiber-Variablen gesetzt sind.";
 $text['billing-warning']['de-ch'] = "Wenn Sie die Fusionpbx Abrechnung verwenden, stellen Sie sicher, dass Account-Code und Betreiber-Variablen gesetzt sind.";
@@ -2537,7 +2537,7 @@ $text['billing-warning']['ru-ru'] = "Если вы используете при
 $text['billing-warning']['sv-se'] = "Om du använder fusionpbx fakturering program, se till att lägga till 'account code' och operatör variabler";
 $text['billing-warning']['uk-ua'] = "Якщо ви користуєтеся додатком для тарифікації в fusionpbx, то переконайтеся, щоб додано змінні код облікового запису і оператора. ";
 $text['billing-warning']['tr-tr'] = "Fusionpbx faturalandırma uygulamasını kullanıyorsanız hesap kodunu ve operatör değişkenlerini eklediğinizden emin olun.";
-$text['billing-warning']['zh-cn'] = "如果您使用的是 fusionpbx 计费应用程序，请确保添加帐户代码和运营商变量。";
+$text['billing-warning']['zh-cn'] = "如果使用 FusionPBX 计费应用，请务必添加 accountcode 和 carrier 变量。";
 $text['billing-warning']['ja-jp'] = "fusionpbx 請求アプリケーションを使用している場合は、必ずアカウントコードとキャリア変数を追加してください。";
 $text['billing-warning']['ko-kr'] = "fusionpbx 결제 애플리케이션을 사용하는 경우 계정 코드 및 이동통신사 변수를 추가해야 합니다.";
 
@@ -2591,7 +2591,7 @@ $text['label-answered']['ru-ru'] = "Отвечено";
 $text['label-answered']['sv-se'] = "Besvarad";
 $text['label-answered']['uk-ua'] = "відповів";
 $text['label-answered']['tr-tr'] = "Yanıtlandı";
-$text['label-answered']['zh-cn'] = "已回答";
+$text['label-answered']['zh-cn'] = "已应答呼叫数";
 $text['label-answered']['ja-jp'] = "答えた";
 $text['label-answered']['ko-kr'] = "대답했다";
 
@@ -2618,7 +2618,7 @@ $text['label-duration']['ru-ru'] = "Продолжительность";
 $text['label-duration']['sv-se'] = "Samtalstid";
 $text['label-duration']['uk-ua'] = "Тривалість";
 $text['label-duration']['tr-tr'] = "Süre";
-$text['label-duration']['zh-cn'] = "期间";
+$text['label-duration']['zh-cn'] = "通话总时长";
 $text['label-duration']['ja-jp'] = "間隔";
 $text['label-duration']['ko-kr'] = "지속";
 
@@ -2645,7 +2645,7 @@ $text['label-total_calls']['ru-ru'] = "Всего звонков";
 $text['label-total_calls']['sv-se'] = "Totalt antal samtal";
 $text['label-total_calls']['uk-ua'] = "Всього дзвінків";
 $text['label-total_calls']['tr-tr'] = "Toplam Aramalar";
-$text['label-total_calls']['zh-cn'] = "总通话次数";
+$text['label-total_calls']['zh-cn'] = "呼叫总数";
 $text['label-total_calls']['ja-jp'] = "合計通話数";
 $text['label-total_calls']['ko-kr'] = "총 통화";
 
@@ -2672,7 +2672,7 @@ $text['label-unique_callers']['ru-ru'] = "Уникальные абоненты"
 $text['label-unique_callers']['sv-se'] = "Unika uppringare";
 $text['label-unique_callers']['uk-ua'] = "Унікальні абоненти";
 $text['label-unique_callers']['tr-tr'] = "Benzersiz Arayanlar";
-$text['label-unique_callers']['zh-cn'] = "独特的来电者";
+$text['label-unique_callers']['zh-cn'] = "不同主叫号码数";
 $text['label-unique_callers']['ja-jp'] = "ユニークな発信者";
 $text['label-unique_callers']['ko-kr'] = "고유 발신자";
 
@@ -2699,7 +2699,7 @@ $text['label-from']['ru-ru'] = "От";
 $text['label-from']['sv-se'] = "Från";
 $text['label-from']['uk-ua'] = "Від";
 $text['label-from']['tr-tr'] = "İtibaren";
-$text['label-from']['zh-cn'] = "从";
+$text['label-from']['zh-cn'] = "开始时间";
 $text['label-from']['ja-jp'] = "から";
 $text['label-from']['ko-kr'] = "에서";
 
@@ -2726,7 +2726,7 @@ $text['label-to']['ru-ru'] = "До";
 $text['label-to']['sv-se'] = "Till";
 $text['label-to']['uk-ua'] = "До";
 $text['label-to']['tr-tr'] = "İle";
-$text['label-to']['zh-cn'] = "到";
+$text['label-to']['zh-cn'] = "结束时间";
 $text['label-to']['ja-jp'] = "に";
 $text['label-to']['ko-kr'] = "에게";
 
@@ -2753,6 +2753,10 @@ $text['option-previous_month']['ru-ru'] = "Предыдущий месяц";
 $text['option-previous_month']['sv-se'] = "Föregående månad";
 $text['option-previous_month']['uk-ua'] = "Попередній місяць";
 $text['option-previous_month']['tr-tr'] = "Önceki Ay";
-$text['option-previous_month']['zh-cn'] = "上个月";
+$text['option-previous_month']['zh-cn'] = "上月";
 $text['option-previous_month']['ja-jp'] = "先月";
 $text['option-previous_month']['ko-kr'] = "지난 달";
+
+$text['label-number_alias']['en-us'] = "Number Alias";
+$text['label-number_alias']['en-gb'] = "Number Alias";
+$text['label-number_alias']['zh-cn'] = "号码别名";

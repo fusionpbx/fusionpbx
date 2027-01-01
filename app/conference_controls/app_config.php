@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
-		$apps[$x]['description']['en-gb'] = "Call controls enable ability to assign digits to actions. They can be used to mute, unmute, or other actions during the conference call.";
+		$apps[$x]['description']['en-us'] = "Conference controls let you assign actions to digits. During a conference call, press the assigned keys to mute, unmute, or perform other actions.";
+		$apps[$x]['description']['en-gb'] = "Conference controls let you assign actions to digits. During a conference call, press the assigned keys to mute, unmute, or perform other actions.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Anrufsteuerung anhand von zugeordneten Ziffern. Diese können verschiedene Aktionen wie Stummschaltung, usw. während einer Konferenz auslösen.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "为按键分配操作，便可在会议通话中按键静音、取消静音或执行其他操作。";
 
 	//permission details
 		$y=0;

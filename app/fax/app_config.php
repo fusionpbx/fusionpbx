@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.0";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "To receive a FAX setup a fax extension and then direct the incoming FAX with a dedicated number or you can detect the FAX tone by using on the Public tab.";
-		$apps[$x]['description']['en-gb'] = "To receive a FAX setup a fax extension and then direct the incoming FAX with a dedicated number or you can detect the FAX tone by using on the Public tab.";
+		$apps[$x]['description']['en-us'] = "To receive faxes, set up a fax extension. Route a dedicated number to it or enable fax detection in Destinations.";
+		$apps[$x]['description']['en-gb'] = "To receive faxes, set up a fax extension. Route a dedicated number to it or enable fax detection in Destinations.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Um ein Fax zu empfangen, legen Sie eine Fax-Nebenstelle an und leiten das eingehende Fax über eine dedizierte Rufnummer oder die Faxerkennung in den Einstellungen an das Ziel.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Чтобы принять факс, добавьте внутренний номер для факсов и направьте входящий вызовы на выделенный номер, или вы можете обнаружить FAX-тон, используя вкладку 'Общие'.";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "接收传真前，请先设置传真分机。可将专用号码的来电送至该分机，也可在“呼叫目的地”中启用传真检测。";
 
 	//destination details
 		$y=0;

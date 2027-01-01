@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = "1.1";
 		$apps[$x]['license'] = "Mozilla Public License 1.1";
 		$apps[$x]['url'] = "http://www.fusionpbx.com";
-		$apps[$x]['description']['en-us'] = "Used Configure SIP extensions.";
-		$apps[$x]['description']['en-gb'] = "Used Configure SIP extensions.";
+		$apps[$x]['description']['en-us'] = "Configure SIP extensions.";
+		$apps[$x]['description']['en-gb'] = "Configure SIP extensions.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Wird verwendet um SIP Nebenstellen zu konfigurieren.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "配置 SIP 分机。";
 
 	//destination details
 		$y=0;

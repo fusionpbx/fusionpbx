@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Устройства для автопровижинга";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "管理需要自动配置的设备。";
 
 	//permission details
 		$y=0;

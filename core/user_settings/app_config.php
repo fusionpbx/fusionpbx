@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "Настройки учетной записи могут быть изменены пользователем";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "用户可自行更改账户设置。";
 
 	//permission details
 		$y=0;

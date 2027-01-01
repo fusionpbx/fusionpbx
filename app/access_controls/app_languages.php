@@ -131,7 +131,7 @@ $text['title-access_control_export']['ru-ru'] = "Экспорт контроля
 $text['title-access_control_export']['sv-se'] = "Exporteringskontroll för åtkomst";
 $text['title-access_control_export']['uk-ua'] = "Експорт керування доступом";
 $text['title-access_control_export']['tr-tr'] = "Erişim Kontrolu Dışa Aktarımı";
-$text['title-access_control_export']['zh-cn'] = "导出访问控制";
+$text['title-access_control_export']['zh-cn'] = "导出访问控制列表";
 $text['title-access_control_export']['ja-jp'] = "アクセス制御のエクスポート";
 $text['title-access_control_export']['ko-kr'] = "접근 제어 내보내기";
 
@@ -159,7 +159,7 @@ $text['header-access_control_export']['ru-ru'] = "Экспорт контрол�
 $text['header-access_control_export']['sv-se'] = "Exporteringskontroll för åtkomst";
 $text['header-access_control_export']['uk-ua'] = "Експорт керування доступом";
 $text['header-access_control_export']['tr-tr'] = "Erişim Kontrolu Dışa Aktarımı";
-$text['header-access_control_export']['zh-cn'] = "导出访问控制";
+$text['header-access_control_export']['zh-cn'] = "导出访问控制列表";
 $text['header-access_control_export']['ja-jp'] = "アクセス制御のエクスポート";
 $text['header-access_control_export']['ko-kr'] = "접근 제어 내보내기";
 
@@ -213,7 +213,7 @@ $text['label-node_domain']['ru-ru'] = "Домен";
 $text['label-node_domain']['sv-se'] = "Domän";
 $text['label-node_domain']['uk-ua'] = "домен";
 $text['label-node_domain']['tr-tr'] = "İhtisas";
-$text['label-node_domain']['zh-cn'] = "领域";
+$text['label-node_domain']['zh-cn'] = "域";
 $text['label-node_domain']['ja-jp'] = "ドメイン";
 $text['label-node_domain']['ko-kr'] = "도메인";
 
@@ -240,7 +240,7 @@ $text['label-node_description']['ru-ru'] = "Описание";
 $text['label-node_description']['sv-se'] = "Beskrivning";
 $text['label-node_description']['uk-ua'] = "опис";
 $text['label-node_description']['tr-tr'] = "Tanım";
-$text['label-node_description']['zh-cn'] = "描述";
+$text['label-node_description']['zh-cn'] = "说明";
 $text['label-node_description']['ja-jp'] = "説明";
 $text['label-node_description']['ko-kr'] = "설명";
 
@@ -294,7 +294,7 @@ $text['label-deny']['ru-ru'] = "запретить";
 $text['label-deny']['sv-se'] = "förneka";
 $text['label-deny']['uk-ua'] = "правда";
 $text['label-deny']['tr-tr'] = "reddetmek";
-$text['label-deny']['zh-cn'] = "否定";
+$text['label-deny']['zh-cn'] = "拒绝";
 $text['label-deny']['ja-jp'] = "拒否";
 $text['label-deny']['ko-kr'] = "부인하다";
 
@@ -348,7 +348,7 @@ $text['label-access_control_name']['ru-ru'] = "Имя";
 $text['label-access_control_name']['sv-se'] = "namn";
 $text['label-access_control_name']['uk-ua'] = "ім'я";
 $text['label-access_control_name']['tr-tr'] = "İsim";
-$text['label-access_control_name']['zh-cn'] = "姓名";
+$text['label-access_control_name']['zh-cn'] = "名称";
 $text['label-access_control_name']['ja-jp'] = "名前";
 $text['label-access_control_name']['ko-kr'] = "이름";
 
@@ -429,7 +429,7 @@ $text['label-access_control_description']['ru-ru'] = "Описание";
 $text['label-access_control_description']['sv-se'] = "Beskrivning";
 $text['label-access_control_description']['uk-ua'] = "опис";
 $text['label-access_control_description']['tr-tr'] = "Tanım";
-$text['label-access_control_description']['zh-cn'] = "描述";
+$text['label-access_control_description']['zh-cn'] = "说明";
 $text['label-access_control_description']['ja-jp'] = "説明";
 $text['label-access_control_description']['ko-kr'] = "설명";
 
@@ -456,7 +456,7 @@ $text['title_description-access_controls']['ru-ru'] = "Контроль дост
 $text['title_description-access_controls']['sv-se'] = "Åtkomstkontrollista kan tillåta eller neka intervall av IP-adresser.";
 $text['title_description-access_controls']['uk-ua'] = "Список контролю доступу може дозволити або заборонити діапазони IP-адрес.";
 $text['title_description-access_controls']['tr-tr'] = "Erişim kontrol listesi IP adres aralıklarına izin verebilir veya reddedebilir.";
-$text['title_description-access_controls']['zh-cn'] = "访问控制列表可以允许或拒绝 IP 地址范围。";
+$text['title_description-access_controls']['zh-cn'] = "访问控制列表用于允许或拒绝指定 IP 地址段的访问。";
 $text['title_description-access_controls']['ja-jp'] = "アクセス コントロール リストでは、IP アドレスの範囲を許可または拒否できます。";
 $text['title_description-access_controls']['ko-kr'] = "액세스 제어 목록은 IP 주소 범위를 허용하거나 거부할 수 있습니다.";
 
@@ -564,7 +564,7 @@ $text['description-node_cidr']['ru-ru'] = "Введите диапазон IP CI
 $text['description-node_cidr']['sv-se'] = "Ange IP CIDR sortimentet.";
 $text['description-node_cidr']['uk-ua'] = "Введіть діапазон IP-CIDR.";
 $text['description-node_cidr']['tr-tr'] = "IP CIDR aralığını girin.";
-$text['description-node_cidr']['zh-cn'] = "输入 IP CIDR 范围。";
+$text['description-node_cidr']['zh-cn'] = "以 CIDR 格式输入 IP 地址段。";
 $text['description-node_cidr']['ja-jp'] = "IP CIDR 範囲を入力します。";
 $text['description-node_cidr']['ko-kr'] = "IP CIDR 범위를 입력합니다.";
 
@@ -618,7 +618,7 @@ $text['description-access_control_description']['ru-ru'] = "Введите оп�
 $text['description-access_control_description']['sv-se'] = "Ange en beskrivning";
 $text['description-access_control_description']['uk-ua'] = "Введіть опис";
 $text['description-access_control_description']['tr-tr'] = "Açıklamayı girin";
-$text['description-access_control_description']['zh-cn'] = "输入描述";
+$text['description-access_control_description']['zh-cn'] = "输入说明。";
 $text['description-access_control_description']['ja-jp'] = "説明を入力してください";
 $text['description-access_control_description']['ko-kr'] = "설명을 입력하세요";
 
@@ -672,6 +672,10 @@ $text['description-access_control_export']['ru-ru'] = "Выберите поля
 $text['description-access_control_export']['sv-se'] = "Välj de fält du vill inkludera i exporten.";
 $text['description-access_control_export']['uk-ua'] = "Виберіть поля, які потрібно включити в експорт.";
 $text['description-access_control_export']['tr-tr'] = "Dışa aktarmaya dahil etmek istediğiniz alanları seçin.";
-$text['description-access_control_export']['zh-cn'] = "选择您希望包含在导出中的字段。";
+$text['description-access_control_export']['zh-cn'] = "选择要导出的字段。";
 $text['description-access_control_export']['ja-jp'] = "エクスポートに含めるフィールドを選択します。";
 $text['description-access_control_export']['ko-kr'] = "내보내기에 포함할 필드를 선택합니다.";
+
+$text['label-column_name']['en-us'] = "Column Name";
+$text['label-column_name']['en-gb'] = "Column Name";
+$text['label-column_name']['zh-cn'] = "列名";

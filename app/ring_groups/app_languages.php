@@ -50,7 +50,7 @@ $text['title-ring_group']['ru-ru'] = "Группа вызовов";
 $text['title-ring_group']['sv-se'] = "Ringgrupper";
 $text['title-ring_group']['uk-ua'] = "Групи";
 $text['title-ring_group']['tr-tr'] = "Yüzük Grubu";
-$text['title-ring_group']['zh-cn'] = "环组";
+$text['title-ring_group']['zh-cn'] = "振铃组";
 $text['title-ring_group']['ja-jp'] = "リンググループ";
 $text['title-ring_group']['ko-kr'] = "링 그룹";
 
@@ -77,7 +77,7 @@ $text['option-simultaneous']['ru-ru'] = "Одновременное";
 $text['option-simultaneous']['sv-se'] = "Samtidig";
 $text['option-simultaneous']['uk-ua'] = "Симулятор";
 $text['option-simultaneous']['tr-tr'] = "Eş zamanlı";
-$text['option-simultaneous']['zh-cn'] = "同时";
+$text['option-simultaneous']['zh-cn'] = "同时振铃";
 $text['option-simultaneous']['ja-jp'] = "同時に";
 $text['option-simultaneous']['ko-kr'] = "동시";
 
@@ -104,7 +104,7 @@ $text['option-sequence']['ru-ru'] = "Последовательность";
 $text['option-sequence']['sv-se'] = "I Ordning";
 $text['option-sequence']['uk-ua'] = "Послідовність";
 $text['option-sequence']['tr-tr'] = "Sekans";
-$text['option-sequence']['zh-cn'] = "顺序";
+$text['option-sequence']['zh-cn'] = "顺序振铃";
 $text['option-sequence']['ja-jp'] = "順序";
 $text['option-sequence']['ko-kr'] = "순서";
 
@@ -131,7 +131,7 @@ $text['option-rollover']['ru-ru'] = "Переходить";
 $text['option-rollover']['sv-se'] = "Revolver";
 $text['option-rollover']['uk-ua'] = "Рушники";
 $text['option-rollover']['tr-tr'] = "Yuvarlanmak";
-$text['option-rollover']['zh-cn'] = "滚下";
+$text['option-rollover']['zh-cn'] = "遇忙顺延";
 $text['option-rollover']['ja-jp'] = "転がる";
 $text['option-rollover']['ko-kr'] = "롤오버";
 
@@ -158,7 +158,7 @@ $text['option-random']['ru-ru'] = "Случайная";
 $text['option-random']['sv-se'] = "Slumpmässig";
 $text['option-random']['uk-ua'] = "Випадковий";
 $text['option-random']['tr-tr'] = "Rastgele";
-$text['option-random']['zh-cn'] = "随机的";
+$text['option-random']['zh-cn'] = "随机振铃";
 $text['option-random']['ja-jp'] = "ランダム";
 $text['option-random']['ko-kr'] = "무작위의";
 
@@ -185,7 +185,7 @@ $text['option-ptring']['ru-ru'] = "pt-ring";
 $text['option-ptring']['sv-se'] = "pt-ring";
 $text['option-ptring']['uk-ua'] = "pt-ring";
 $text['option-ptring']['tr-tr'] = "pt-ring";
-$text['option-ptring']['zh-cn'] = "pt环";
+$text['option-ptring']['zh-cn'] = "葡萄牙回铃音";
 $text['option-ptring']['ja-jp'] = "ptリング";
 $text['option-ptring']['ko-kr'] = "pt-링";
 
@@ -212,7 +212,7 @@ $text['option-itring']['ru-ru'] = "it-ring";
 $text['option-itring']['sv-se'] = "it-ring";
 $text['option-itring']['uk-ua'] = "it-ring";
 $text['option-itring']['tr-tr'] = "it-ring";
-$text['option-itring']['zh-cn'] = "戒指";
+$text['option-itring']['zh-cn'] = "意大利回铃音";
 $text['option-itring']['ja-jp'] = "それリング";
 $text['option-itring']['ko-kr'] = "잇링";
 
@@ -239,7 +239,7 @@ $text['option-frring']['ru-ru'] = "fr-ring";
 $text['option-frring']['sv-se'] = "fr-ring";
 $text['option-frring']['uk-ua'] = "fr-ring";
 $text['option-frring']['tr-tr'] = "fr-ring";
-$text['option-frring']['zh-cn'] = "弗林";
+$text['option-frring']['zh-cn'] = "法国回铃音";
 $text['option-frring']['ja-jp'] = "FRリング";
 $text['option-frring']['ko-kr'] = "프 링";
 
@@ -266,7 +266,7 @@ $text['option-dering']['ru-ru'] = "de-ring";
 $text['option-dering']['sv-se'] = "de-ring";
 $text['option-dering']['uk-ua'] = "de-ring";
 $text['option-dering']['tr-tr'] = "de-ring";
-$text['option-dering']['zh-cn'] = "戒指";
+$text['option-dering']['zh-cn'] = "德国回铃音";
 $text['option-dering']['ja-jp'] = "リング";
 $text['option-dering']['ko-kr'] = "반지";
 
@@ -293,7 +293,7 @@ $text['option-enterprise']['ru-ru'] = "Предприятие";
 $text['option-enterprise']['sv-se'] = "Företag";
 $text['option-enterprise']['uk-ua'] = "Підприємство";
 $text['option-enterprise']['tr-tr'] = "Girişim";
-$text['option-enterprise']['zh-cn'] = "企业";
+$text['option-enterprise']['zh-cn'] = "独立并行振铃（Enterprise）";
 $text['option-enterprise']['ja-jp'] = "企業";
 $text['option-enterprise']['ko-kr'] = "기업";
 
@@ -320,7 +320,7 @@ $text['option-enabled']['ru-ru'] = "Включено";
 $text['option-enabled']['sv-se'] = "Aktiverad";
 $text['option-enabled']['uk-ua'] = "Включено";
 $text['option-enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['option-enabled']['zh-cn'] = "启用";
+$text['option-enabled']['zh-cn'] = "已启用";
 $text['option-enabled']['ja-jp'] = "有効";
 $text['option-enabled']['ko-kr'] = "사용";
 
@@ -347,7 +347,7 @@ $text['option-disabled']['ru-ru'] = "Выключено";
 $text['option-disabled']['sv-se'] = "Avaktiverad";
 $text['option-disabled']['uk-ua'] = "Виключено";
 $text['option-disabled']['tr-tr'] = "Engelli";
-$text['option-disabled']['zh-cn'] = "残疾人";
+$text['option-disabled']['zh-cn'] = "已禁用";
 $text['option-disabled']['ja-jp'] = "無効";
 $text['option-disabled']['ko-kr'] = "장애가 있는";
 
@@ -374,7 +374,7 @@ $text['message-timeout_action']['ru-ru'] = "Пожалуйста, предост
 $text['message-timeout_action']['sv-se'] = "Ange: Timeout Åtgärd";
 $text['message-timeout_action']['uk-ua'] = "Будь ласка, заповніть форму";
 $text['message-timeout_action']['tr-tr'] = "Lütfen şunu belirtin: Zaman Aşımı Eylemi";
-$text['message-timeout_action']['zh-cn'] = "请提供：超时操作";
+$text['message-timeout_action']['zh-cn'] = "请选择超时操作。";
 $text['message-timeout_action']['ja-jp'] = "提供してください: タイムアウトアクション";
 $text['message-timeout_action']['ko-kr'] = "제공하십시오: 시간 초과 작업";
 
@@ -401,7 +401,7 @@ $text['message-call_timeout']['ru-ru'] = "Пожалуйста укажите: �
 $text['message-call_timeout']['sv-se'] = "Ange: Timeout";
 $text['message-call_timeout']['uk-ua'] = "Будь ласка, заповніть: Розклад";
 $text['message-call_timeout']['tr-tr'] = "Lütfen şunu sağlayın: Zaman aşımı";
-$text['message-call_timeout']['zh-cn'] = "请提供：超时";
+$text['message-call_timeout']['zh-cn'] = "请输入超时时间。";
 $text['message-call_timeout']['ja-jp'] = "提供してください: タイムアウト";
 $text['message-call_timeout']['ko-kr'] = "제공하십시오: 시간 초과";
 
@@ -428,7 +428,7 @@ $text['message-strategy']['ru-ru'] = "Пожалуйста укажите: Ст�
 $text['message-strategy']['sv-se'] = "Ange: Strategi";
 $text['message-strategy']['uk-ua'] = "Будь ласка, заповніть: Стратегія";
 $text['message-strategy']['tr-tr'] = "Lütfen sağlayın: Strateji";
-$text['message-strategy']['zh-cn'] = "请提供：策略";
+$text['message-strategy']['zh-cn'] = "请选择振铃策略。";
 $text['message-strategy']['ja-jp'] = "提供してください: 戦略";
 $text['message-strategy']['ko-kr'] = "제공하십시오: 전략";
 
@@ -455,7 +455,7 @@ $text['message-name']['ru-ru'] = "Пожалуйста укажите: Имя";
 $text['message-name']['sv-se'] = "Ange: Namn";
 $text['message-name']['uk-ua'] = "Будь ласка, заповніть: Ім'я";
 $text['message-name']['tr-tr'] = "Lütfen belirtin: Ad";
-$text['message-name']['zh-cn'] = "请提供：姓名";
+$text['message-name']['zh-cn'] = "请填写名称。";
 $text['message-name']['ja-jp'] = "入力してください: 名前";
 $text['message-name']['ko-kr'] = "제공하십시오: 이름";
 
@@ -482,7 +482,7 @@ $text['message-maximum_ring_groups']['ru-ru'] = "Максимальное кол
 $text['message-maximum_ring_groups']['sv-se'] = "Max Antal Ringgrupper:";
 $text['message-maximum_ring_groups']['uk-ua'] = "Максимальна кількість груп кільця:";
 $text['message-maximum_ring_groups']['tr-tr'] = "Maksimum Zil Grupları:";
-$text['message-maximum_ring_groups']['zh-cn'] = "最大振铃组数：";
+$text['message-maximum_ring_groups']['zh-cn'] = "振铃组数量上限：";
 $text['message-maximum_ring_groups']['ja-jp'] = "最大リンググループ数:";
 $text['message-maximum_ring_groups']['ko-kr'] = "최대 링 그룹:";
 
@@ -509,7 +509,7 @@ $text['message-enabled']['ru-ru'] = "Пожалуйста укажите: Вкл
 $text['message-enabled']['sv-se'] = "Ange: Aktiverad";
 $text['message-enabled']['uk-ua'] = "Будь ласка, заповніть: Увімкнути";
 $text['message-enabled']['tr-tr'] = "Lütfen şunu sağlayın: Etkin";
-$text['message-enabled']['zh-cn'] = "请提供：启用";
+$text['message-enabled']['zh-cn'] = "请选择是否启用。";
 $text['message-enabled']['ja-jp'] = "入力してください: 有効";
 $text['message-enabled']['ko-kr'] = "제공하십시오: 활성화됨";
 
@@ -617,7 +617,7 @@ $text['label-timeout_destination']['ru-ru'] = "Переадресация по �
 $text['label-timeout_destination']['sv-se'] = "Timeout Destination";
 $text['label-timeout_destination']['uk-ua'] = "Місце проведення";
 $text['label-timeout_destination']['tr-tr'] = "Zaman Aşımı Hedefi";
-$text['label-timeout_destination']['zh-cn'] = "超时目的地";
+$text['label-timeout_destination']['zh-cn'] = "退出操作";
 $text['label-timeout_destination']['ja-jp'] = "タイムアウト先";
 $text['label-timeout_destination']['ko-kr'] = "제한 시간 대상";
 
@@ -644,7 +644,7 @@ $text['label-call_timeout']['ru-ru'] = "Тайм-аут вызова";
 $text['label-call_timeout']['sv-se'] = "Call Timeout";
 $text['label-call_timeout']['uk-ua'] = "Час відправлення";
 $text['label-call_timeout']['tr-tr'] = "Arama Zaman Aşımı";
-$text['label-call_timeout']['zh-cn'] = "呼叫超时";
+$text['label-call_timeout']['zh-cn'] = "呼叫总超时时间";
 $text['label-call_timeout']['ja-jp'] = "通話タイムアウト";
 $text['label-call_timeout']['ko-kr'] = "통화 시간 초과";
 
@@ -671,7 +671,7 @@ $text['label-timeout']['ru-ru'] = "Тайм-аут";
 $text['label-timeout']['sv-se'] = "Tidsgräns";
 $text['label-timeout']['uk-ua'] = "Таймаут";
 $text['label-timeout']['tr-tr'] = "Zaman aşımı";
-$text['label-timeout']['zh-cn'] = "暂停";
+$text['label-timeout']['zh-cn'] = "超时时间";
 $text['label-timeout']['ja-jp'] = "タイムアウト";
 $text['label-timeout']['ko-kr'] = "타임아웃";
 
@@ -725,7 +725,7 @@ $text['label-strategy']['ru-ru'] = "Стратегия";
 $text['label-strategy']['sv-se'] = "Strategi";
 $text['label-strategy']['uk-ua'] = "Стратегія";
 $text['label-strategy']['tr-tr'] = "Strateji";
-$text['label-strategy']['zh-cn'] = "战略";
+$text['label-strategy']['zh-cn'] = "振铃策略";
 $text['label-strategy']['ja-jp'] = "ストラテジー";
 $text['label-strategy']['ko-kr'] = "전략";
 
@@ -752,7 +752,7 @@ $text['label-wait_announcement']['ru-ru'] = "Объявление ожидани
 $text['label-wait_announcement']['sv-se'] = "Väntmeddelande";
 $text['label-wait_announcement']['uk-ua'] = "Оголошення очікування";
 $text['label-wait_announcement']['tr-tr'] = "Bekleme Anonsu";
-$text['label-wait_announcement']['zh-cn'] = "等待公告";
+$text['label-wait_announcement']['zh-cn'] = "等候提示音";
 $text['label-wait_announcement']['ja-jp'] = "待機アナウンス";
 $text['label-wait_announcement']['ko-kr'] = "대기 안내";
 
@@ -779,7 +779,7 @@ $text['label-wait_interval']['ru-ru'] = "Интервал ожидания";
 $text['label-wait_interval']['sv-se'] = "Väntintervall";
 $text['label-wait_interval']['uk-ua'] = "Інтервал очікування";
 $text['label-wait_interval']['tr-tr'] = "Bekleme Aralığı";
-$text['label-wait_interval']['zh-cn'] = "等待间隔";
+$text['label-wait_interval']['zh-cn'] = "提示音间隔";
 $text['label-wait_interval']['ja-jp'] = "待機間隔";
 $text['label-wait_interval']['ko-kr'] = "대기 간격";
 
@@ -806,7 +806,7 @@ $text['label-ringback']['ru-ru'] = "Контроль посылки вызова
 $text['label-ringback']['sv-se'] = "Tillbakaringning";
 $text['label-ringback']['uk-ua'] = "Кільце назад";
 $text['label-ringback']['tr-tr'] = "Geri Çal";
-$text['label-ringback']['zh-cn'] = "回电";
+$text['label-ringback']['zh-cn'] = "回铃音";
 $text['label-ringback']['ja-jp'] = "リングバック";
 $text['label-ringback']['ko-kr'] = "링백";
 
@@ -833,7 +833,7 @@ $text['label-ring-group-extension']['ru-ru'] = "Группы вызовов вн
 $text['label-ring-group-extension']['sv-se'] = "Ringgrupp Anknytning";
 $text['label-ring-group-extension']['uk-ua'] = "Розширення групи з кільця";
 $text['label-ring-group-extension']['tr-tr'] = "Zil Grubu Uzantısı";
-$text['label-ring-group-extension']['zh-cn'] = "振铃组扩展";
+$text['label-ring-group-extension']['zh-cn'] = "振铃组分机号";
 $text['label-ring-group-extension']['ja-jp'] = "リンググループの拡張";
 $text['label-ring-group-extension']['ko-kr'] = "전화 수신 그룹 확장";
 
@@ -860,7 +860,7 @@ $text['label-ring-group']['ru-ru'] = "Группа вызовов";
 $text['label-ring-group']['sv-se'] = "Ringgrupp";
 $text['label-ring-group']['uk-ua'] = "Кільце Груп";
 $text['label-ring-group']['tr-tr'] = "Yüzük Grubu";
-$text['label-ring-group']['zh-cn'] = "环组";
+$text['label-ring-group']['zh-cn'] = "振铃组";
 $text['label-ring-group']['ja-jp'] = "リンググループ";
 $text['label-ring-group']['ko-kr'] = "링 그룹";
 
@@ -914,7 +914,7 @@ $text['label-ring_group_follow_me_enabled']['ru-ru'] = "Подписывайте
 $text['label-ring_group_follow_me_enabled']['sv-se'] = "Följ mig";
 $text['label-ring_group_follow_me_enabled']['uk-ua'] = "Слідуй за мною";
 $text['label-ring_group_follow_me_enabled']['tr-tr'] = "Beni takip et";
-$text['label-ring_group_follow_me_enabled']['zh-cn'] = "跟我来";
+$text['label-ring_group_follow_me_enabled']['zh-cn'] = "呼叫跟随";
 $text['label-ring_group_follow_me_enabled']['ja-jp'] = "フォローしてください";
 $text['label-ring_group_follow_me_enabled']['ko-kr'] = "나를 따르라";
 
@@ -968,7 +968,7 @@ $text['label-ring_group_forward']['ru-ru'] = "Передать далее";
 $text['label-ring_group_forward']['sv-se'] = "Ringgrupp framåt";
 $text['label-ring_group_forward']['uk-ua'] = "Переслати групу виклику";
 $text['label-ring_group_forward']['tr-tr'] = "Zil Grubu İlet";
-$text['label-ring_group_forward']['zh-cn'] = "振铃组转发";
+$text['label-ring_group_forward']['zh-cn'] = "振铃组呼叫转移";
 $text['label-ring_group_forward']['ja-jp'] = "リンググループ転送";
 $text['label-ring_group_forward']['ko-kr'] = "링 그룹 전달";
 
@@ -995,7 +995,7 @@ $text['label-ring_group_forward_toll_allow']['ru-ru'] = "Разрешение н
 $text['label-ring_group_forward_toll_allow']['sv-se'] = "Spedition Toll Allow";
 $text['label-ring_group_forward_toll_allow']['uk-ua'] = "експедиція";
 $text['label-ring_group_forward_toll_allow']['tr-tr'] = "İleri Geçiş Ücreti İzni";
-$text['label-ring_group_forward_toll_allow']['zh-cn'] = "前向通行费允许";
+$text['label-ring_group_forward_toll_allow']['zh-cn'] = "转移时的呼出权限";
 $text['label-ring_group_forward_toll_allow']['ja-jp'] = "転送料金許可";
 $text['label-ring_group_forward_toll_allow']['ko-kr'] = "앞으로 통행료 허용";
 
@@ -1022,7 +1022,7 @@ $text['label-forward_destination']['ru-ru'] = "Номер";
 $text['label-forward_destination']['sv-se'] = "Nummer";
 $text['label-forward_destination']['uk-ua'] = "Кількість";
 $text['label-forward_destination']['tr-tr'] = "Sayı";
-$text['label-forward_destination']['zh-cn'] = "数字";
+$text['label-forward_destination']['zh-cn'] = "号码";
 $text['label-forward_destination']['ja-jp'] = "番号";
 $text['label-forward_destination']['ko-kr'] = "숫자";
 
@@ -1049,7 +1049,7 @@ $text['label-extension']['ru-ru'] = "Внутренний номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення (Extention)";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -1103,7 +1103,7 @@ $text['label-duration']['ru-ru'] = "Продолжительность";
 $text['label-duration']['sv-se'] = "Samtalstid";
 $text['label-duration']['uk-ua'] = "Тривалість";
 $text['label-duration']['tr-tr'] = "Süre";
-$text['label-duration']['zh-cn'] = "期间";
+$text['label-duration']['zh-cn'] = "时长";
 $text['label-duration']['ja-jp'] = "間隔";
 $text['label-duration']['ko-kr'] = "지속";
 
@@ -1130,7 +1130,7 @@ $text['label-distinctive_ring']['ru-ru'] = "Отличительный вызо�
 $text['label-distinctive_ring']['sv-se'] = "Distinkt Ringning";
 $text['label-distinctive_ring']['uk-ua'] = "Дитинктивне кільце";
 $text['label-distinctive_ring']['tr-tr'] = "Ayırt Edici Yüzük";
-$text['label-distinctive_ring']['zh-cn'] = "特色戒指";
+$text['label-distinctive_ring']['zh-cn'] = "区别振铃";
 $text['label-distinctive_ring']['ja-jp'] = "特徴的なリング";
 $text['label-distinctive_ring']['ko-kr'] = "독특한 반지";
 
@@ -1157,7 +1157,7 @@ $text['label-active']['ru-ru'] = "Активные";
 $text['label-active']['sv-se'] = "Aktiv";
 $text['label-active']['uk-ua'] = "Активний";
 $text['label-active']['tr-tr'] = "Aktif";
-$text['label-active']['zh-cn'] = "积极的";
+$text['label-active']['zh-cn'] = "未转移";
 $text['label-active']['ja-jp'] = "アクティブ";
 $text['label-active']['ko-kr'] = "활동적인";
 
@@ -1211,7 +1211,7 @@ $text['label-destinations']['ru-ru'] = "Направления";
 $text['label-destinations']['sv-se'] = "Destinationer";
 $text['label-destinations']['uk-ua'] = "Номери";
 $text['label-destinations']['tr-tr'] = "Destinasyonlar";
-$text['label-destinations']['zh-cn'] = "目的地";
+$text['label-destinations']['zh-cn'] = "呼叫目的地";
 $text['label-destinations']['ja-jp'] = "目的地";
 $text['label-destinations']['ko-kr'] = "목적지";
 
@@ -1238,7 +1238,7 @@ $text['label-destination_timeout']['ru-ru'] = "Тайм-аут";
 $text['label-destination_timeout']['sv-se'] = "Tidsgräns";
 $text['label-destination_timeout']['uk-ua'] = "Таймаут";
 $text['label-destination_timeout']['tr-tr'] = "Zaman aşımı";
-$text['label-destination_timeout']['zh-cn'] = "暂停";
+$text['label-destination_timeout']['zh-cn'] = "振铃超时时间";
 $text['label-destination_timeout']['ja-jp'] = "タイムアウト";
 $text['label-destination_timeout']['ko-kr'] = "타임아웃";
 
@@ -1265,7 +1265,7 @@ $text['label-destination_enabled']['ru-ru'] = "Включено";
 $text['label-destination_enabled']['sv-se'] = "Aktiverad";
 $text['label-destination_enabled']['uk-ua'] = "Включено";
 $text['label-destination_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-destination_enabled']['zh-cn'] = "启用";
+$text['label-destination_enabled']['zh-cn'] = "已启用";
 $text['label-destination_enabled']['ja-jp'] = "有効";
 $text['label-destination_enabled']['ko-kr'] = "사용";
 
@@ -1319,7 +1319,7 @@ $text['label-destination_prompt_announce']['ru-ru'] = "Объявление";
 $text['label-destination_prompt_announce']['sv-se'] = "Meddela";
 $text['label-destination_prompt_announce']['uk-ua'] = "Оголошено";
 $text['label-destination_prompt_announce']['tr-tr'] = "Duyuru";
-$text['label-destination_prompt_announce']['zh-cn'] = "宣布";
+$text['label-destination_prompt_announce']['zh-cn'] = "播报";
 $text['label-destination_prompt_announce']['ja-jp'] = "発表";
 $text['label-destination_prompt_announce']['ko-kr'] = "발표하다";
 
@@ -1346,7 +1346,7 @@ $text['label-destination_prompt']['ru-ru'] = "Незамедлительный";
 $text['label-destination_prompt']['sv-se'] = "Verifiering";
 $text['label-destination_prompt']['uk-ua'] = "Промп";
 $text['label-destination_prompt']['tr-tr'] = "Çabuk";
-$text['label-destination_prompt']['zh-cn'] = "迅速的";
+$text['label-destination_prompt']['zh-cn'] = "提示";
 $text['label-destination_prompt']['ja-jp'] = "促す";
 $text['label-destination_prompt']['ko-kr'] = "즉각적인";
 
@@ -1373,7 +1373,7 @@ $text['label-destination_order']['ru-ru'] = "Приоритет";
 $text['label-destination_order']['sv-se'] = "Ordning";
 $text['label-destination_order']['uk-ua'] = "Порядок";
 $text['label-destination_order']['tr-tr'] = "Emir";
-$text['label-destination_order']['zh-cn'] = "命令";
+$text['label-destination_order']['zh-cn'] = "顺序";
 $text['label-destination_order']['ja-jp'] = "注文";
 $text['label-destination_order']['ko-kr'] = "주문하다";
 
@@ -1400,7 +1400,7 @@ $text['label-destination_number']['ru-ru'] = "Место назначения";
 $text['label-destination_number']['sv-se'] = "Destination";
 $text['label-destination_number']['uk-ua'] = "Номер";
 $text['label-destination_number']['tr-tr'] = "Varış noktası";
-$text['label-destination_number']['zh-cn'] = "目的地";
+$text['label-destination_number']['zh-cn'] = "目的号码";
 $text['label-destination_number']['ja-jp'] = "行き先";
 $text['label-destination_number']['ko-kr'] = "목적지";
 
@@ -1427,7 +1427,7 @@ $text['label-destination_description']['ru-ru'] = "Описание";
 $text['label-destination_description']['sv-se'] = "Beskrivning";
 $text['label-destination_description']['tr-tr'] = "Tanım";
 $text['label-destination_description']['uk-ua'] = "Опис";
-$text['label-destination_description']['zh-cn'] = "描述";
+$text['label-destination_description']['zh-cn'] = "说明";
 $text['label-destination_description']['ja-jp'] = "説明";
 $text['label-destination_description']['ko-kr'] = "설명";
 
@@ -1508,7 +1508,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Context";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -1560,7 +1560,7 @@ $text['description-ring_group_exit_key']['ro-ro'] = "Definiți o cheie pentru a 
 $text['description-ring_group_exit_key']['ru-ru'] = "Определите клавишу для отправки вызова на выходное действие.";
 $text['description-ring_group_exit_key']['sv-se'] = "Definiera en tangent att skicka anropet till utgångsåtgärden.";
 $text['description-ring_group_exit_key']['uk-ua'] = "Задайте клавішу для відправки зв'язку до дії виходу.";
-$text['description-ring_group_exit_key']['zh-cn'] = "定义一个键来发送呼叫到退出动作.";
+$text['description-ring_group_exit_key']['zh-cn'] = "指定按下后执行退出操作的按键。";
 $text['description-ring_group_exit_key']['ja-jp'] = "呼び出しを退出アクションに送るためのキーを定義します。";
 $text['description-ring_group_exit_key']['ko-kr'] = "이동을 위한 키를 정의합니다.";
 
@@ -1587,7 +1587,7 @@ $text['label-cid-number-prefix']['ru-ru'] = "CID номер префикса";
 $text['label-cid-number-prefix']['sv-se'] = "Nummerpresentation";
 $text['label-cid-number-prefix']['uk-ua'] = "Caller ID Номер";
 $text['label-cid-number-prefix']['tr-tr'] = "CID Numarası Öneki";
-$text['label-cid-number-prefix']['zh-cn'] = "CID 号码前缀";
+$text['label-cid-number-prefix']['zh-cn'] = "主叫号码前缀";
 $text['label-cid-number-prefix']['ja-jp'] = "CID 番号プレフィックス";
 $text['label-cid-number-prefix']['ko-kr'] = "CID 번호 접두사";
 
@@ -1614,7 +1614,7 @@ $text['label-cid-name-prefix']['ru-ru'] = "CID Имя префикса";
 $text['label-cid-name-prefix']['sv-se'] = "Namnpresentation";
 $text['label-cid-name-prefix']['uk-ua'] = "Caller ID Ім’я";
 $text['label-cid-name-prefix']['tr-tr'] = "Müşteri Kimliği Adı Öneki";
-$text['label-cid-name-prefix']['zh-cn'] = "CID 名称前缀";
+$text['label-cid-name-prefix']['zh-cn'] = "主叫名称前缀";
 $text['label-cid-name-prefix']['ja-jp'] = "CID 名のプレフィックス";
 $text['label-cid-name-prefix']['ko-kr'] = "CID 이름 접두사";
 
@@ -1641,7 +1641,7 @@ $text['label-ring_group_call_screen_enabled']['ru-ru'] = "Экран вызов�
 $text['label-ring_group_call_screen_enabled']['sv-se'] = "Call Screen";
 $text['label-ring_group_call_screen_enabled']['uk-ua'] = "Дзвоните до екрану";
 $text['label-ring_group_call_screen_enabled']['tr-tr'] = "Arama Ekranı";
-$text['label-ring_group_call_screen_enabled']['zh-cn'] = "呼叫屏幕";
+$text['label-ring_group_call_screen_enabled']['zh-cn'] = "呼叫筛选";
 $text['label-ring_group_call_screen_enabled']['ja-jp'] = "通話画面";
 $text['label-ring_group_call_screen_enabled']['ko-kr'] = "화면 호출";
 
@@ -1695,7 +1695,7 @@ $text['label-forwarding']['ru-ru'] = "Переадресация";
 $text['label-forwarding']['sv-se'] = "Vidarekoppla";
 $text['label-forwarding']['uk-ua'] = "Переадресація";
 $text['label-forwarding']['tr-tr'] = "Yönlendirme";
-$text['label-forwarding']['zh-cn'] = "转发";
+$text['label-forwarding']['zh-cn'] = "已转移";
 $text['label-forwarding']['ja-jp'] = "転送";
 $text['label-forwarding']['ko-kr'] = "전송";
 
@@ -1722,7 +1722,7 @@ $text['label-new']['ru-ru'] = "Новый";
 $text['label-new']['sv-se'] = "Nytt";
 $text['label-new']['uk-ua'] = "Нові";
 $text['label-new']['tr-tr'] = "Yeni";
-$text['label-new']['zh-cn'] = "新的";
+$text['label-new']['zh-cn'] = "新建";
 $text['label-new']['ja-jp'] = "新しい";
 $text['label-new']['ko-kr'] = "새로운";
 
@@ -1749,7 +1749,7 @@ $text['label-text_to_speech']['ru-ru'] = "Синтез речи";
 $text['label-text_to_speech']['sv-se'] = "Text till tal";
 $text['label-text_to_speech']['uk-ua'] = "Синтез мови";
 $text['label-text_to_speech']['tr-tr'] = "Metinden Konuşmaya";
-$text['label-text_to_speech']['zh-cn'] = "文字转语音";
+$text['label-text_to_speech']['zh-cn'] = "语音合成（TTS）";
 $text['label-text_to_speech']['ja-jp'] = "テキスト読み上げ";
 $text['label-text_to_speech']['ko-kr'] = "텍스트 음성 변환";
 
@@ -1775,7 +1775,7 @@ $text['label-message']['ro-ro'] = "Mesaj";
 $text['label-message']['ru-ru'] = "Сообщение";
 $text['label-message']['sv-se'] = "Meddelande";
 $text['label-message']['uk-ua'] = "Повідомлення";
-$text['label-message']['zh-cn'] = "信息";
+$text['label-message']['zh-cn'] = "朗读文本";
 $text['label-message']['ja-jp'] = "メッセージ";
 $text['label-message']['ko-kr'] = "메시지";
 
@@ -1802,7 +1802,7 @@ $text['label-speed']['ru-ru'] = "Скорость";
 $text['label-speed']['sv-se'] = "Hastighet";
 $text['label-speed']['uk-ua'] = "Швидкість";
 $text['label-speed']['tr-tr'] = "Hız";
-$text['label-speed']['zh-cn'] = "速度";
+$text['label-speed']['zh-cn'] = "语速";
 $text['label-speed']['ja-jp'] = "速度";
 $text['label-speed']['ko-kr'] = "속도";
 
@@ -1829,7 +1829,7 @@ $text['label-voice']['ru-ru'] = "Голос";
 $text['label-voice']['sv-se'] = "Röst";
 $text['label-voice']['uk-ua'] = "Голос";
 $text['label-voice']['tr-tr'] = "Ses";
-$text['label-voice']['zh-cn'] = "嗓音";
+$text['label-voice']['zh-cn'] = "音色";
 $text['label-voice']['ja-jp'] = "声";
 $text['label-voice']['ko-kr'] = "목소리";
 
@@ -1883,7 +1883,7 @@ $text['header-ring-group-forward']['ru-ru'] = "Перенаправление г
 $text['header-ring-group-forward']['sv-se'] = "Ringgrupp Vidarekoppling";
 $text['header-ring-group-forward']['uk-ua'] = "Кільцева група";
 $text['header-ring-group-forward']['tr-tr'] = "Zil Grubu İlet";
-$text['header-ring-group-forward']['zh-cn'] = "振铃组转发";
+$text['header-ring-group-forward']['zh-cn'] = "振铃组呼叫转移";
 $text['header-ring-group-forward']['ja-jp'] = "リンググループ転送";
 $text['header-ring-group-forward']['ko-kr'] = "링 그룹 전달";
 
@@ -1910,7 +1910,7 @@ $text['header-description']['ru-ru'] = "Описание";
 $text['header-description']['sv-se'] = "Beskrivning";
 $text['header-description']['tr-tr'] = "Tanım";
 $text['header-description']['uk-ua'] = "Опис";
-$text['header-description']['zh-cn'] = "描述";
+$text['header-description']['zh-cn'] = "说明";
 $text['header-description']['ja-jp'] = "説明";
 $text['header-description']['ko-kr'] = "설명";
 
@@ -1937,7 +1937,7 @@ $text['description-user_list']['ru-ru'] = "Назначьте пользоват
 $text['description-user_list']['sv-se'] = "Tilldela användare till denna ringgrupp.";
 $text['description-user_list']['uk-ua'] = "Захищаючи користувачів, призначених для цієї групи.";
 $text['description-user_list']['tr-tr'] = "Bu zil grubuna atanan kullanıcıları tanımlayın.";
-$text['description-user_list']['zh-cn'] = "定义分配给该响铃组的用户。";
+$text['description-user_list']['zh-cn'] = "指定此振铃组的用户。";
 $text['description-user_list']['ja-jp'] = "この呼び出しグループに割り当てられるユーザーを定義します。";
 $text['description-user_list']['ko-kr'] = "이 전화 수신 그룹에 할당된 사용자를 정의합니다.";
 
@@ -1964,7 +1964,7 @@ $text['description-timeout_destination']['ru-ru'] = "Выберите целев
 $text['description-timeout_destination']['sv-se'] = "Välj timeoutmål för denna ringgrupp.";
 $text['description-timeout_destination']['uk-ua'] = "Оберіть ціль таймауту для цієї групи дзвінків.";
 $text['description-timeout_destination']['tr-tr'] = "Bu halka grubu için timeout hedefini seçin.";
-$text['description-timeout_destination']['zh-cn'] = "选择此环组的超时目标.";
+$text['description-timeout_destination']['zh-cn'] = "选择此振铃组的退出操作。";
 $text['description-timeout_destination']['ja-jp'] = "このリンググループのタイムアウト先を選択します。";
 $text['description-timeout_destination']['ko-kr'] = "이 루프 그룹의 타임아웃 대상 선택";
 
@@ -1991,7 +1991,7 @@ $text['description-call_timeout']['ru-ru'] = "Введите общее врем
 $text['description-call_timeout']['sv-se'] = "Ange den totala samtals timeout tiden i sekunder.";
 $text['description-call_timeout']['uk-ua'] = "Введіть загальний час очікування виклику в секундах";
 $text['description-call_timeout']['tr-tr'] = "Toplam arama zaman aşımını saniye cinsinden girin";
-$text['description-call_timeout']['zh-cn'] = "输入以秒为单位的总调用超时";
+$text['description-call_timeout']['zh-cn'] = "输入呼叫总超时时间，单位为秒。";
 $text['description-call_timeout']['ja-jp'] = "合計通話タイムアウトを秒単位で入力します";
 $text['description-call_timeout']['ko-kr'] = "총 통화 제한 시간을 초 단위로 입력합니다.";
 
@@ -2018,7 +2018,7 @@ $text['description-strategy']['ru-ru'] = "Выберите стратегию в
 $text['description-strategy']['sv-se'] = "Välj strategi för ringflöde.";
 $text['description-strategy']['uk-ua'] = "Виберіть стратегію кільця.";
 $text['description-strategy']['tr-tr'] = "Zil stratejisini seçin.";
-$text['description-strategy']['zh-cn'] = "选择响铃策略。";
+$text['description-strategy']['zh-cn'] = "选择振铃策略。";
 $text['description-strategy']['ja-jp'] = "リング戦略を選択します。";
 $text['description-strategy']['ko-kr'] = "링 전략을 선택합니다.";
 
@@ -2045,7 +2045,7 @@ $text['description-wait_announcement']['ru-ru'] = "Выберите аудиоф
 $text['description-wait_announcement']['sv-se'] = "Välj en ljudfil som ska spelas upp som meddelande under väntetiden.";
 $text['description-wait_announcement']['uk-ua'] = "Виберіть аудіофайл, який відтворюватиметься як оголошення під час очікування.";
 $text['description-wait_announcement']['tr-tr'] = "Bekleme sırasında anons olarak çalınacak bir ses dosyası seçin.";
-$text['description-wait_announcement']['zh-cn'] = "选择一个音频文件，在等待时作为公告播放。";
+$text['description-wait_announcement']['zh-cn'] = "选择等候时要播放的提示音文件。";
 $text['description-wait_announcement']['ja-jp'] = "待機中にアナウンスとして再生する音声ファイルを選択します。";
 $text['description-wait_announcement']['ko-kr'] = "대기 중 안내 방송으로 재생할 오디오 파일을 선택하세요.";
 
@@ -2072,7 +2072,7 @@ $text['description-wait_interval']['ru-ru'] = "Интервал в секунд�
 $text['description-wait_interval']['sv-se'] = "Intervall i sekunder mellan uppspelningarna av meddelandet.";
 $text['description-wait_interval']['uk-ua'] = "Інтервал у секундах між відтвореннями оголошення.";
 $text['description-wait_interval']['tr-tr'] = "Anons çalmaları arasındaki saniye cinsinden aralık.";
-$text['description-wait_interval']['zh-cn'] = "公告播放之间的间隔秒数。";
+$text['description-wait_interval']['zh-cn'] = "输入两次播放提示音之间的间隔，单位为秒。留空时使用 30 秒。";
 $text['description-wait_interval']['ja-jp'] = "アナウンス再生間の秒数です。";
 $text['description-wait_interval']['ko-kr'] = "안내 방송 재생 사이의 간격(초)입니다.";
 
@@ -2099,7 +2099,7 @@ $text['description-skip_active']['ru-ru'] = "Сбросить активные �
 $text['description-skip_active']['sv-se'] = "Hoppa över destinationer med aktiva samtal.";
 $text['description-skip_active']['uk-ua'] = "Відправлення маршрутів з активними дзвінками.";
 $text['description-skip_active']['tr-tr'] = "Etkin aramaların olduğu hedefleri atlayın.";
-$text['description-skip_active']['zh-cn'] = "跳过有活动呼叫的目的地。";
+$text['description-skip_active']['zh-cn'] = "跳过正在通话的目的地。";
 $text['description-skip_active']['ja-jp'] = "アクティブな通話がある宛先をスキップします。";
 $text['description-skip_active']['ko-kr'] = "활성 통화가 있는 대상을 건너뜁니다.";
 
@@ -2126,7 +2126,7 @@ $text['description-ringback']['ru-ru'] = "Определяет, что буде�
 $text['description-ringback']['sv-se'] = "Definierar vad inringande hör under tiden som samtalet kopplas fram till destinationen.";
 $text['description-ringback']['uk-ua'] = "Захищаючи те, що дзвоник почнеться в той час як називається пункт призначення.";
 $text['description-ringback']['tr-tr'] = "Hedef aranırken arayanın ne duyacağını tanımlar.";
-$text['description-ringback']['zh-cn'] = "定义呼叫目的地时呼叫者将听到的内容。";
+$text['description-ringback']['zh-cn'] = "设置等待被叫方应答时主叫方听到的声音。";
 $text['description-ringback']['ja-jp'] = "宛先への通話中に発信者に聞こえる内容を定義します。";
 $text['description-ringback']['ko-kr'] = "목적지가 호출되는 동안 발신자가 듣게 될 내용을 정의합니다.";
 
@@ -2153,7 +2153,7 @@ $text['description-ring-group-forward']['ru-ru'] = "Переадресация �
 $text['description-ring-group-forward']['sv-se'] = "Vidarekoppla samtal till en alternativ destination för anknytning.";
 $text['description-ring-group-forward']['uk-ua'] = "Перенаправлення під назвою Ring Group в альтернативне місце призначення.";
 $text['description-ring-group-forward']['tr-tr'] = "Aranan bir Zil Grubunu alternatif bir hedefe iletin.";
-$text['description-ring-group-forward']['zh-cn'] = "将被叫振铃组转移到备用目的地。";
+$text['description-ring-group-forward']['zh-cn'] = "将呼入振铃组的电话转移至备用目的地。";
 $text['description-ring-group-forward']['ja-jp'] = "着信したリング グループを別の宛先に転送します。";
 $text['description-ring-group-forward']['ko-kr'] = "착신 전화 수신 그룹을 다른 대상으로 착신 전환합니다.";
 
@@ -2207,7 +2207,7 @@ $text['description-ring_group_call_screen_enabled']['ru-ru'] = "Укажите, 
 $text['description-ring_group_call_screen_enabled']['sv-se'] = "Välj om du vill aktivera eller inaktivera call screening.";
 $text['description-ring_group_call_screen_enabled']['uk-ua'] = "Виберіть, чи ввімкнути або вимкнути екранування дзвінків.";
 $text['description-ring_group_call_screen_enabled']['tr-tr'] = "Çağrı filtrelemeyi etkinleştirmeyi veya devre dışı bırakmayı seçin.";
-$text['description-ring_group_call_screen_enabled']['zh-cn'] = "选择是启用还是禁用呼叫筛选。";
+$text['description-ring_group_call_screen_enabled']['zh-cn'] = "选择是否启用呼叫筛选。";
 $text['description-ring_group_call_screen_enabled']['ja-jp'] = "通話スクリーニングを有効にするか無効にするかを選択します。";
 $text['description-ring_group_call_screen_enabled']['ko-kr'] = "통화 선택을 활성화할지 비활성화할지 선택합니다.";
 
@@ -2234,7 +2234,7 @@ $text['description-ring_group_call_forward_enabled']['ru-ru'] = "Выберит�
 $text['description-ring_group_call_forward_enabled']['sv-se'] = "Välj att följa en ringgruppsdestinations vidarekoppling.";
 $text['description-ring_group_call_forward_enabled']['uk-ua'] = "Виберіть переадресацію виклику групи виклику.";
 $text['description-ring_group_call_forward_enabled']['tr-tr'] = "Bir zil grubu hedefinin çağrı yönlendirmesini takip etmeyi seçin.";
-$text['description-ring_group_call_forward_enabled']['zh-cn'] = "选择跟随振铃组目的地的呼叫前转。";
+$text['description-ring_group_call_forward_enabled']['zh-cn'] = "选择是否按振铃组目的地的呼叫转移设置处理来电。";
 $text['description-ring_group_call_forward_enabled']['ja-jp'] = "呼び出しグループ宛先のコール転送に従うことを選択します。";
 $text['description-ring_group_call_forward_enabled']['ko-kr'] = "전화 수신 그룹 대상의 착신 전환을 따르도록 선택합니다.";
 
@@ -2261,7 +2261,7 @@ $text['description-ring_group_follow_me_enabled']['ru-ru'] = "Выберите �
 $text['description-ring_group_follow_me_enabled']['sv-se'] = "Välj att följa en ringgrupps destinations följ mig.";
 $text['description-ring_group_follow_me_enabled']['uk-ua'] = "Оберіть, щоб стежити за призначенням групи дзвінка, стежити за мною.";
 $text['description-ring_group_follow_me_enabled']['tr-tr'] = "Bir zil grubu hedefini takip etmeyi seçin, beni takip et.";
-$text['description-ring_group_follow_me_enabled']['zh-cn'] = "选择跟随响铃组目的地的跟随我。";
+$text['description-ring_group_follow_me_enabled']['zh-cn'] = "选择是否按振铃组目的地的呼叫跟随设置处理来电。";
 $text['description-ring_group_follow_me_enabled']['ja-jp'] = "着信グループ宛先のフォローミーを選択します。";
 $text['description-ring_group_follow_me_enabled']['ko-kr'] = "전화 수신 그룹 대상의 팔로우 나를 팔로우하도록 선택합니다.";
 
@@ -2288,7 +2288,7 @@ $text['description-missed_call']['ru-ru'] = "Выберите тип уведо�
 $text['description-missed_call']['sv-se'] = "Välj typ anmälan, och ange lämplig destination.";
 $text['description-missed_call']['uk-ua'] = "Виберіть тип повідомлення, і ввести відповідний пункт призначення.";
 $text['description-missed_call']['tr-tr'] = "Bildirim türünü seçin ve uygun hedefi girin.";
-$text['description-missed_call']['zh-cn'] = "选择通知类型，并输入适当的目的地。";
+$text['description-missed_call']['zh-cn'] = "选择通知类型，并输入相应的接收地址。";
 $text['description-missed_call']['ja-jp'] = "通知の種類を選択し、適切な宛先を入力します。";
 $text['description-missed_call']['ko-kr'] = "알림 유형을 선택하고 적절한 대상을 입력합니다.";
 
@@ -2315,7 +2315,7 @@ $text['description-extension']['ru-ru'] = "Введите номер внутр�
 $text['description-extension']['sv-se'] = "Ange anknytningsnumret.";
 $text['description-extension']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-extension']['tr-tr'] = "Dahili numarayı girin.";
-$text['description-extension']['zh-cn'] = "输入分机号码。";
+$text['description-extension']['zh-cn'] = "输入分机号。";
 $text['description-extension']['ja-jp'] = "内線番号を入力します。";
 $text['description-extension']['ko-kr'] = "내선번호를 입력하세요.";
 
@@ -2369,7 +2369,7 @@ $text['description-enabled']['ru-ru'] = "Установите статус эт�
 $text['description-enabled']['sv-se'] = "Ange status på denna ringgrupp.";
 $text['description-enabled']['uk-ua'] = "Встановити статус даної кільцевої групи.";
 $text['description-enabled']['tr-tr'] = "Bu zil grubunun durumunu ayarlayın.";
-$text['description-enabled']['zh-cn'] = "设置该振铃组的状态。";
+$text['description-enabled']['zh-cn'] = "设置振铃组的启用状态。";
 $text['description-enabled']['ja-jp'] = "この着信グループのステータスを設定します。";
 $text['description-enabled']['ko-kr'] = "이 전화 수신 그룹의 상태를 설정하세요.";
 
@@ -2396,7 +2396,7 @@ $text['description-distinctive_ring']['ru-ru'] = "Выберите параме�
 $text['description-distinctive_ring']['sv-se'] = "Välj ett ljud för den distinkta ringningen.";
 $text['description-distinctive_ring']['uk-ua'] = "Виберіть звук для відмінного кільця.";
 $text['description-distinctive_ring']['tr-tr'] = "Ayırt edici bir zil sesi için bir ses seçin.";
-$text['description-distinctive_ring']['zh-cn'] = "为独特的铃声选择一种声音。";
+$text['description-distinctive_ring']['zh-cn'] = "选择区别振铃使用的铃声。";
 $text['description-distinctive_ring']['ja-jp'] = "特徴的な呼び出し音を選択します。";
 $text['description-distinctive_ring']['ko-kr'] = "독특한 벨소리에 대한 사운드를 선택합니다.";
 
@@ -2423,7 +2423,7 @@ $text['description-destinations']['ru-ru'] = "Добавьте адресато�
 $text['description-destinations']['sv-se'] = "Lägg till destinationer och parametrar till ringgruppen.";
 $text['description-destinations']['uk-ua'] = "Вхідні номери можуть бути таких типів: DID/DDI, DNIS або Alias  для вхідних дзвінків";
 $text['description-destinations']['tr-tr'] = "Zil grubuna hedefleri ve parametreleri ekleyin.";
-$text['description-destinations']['zh-cn'] = "将目的地和参数添加到响铃组。";
+$text['description-destinations']['zh-cn'] = "为振铃组添加目的地并设置参数。";
 $text['description-destinations']['ja-jp'] = "宛先とパラメータを呼び出しグループに追加します。";
 $text['description-destinations']['ko-kr'] = "전화 수신 그룹에 대상 및 매개변수를 추가합니다.";
 
@@ -2450,7 +2450,7 @@ $text['description-caller_id_name']['ru-ru'] = "Установите идент�
 $text['description-caller_id_name']['sv-se'] = "Ställ in caller ID-namnet för utgående externa samtal.";
 $text['description-caller_id_name']['uk-ua'] = "Введіть ім'я ідентифікатора абонента для вихідних зовнішніх дзвінків.";
 $text['description-caller_id_name']['tr-tr'] = "Giden harici aramalar için arayan kimliği adını ayarlayın.";
-$text['description-caller_id_name']['zh-cn'] = "设置呼出外部电话的来电显示名称。";
+$text['description-caller_id_name']['zh-cn'] = "设置呼叫外部号码时使用的主叫名称。";
 $text['description-caller_id_name']['ja-jp'] = "発信外部通話の発信者 ID 名を設定します。";
 $text['description-caller_id_name']['ko-kr'] = "아웃바운드 외부 통화에 대한 발신자 ID 이름을 설정합니다.";
 
@@ -2477,7 +2477,7 @@ $text['description-caller_id_number']['ru-ru'] = "Установить иден�
 $text['description-caller_id_number']['sv-se'] = "Ställ in caller-ID-numret för utgående externa samtal.";
 $text['description-caller_id_number']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-caller_id_number']['tr-tr'] = "Giden harici aramalar için arayanın kimlik numarasını ayarlayın.";
-$text['description-caller_id_number']['zh-cn'] = "设置外线呼出的来电显示号码。";
+$text['description-caller_id_number']['zh-cn'] = "设置呼叫外部号码时使用的主叫号码。";
 $text['description-caller_id_number']['ja-jp'] = "発信外線通話の発信者番号を設定します。";
 $text['description-caller_id_number']['ko-kr'] = "아웃바운드 외부 통화에 대한 발신자 ID 번호를 설정합니다.";
 
@@ -2504,7 +2504,7 @@ $text['description-cid-number-prefix']['ru-ru'] = "Установите преф
 $text['description-cid-number-prefix']['sv-se'] = "Ange nummerpresentation prefix.";
 $text['description-cid-number-prefix']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-cid-number-prefix']['tr-tr'] = "Arayanın kimlik numarasına bir önek ayarlayın.";
-$text['description-cid-number-prefix']['zh-cn'] = "在来电显示号码上设置前缀。";
+$text['description-cid-number-prefix']['zh-cn'] = "为主叫号码设置前缀。";
 $text['description-cid-number-prefix']['ja-jp'] = "発信者番号にプレフィックスを設定します。";
 $text['description-cid-number-prefix']['ko-kr'] = "발신자 ID 번호에 접두사를 설정합니다.";
 
@@ -2531,7 +2531,7 @@ $text['description-cid-name-prefix']['ru-ru'] = "Задайте префикс �
 $text['description-cid-name-prefix']['sv-se'] = "Ange namnpresentation prefix.";
 $text['description-cid-name-prefix']['uk-ua'] = "Встановіть префікс на ім'я ідентифікатора абонента.";
 $text['description-cid-name-prefix']['tr-tr'] = "Arayanın kimliği adına bir önek ayarlayın.";
-$text['description-cid-name-prefix']['zh-cn'] = "在来电显示名称上设置前缀。";
+$text['description-cid-name-prefix']['zh-cn'] = "为主叫名称设置前缀。";
 $text['description-cid-name-prefix']['ja-jp'] = "発信者ID名にプレフィックスを設定します。";
 $text['description-cid-name-prefix']['ko-kr'] = "발신자 ID 이름에 접두사를 설정합니다.";
 
@@ -2558,7 +2558,7 @@ $text['description']['ru-ru'] = "Группа вызовов - это набор
 $text['description']['sv-se'] = "En ringgrupp är en uppsättning av destinationer som kan anropas med en ringstrategi.";
 $text['description']['uk-ua'] = "Редагування інформації облікового запису";
 $text['description']['tr-tr'] = "Zil grubu, zil stratejisiyle çağrılabilen bir dizi hedeftir.";
-$text['description']['zh-cn'] = "响铃组是一组可以用响铃策略调用的目的地。";
+$text['description']['zh-cn'] = "振铃组包含多个目的地，系统按指定的振铃策略呼叫这些目的地。";
 $text['description']['ja-jp'] = "リング グループは、リング戦略で呼び出すことができる宛先のセットです。";
 $text['description']['ko-kr'] = "링 그룹은 링 전략으로 호출할 수 있는 대상 집합입니다.";
 
@@ -2585,7 +2585,7 @@ $text['description-ring_group_forward_toll_allow']['ru-ru'] = "Разрешен�
 $text['description-ring_group_forward_toll_allow']['sv-se'] = "Ring grupp vidarebefordran vägtull tillåter.";
 $text['description-ring_group_forward_toll_allow']['uk-ua'] = "Плата за групову переадресацію виклику дозволена.";
 $text['description-ring_group_forward_toll_allow']['tr-tr'] = "Zil grubu yönlendirme geçiş ücretine izin verilir.";
-$text['description-ring_group_forward_toll_allow']['zh-cn'] = "环组转接话费允许。";
+$text['description-ring_group_forward_toll_allow']['zh-cn'] = "振铃组转移呼叫时使用的呼出权限。";
 $text['description-ring_group_forward_toll_allow']['ja-jp'] = "リング グループ転送料金が許可されます。";
 $text['description-ring_group_forward_toll_allow']['ko-kr'] = "전화 수신 그룹 전달 요금이 허용됩니다.";
 
@@ -2616,3 +2616,6 @@ $text['button-view_all']['zh-cn'] = "查看全部";
 $text['button-view_all']['ja-jp'] = "すべて見る";
 $text['button-view_all']['ko-kr'] = "모두보기";
 
+$text['header-ring_group_forward']['en-us'] = "Ring Group Forward";
+$text['header-ring_group_forward']['en-gb'] = "Ring Group Forward";
+$text['header-ring_group_forward']['zh-cn'] = "振铃组呼叫转移";

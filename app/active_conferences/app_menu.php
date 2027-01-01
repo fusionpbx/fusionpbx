@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Конференции Активные";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Aktiva Konferenser";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Активні конференції";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "活动会议";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "当前会议";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "アクティブな会議";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "활성 회의";
 	$apps[$x]['menu'][$y]['uuid'] = "b3cdd852-1382-4d7f-9676-f25b133971f2";

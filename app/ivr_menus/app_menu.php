@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Knappvalsmeny";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Відео Кошик";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "IVR Menüleri";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "IVR 菜单";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "交互式话音应答（IVR）菜单";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "IVR メニュー";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "IVR 메뉴";
 	$apps[$x]['menu'][$y]['uuid'] = "72259497-a67b-e5aa-cac2-0f2dcef16308";

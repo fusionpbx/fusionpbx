@@ -23,7 +23,7 @@ $text['title-email_templates']['ru-ru'] = "Email шаблоны";
 $text['title-email_templates']['sv-se'] = "E-postmallar";
 $text['title-email_templates']['uk-ua'] = "Шаблони електронної пошти";
 $text['title-email_templates']['tr-tr'] = "E-posta Şablonları";
-$text['title-email_templates']['zh-cn'] = "电子邮件模板";
+$text['title-email_templates']['zh-cn'] = "邮件模板";
 $text['title-email_templates']['ja-jp'] = "メール テンプレート";
 $text['title-email_templates']['ko-kr'] = "이메일 템플릿";
 
@@ -50,7 +50,7 @@ $text['title-email_template']['ru-ru'] = "Email шаблон";
 $text['title-email_template']['sv-se'] = "E-post mall";
 $text['title-email_template']['uk-ua'] = "Шаблон електронної пошти";
 $text['title-email_template']['tr-tr'] = "E-posta şablonu";
-$text['title-email_template']['zh-cn'] = "电子邮件模板";
+$text['title-email_template']['zh-cn'] = "邮件模板";
 $text['title-email_template']['ja-jp'] = "メールテンプレート";
 $text['title-email_template']['ko-kr'] = "이메일 템플릿";
 
@@ -77,7 +77,7 @@ $text['title_description-email_template']['ru-ru'] = "Определение и 
 $text['title_description-email_template']['sv-se'] = "Definiera och hantera dynamiska mallar som används för systemgenererade utgående e-postmeddelanden.";
 $text['title_description-email_template']['uk-ua'] = "Визначте та управляти динамічними шаблонами, які використовуються для системи, створених для вихідних електронних листів.";
 $text['title_description-email_template']['tr-tr'] = "Sistem tarafından oluşturulan giden e-postalar için kullanılan dinamik şablonları tanımlayın ve yönetin.";
-$text['title_description-email_template']['zh-cn'] = "定义和管理用于系统生成的出站电子邮件的动态模板。";
+$text['title_description-email_template']['zh-cn'] = "创建和管理系统自动发送邮件时使用的动态模板。";
 $text['title_description-email_template']['ja-jp'] = "システム生成のアウトバウンド電子メールに使用される動的テンプレートを定義および管理します。";
 $text['title_description-email_template']['ko-kr'] = "시스템 생성 아웃바운드 이메일에 사용되는 동적 템플릿을 정의하고 관리합니다.";
 
@@ -131,7 +131,7 @@ $text['description-template_language']['ru-ru'] = "Введите язык.";
 $text['description-template_language']['sv-se'] = "Ange språket.";
 $text['description-template_language']['uk-ua'] = "Введіть мову.";
 $text['description-template_language']['tr-tr'] = "Dili girin.";
-$text['description-template_language']['zh-cn'] = "输入语言。";
+$text['description-template_language']['zh-cn'] = "输入语言代码。";
 $text['description-template_language']['ja-jp'] = "言語を入力します。";
 $text['description-template_language']['ko-kr'] = "언어를 입력하세요.";
 
@@ -293,7 +293,7 @@ $text['description-template_subject']['ru-ru'] = "Введите объект ш
 $text['description-template_subject']['sv-se'] = "Ange mallämnet.";
 $text['description-template_subject']['uk-ua'] = "Введіть тему шаблону.";
 $text['description-template_subject']['tr-tr'] = "Şablon konusunu girin.";
-$text['description-template_subject']['zh-cn'] = "输入模板主题。";
+$text['description-template_subject']['zh-cn'] = "输入模板的邮件主题。";
 $text['description-template_subject']['ja-jp'] = "テンプレートの件名を入力します。";
 $text['description-template_subject']['ko-kr'] = "템플릿 제목을 입력합니다.";
 
@@ -320,7 +320,7 @@ $text['label-template_body']['ru-ru'] = "Cообщение";
 $text['label-template_body']['sv-se'] = "Kropp";
 $text['label-template_body']['uk-ua'] = "Тіло";
 $text['label-template_body']['tr-tr'] = "Vücut";
-$text['label-template_body']['zh-cn'] = "身体";
+$text['label-template_body']['zh-cn'] = "正文";
 $text['label-template_body']['ja-jp'] = "体";
 $text['label-template_body']['ko-kr'] = "몸";
 
@@ -401,7 +401,7 @@ $text['label-template_text']['ru-ru'] = "Текст";
 $text['label-template_text']['sv-se'] = "Text";
 $text['label-template_text']['uk-ua'] = "Текст";
 $text['label-template_text']['tr-tr'] = "Metin";
-$text['label-template_text']['zh-cn'] = "文本";
+$text['label-template_text']['zh-cn'] = "纯文本";
 $text['label-template_text']['ja-jp'] = "文章";
 $text['label-template_text']['ko-kr'] = "텍스트";
 
@@ -428,7 +428,7 @@ $text['label-template_enabled']['ru-ru'] = "Включено";
 $text['label-template_enabled']['sv-se'] = "aktiverad";
 $text['label-template_enabled']['uk-ua'] = "Увімкнути";
 $text['label-template_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-template_enabled']['zh-cn'] = "启用";
+$text['label-template_enabled']['zh-cn'] = "已启用";
 $text['label-template_enabled']['ja-jp'] = "有効";
 $text['label-template_enabled']['ko-kr'] = "사용";
 
@@ -455,7 +455,7 @@ $text['description-template_enabled']['ru-ru'] = "Установить стат�
 $text['description-template_enabled']['sv-se'] = "Ställ in statusen för mallen.";
 $text['description-template_enabled']['uk-ua'] = "Встановити статус шаблону.";
 $text['description-template_enabled']['tr-tr'] = "Şablonun durumunu ayarlayın.";
-$text['description-template_enabled']['zh-cn'] = "设置模板的状态。";
+$text['description-template_enabled']['zh-cn'] = "设置模板的启用状态。";
 $text['description-template_enabled']['ja-jp'] = "テンプレートのステータスを設定します。";
 $text['description-template_enabled']['ko-kr'] = "템플릿의 상태를 설정합니다.";
 
@@ -482,7 +482,7 @@ $text['label-template_description']['ru-ru'] = "Описание";
 $text['label-template_description']['sv-se'] = "Beskrivning";
 $text['label-template_description']['uk-ua'] = "Опис";
 $text['label-template_description']['tr-tr'] = "Tanım";
-$text['label-template_description']['zh-cn'] = "描述";
+$text['label-template_description']['zh-cn'] = "说明";
 $text['label-template_description']['ja-jp'] = "説明";
 $text['label-template_description']['ko-kr'] = "설명";
 
@@ -563,7 +563,7 @@ $text['title-email_template_details']['ru-ru'] = "Подробности";
 $text['title-email_template_details']['sv-se'] = "Detaljer";
 $text['title-email_template_details']['uk-ua'] = "Подробиці";
 $text['title-email_template_details']['tr-tr'] = "Detaylar";
-$text['title-email_template_details']['zh-cn'] = "细节";
+$text['title-email_template_details']['zh-cn'] = "详细信息";
 $text['title-email_template_details']['ja-jp'] = "詳細";
 $text['title-email_template_details']['ko-kr'] = "세부";
 
@@ -620,3 +620,7 @@ $text['button-reset']['tr-tr'] = "Sıfırla";
 $text['button-reset']['zh-cn'] = "重置";
 $text['button-reset']['ja-jp'] = "リセット";
 $text['button-reset']['ko-kr'] = "재설정";
+
+$text['description-domain_uuid']['en-us'] = "Select the Domain";
+$text['description-domain_uuid']['en-gb'] = "Select the Domain";
+$text['description-domain_uuid']['zh-cn'] = "选择域";

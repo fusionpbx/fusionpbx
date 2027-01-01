@@ -51,7 +51,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Глобальный профиль";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Global profil";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Глобальний профіль";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "全局个人资料";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "全局配置";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "グローバルプロフィール";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "글로벌 프로필";
 	$apps[$x]['menu'][$y]['uuid'] = "bc4a097c-8509-4525-8d82-4e27289b2910";

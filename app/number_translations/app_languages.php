@@ -23,7 +23,7 @@ $text['title-number_translations']['ru-ru'] = "Преобразование но
 $text['title-number_translations']['sv-se'] = "Nummeröversättningar";
 $text['title-number_translations']['uk-ua'] = "Переклади";
 $text['title-number_translations']['tr-tr'] = "Numara Çevirileri";
-$text['title-number_translations']['zh-cn'] = "数字翻译";
+$text['title-number_translations']['zh-cn'] = "号码变换";
 $text['title-number_translations']['ja-jp'] = "数字の翻訳";
 $text['title-number_translations']['ko-kr'] = "숫자 번역";
 
@@ -50,7 +50,7 @@ $text['title-number_translation']['ru-ru'] = "Преобразование но�
 $text['title-number_translation']['sv-se'] = "Nummeröversättning";
 $text['title-number_translation']['uk-ua'] = "Переклад документів";
 $text['title-number_translation']['tr-tr'] = "Numara Çevirisi";
-$text['title-number_translation']['zh-cn'] = "号码翻译";
+$text['title-number_translation']['zh-cn'] = "号码变换";
 $text['title-number_translation']['ja-jp'] = "数字の変換";
 $text['title-number_translation']['ko-kr'] = "숫자 변환";
 
@@ -77,7 +77,7 @@ $text['title_description-number_translations']['ru-ru'] = "Используйт�
 $text['title_description-number_translations']['sv-se'] = "Använd detta för att översätta siffror från det ursprungliga numret till ett nytt nummer med vanliga uttryck.";
 $text['title_description-number_translations']['uk-ua'] = "Використовуйте це для перекладу чисел з початкового числа до нового числа, використовуючи регулярні вирази.";
 $text['title_description-number_translations']['tr-tr'] = "Normal ifadeleri kullanarak sayıları orijinal sayıdan yeni bir sayıya çevirmek için bunu kullanın.";
-$text['title_description-number_translations']['zh-cn'] = "使用它可以使用正则表达式将数字从原始数字转换为新数字。";
+$text['title_description-number_translations']['zh-cn'] = "使用正则表达式将原号码变换为新号码。";
 $text['title_description-number_translations']['ja-jp'] = "これを使用して、正規表現を使用して数値を元の数値から新しい数値に変換します。";
 $text['title_description-number_translations']['ko-kr'] = "정규식을 사용하여 숫자를 원래 숫자에서 새 숫자로 변환하는 데 사용합니다.";
 
@@ -131,7 +131,7 @@ $text['description-number_translation_detail_regex']['ru-ru'] = "Задайте 
 $text['description-number_translation_detail_regex']['sv-se'] = "Ange det vanliga uttrycket som identifierar numret för att ersätta.";
 $text['description-number_translation_detail_regex']['uk-ua'] = "Введіть формальний вираз, який визначає номер для заміни.";
 $text['description-number_translation_detail_regex']['tr-tr'] = "Değiştirilecek numarayı tanımlayan normal ifadeyi girin.";
-$text['description-number_translation_detail_regex']['zh-cn'] = "输入标识要替换的号码的正则表达式。";
+$text['description-number_translation_detail_regex']['zh-cn'] = "输入匹配待替换号码的正则表达式。";
 $text['description-number_translation_detail_regex']['ja-jp'] = "置換する数値を識別する正規表現を入力します。";
 $text['description-number_translation_detail_regex']['ko-kr'] = "바꿀 숫자를 식별하는 정규식을 입력합니다.";
 
@@ -158,12 +158,12 @@ $text['label-number_translation_detail_replace']['ru-ru'] = "Замена";
 $text['label-number_translation_detail_replace']['sv-se'] = "Byta ut";
 $text['label-number_translation_detail_replace']['uk-ua'] = "заміщати";
 $text['label-number_translation_detail_replace']['tr-tr'] = "Yer değiştirmek";
-$text['label-number_translation_detail_replace']['zh-cn'] = "代替";
+$text['label-number_translation_detail_replace']['zh-cn'] = "替换";
 $text['label-number_translation_detail_replace']['ja-jp'] = "交換";
 $text['label-number_translation_detail_replace']['ko-kr'] = "바꾸다";
 
-$text['description-number_translation_detail_replace']['en-us'] = "Enter the number translation detail replace.";
-$text['description-number_translation_detail_replace']['en-gb'] = "Enter the number translation detail replace.";
+$text['description-number_translation_detail_replace']['en-us'] = "Enter the replacement string for the number translation rule.";
+$text['description-number_translation_detail_replace']['en-gb'] = "Enter the replacement string for the number translation rule.";
 $text['description-number_translation_detail_replace']['ar-eg'] = "أدخل رقم ترجمة التفاصيل واستبدل.";
 $text['description-number_translation_detail_replace']['de-at'] = "Geben Sie die Nummer Übersetzungsdetail ersetzen.";
 $text['description-number_translation_detail_replace']['de-ch'] = "Geben Sie die Nummer Übersetzungsdetail ersetzen.";
@@ -185,7 +185,7 @@ $text['description-number_translation_detail_replace']['ru-ru'] = "Введит�
 $text['description-number_translation_detail_replace']['sv-se'] = "Ange nummeröversättningsdetaljen ersätta.";
 $text['description-number_translation_detail_replace']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-number_translation_detail_replace']['tr-tr'] = "Numara çeviri ayrıntısını değiştirin.";
-$text['description-number_translation_detail_replace']['zh-cn'] = "输入号码转换详细信息替换。";
+$text['description-number_translation_detail_replace']['zh-cn'] = "输入号码变换规则的替换字符串。";
 $text['description-number_translation_detail_replace']['ja-jp'] = "数値変換の詳細を入力して置き換えます。";
 $text['description-number_translation_detail_replace']['ko-kr'] = "숫자 변환 세부 사항을 입력하십시오.";
 
@@ -212,7 +212,7 @@ $text['label-number_translation_detail_order']['ru-ru'] = "Приоритет";
 $text['label-number_translation_detail_order']['sv-se'] = "order";
 $text['label-number_translation_detail_order']['uk-ua'] = "Замовити";
 $text['label-number_translation_detail_order']['tr-tr'] = "Emir";
-$text['label-number_translation_detail_order']['zh-cn'] = "命令";
+$text['label-number_translation_detail_order']['zh-cn'] = "顺序";
 $text['label-number_translation_detail_order']['ja-jp'] = "注文";
 $text['label-number_translation_detail_order']['ko-kr'] = "주문하다";
 
@@ -239,7 +239,7 @@ $text['description-number_translation_detail_order']['ru-ru'] = "Задайте 
 $text['description-number_translation_detail_order']['sv-se'] = "Välj regelordningen.";
 $text['description-number_translation_detail_order']['uk-ua'] = "Оберіть порядок правила.";
 $text['description-number_translation_detail_order']['tr-tr'] = "Kural sırasını seçin.";
-$text['description-number_translation_detail_order']['zh-cn'] = "选择规则顺序。";
+$text['description-number_translation_detail_order']['zh-cn'] = "选择规则的执行顺序。";
 $text['description-number_translation_detail_order']['ja-jp'] = "ルールの順序を選択します。";
 $text['description-number_translation_detail_order']['ko-kr'] = "규칙 순서를 선택합니다.";
 
@@ -266,7 +266,7 @@ $text['label-number_translation_name']['ru-ru'] = "Имя";
 $text['label-number_translation_name']['sv-se'] = "Namnnamn";
 $text['label-number_translation_name']['uk-ua'] = "Ім'я";
 $text['label-number_translation_name']['tr-tr'] = "İsim";
-$text['label-number_translation_name']['zh-cn'] = "姓名";
+$text['label-number_translation_name']['zh-cn'] = "名称";
 $text['label-number_translation_name']['ja-jp'] = "名前";
 $text['label-number_translation_name']['ko-kr'] = "이름";
 
@@ -293,7 +293,7 @@ $text['description-number_translation_name']['ru-ru'] = "Задайте имя �
 $text['description-number_translation_name']['sv-se'] = "Ange nummeröversättningsnamnet.";
 $text['description-number_translation_name']['uk-ua'] = "Введіть ім'я перекладу номеру.";
 $text['description-number_translation_name']['tr-tr'] = "Numara çeviri adını girin.";
-$text['description-number_translation_name']['zh-cn'] = "输入号码翻译名称。";
+$text['description-number_translation_name']['zh-cn'] = "输入号码变换规则名称。";
 $text['description-number_translation_name']['ja-jp'] = "数値変換名を入力します。";
 $text['description-number_translation_name']['ko-kr'] = "숫자 번역 이름을 입력합니다.";
 
@@ -320,7 +320,7 @@ $text['label-number_translation_details']['ru-ru'] = "Действия по пр
 $text['label-number_translation_details']['sv-se'] = "Detaljer";
 $text['label-number_translation_details']['uk-ua'] = "Детальніше";
 $text['label-number_translation_details']['tr-tr'] = "Detaylar";
-$text['label-number_translation_details']['zh-cn'] = "细节";
+$text['label-number_translation_details']['zh-cn'] = "详细信息";
 $text['label-number_translation_details']['ja-jp'] = "詳細";
 $text['label-number_translation_details']['ko-kr'] = "세부";
 
@@ -347,7 +347,7 @@ $text['description-number_translation_details']['ru-ru'] = "Определите
 $text['description-number_translation_details']['sv-se'] = "Definiera det reguljära uttrycket och ersättningssträngen för att formatera numret.";
 $text['description-number_translation_details']['uk-ua'] = "Визначте регулярний вираз та рядок заміни для форматування числа.";
 $text['description-number_translation_details']['tr-tr'] = "Sayıyı biçimlendirmek için düzenli ifade ve değiştirme dizesini tanımlayın.";
-$text['description-number_translation_details']['zh-cn'] = "定义正则表达式和替换字符串以格式化数字。";
+$text['description-number_translation_details']['zh-cn'] = "设置正则表达式和替换字符串，以调整号码格式。";
 $text['description-number_translation_details']['ja-jp'] = "数値をフォーマットするための正規表現と置換文字列を定義します。";
 $text['description-number_translation_details']['ko-kr'] = "숫자를 포맷하기 위해 정규식과 교체 문자열을 정의합니다.";
 
@@ -374,12 +374,12 @@ $text['label-number_translation_enabled']['ru-ru'] = "Включено";
 $text['label-number_translation_enabled']['sv-se'] = "aktiverad";
 $text['label-number_translation_enabled']['uk-ua'] = "Увімкнути";
 $text['label-number_translation_enabled']['tr-tr'] = "Etkinleştirilmiş";
-$text['label-number_translation_enabled']['zh-cn'] = "启用";
+$text['label-number_translation_enabled']['zh-cn'] = "已启用";
 $text['label-number_translation_enabled']['ja-jp'] = "有効";
 $text['label-number_translation_enabled']['ko-kr'] = "사용";
 
-$text['description-number_translation_enabled']['en-us'] = "Enter the number translation enabled.";
-$text['description-number_translation_enabled']['en-gb'] = "Enter the number translation enabled.";
+$text['description-number_translation_enabled']['en-us'] = "Choose whether to enable this number translation.";
+$text['description-number_translation_enabled']['en-gb'] = "Choose whether to enable this number translation.";
 $text['description-number_translation_enabled']['ar-eg'] = "أدخل رقم تمكين الترجمة.";
 $text['description-number_translation_enabled']['de-at'] = "Geben Sie die aktivierte Nummernübersetzung ein.";
 $text['description-number_translation_enabled']['de-ch'] = "Geben Sie die aktivierte Nummernübersetzung ein.";
@@ -401,7 +401,7 @@ $text['description-number_translation_enabled']['ru-ru'] = "Включить/в�
 $text['description-number_translation_enabled']['sv-se'] = "Ange nummeröversättningen aktiverad.";
 $text['description-number_translation_enabled']['uk-ua'] = "Введіть номер мобільного, який Ви вказали при укладаннi договору з банком - для ідентифікації.";
 $text['description-number_translation_enabled']['tr-tr'] = "Çevirinin etkinleştirildiği sayıyı girin.";
-$text['description-number_translation_enabled']['zh-cn'] = "输入启用的号码转换。";
+$text['description-number_translation_enabled']['zh-cn'] = "设置是否启用此号码变换。";
 $text['description-number_translation_enabled']['ja-jp'] = "有効な番号変換を入力します。";
 $text['description-number_translation_enabled']['ko-kr'] = "활성화된 숫자를 입력하십시오.";
 
@@ -428,7 +428,7 @@ $text['label-number_translation_description']['ru-ru'] = "Описание";
 $text['label-number_translation_description']['sv-se'] = "Beskrivning";
 $text['label-number_translation_description']['uk-ua'] = "Опис";
 $text['label-number_translation_description']['tr-tr'] = "Tanım";
-$text['label-number_translation_description']['zh-cn'] = "描述";
+$text['label-number_translation_description']['zh-cn'] = "说明";
 $text['label-number_translation_description']['ja-jp'] = "説明";
 $text['label-number_translation_description']['ko-kr'] = "설명";
 
@@ -455,6 +455,6 @@ $text['description-number_translation_description']['ru-ru'] = "Введите �
 $text['description-number_translation_description']['sv-se'] = "Ange nummeröversättningsbeskrivningen.";
 $text['description-number_translation_description']['uk-ua'] = "Введіть опис перекладу номеру.";
 $text['description-number_translation_description']['tr-tr'] = "Numara çeviri açıklamasını girin.";
-$text['description-number_translation_description']['zh-cn'] = "输入号码翻译说明。";
+$text['description-number_translation_description']['zh-cn'] = "输入号码变换规则的说明。";
 $text['description-number_translation_description']['ja-jp'] = "数値変換の説明を入力します。";
 $text['description-number_translation_description']['ko-kr'] = "숫자 번역 설명을 입력합니다.";

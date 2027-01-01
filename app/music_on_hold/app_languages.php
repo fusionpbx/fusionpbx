@@ -23,7 +23,7 @@ $text['title-music_on_hold_settings']['ru-ru'] = "Музыка на удержа
 $text['title-music_on_hold_settings']['sv-se'] = "Väntmusik inställningar";
 $text['title-music_on_hold_settings']['uk-ua'] = "Музика на утриманні настройки";
 $text['title-music_on_hold_settings']['tr-tr'] = "Bekleme Müziği Ayarları";
-$text['title-music_on_hold_settings']['zh-cn'] = "保留音乐设置";
+$text['title-music_on_hold_settings']['zh-cn'] = "保持音乐设置";
 $text['title-music_on_hold_settings']['ja-jp'] = "保留音の設定";
 $text['title-music_on_hold_settings']['ko-kr'] = "대기 중인 음악 설정";
 
@@ -50,7 +50,7 @@ $text['title-music_on_hold']['ru-ru'] = "Музыка на удержании";
 $text['title-music_on_hold']['sv-se'] = "Väntmusik";
 $text['title-music_on_hold']['uk-ua'] = "Музика на утриманні";
 $text['title-music_on_hold']['tr-tr'] = "Beklemedeki Müzik";
-$text['title-music_on_hold']['zh-cn'] = "保留音乐";
+$text['title-music_on_hold']['zh-cn'] = "保持音乐";
 $text['title-music_on_hold']['ja-jp'] = "保留音";
 $text['title-music_on_hold']['ko-kr'] = "음악 보류";
 
@@ -77,7 +77,7 @@ $text['option-local']['ru-ru'] = "Местный";
 $text['option-local']['sv-se'] = "Lokal";
 $text['option-local']['uk-ua'] = "місцевий";
 $text['option-local']['tr-tr'] = "Yerel";
-$text['option-local']['zh-cn'] = "当地的";
+$text['option-local']['zh-cn'] = "本地";
 $text['option-local']['ja-jp'] = "地元";
 $text['option-local']['ko-kr'] = "현지의";
 
@@ -104,7 +104,7 @@ $text['option-global']['ru-ru'] = "Глобальный";
 $text['option-global']['sv-se'] = "Global";
 $text['option-global']['uk-ua'] = "Глобальний";
 $text['option-global']['tr-tr'] = "Küresel";
-$text['option-global']['zh-cn'] = "全球的";
+$text['option-global']['zh-cn'] = "全局";
 $text['option-global']['ja-jp'] = "グローバル";
 $text['option-global']['ko-kr'] = "글로벌";
 
@@ -185,7 +185,7 @@ $text['message-nofiles']['ru-ru'] = "Файлы не найдены";
 $text['message-nofiles']['sv-se'] = "Ingen ljudfil.";
 $text['message-nofiles']['uk-ua'] = "Файлів не знайдено";
 $text['message-nofiles']['tr-tr'] = "Hiçbir dosya bulunamadı.";
-$text['message-nofiles']['zh-cn'] = "找不到文件。";
+$text['message-nofiles']['zh-cn'] = "未找到文件。";
 $text['message-nofiles']['ja-jp'] = "ファイルが見つかりません。";
 $text['message-nofiles']['ko-kr'] = "파일이 없습니다.";
 
@@ -239,7 +239,7 @@ $text['message-event-socket']['ru-ru'] = "Подключение к сокету
 $text['message-event-socket']['sv-se'] = "Kontakt till 'Event Socket' misslyckades.";
 $text['message-event-socket']['uk-ua'] = "Помилка підключення до сокета подій";
 $text['message-event-socket']['tr-tr'] = "Olay Soketine bağlantı başarısız oldu.";
-$text['message-event-socket']['zh-cn'] = "与事件套接字的连接失败。";
+$text['message-event-socket']['zh-cn'] = "连接事件套接字失败。";
 $text['message-event-socket']['ja-jp'] = "イベントソケットへの接続が失敗しました。";
 $text['message-event-socket']['ko-kr'] = "이벤트 소켓에 연결 실패.";
 
@@ -266,7 +266,7 @@ $text['message-click-select']['ru-ru'] = "Дважды щелкните, что�
 $text['message-click-select']['sv-se'] = "Dubbelklicka för att välja en existerande kategori.";
 $text['message-click-select']['uk-ua'] = "Двічі клацніть, щоб вибрати існуючу категорію";
 $text['message-click-select']['tr-tr'] = "Mevcut Bir Kategoriyi Seçmek İçin Çift Tıklayın";
-$text['message-click-select']['zh-cn'] = "双击以选择现有类别";
+$text['message-click-select']['zh-cn'] = "双击选择已有类别";
 $text['message-click-select']['ja-jp'] = "ダブルクリックして既存のカテゴリを選択します";
 $text['message-click-select']['ko-kr'] = "기존 범주를 선택하려면 두 번 클릭";
 
@@ -401,7 +401,7 @@ $text['description-music_on_hold_name']['ru-ru'] = "Одинаковый уни�
 $text['description-music_on_hold_name']['sv-se'] = "En unik namn för en pausmusik-kategori.";
 $text['description-music_on_hold_name']['uk-ua'] = "Одинаковий унікальний назва для категорії музики на паузі.";
 $text['description-music_on_hold_name']['tr-tr'] = "Beklentilmeyen bir müzik bekletme kategorisi ismi.";
-$text['description-music_on_hold_name']['zh-cn'] = "一个独特的音乐暂停类别名称.";
+$text['description-music_on_hold_name']['zh-cn'] = "保持音乐的类别名称，不能重复。";
 $text['description-music_on_hold_name']['ja-jp'] = "音楽保留カテゴリのユニークな名称.";
 $text['description-music_on_hold_name']['ko-kr'] = "음악 대기 카테고리의 독특한 이름.";
 
@@ -428,7 +428,7 @@ $text['label-shuffle']['ru-ru'] = "Перемешать";
 $text['label-shuffle']['sv-se'] = "Blanda";
 $text['label-shuffle']['uk-ua'] = "тасування";
 $text['label-shuffle']['tr-tr'] = "Karıştır";
-$text['label-shuffle']['zh-cn'] = "洗牌";
+$text['label-shuffle']['zh-cn'] = "随机播放";
 $text['label-shuffle']['ja-jp'] = "シャッフル";
 $text['label-shuffle']['ko-kr'] = "혼합";
 
@@ -455,7 +455,7 @@ $text['description-music_on_hold_shuffle']['ru-ru'] = "Когда true выбр�
 $text['description-music_on_hold_shuffle']['sv-se'] = "När true är valt kommer ljudfilerna att spelas upp i slumpad ordning.";
 $text['description-music_on_hold_shuffle']['uk-ua'] = "Якщо true вибрано, аудіофайли будуть відтворюватися випадковим порядком.";
 $text['description-music_on_hold_shuffle']['tr-tr'] = "True seçildiğinde ses dosyaları rastgele sırayla oynanacaktır.";
-$text['description-music_on_hold_shuffle']['zh-cn'] = "当选择 true 时，音频文件将按随机顺序播放.";
+$text['description-music_on_hold_shuffle']['zh-cn'] = "选择“是”时，按随机顺序播放音频文件。";
 $text['description-music_on_hold_shuffle']['ja-jp'] = "true が選択された場合、音声ファイルはランダムな順序で再生されます。";
 $text['description-music_on_hold_shuffle']['ko-kr'] = "true가 선택되면 음성 파일은 무작위 순서로 재생됩니다.";
 
@@ -482,7 +482,7 @@ $text['label-select_a_file']['ru-ru'] = "Виберите файл ...";
 $text['label-select_a_file']['sv-se'] = "Välj en fil ...";
 $text['label-select_a_file']['uk-ua'] = "Виберіть файл ...";
 $text['label-select_a_file']['tr-tr'] = "Bir dosya seçin...";
-$text['label-select_a_file']['zh-cn'] = "选择一个文件...";
+$text['label-select_a_file']['zh-cn'] = "选择文件…";
 $text['label-select_a_file']['ja-jp'] = "ファイルを選択してください...";
 $text['label-select_a_file']['ko-kr'] = "파일 선택...";
 
@@ -509,7 +509,7 @@ $text['label-rate']['ru-ru'] = "Частота семплирования";
 $text['label-rate']['sv-se'] = "Sampling";
 $text['label-rate']['uk-ua'] = "Якість";
 $text['label-rate']['tr-tr'] = "Örnekleme";
-$text['label-rate']['zh-cn'] = "采样";
+$text['label-rate']['zh-cn'] = "采样率";
 $text['label-rate']['ja-jp'] = "サンプリング";
 $text['label-rate']['ko-kr'] = "견본 추출";
 
@@ -536,7 +536,7 @@ $text['description-music_on_hold_rate']['ru-ru'] = "Выберите часто�
 $text['description-music_on_hold_rate']['sv-se'] = "Välj samplingsfrekvens. Alternativ: 8000, 16000, 32000, 48000 och standard.";
 $text['description-music_on_hold_rate']['uk-ua'] = "Оберіть частоту дискретизації. Опції: 8000, 16000, 32000, 48000 та за замовчуванням.";
 $text['description-music_on_hold_rate']['tr-tr'] = "Düşüm frekansını seçin. Seçenekler: 8000, 16000, 32000, 48000 ve varsayılan.";
-$text['description-music_on_hold_rate']['zh-cn'] = "请选择采样率。选项：8000, 16000, 32000, 48000 和默认.";
+$text['description-music_on_hold_rate']['zh-cn'] = "选择采样率。可选 8000、16000、32000、48000 Hz 或默认值。";
 $text['description-music_on_hold_rate']['ja-jp'] = "サンプルレートを選択してください。オプション：8000, 16000, 32000, 48000 およびデフォルト.";
 $text['description-music_on_hold_rate']['ko-kr'] = "샘플링 레이트를 선택하세요. 옵션: 8000, 16000, 32000, 48000 및 기본값.";
 
@@ -563,7 +563,7 @@ $text['label-play']['ru-ru'] = "Проиграть";
 $text['label-play']['sv-se'] = "Spela Upp";
 $text['label-play']['uk-ua'] = "Відтворити";
 $text['label-play']['tr-tr'] = "Oynamak";
-$text['label-play']['zh-cn'] = "玩";
+$text['label-play']['zh-cn'] = "播放";
 $text['label-play']['ja-jp'] = "遊ぶ";
 $text['label-play']['ko-kr'] = "놀다";
 
@@ -590,7 +590,7 @@ $text['label-path']['ru-ru'] = "Путь";
 $text['label-path']['sv-se'] = "Sökväg";
 $text['label-path']['uk-ua'] = "Path";
 $text['label-path']['tr-tr'] = "Yol";
-$text['label-path']['zh-cn'] = "小路";
+$text['label-path']['zh-cn'] = "路径";
 $text['label-path']['ja-jp'] = "道";
 $text['label-path']['ko-kr'] = "길";
 
@@ -644,7 +644,7 @@ $text['label-mono']['ru-ru'] = "Моно";
 $text['label-mono']['sv-se'] = "sak";
 $text['label-mono']['uk-ua'] = "річ";
 $text['label-mono']['tr-tr'] = "Mono";
-$text['label-mono']['zh-cn'] = "单核细胞增多症";
+$text['label-mono']['zh-cn'] = "单声道";
 $text['label-mono']['ja-jp'] = "単核症";
 $text['label-mono']['ko-kr'] = "단핵증";
 
@@ -671,7 +671,7 @@ $text['label-music_on_hold']['ru-ru'] = "Музыка на удержании";
 $text['label-music_on_hold']['sv-se'] = "Väntmusik";
 $text['label-music_on_hold']['uk-ua'] = "Музика на утриманні";
 $text['label-music_on_hold']['tr-tr'] = "Beklemedeki Müzik";
-$text['label-music_on_hold']['zh-cn'] = "保留音乐";
+$text['label-music_on_hold']['zh-cn'] = "保持音乐";
 $text['label-music_on_hold']['ja-jp'] = "保留音";
 $text['label-music_on_hold']['ko-kr'] = "음악 보류";
 
@@ -698,7 +698,7 @@ $text['label-location']['ru-ru'] = "Место нахождения";
 $text['label-location']['sv-se'] = "Plats";
 $text['label-location']['uk-ua'] = "Розміщення";
 $text['label-location']['tr-tr'] = "Konum";
-$text['label-location']['zh-cn'] = "地点";
+$text['label-location']['zh-cn'] = "位置";
 $text['label-location']['ja-jp'] = "位置";
 $text['label-location']['ko-kr'] = "위치";
 
@@ -729,8 +729,8 @@ $text['label-interval']['zh-cn'] = "间隔";
 $text['label-interval']['ja-jp'] = "間隔";
 $text['label-interval']['ko-kr'] = "간격";
 
-$text['description-music_on_hold_interval']['en-us'] = "Set the interval to the number milliseconds between the sound files.";
-$text['description-music_on_hold_interval']['en-gb'] = "Set the interval to the number milliseconds between the sound files.";
+$text['description-music_on_hold_interval']['en-us'] = "Set the playback interval in milliseconds.";
+$text['description-music_on_hold_interval']['en-gb'] = "Set the playback interval in milliseconds.";
 $text['description-music_on_hold_interval']['ar-eg'] = "حدد الفاصل الزمني بالعدد من ملي ثواني بين ملفات الصوت.";
 $text['description-music_on_hold_interval']['de-at'] = "Setze den Intervallwert auf die Anzahl Millisekunden zwischen den Audiodateien.";
 $text['description-music_on_hold_interval']['de-ch'] = "Setze den Intervallwert auf die Anzahl Millisekunden zwischen den Audiodateien.";
@@ -752,7 +752,7 @@ $text['description-music_on_hold_interval']['ru-ru'] = "Установите и�
 $text['description-music_on_hold_interval']['sv-se'] = "Ställ in intervalltiden till antalet milisegunder mellan ljudfiler.";
 $text['description-music_on_hold_interval']['uk-ua'] = "Задайте інтервал в мілісекундах між аудіофайлами.";
 $text['description-music_on_hold_interval']['tr-tr'] = "Ses dosyası aralarındaki milisaniye aralığı ayarlayın.";
-$text['description-music_on_hold_interval']['zh-cn'] = "设置间隔为音频文件之间的毫秒数.";
+$text['description-music_on_hold_interval']['zh-cn'] = "设置播放间隔，单位为毫秒。";
 $text['description-music_on_hold_interval']['ja-jp'] = "音声ファイル間のミリ秒数を設定します。";
 $text['description-music_on_hold_interval']['ko-kr'] = "음성 파일 간의 밀리초 수를 설정합니다.";
 
@@ -806,7 +806,7 @@ $text['description-music_on_hold_timer_name']['ru-ru'] = "Укажите имя 
 $text['description-music_on_hold_timer_name']['sv-se'] = "Sätt in timernamnet. Standard: soft";
 $text['description-music_on_hold_timer_name']['uk-ua'] = "Задайте ім'я таймера. Загальний: soft";
 $text['description-music_on_hold_timer_name']['tr-tr'] = "Timer adını girin. Standart: soft";
-$text['description-music_on_hold_timer_name']['zh-cn'] = "设置定时器名称。默认：soft";
+$text['description-music_on_hold_timer_name']['zh-cn'] = "设置定时器名称。默认值为 soft。";
 $text['description-music_on_hold_timer_name']['ja-jp'] = "タイマーネームを設定してください。デフォルト：soft";
 $text['description-music_on_hold_timer_name']['ko-kr'] = "타이머 이름을 설정하세요. 기본값: soft";
 
@@ -833,7 +833,7 @@ $text['label-global']['ru-ru'] = "Глобальный";
 $text['label-global']['sv-se'] = "Global";
 $text['label-global']['uk-ua'] = "Глобальний";
 $text['label-global']['tr-tr'] = "Küresel";
-$text['label-global']['zh-cn'] = "全球的";
+$text['label-global']['zh-cn'] = "全局";
 $text['label-global']['ja-jp'] = "グローバル";
 $text['label-global']['ko-kr'] = "글로벌";
 
@@ -941,7 +941,7 @@ $text['description-music_on_hold_path']['ru-ru'] = "Установите пут�
 $text['description-music_on_hold_path']['sv-se'] = "Ställ in vägen till väntemusikfilerna.";
 $text['description-music_on_hold_path']['uk-ua'] = "Задайте шлях до файлів музики на очікуванні.";
 $text['description-music_on_hold_path']['tr-tr'] = "Bekleme müzik dosyalarının yolu belirleyin.";
-$text['description-music_on_hold_path']['zh-cn'] = "设置等待音乐文件的路径.";
+$text['description-music_on_hold_path']['zh-cn'] = "设置保持音乐文件的路径。";
 $text['description-music_on_hold_path']['ja-jp'] = "待ち音楽ファイルのパスを設定します。";
 $text['description-music_on_hold_path']['ko-kr'] = "대기 음악 파일 경로 설정.";
 
@@ -995,7 +995,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1076,12 +1076,12 @@ $text['label-chime_maximum']['ru-ru'] = "Максимальный перезво
 $text['label-chime_maximum']['sv-se'] = "maximala Chimes";
 $text['label-chime_maximum']['uk-ua'] = "максимум куранти";
 $text['label-chime_maximum']['tr-tr'] = "Maksimum Zil Sesi";
-$text['label-chime_maximum']['zh-cn'] = "最大钟声";
+$text['label-chime_maximum']['zh-cn'] = "提示音最长播放时间";
 $text['label-chime_maximum']['ja-jp'] = "チャイム最大値";
 $text['label-chime_maximum']['ko-kr'] = "차임 최대";
 
-$text['description-music_on_hold_chime_max']['en-us'] = "Enter the maximum number of time to play time chime.";
-$text['description-music_on_hold_chime_max']['en-gb'] = "Enter the maximum number of time to play time chime.";
+$text['description-music_on_hold_chime_max']['en-us'] = "Enter the maximum chime playback duration in seconds.";
+$text['description-music_on_hold_chime_max']['en-gb'] = "Enter the maximum chime playback duration in seconds.";
 $text['description-music_on_hold_chime_max']['ar-eg'] = "أدخل العدد الأقصى للمرة التي يتم تشغيل فيها الصوت.";
 $text['description-music_on_hold_chime_max']['de-at'] = "Geben Sie den maximalen Wert an, um wie oft die Zeitton abgespielt werden soll.";
 $text['description-music_on_hold_chime_max']['de-ch'] = "Geben Sie den maximalen Wert an, um wie oft die Zeitton abgespielt werden soll.";
@@ -1103,7 +1103,7 @@ $text['description-music_on_hold_chime_max']['ru-ru'] = "Введите макс
 $text['description-music_on_hold_chime_max']['sv-se'] = "Ange antalet gånger du vill att tidslarmet ska spelas igen.";
 $text['description-music_on_hold_chime_max']['uk-ua'] = "Введіть максимальну кількість разів, в яких ви хочете, щоб звук очікування був відтворений.";
 $text['description-music_on_hold_chime_max']['tr-tr'] = "Beğendiğiniz zamanlama tonu oynatılacak maksimum defa sayısını girin.";
-$text['description-music_on_hold_chime_max']['zh-cn'] = "请输入时间提示音播放的最大次数.";
+$text['description-music_on_hold_chime_max']['zh-cn'] = "输入提示音的最长播放时间，单位为秒。";
 $text['description-music_on_hold_chime_max']['ja-jp'] = "待ち音の再生回数を最大で入力してください。";
 $text['description-music_on_hold_chime_max']['ko-kr'] = "대기음 재생 횟수를 최대로 입력해 주세요.";
 
@@ -1130,7 +1130,7 @@ $text['label-chime_list']['ru-ru'] = "Файл перезвона";
 $text['label-chime_list']['sv-se'] = "chime File";
 $text['label-chime_list']['uk-ua'] = "передзвін файлу";
 $text['label-chime_list']['tr-tr'] = "Zil Dosyası";
-$text['label-chime_list']['zh-cn'] = "编钟文件";
+$text['label-chime_list']['zh-cn'] = "提示音文件";
 $text['label-chime_list']['ja-jp'] = "チャイムファイル";
 $text['label-chime_list']['ko-kr'] = "차임 파일";
 
@@ -1157,7 +1157,7 @@ $text['description-music_on_hold_chime_list']['ru-ru'] = "Выберите ау�
 $text['description-music_on_hold_chime_list']['sv-se'] = "Välj ljudfilen du vill spela upp periodiskt.";
 $text['description-music_on_hold_chime_list']['uk-ua'] = "Виберіть аудіофайл для періодичного відтворення.";
 $text['description-music_on_hold_chime_list']['tr-tr'] = "Dönüşümlü olarak oynatılacak ses dosyasını seçin.";
-$text['description-music_on_hold_chime_list']['zh-cn'] = "选择周期性播放的音频文件.";
+$text['description-music_on_hold_chime_list']['zh-cn'] = "选择要定期播放的音频文件。";
 $text['description-music_on_hold_chime_list']['ja-jp'] = "定期的に再生する音声ファイルを選択してください。";
 $text['description-music_on_hold_chime_list']['ko-kr'] = "주기적으로 재생할 음성 파일을 선택하세요.";
 
@@ -1184,7 +1184,7 @@ $text['label-chime_frequency']['ru-ru'] = "Частота перезвона";
 $text['label-chime_frequency']['sv-se'] = "chime Frekvens";
 $text['label-chime_frequency']['uk-ua'] = "передзвін Частота";
 $text['label-chime_frequency']['tr-tr'] = "Zil Frekansı";
-$text['label-chime_frequency']['zh-cn'] = "奇梅频率";
+$text['label-chime_frequency']['zh-cn'] = "提示音播放间隔";
 $text['label-chime_frequency']['ja-jp'] = "煙の頻度";
 $text['label-chime_frequency']['ko-kr'] = "차임 주파수";
 
@@ -1211,7 +1211,7 @@ $text['description-music_on_hold_chime_freq']['ru-ru'] = "Введите кол�
 $text['description-music_on_hold_chime_freq']['sv-se'] = "Ange antalet sekunder du vill vänta innan du lyssnar på chime.";
 $text['description-music_on_hold_chime_freq']['uk-ua'] = "Введіть кількість секунд, яку ви хочете чекати до того, як відтворити звук.";
 $text['description-music_on_hold_chime_freq']['tr-tr'] = "Zaman dilimini belirtin, belin çalınca kadar bekleyin.";
-$text['description-music_on_hold_chime_freq']['zh-cn'] = "请输入等待播放提示音的秒数.";
+$text['description-music_on_hold_chime_freq']['zh-cn'] = "输入播放提示音前等待的秒数。";
 $text['description-music_on_hold_chime_freq']['ja-jp'] = "音を再生するまで待ち時間を入力してください。";
 $text['description-music_on_hold_chime_freq']['ko-kr'] = "음이 재생될 때까지 기다리는 시간을 입력하세요.";
 
@@ -1238,7 +1238,7 @@ $text['label-channels']['ru-ru'] = "Каналы";
 $text['label-channels']['sv-se'] = "Kanaler";
 $text['label-channels']['uk-ua'] = "Канали";
 $text['label-channels']['tr-tr'] = "Kanallar";
-$text['label-channels']['zh-cn'] = "频道";
+$text['label-channels']['zh-cn'] = "声道数";
 $text['label-channels']['ja-jp'] = "チャンネル";
 $text['label-channels']['ko-kr'] = "채널";
 
@@ -1265,7 +1265,7 @@ $text['description-music_on_hold_channels']['ru-ru'] = "Выберите кол�
 $text['description-music_on_hold_channels']['sv-se'] = "Välj antalet kanaler i ljudet. Alternativ: Mono, Stereo";
 $text['description-music_on_hold_channels']['uk-ua'] = "Оберіть кількість каналів в аудіо. Опції: Mono, Stereo";
 $text['description-music_on_hold_channels']['tr-tr'] = "Sesin kanal sayısını seçin. Seçenekler: Mono, Stereo";
-$text['description-music_on_hold_channels']['zh-cn'] = "请选择音频的通道数。选项：Mono，Stereo";
+$text['description-music_on_hold_channels']['zh-cn'] = "选择音频声道数，可选单声道或立体声。";
 $text['description-music_on_hold_channels']['ja-jp'] = "オーディオのチャンネル数を選択してください。オプション：Mono, Stereo";
 $text['description-music_on_hold_channels']['ko-kr'] = "오디오의 채널 수를 선택하세요. 옵션: Mono, Stereo";
 
@@ -1292,7 +1292,7 @@ $text['header-music_on_hold_settings']['ru-ru'] = "Музыка на удерж�
 $text['header-music_on_hold_settings']['sv-se'] = "Väntmusik inställningar";
 $text['header-music_on_hold_settings']['uk-ua'] = "Музика на утриманні настройки";
 $text['header-music_on_hold_settings']['tr-tr'] = "Bekleme Müziği Ayarları";
-$text['header-music_on_hold_settings']['zh-cn'] = "保留音乐设置";
+$text['header-music_on_hold_settings']['zh-cn'] = "保持音乐设置";
 $text['header-music_on_hold_settings']['ja-jp'] = "保留音の設定";
 $text['header-music_on_hold_settings']['ko-kr'] = "대기 중인 음악 설정";
 
@@ -1319,7 +1319,7 @@ $text['title_description-music_on_hold']['ru-ru'] = "Музыка на удер�
 $text['title_description-music_on_hold']['sv-se'] = "Väntmusik kan vara i formaten WAV eller MP3. För bästa prestanda, ladda upp 16 bit, 8/16/32/48 kHz mono WAV filer.";
 $text['title_description-music_on_hold']['uk-ua'] = "Музика на утриманні може бути в WAV або MP3 формат. Для кращої продуктивності завантаження 16 біт, моно 8/16/32/48 кГц WAV файлів.";
 $text['title_description-music_on_hold']['tr-tr'] = "Beklemedeki müzik WAV veya MP3 formatında olabilir. En iyi performans için 16 bit, 8/16/32/48 kHz <i>mono</i> WAV dosyalarını yükleyin.";
-$text['title_description-music_on_hold']['zh-cn'] = "等待音乐可以是 WAV 或 MP3 格式。 为获得最佳性能，请上传 16 位、8/16/32/48 kHz <i>单声道</i> WAV 文件。";
+$text['title_description-music_on_hold']['zh-cn'] = "保持音乐支持 WAV 或 MP3 格式。为获得最佳效果，建议上传 16 位、采样率为 8、16、32 或 48 kHz 的<i>单声道</i> WAV 文件。";
 $text['title_description-music_on_hold']['ja-jp'] = "保留音は WAV または MP3 形式で保存できます。 最高のパフォーマンスを得るには、16 ビット、8/16/32/48 kHz の<i>モノラル</i> WAV ファイルをアップロードします。";
 $text['title_description-music_on_hold']['ko-kr'] = "대기 중인 음악은 WAV 또는 MP3 형식일 수 있습니다. 최상의 성능을 위해 16비트, 8/16/32/48kHz <i>모노</i> WAV 파일을 업로드하십시오.";
 
@@ -1399,12 +1399,12 @@ $text['title-music_on_hold_map']['ru-ru'] = 'Карта музыки на уде
 $text['title-music_on_hold_map']['sv-se'] = 'Väntemusik-karta';
 $text['title-music_on_hold_map']['uk-ua'] = 'Карта музики на утриманні';
 $text['title-music_on_hold_map']['tr-tr'] = 'Bekleme Müziği Haritası';
-$text['title-music_on_hold_map']['zh-cn'] = '音乐保持地图';
+$text['title-music_on_hold_map']['zh-cn'] = '保持音乐使用情况';
 $text['title-music_on_hold_map']['ja-jp'] = '保留音楽マップ';
 $text['title-music_on_hold_map']['ko-kr'] = '보류 음악 맵';
 
-$text['title_description-music_on_hold_map']['en-us'] = 'The music on hold map is searchable directory of all locations where hold music is being used. It simplifies maintenance by offering a centralized view of these locations to update them as needed.';
-$text['title_description-music_on_hold_map']['en-gb'] = 'The music on hold map is a searchable directory of all locations where hold music is being used. It simplifies maintenance by providing a centralised view of these locations to update them as needed.';
+$text['title_description-music_on_hold_map']['en-us'] = 'The music on hold map is a searchable directory of locations where music on hold is used. You can review and update those locations in one place.';
+$text['title_description-music_on_hold_map']['en-gb'] = 'The music on hold map provides a centralised, searchable list of locations where music on hold is used. Select a location to review or update its settings.';
 $text['title_description-music_on_hold_map']['ar-eg'] = 'خريطة الموسيقى أثناء الانتظار هي دليل قابل للبحث يحتوي على جميع المواقع التي تستخدم الموسيقى أثناء الانتظار. تبسط الصيانة من خلال توفير رؤية مركزية لهذه المواقع لتحديثها حسب الحاجة.';
 $text['title_description-music_on_hold_map']['de-at'] = 'Die Musik-auf-Warteliste-Karte ist ein durchsuchbares Verzeichnis aller Standorte, an denen Wartemusik verwendet wird. Sie vereinfacht die Wartung, indem sie eine zentrale Übersicht dieser Standorte bietet, um sie bei Bedarf zu aktualisieren.';
 $text['title_description-music_on_hold_map']['de-ch'] = 'Die Musik-auf-Warteliste-Karte ist ein durchsuchbares Verzeichnis aller Standorte, an denen Wartemusik verwendet wird. Sie vereinfacht die Wartung, indem sie eine zentrale Übersicht dieser Standorte bietet, um sie bei Bedarf zu aktualisieren.';
@@ -1425,7 +1425,7 @@ $text['title_description-music_on_hold_map']['ru-ru'] = 'Карта музыки
 $text['title_description-music_on_hold_map']['sv-se'] = 'Musiken på väntelistan-kartan är en sökbar katalog över alla platser där väntemusik används. Den förenklar underhållet genom att erbjuda en centraliserad vy av dessa platser för att uppdatera dem vid behov.';
 $text['title_description-music_on_hold_map']['uk-ua'] = 'Карта музики на утриманні — це пошуковий довідник усіх місць, де використовується музика на утриманні. Вона спрощує обслуговування, надаючи централізований огляд цих місць для їх оновлення за необхідності.';
 $text['title_description-music_on_hold_map']['tr-tr'] = 'Bekleme müziği haritası, bekleme müziği kullanılan tüm konumların aranabilir bir rehberidir. Bu konumların ihtiyaç duyulduğunda güncellenebilmesi için merkezi bir görünüm sağlayarak bakım işlemlerini basitleştirir.';
-$text['title_description-music_on_hold_map']['zh-cn'] = '音乐保持地图是一个可搜索的目录，包含所有使用保持音乐的位置。它通过提供这些位置的集中视图来简化维护，以便根据需要更新它们。';
+$text['title_description-music_on_hold_map']['zh-cn'] = '在此集中查看和搜索使用保持音乐的所有位置，并按需更新设置。';
 $text['title_description-music_on_hold_map']['ja-jp'] = '保留音楽マップは、保留音楽が使用されているすべての場所の検索可能なディレクトリです。これは、必要に応じてこれらの場所を更新するために、それらの場所の集中管理ビューを提供することで、メンテナンスを簡素化します。';
 $text['title_description-music_on_hold_map']['ko-kr'] = '보류 음악 맵은 보류 음악이 사용되는 모든 위치의 검색 가능한 디렉토리입니다. 필요에 따라 이러한 위치를 업데이트할 수 있도록 중앙 집중식 뷰를 제공하여 유지 보수를 간소화합니다.';
 

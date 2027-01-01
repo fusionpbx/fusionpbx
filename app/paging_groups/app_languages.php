@@ -23,7 +23,7 @@
 		$text['title-paging_groups']['sv-se'] = 'Paging Grupper';
 		$text['title-paging_groups']['uk-ua'] = 'Групи пейджингу';
 		$text['title-paging_groups']['tr-tr'] = 'Duyuru Grupları';
-		$text['title-paging_groups']['zh-cn'] = '分页组';
+		$text['title-paging_groups']['zh-cn'] = '广播组';
 		$text['title-paging_groups']['ja-jp'] = 'ページンググループ';
 		$text['title-paging_groups']['ko-kr'] = '페이징 그룹';
 
@@ -49,7 +49,7 @@
 		$text['title_description-paging_groups']['sv-se'] = 'En personsökningsutökning rufas för att starta ett gruppsamtal över flera utökningar. Den skickar ett automatiskt svarsmeddelande till telefonen så att den svarar på samtalet i högtalarläge. Den kan användas för meddelanden, nödlarm, inklusive enkel- och tvåvägskommunikation.';
 		$text['title_description-paging_groups']['uk-ua'] = 'Розширення оповічання викликається для початку групового дзвінка на кількох розширеннях. Воно надсилає автоматичне повідомлення відповіді на телефон, щоб той відповів на дзвінок через динамік. Можна використовувати для оголошень, аварійних сповіщень, включно з одностороннім і двостороннім зв’язком.';
 		$text['title_description-paging_groups']['tr-tr'] = 'Bir sayfa numarası aranarak birden çok ekleme arasında grup çağrısı başlatılır. Telefonun hoparlörle çağrıyı kabul etmesi için otomatik cevap mesajı gönderilir. Tek yönlü ve çift yönlü iletişim de dahil olmak üzere duyurular ve acil durum uyarıları için kullanılabilir.';
-		$text['title_description-paging_groups']['zh-cn'] = '呼叫寻呼扩展以在多个扩展之间发起群组呼叫。它向电话发送自动应答消息，使电话通过扬声器接听呼叫。可用于通知、紧急警报，包括单向和双向通讯。';
+		$text['title_description-paging_groups']['zh-cn'] = '拨打广播分机号即可同时呼叫多部分机。系统会通知话机自动以免提方式应答。可用于日常通知和紧急告警，支持单向广播及双向对讲。';
 		$text['title_description-paging_groups']['ja-jp'] = 'ページング拡張を呼び出すと、複数の拡張機能間でグループ通話を開始します。電話に自動応答メッセージを送信し、スピーカーフォンで着信に応答します。一方的および双方向の通話を含むアナウンスや緊急警報に使用できます。';
 		$text['title_description-paging_groups']['ko-kr'] = '페이지팅 번호를 호출하여 여러 확장 사이에서 그룹 통화를 시작합니다. 전화기에 자동 응답 메시지를 보내 스피커폰으로 통화에 응답하도록 합니다. 공지, 긴급 경보, 양방향 및 일방향 통신을 포함하여 사용할 수 있습니다.';
 
@@ -128,7 +128,7 @@
 		$text['label-paging_group_extension']['sv-se'] = 'Utskoning';
 		$text['label-paging_group_extension']['uk-ua'] = 'Розширення';
 		$text['label-paging_group_extension']['tr-tr'] = 'Eklenti';
-		$text['label-paging_group_extension']['zh-cn'] = '扩展';
+		$text['label-paging_group_extension']['zh-cn'] = '分机';
 		$text['label-paging_group_extension']['ja-jp'] = '拡張';
 		$text['label-paging_group_extension']['ko-kr'] = '확장';
 
@@ -154,7 +154,7 @@
 		$text['description-paging_group_extension']['sv-se'] = 'Ange utökningens nummer.';
 		$text['description-paging_group_extension']['uk-ua'] = 'Введіть номер розширення.';
 		$text['description-paging_group_extension']['tr-tr'] = 'Eklenti numarasını girin.';
-		$text['description-paging_group_extension']['zh-cn'] = '输入扩展号码。';
+		$text['description-paging_group_extension']['zh-cn'] = '输入分机号。';
 		$text['description-paging_group_extension']['ja-jp'] = '拡張番号を入力してください。';
 		$text['description-paging_group_extension']['ko-kr'] = '확장 번호를 입력하세요.';
 
@@ -180,7 +180,7 @@
 		$text['label-paging_group_pin_number']['sv-se'] = 'PIN-nummer';
 		$text['label-paging_group_pin_number']['uk-ua'] = 'Номер PIN';
 		$text['label-paging_group_pin_number']['tr-tr'] = 'PIN Numarası';
-		$text['label-paging_group_pin_number']['zh-cn'] = 'PIN 号码';
+		$text['label-paging_group_pin_number']['zh-cn'] = '个人识别号码（PIN）';
 		$text['label-paging_group_pin_number']['ja-jp'] = 'PIN番号';
 		$text['label-paging_group_pin_number']['ko-kr'] = 'PIN 번호';
 
@@ -206,7 +206,7 @@
 		$text['description-paging_group_pin_number']['sv-se'] = 'När PIN-numret anges krävs det innan personsökningen.';
 		$text['description-paging_group_pin_number']['uk-ua'] = 'Якщо вказано номер PIN, він буде необхідний перед оповіченням.';
 		$text['description-paging_group_pin_number']['tr-tr'] = 'PIN numarası sağlandığında, sayfa işleminden önce gereklidir.';
-		$text['description-paging_group_pin_number']['zh-cn'] = '提供 PIN 号码后，寻呼前需要输入该号码。';
+		$text['description-paging_group_pin_number']['zh-cn'] = '设置 PIN 码后，必须先输入 PIN 码才能广播。';
 		$text['description-paging_group_pin_number']['ja-jp'] = 'PIN番号が指定されている場合は、ページングの前に必要になります。';
 		$text['description-paging_group_pin_number']['ko-kr'] = 'PIN 번호가 제공되면 페이지팅 전에 필요합니다.';
 
@@ -232,7 +232,7 @@
 		$text['label-paging_group_destinations']['sv-se'] = 'Destinationer';
 		$text['label-paging_group_destinations']['uk-ua'] = 'Напрямки';
 		$text['label-paging_group_destinations']['tr-tr'] = 'Hedefler';
-		$text['label-paging_group_destinations']['zh-cn'] = '目的地';
+		$text['label-paging_group_destinations']['zh-cn'] = '呼叫目的地';
 		$text['label-paging_group_destinations']['ja-jp'] = '宛先';
 		$text['label-paging_group_destinations']['ko-kr'] = '목적지';
 
@@ -258,7 +258,7 @@
 		$text['description-paging_group_destinations']['sv-se'] = 'Lägg till destinationer till personsökningsgruppen.';
 		$text['description-paging_group_destinations']['uk-ua'] = 'Додайте напрямки до групи оповічання.';
 		$text['description-paging_group_destinations']['tr-tr'] = 'Sayfa grubuna hedefler ekleyin.';
-		$text['description-paging_group_destinations']['zh-cn'] = '向寻呼组添加目的地。';
+		$text['description-paging_group_destinations']['zh-cn'] = '为广播组添加目的地。';
 		$text['description-paging_group_destinations']['ja-jp'] = 'ページンググループに宛先を追加します。';
 		$text['description-paging_group_destinations']['ko-kr'] = '페이지팅 그룹에 목적지를 추가하세요.';
 
@@ -310,7 +310,7 @@
 		$text['description-paging_group_caller_id_name']['sv-se'] = 'Ställ in ringande namn för personsökningen.';
 		$text['description-paging_group_caller_id_name']['uk-ua'] = 'Встановіть ім’я дзвінка для оповічання.';
 		$text['description-paging_group_caller_id_name']['tr-tr'] = 'Sayfa arayan ID adını ayarlayın.';
-		$text['description-paging_group_caller_id_name']['zh-cn'] = '设置寻呼主叫 ID 名称。';
+		$text['description-paging_group_caller_id_name']['zh-cn'] = '设置广播使用的主叫名称。';
 		$text['description-paging_group_caller_id_name']['ja-jp'] = 'ページングの着信者ID名を設定します。';
 		$text['description-paging_group_caller_id_name']['ko-kr'] = '페이지팅의 호출자 ID 이름을 설정하세요.';
 
@@ -362,7 +362,7 @@
 		$text['description-paging_group_caller_id_number']['sv-se'] = 'Ställ in ringande nummer för personsökningen.';
 		$text['description-paging_group_caller_id_number']['uk-ua'] = 'Встановіть номер дзвінка для оповічання.';
 		$text['description-paging_group_caller_id_number']['tr-tr'] = 'Sayfa arayan ID numarasını ayarlayın.';
-		$text['description-paging_group_caller_id_number']['zh-cn'] = '设置寻呼主叫 ID 号码。';
+		$text['description-paging_group_caller_id_number']['zh-cn'] = '设置广播使用的主叫号码。';
 		$text['description-paging_group_caller_id_number']['ja-jp'] = 'ページングの着信者ID番号を設定します。';
 		$text['description-paging_group_caller_id_number']['ko-kr'] = '페이지팅의 호출자 ID 번호를 설정하세요.';
 
@@ -388,7 +388,7 @@
 		$text['label-paging_group_sound']['sv-se'] = 'Ljud';
 		$text['label-paging_group_sound']['uk-ua'] = 'Звук';
 		$text['label-paging_group_sound']['tr-tr'] = 'Ses';
-		$text['label-paging_group_sound']['zh-cn'] = '声音';
+		$text['label-paging_group_sound']['zh-cn'] = '提示音';
 		$text['label-paging_group_sound']['ja-jp'] = 'サウンド';
 		$text['label-paging_group_sound']['ko-kr'] = '음성';
 
@@ -414,7 +414,7 @@
 		$text['description-paging_group_sound']['sv-se'] = 'Välj ljudet.';
 		$text['description-paging_group_sound']['uk-ua'] = 'Оберіть звук.';
 		$text['description-paging_group_sound']['tr-tr'] = 'Sesi seçin.';
-		$text['description-paging_group_sound']['zh-cn'] = '选择声音。';
+		$text['description-paging_group_sound']['zh-cn'] = '选择提示音。';
 		$text['description-paging_group_sound']['ja-jp'] = 'サウンドを選択します。';
 		$text['description-paging_group_sound']['ko-kr'] = '음성을 선택하세요.';
 
@@ -440,7 +440,7 @@
 		$text['label-paging_group_delay']['sv-se'] = 'Fördröjning';
 		$text['label-paging_group_delay']['uk-ua'] = 'Затримка';
 		$text['label-paging_group_delay']['tr-tr'] = 'Gecikme';
-		$text['label-paging_group_delay']['zh-cn'] = '延迟';
+		$text['label-paging_group_delay']['zh-cn'] = '录音后广播';
 		$text['label-paging_group_delay']['ja-jp'] = '遅延';
 		$text['label-paging_group_delay']['ko-kr'] = '지연';
 
@@ -466,7 +466,7 @@
 		$text['description-paging_group_delay']['sv-se'] = 'När detta är aktiverat kommer samtalet att inspelas, och sedan startas personsökningen och sedan spelas inspelningen upp.';
 		$text['description-paging_group_delay']['uk-ua'] = 'Коли це увімкнено, дзвінок записується, а потім починається оповічення і відтворюється запис.';
 		$text['description-paging_group_delay']['tr-tr'] = 'Bu etkinleştirildiğinde, çağrı kaydedilir, ardından sayfa başlatılır ve kayıt oynatılır.';
-		$text['description-paging_group_delay']['zh-cn'] = '启用此功能后，将录制通话，然后开始寻呼，接着播放录音。';
+		$text['description-paging_group_delay']['zh-cn'] = '启用后，系统先录音，再发起广播并播放录音。';
 		$text['description-paging_group_delay']['ja-jp'] = 'これを有効にすると、通話を録音し、その後ページングを開始し、録音を再生します。';
 		$text['description-paging_group_delay']['ko-kr'] = '이것이 활성화되면 통화를 녹음하고, 페이지팅을 시작하며, 녹음을 재생합니다.';
 
@@ -496,8 +496,8 @@
 		$text['label-paging_group_mute']['ja-jp'] = 'ミュート';
 		$text['label-paging_group_mute']['ko-kr'] = '음소거';
 
-		$text['description-paging_group_mute']['en-us'] = 'Use the mute toggle the control mute on answer.';
-		$text['description-paging_group_mute']['en-gb'] = 'Use the mute toggle the control mute on answer.';
+		$text['description-paging_group_mute']['en-us'] = 'Choose whether to mute participants when they answer.';
+		$text['description-paging_group_mute']['en-gb'] = 'Choose whether to mute participants when they answer.';
 		$text['description-paging_group_mute']['ar-eg'] = 'استخدم مفتاح الكتم للتحكم بالكتم عند الإجابة.';
 		$text['description-paging_group_mute']['de-at'] = 'Verwenden Sie den Stummschalten-Schalter, um das Stummschalten bei der Annahme zu steuern.';
 		$text['description-paging_group_mute']['de-ch'] = 'Verwenden Sie den Stummschalten-Schalter, um das Stummschalten bei der Annahme zu steuern.';
@@ -518,7 +518,7 @@
 		$text['description-paging_group_mute']['sv-se'] = 'Använd tystknappen för att styra tystnad vid svar.';
 		$text['description-paging_group_mute']['uk-ua'] = 'Використайте перемикач вимкнення звуку для керування вимкненням звуку під час відповіді.';
 		$text['description-paging_group_mute']['tr-tr'] = 'Yanıtta sessizliği kontrol etmek için sessize alma düğmesini kullanın.';
-		$text['description-paging_group_mute']['zh-cn'] = '使用静音开关控制应答时的静音。';
+		$text['description-paging_group_mute']['zh-cn'] = '设置接听广播时是否将接听方的麦克风静音。';
 		$text['description-paging_group_mute']['ja-jp'] = 'ミュート切り替えを使用して、応答時のミュートをコントロールします。';
 		$text['description-paging_group_mute']['ko-kr'] = '음소거 토글을 사용하여 응답 시 음소거를 제어하세요.';
 
@@ -570,12 +570,12 @@
 		$text['description-paging_group_destination_status']['sv-se'] = 'Kontrollera om destinationen är i ett aktivt samtal.';
 		$text['description-paging_group_destination_status']['uk-ua'] = 'Перевірте, чи напрямок у активному дзвінку.';
 		$text['description-paging_group_destination_status']['tr-tr'] = 'Hedefin aktif bir çağrıda olup olmadığını kontrol edin.';
-		$text['description-paging_group_destination_status']['zh-cn'] = '检查目的地是否处于活跃通话中。';
+		$text['description-paging_group_destination_status']['zh-cn'] = '检查目的地是否正在通话。';
 		$text['description-paging_group_destination_status']['ja-jp'] = '宛先がアクティブな通話中かどうかを確認します。';
 		$text['description-paging_group_destination_status']['ko-kr'] = '목적지가 활성 통화 중인지 확인하세요.';
 
-		$text['label-paging_group_hangup_all']['en-us'] = 'Hangup All';
-		$text['label-paging_group_hangup_all']['en-gb'] = 'Hangup All';
+		$text['label-paging_group_hangup_all']['en-us'] = 'Hang Up All';
+		$text['label-paging_group_hangup_all']['en-gb'] = 'Hang Up All';
 		$text['label-paging_group_hangup_all']['ar-eg'] = 'إنهاء الكل';
 		$text['label-paging_group_hangup_all']['de-at'] = 'Alle Auflegen';
 		$text['label-paging_group_hangup_all']['de-ch'] = 'Alle Auflegen';
@@ -596,7 +596,7 @@
 		$text['label-paging_group_hangup_all']['sv-se'] = 'Avsluta Alla';
 		$text['label-paging_group_hangup_all']['uk-ua'] = 'Роз’єднати всі';
 		$text['label-paging_group_hangup_all']['tr-tr'] = 'Tümünü Kapat';
-		$text['label-paging_group_hangup_all']['zh-cn'] = '挂断所有';
+		$text['label-paging_group_hangup_all']['zh-cn'] = '全部挂断';
 		$text['label-paging_group_hangup_all']['ja-jp'] = 'すべて切断';
 		$text['label-paging_group_hangup_all']['ko-kr'] = '모두 종료';
 
@@ -622,7 +622,7 @@
 		$text['description-paging_group_hangup_all']['sv-se'] = 'När den ursprungliga ringande avslutar samtalet avslutas alla relaterade samtal.';
 		$text['description-paging_group_hangup_all']['uk-ua'] = 'Коли початковий дзвінок роз’єднує, завершіть усі пов’язані дзвінки.';
 		$text['description-paging_group_hangup_all']['tr-tr'] = 'Orijinal sayfa arayan hattı kapattığında, tüm ilgili çağrıları sonlandırın.';
-		$text['description-paging_group_hangup_all']['zh-cn'] = '当最初的寻呼呼叫者挂断时，结束所有相关通话。';
+		$text['description-paging_group_hangup_all']['zh-cn'] = '广播发起方挂机时，结束所有相关通话。';
 		$text['description-paging_group_hangup_all']['ja-jp'] = '元のページングの発呼者が通話を切断すると、すべての関連通話を終了します。';
 		$text['description-paging_group_hangup_all']['ko-kr'] = '원래의 페이지팅 호출자가 전화를 끊으면, 모든 관련 통화를 종료합니다.';
 
@@ -649,7 +649,7 @@
 		$text['label-paging_group_timeout']['sv-se'] = "Tidsgräns";
 		$text['label-paging_group_timeout']['uk-ua'] = "Таймаут";
 		$text['label-paging_group_timeout']['tr-tr'] = "Zaman aşımı";
-		$text['label-paging_group_timeout']['zh-cn'] = "暂停";
+		$text['label-paging_group_timeout']['zh-cn'] = "广播时长上限";
 		$text['label-paging_group_timeout']['ja-jp'] = "タイムアウト";
 		$text['label-paging_group_timeout']['ko-kr'] = "타임아웃";
 
@@ -675,7 +675,7 @@
 		$text['description-paging_group_timeout']['sv-se'] = 'Ställ in schema gräns för samtalet i sekunder.';
 		$text['description-paging_group_timeout']['uk-ua'] = 'Встановіть обмеження плану для дзвінка в секундах.';
 		$text['description-paging_group_timeout']['tr-tr'] = 'Çağrı için saniye cinsinden zamanlanmış sınırı ayarlayın.';
-		$text['description-paging_group_timeout']['zh-cn'] = '以秒为单位设置通话的计划限制。';
+		$text['description-paging_group_timeout']['zh-cn'] = '设置通话时长上限，单位为秒。';
 		$text['description-paging_group_timeout']['ja-jp'] = '通話のスケジュール制限を秒で設定します。';
 		$text['description-paging_group_timeout']['ko-kr'] = '통화의 예약 제한을 초로 설정하세요.';
 
@@ -701,7 +701,7 @@
 		$text['label-paging_group_enabled']['sv-se'] = 'Aktiverad';
 		$text['label-paging_group_enabled']['uk-ua'] = 'Включено';
 		$text['label-paging_group_enabled']['tr-tr'] = 'Etkinleştirilmiş';
-		$text['label-paging_group_enabled']['zh-cn'] = '启用';
+		$text['label-paging_group_enabled']['zh-cn'] = '已启用';
 		$text['label-paging_group_enabled']['ja-jp'] = '有効';
 		$text['label-paging_group_enabled']['ko-kr'] = '사용';
 
@@ -727,7 +727,7 @@
 		$text['description-paging_group_enabled']['sv-se'] = 'Ställ in statusen för denna personsökningsgrupp.';
 		$text['description-paging_group_enabled']['uk-ua'] = 'Встановіть стан цієї групи оповічання.';
 		$text['description-paging_group_enabled']['tr-tr'] = 'Bu sayfa grubunun durumunu ayarlayın.';
-		$text['description-paging_group_enabled']['zh-cn'] = '设置此寻呼组的状态。';
+		$text['description-paging_group_enabled']['zh-cn'] = '设置广播组的启用状态。';
 		$text['description-paging_group_enabled']['ja-jp'] = 'このページンググループの状態を設定します。';
 		$text['description-paging_group_enabled']['ko-kr'] = '이 페이지팅 그룹의 상태를 설정하세요.';
 
@@ -753,7 +753,7 @@
 		$text['label-paging_group_description']['sv-se'] = 'Beskrivning';
 		$text['label-paging_group_description']['uk-ua'] = 'Опис';
 		$text['label-paging_group_description']['tr-tr'] = 'Tanım';
-		$text['label-paging_group_description']['zh-cn'] = '描述';
+		$text['label-paging_group_description']['zh-cn'] = '说明';
 		$text['label-paging_group_description']['ja-jp'] = '説明';
 		$text['label-paging_group_description']['ko-kr'] = '설명';
 
@@ -779,7 +779,7 @@
 		$text['description-paging_group_description']['sv-se'] = 'Ange beskrivningen för personsökningsgruppen.';
 		$text['description-paging_group_description']['uk-ua'] = 'Введіть опис групи оповічання.';
 		$text['description-paging_group_description']['tr-tr'] = 'Sayfa grubunun tanımını girin.';
-		$text['description-paging_group_description']['zh-cn'] = '输入寻呼组的描述。';
+		$text['description-paging_group_description']['zh-cn'] = '输入广播组说明。';
 		$text['description-paging_group_description']['ja-jp'] = 'ページンググループの説明を入力してください。';
 		$text['description-paging_group_description']['ko-kr'] = '페이지팅 그룹의 설명을 입력하세요.';
 
@@ -831,7 +831,7 @@
 		$text['description-destination_number']['sv-se'] = 'Ange destinationens nummer.';
 		$text['description-destination_number']['uk-ua'] = 'Введіть номер напрямку.';
 		$text['description-destination_number']['tr-tr'] = 'Hedef numarasını girin.';
-		$text['description-destination_number']['zh-cn'] = '输入目的地号码。';
+		$text['description-destination_number']['zh-cn'] = '输入目的号码。';
 		$text['description-destination_number']['ja-jp'] = '宛先番号を入力してください。';
 		$text['description-destination_number']['ko-kr'] = '목적지 번호를 입력하세요.';
 
@@ -857,12 +857,12 @@
 		$text['label-destination_enabled']['sv-se'] = 'Aktiverad';
 		$text['label-destination_enabled']['uk-ua'] = 'Включено';
 		$text['label-destination_enabled']['tr-tr'] = 'Etkinleştirilmiş';
-		$text['label-destination_enabled']['zh-cn'] = '启用';
+		$text['label-destination_enabled']['zh-cn'] = '已启用';
 		$text['label-destination_enabled']['ja-jp'] = '有効';
 		$text['label-destination_enabled']['ko-kr'] = '사용';
 
-		$text['description-destination_enabled']['en-us'] = 'Enter the destination enabled.';
-		$text['description-destination_enabled']['en-gb'] = 'Enter the destination enabled.';
+		$text['description-destination_enabled']['en-us'] = 'Choose whether to enable this destination.';
+		$text['description-destination_enabled']['en-gb'] = 'Choose whether to enable this destination.';
 		$text['description-destination_enabled']['ar-eg'] = 'أدخل حالة تفعيل الوجهة.';
 		$text['description-destination_enabled']['de-at'] = 'Geben Sie das Ziel aktiviert ein.';
 		$text['description-destination_enabled']['de-ch'] = 'Geben Sie das Ziel aktiviert ein.';
@@ -883,7 +883,7 @@
 		$text['description-destination_enabled']['sv-se'] = 'Ange destinationen aktiverad.';
 		$text['description-destination_enabled']['uk-ua'] = 'Введіть увімкнення напрямку.';
 		$text['description-destination_enabled']['tr-tr'] = 'Etkin hedefi girin.';
-		$text['description-destination_enabled']['zh-cn'] = '输入目的地启用状态。';
+		$text['description-destination_enabled']['zh-cn'] = '设置是否启用此目的地。';
 		$text['description-destination_enabled']['ja-jp'] = '宛先の無効化を入力します。';
 		$text['description-destination_enabled']['ko-kr'] = '목적지 활성화를 입력하세요.';
 
@@ -909,7 +909,7 @@
 		$text['label-destination_description']['sv-se'] = 'Beskrivning';
 		$text['label-destination_description']['uk-ua'] = 'Опис';
 		$text['label-destination_description']['tr-tr'] = 'Tanım';
-		$text['label-destination_description']['zh-cn'] = '描述';
+		$text['label-destination_description']['zh-cn'] = '说明';
 		$text['label-destination_description']['ja-jp'] = '説明';
 		$text['label-destination_description']['ko-kr'] = '설명';
 
@@ -935,7 +935,7 @@
 		$text['description-destination_description']['sv-se'] = 'Ange destinationens beskrivning.';
 		$text['description-destination_description']['uk-ua'] = 'Введіть опис напрямку.';
 		$text['description-destination_description']['tr-tr'] = 'Hedef tanımını girin.';
-		$text['description-destination_description']['zh-cn'] = '输入目的地描述。';
+		$text['description-destination_description']['zh-cn'] = '输入目的地说明。';
 		$text['description-destination_description']['ja-jp'] = '宛先の説明を入力してください。';
 		$text['description-destination_description']['ko-kr'] = '목적지 설명을 입력하세요.';
 
@@ -962,12 +962,12 @@
 		$text['label-paging_mode']['sv-se'] = "Paging Mode";
 		$text['label-paging_mode']['uk-ua'] = "Режим старіння";
 		$text['label-paging_mode']['tr-tr'] = "Paging Mode";
-		$text['label-paging_mode']['zh-cn'] = "呼叫模式";
+		$text['label-paging_mode']['zh-cn'] = "广播模式";
 		$text['label-paging_mode']['ja-jp'] = "老化モード";
 		$text['label-paging_mode']['ko-kr'] = "Paging 형태";
 
-		$text['description-paging_mode']['en-us'] = "Choose one-way paging or two-way intercom. Two-way intercom is available after the waiver acknowledgement has been saved.";
-		$text['description-paging_mode']['en-gb'] = "Choose one-way paging or two-way intercom. Two-way intercom is available after the waiver acknowledgement has been saved.";
+		$text['description-paging_mode']['en-us'] = "One-way paging mutes recipients when they answer. Two-way intercom lets both parties speak.";
+		$text['description-paging_mode']['en-gb'] = "One-way paging mutes recipients when they answer. Two-way intercom lets both parties speak.";
 		$text['description-paging_mode']['ar-eg'] = "اختر طريقة واحدة أو طريق متبادل وتتوفر الاتصالات السلكية واللاسلكية في اتجاهين بعد أن يتم حفظ الاعتراف بالتنازل.";
 		$text['description-paging_mode']['de-at'] = "Wählen Sie Einweg-Paging oder Zwei-Wege-Intercom. Zwei-Wege-Intercom ist verfügbar, nachdem die Verzichtsbestätigung gespeichert wurde.";
 		$text['description-paging_mode']['de-ch'] = "Wählen Sie Einweg-Paging oder Zwei-Wege-Intercom. Zwei-Wege-Intercom ist verfügbar, nachdem die Verzichtsbestätigung gespeichert wurde.";
@@ -989,7 +989,7 @@
 		$text['description-paging_mode']['sv-se'] = "Välj envägsbeläggning eller tvåvägs intercom. Tvåvägsintercom är tillgängligt efter att undantagsbekräftelsen har sparats.";
 		$text['description-paging_mode']['uk-ua'] = "Виберіть односторонній зв'язок або двосторонній інтерком. Двосторонній міжком надається після того, як було збережено визнання відмовою.";
 		$text['description-paging_mode']['tr-tr'] = "One-way paging veya iki yönlü intercom seçin. İki yönlü intercom, feragat kabul edildikten sonra mevcuttur.";
-		$text['description-paging_mode']['zh-cn'] = "选择单向寻呼或双向互通. 双向互联互通在放弃确认保存后即可使用.";
+		$text['description-paging_mode']['zh-cn'] = "单向广播时，接听方的麦克风默认静音。双向对讲时，双方都可以讲话。";
 		$text['description-paging_mode']['ja-jp'] = "片道の老化か双方向インターホンを選んで下さい。 ワイバーの承認が保存された後、双方向インターコムが利用可能です。";
 		$text['description-paging_mode']['ko-kr'] = "1방향 시술 또는 2방향 인터콤을 선택하십시오. 2방향 인터콤은 면제 승인 후 사용할 수 있습니다.";
 
@@ -1016,7 +1016,7 @@
 		$text['option-one_way_paging']['sv-se'] = "One-Way Paging";
 		$text['option-one_way_paging']['uk-ua'] = "Один-Way Paging";
 		$text['option-one_way_paging']['tr-tr'] = "One-Way Paging";
-		$text['option-one_way_paging']['zh-cn'] = "单行";
+		$text['option-one_way_paging']['zh-cn'] = "单向广播";
 		$text['option-one_way_paging']['ja-jp'] = "ワンウェイ・ピアジング";
 		$text['option-one_way_paging']['ko-kr'] = "원웨이 페이징";
 
@@ -1043,7 +1043,7 @@
 		$text['option-two_way_intercom']['sv-se'] = "Tvåvägs Intercom";
 		$text['option-two_way_intercom']['uk-ua'] = "Інтерком";
 		$text['option-two_way_intercom']['tr-tr'] = "Two-Way Intercom";
-		$text['option-two_way_intercom']['zh-cn'] = "二维对讲机";
+		$text['option-two_way_intercom']['zh-cn'] = "双向对讲";
 		$text['option-two_way_intercom']['ja-jp'] = "2ウェイインターコム";
 		$text['option-two_way_intercom']['ko-kr'] = "2 웨이 인터콤";
 
@@ -1070,7 +1070,7 @@
 		$text['label-announcement_source']['sv-se'] = "Meddelande";
 		$text['label-announcement_source']['uk-ua'] = "Оголошення";
 		$text['label-announcement_source']['tr-tr'] = "Duyuru";
-		$text['label-announcement_source']['zh-cn'] = "公告";
+		$text['label-announcement_source']['zh-cn'] = "预播提示音";
 		$text['label-announcement_source']['ja-jp'] = "通知";
 		$text['label-announcement_source']['ko-kr'] = "공지";
 
@@ -1097,7 +1097,7 @@
 		$text['description-announcement_source']['sv-se'] = "Valfri ljudfil som spelas upp innan ljudet på den live-sidan öppnas. Välj antingen ett ljud eller en inspelning.";
 		$text['description-announcement_source']['uk-ua'] = "Довільний звук, що відтворюється перед відкриттям аудіо живої сторінки. Оберіть звук або запис.";
 		$text['description-announcement_source']['tr-tr'] = "Canlı sayfa sesini açmadan önce çalınan isteğe bağlı ses. Bir ses veya bir kayıt seçin.";
-		$text['description-announcement_source']['zh-cn'] = "打开直播页面音频前播放的可选音频。请选择声音或录音。";
+		$text['description-announcement_source']['zh-cn'] = "可在实时广播开始前播放一段音频。请选择声音文件或录音。";
 		$text['description-announcement_source']['ja-jp'] = "ライブページのオーディオを開く前に再生されるオプションのオーディオ。サウンドまたは録音を選択してください。";
 		$text['description-announcement_source']['ko-kr'] = "라이브 페이지 오디오를 열기 전에 재생되는 선택 오디오. 사운드 또는 녹음을 선택하세요.";
 
@@ -1151,7 +1151,7 @@
 		$text['option-sound']['sv-se'] = "Ljud";
 		$text['option-sound']['uk-ua'] = "Звуковий";
 		$text['option-sound']['tr-tr'] = "Ses Ses";
-		$text['option-sound']['zh-cn'] = "声音";
+		$text['option-sound']['zh-cn'] = "声音文件";
 		$text['option-sound']['ja-jp'] = "サウンド";
 		$text['option-sound']['ko-kr'] = "이름 *";
 
@@ -1178,7 +1178,7 @@
 		$text['option-recording']['sv-se'] = "Inspelning";
 		$text['option-recording']['uk-ua'] = "Запис";
 		$text['option-recording']['tr-tr'] = "Kayıt Kaydı";
-		$text['option-recording']['zh-cn'] = "记录";
+		$text['option-recording']['zh-cn'] = "录音";
 		$text['option-recording']['ja-jp'] = "レコーディング";
 		$text['option-recording']['ko-kr'] = "관련 기사";
 
@@ -1205,7 +1205,7 @@
 		$text['label-sound']['sv-se'] = "Ljud";
 		$text['label-sound']['uk-ua'] = "Звук";
 		$text['label-sound']['tr-tr'] = "Ses";
-		$text['label-sound']['zh-cn'] = "声音";
+		$text['label-sound']['zh-cn'] = "声音文件";
 		$text['label-sound']['ja-jp'] = "サウンド";
 		$text['label-sound']['ko-kr'] = "음성";
 
@@ -1232,7 +1232,7 @@
 		$text['description-sound']['sv-se'] = "Välj ljudet.";
 		$text['description-sound']['uk-ua'] = "Оберіть звук.";
 		$text['description-sound']['tr-tr'] = "Sesi seçin.";
-		$text['description-sound']['zh-cn'] = "选择声音。";
+		$text['description-sound']['zh-cn'] = "从 FreeSWITCH 声音库中选择声音文件。";
 		$text['description-sound']['ja-jp'] = "サウンドを選択します。";
 		$text['description-sound']['ko-kr'] = "음성을 선택하세요.";
 
@@ -1259,7 +1259,7 @@
 		$text['label-recording']['sv-se'] = "Inspelning";
 		$text['label-recording']['uk-ua'] = "Запис";
 		$text['label-recording']['tr-tr'] = "Kayıt Kaydı";
-		$text['label-recording']['zh-cn'] = "记录";
+		$text['label-recording']['zh-cn'] = "录音";
 		$text['label-recording']['ja-jp'] = "レコーディング";
 		$text['label-recording']['ko-kr'] = "관련 기사";
 
@@ -1286,7 +1286,7 @@
 		$text['description-recording']['sv-se'] = "Välj en prompt från inspelningsprogrammet.";
 		$text['description-recording']['uk-ua'] = "Виберіть запит з програми запису.";
 		$text['description-recording']['tr-tr'] = "Kayıtlar uygulamasından çabuk seçin.";
-		$text['description-recording']['zh-cn'] = "从记录应用程序中选择一个提示。";
+		$text['description-recording']['zh-cn'] = "从“录音文件”应用中选择提示音。";
 		$text['description-recording']['ja-jp'] = "録音アプリケーションからプロンプトを選択します。";
 		$text['description-recording']['ko-kr'] = "녹음 응용 프로그램에서 신속한 선택.";
 
@@ -1313,7 +1313,7 @@
 		$text['description-no_recordings']['sv-se'] = "Inga inspelningar hittades.";
 		$text['description-no_recordings']['uk-ua'] = "Не знайдено записів.";
 		$text['description-no_recordings']['tr-tr'] = "Hiçbir kayıt bulunamadı.";
-		$text['description-no_recordings']['zh-cn'] = "没有找到录音 。";
+		$text['description-no_recordings']['zh-cn'] = "未找到录音。";
 		$text['description-no_recordings']['ja-jp'] = "録画が見つかりません。";
 		$text['description-no_recordings']['ko-kr'] = "자주 묻는 질문";
 
@@ -1340,6 +1340,6 @@
 		$text['label-seconds']['sv-se'] = "sekunder";
 		$text['label-seconds']['uk-ua'] = "час";
 		$text['label-seconds']['tr-tr'] = "saniye saniye saniye saniye saniye";
-		$text['label-seconds']['zh-cn'] = "秒数";
+		$text['label-seconds']['zh-cn'] = "秒";
 		$text['label-seconds']['ja-jp'] = "秒単位";
 		$text['label-seconds']['ko-kr'] = "지원하다";

@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Очередь электронной почты";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "E-postkö";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Електронна пошта";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "电子邮件队列";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "邮件队列";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "メールキュー";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "이메일 대기열";
 	$apps[$x]['menu'][$y]['uuid'] = "dfa6a878-e2b0-4051-acaf-f6ffc13b9abf";

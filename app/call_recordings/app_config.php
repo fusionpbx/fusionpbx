@@ -11,6 +11,7 @@
 		$apps[$x]['description']['en-us'] = 'Call Recordings';
 		$apps[$x]['description']['en-gb'] = 'Call Recordings';
 		$apps[$x]['description']['nl-nl'] = 'Gespreksopnamen';
+		$apps[$x]['description']['zh-cn'] = '通话录音';
 
 	//permission details
 		$y = 0;

@@ -23,7 +23,7 @@ $text['title-fifos']['ru-ru'] = "Очереди";
 $text['title-fifos']['sv-se'] = "Kö:er";
 $text['title-fifos']['uk-ua'] = "Клей";
 $text['title-fifos']['tr-tr'] = "Kuyruklar";
-$text['title-fifos']['zh-cn'] = "尾巴";
+$text['title-fifos']['zh-cn'] = "队列";
 $text['title-fifos']['ja-jp'] = "テイルス";
 $text['title-fifos']['ko-kr'] = "꼬리";
 
@@ -77,7 +77,7 @@ $text['title_description-fifo']['ru-ru'] = "Очередь, в которой в
 $text['title_description-fifo']['sv-se'] = "En kö där samtal som standard hanteras i den ordning de tas emot.";
 $text['title_description-fifo']['uk-ua'] = "Черга, у якій виклики за замовчуванням обробляються в порядку їх отримання.";
 $text['title_description-fifo']['tr-tr'] = "Çağrıların varsayılan olarak alındıkları sıraya göre işlendiği bir kuyruk.";
-$text['title_description-fifo']['zh-cn'] = "队列中默认按照接收呼叫的顺序进行处理。";
+$text['title_description-fifo']['zh-cn'] = "先进先出（FIFO）队列默认按呼叫到达的先后顺序处理呼叫。";
 $text['title_description-fifo']['ja-jp'] = "デフォルトでは、通話が受信順に処理されるキュー。";
 $text['title_description-fifo']['ko-kr'] = "기본적으로 통화가 수신된 순서대로 처리되는 대기열입니다.";
 
@@ -104,7 +104,7 @@ $text['label-fifo_name']['ru-ru'] = "Имя";
 $text['label-fifo_name']['sv-se'] = "namn";
 $text['label-fifo_name']['uk-ua'] = "Ім'я";
 $text['label-fifo_name']['tr-tr'] = "İsim";
-$text['label-fifo_name']['zh-cn'] = "姓名";
+$text['label-fifo_name']['zh-cn'] = "名称";
 $text['label-fifo_name']['ja-jp'] = "名前";
 $text['label-fifo_name']['ko-kr'] = "이름";
 
@@ -131,7 +131,7 @@ $text['description-fifo_name']['ru-ru'] = "Имя, которое будет п�
 $text['description-fifo_name']['sv-se'] = "Namnet som kön kommer att tilldelas.";
 $text['description-fifo_name']['uk-ua'] = "Ім'я, яке буде призначено черзі.";
 $text['description-fifo_name']['tr-tr'] = "Kuyruğa atanacak ad.";
-$text['description-fifo_name']['zh-cn'] = "队列将被分配的名称。";
+$text['description-fifo_name']['zh-cn'] = "为队列指定的名称。";
 $text['description-fifo_name']['ja-jp'] = "キューに割り当てられる名前。";
 $text['description-fifo_name']['ko-kr'] = "대기열에 할당될 이름입니다.";
 
@@ -158,7 +158,7 @@ $text['label-fifo']['ru-ru'] = "Очереди";
 $text['label-fifo']['sv-se'] = "Kö:er";
 $text['label-fifo']['uk-ua'] = "Клей";
 $text['label-fifo']['tr-tr'] = "Kuyruklar";
-$text['label-fifo']['zh-cn'] = "尾巴";
+$text['label-fifo']['zh-cn'] = "队列";
 $text['label-fifo']['ja-jp'] = "テイルス";
 $text['label-fifo']['ko-kr'] = "꼬리";
 
@@ -185,7 +185,7 @@ $text['label-fifo_extension']['ru-ru'] = "Расширение";
 $text['label-fifo_extension']['sv-se'] = "Förlängning";
 $text['label-fifo_extension']['uk-ua'] = "Розширення";
 $text['label-fifo_extension']['tr-tr'] = "Eklenti";
-$text['label-fifo_extension']['zh-cn'] = "扩大";
+$text['label-fifo_extension']['zh-cn'] = "分机";
 $text['label-fifo_extension']['ja-jp'] = "拡大";
 $text['label-fifo_extension']['ko-kr'] = "확대";
 
@@ -212,7 +212,7 @@ $text['description-fifo_extension']['ru-ru'] = "Номер, который бу�
 $text['description-fifo_extension']['sv-se'] = "Numret som kommer att tilldelas till kön.";
 $text['description-fifo_extension']['uk-ua'] = "Номер, який буде присвоєно черзі.";
 $text['description-fifo_extension']['tr-tr'] = "Kuyruğa atanacak numara.";
-$text['description-fifo_extension']['zh-cn'] = "将分配给队列的号码。";
+$text['description-fifo_extension']['zh-cn'] = "为队列分配的号码。";
 $text['description-fifo_extension']['ja-jp'] = "キューに割り当てられる番号。";
 $text['description-fifo_extension']['ko-kr'] = "대기열에 할당될 번호입니다.";
 
@@ -239,12 +239,12 @@ $text['label-fifo_agent_status']['ru-ru'] = "Статус агента";
 $text['label-fifo_agent_status']['sv-se'] = "Agentstatus";
 $text['label-fifo_agent_status']['uk-ua'] = "Статус агента";
 $text['label-fifo_agent_status']['tr-tr'] = "Temsilci Durumu";
-$text['label-fifo_agent_status']['zh-cn'] = "代理状态";
+$text['label-fifo_agent_status']['zh-cn'] = "座席签入签出功能码";
 $text['label-fifo_agent_status']['ja-jp'] = "エージェントステータス";
 $text['label-fifo_agent_status']['ko-kr'] = "에이전트 상태";
 
-$text['description-fifo_agent_status']['en-us'] = "A feature code for the agent to login or logout of the Queue.";
-$text['description-fifo_agent_status']['en-gb'] = "A feature code for the agent to login or logout of the Queue.";
+$text['description-fifo_agent_status']['en-us'] = "Feature code agents dial to log in to or out of the queue.";
+$text['description-fifo_agent_status']['en-gb'] = "Feature code agents dial to log in to or out of the queue.";
 $text['description-fifo_agent_status']['ar-eg'] = "رمز ميزة للوكيل لتسجيل الدخول أو الخروج من قائمة الانتظار.";
 $text['description-fifo_agent_status']['de-at'] = "Ein Funktionscode für den Agenten zum Anmelden oder Abmelden bei der Warteschlange.";
 $text['description-fifo_agent_status']['de-ch'] = "Ein Funktionscode für den Agenten zum Anmelden oder Abmelden bei der Warteschlange.";
@@ -266,7 +266,7 @@ $text['description-fifo_agent_status']['ru-ru'] = "Код функции, поз
 $text['description-fifo_agent_status']['sv-se'] = "En funktionskod för agenten att logga in eller ut från kön.";
 $text['description-fifo_agent_status']['uk-ua'] = "Код функції для входу агента або виходу з черги.";
 $text['description-fifo_agent_status']['tr-tr'] = "Temsilcinin Kuyruğa giriş yapması veya çıkış yapması için kullanılan bir özellik kodu.";
-$text['description-fifo_agent_status']['zh-cn'] = "代理登录或退出队列的特征代码。";
+$text['description-fifo_agent_status']['zh-cn'] = "座席签入或签出此队列的功能码。";
 $text['description-fifo_agent_status']['ja-jp'] = "エージェントがキューにログインまたはログアウトするための機能コード。";
 $text['description-fifo_agent_status']['ko-kr'] = "상담원이 대기열에 로그인하거나 로그아웃하기 위한 기능 코드입니다.";
 
@@ -293,7 +293,7 @@ $text['label-fifo_agent_queue']['ru-ru'] = "Очередь агента";
 $text['label-fifo_agent_queue']['sv-se'] = "Agentkö";
 $text['label-fifo_agent_queue']['uk-ua'] = "Черга агента";
 $text['label-fifo_agent_queue']['tr-tr'] = "Temsilci Sırası";
-$text['label-fifo_agent_queue']['zh-cn'] = "代理队列";
+$text['label-fifo_agent_queue']['zh-cn'] = "座席接听号码";
 $text['label-fifo_agent_queue']['ja-jp'] = "エージェントキュー";
 $text['label-fifo_agent_queue']['ko-kr'] = "에이전트 대기열";
 
@@ -320,7 +320,7 @@ $text['description-fifo_agent_queue']['ru-ru'] = "Очередь, в котор�
 $text['description-fifo_agent_queue']['sv-se'] = "En kö för agenter att vänta på en uppringare, eller ta emot ett samtal som väntar i kön.";
 $text['description-fifo_agent_queue']['uk-ua'] = "Черга для агентів, щоб очікувати абонента або прийняти виклик, який очікує в черзі.";
 $text['description-fifo_agent_queue']['tr-tr'] = "Temsilcilerin bir arayanı beklemesi veya kuyrukta bekleyen bir çağrıyı yanıtlaması için kullanılan kuyruk.";
-$text['description-fifo_agent_queue']['zh-cn'] = "代理等待呼叫者或接听队列中等待的呼叫的队列。";
+$text['description-fifo_agent_queue']['zh-cn'] = "座席拨打此号码，可等候来电或接听排队中的呼叫。";
 $text['description-fifo_agent_queue']['ja-jp'] = "エージェントが発信者を待機したり、キューで待機中の通話に応答したりするためのキュー。";
 $text['description-fifo_agent_queue']['ko-kr'] = "상담원이 발신자를 기다리거나 대기열에 대기 중인 전화를 받기 위한 대기열입니다.";
 
@@ -347,7 +347,7 @@ $text['label-strategy']['ru-ru'] = "Стратегия";
 $text['label-strategy']['sv-se'] = "Strategi";
 $text['label-strategy']['uk-ua'] = "Стратегія";
 $text['label-strategy']['tr-tr'] = "Strateji";
-$text['label-strategy']['zh-cn'] = "战略";
+$text['label-strategy']['zh-cn'] = "振铃策略";
 $text['label-strategy']['ja-jp'] = "ストラテジー";
 $text['label-strategy']['ko-kr'] = "전략";
 
@@ -374,7 +374,7 @@ $text['description-strategy']['ru-ru'] = "Выберите стратегию в
 $text['description-strategy']['sv-se'] = "Välj strategi för ringflöde.";
 $text['description-strategy']['uk-ua'] = "Виберіть стратегію кільця.";
 $text['description-strategy']['tr-tr'] = "Zil stratejisini seçin.";
-$text['description-strategy']['zh-cn'] = "选择响铃策略。";
+$text['description-strategy']['zh-cn'] = "选择振铃策略。";
 $text['description-strategy']['ja-jp'] = "リング戦略を選択します。";
 $text['description-strategy']['ko-kr'] = "링 전략을 선택합니다.";
 
@@ -401,7 +401,7 @@ $text['message-strategy']['ru-ru'] = "Пожалуйста укажите: Ст�
 $text['message-strategy']['sv-se'] = "Ange: Strategi";
 $text['message-strategy']['uk-ua'] = "Будь ласка, заповніть: Стратегія";
 $text['message-strategy']['tr-tr'] = "Lütfen sağlayın: Strateji";
-$text['message-strategy']['zh-cn'] = "请提供：策略";
+$text['message-strategy']['zh-cn'] = "请选择振铃策略。";
 $text['message-strategy']['ja-jp'] = "提供してください: 戦略";
 $text['message-strategy']['ko-kr'] = "제공하십시오: 전략";
 
@@ -427,7 +427,7 @@ $text['label-fifo_members']['ro-ro'] = "Agenți";
 $text['label-fifo_members']['ru-ru'] = "Операторы";
 $text['label-fifo_members']['sv-se'] = "Agenter";
 $text['label-fifo_members']['uk-ua'] = "Оператори";
-$text['label-fifo_members']['zh-cn'] = "代理商";
+$text['label-fifo_members']['zh-cn'] = "座席";
 $text['label-fifo_members']['ja-jp'] = "エージェント";
 $text['label-fifo_members']['ko-kr'] = "자치령 대표";
 
@@ -454,7 +454,7 @@ $text['description-fifo_members']['ru-ru'] = "Агенты являются чл
 $text['description-fifo_members']['sv-se'] = "Agenter är medlemmar i en kö. Samtal i kön distribueras till tillgängliga ombud.";
 $text['description-fifo_members']['uk-ua'] = "Агенти є членами черги. Виклики в черзі розподіляються між доступними агентами.";
 $text['description-fifo_members']['tr-tr'] = "Temsilciler bir kuyruğun üyeleridir. Kuyruktaki çağrılar müsait temsilcilere dağıtılır.";
-$text['description-fifo_members']['zh-cn'] = "代理是队列的成员。队列中的呼叫将分配给可用的代理。";
+$text['description-fifo_members']['zh-cn'] = "座席是队列的成员。系统将队列中的呼叫分配给可用座席。";
 $text['description-fifo_members']['ja-jp'] = "エージェントはキューのメンバーです。キュー内の通話は、対応可能なエージェントに分配されます。";
 $text['description-fifo_members']['ko-kr'] = "에이전트는 대기열의 멤버입니다. 대기열의 통화는 사용 가능한 에이전트에게 분배됩니다.";
 
@@ -482,7 +482,7 @@ $text['label-fifo_music']['ru-ru'] = "Музыка";
 $text['label-fifo_music']['sv-se'] = "musik";
 $text['label-fifo_music']['uk-ua'] = "музика";
 $text['label-fifo_music']['tr-tr'] = "Müzik";
-$text['label-fifo_music']['zh-cn'] = "音乐";
+$text['label-fifo_music']['zh-cn'] = "等候音乐";
 $text['label-fifo_music']['ja-jp'] = "音楽";
 $text['label-fifo_music']['ko-kr'] = "음악";
 
@@ -509,7 +509,7 @@ $text['description-fifo_music']['ru-ru'] = "Выберите музыку для
 $text['description-fifo_music']['sv-se'] = "Välj hållmusik som de kan höra medan de väntar i kön.";
 $text['description-fifo_music']['uk-ua'] = "Виберіть музику для очікування, яку слухатимуть ті, хто очікує в черзі.";
 $text['description-fifo_music']['tr-tr'] = "Sırada beklerken duyacakları bekletme müziğini seçin.";
-$text['description-fifo_music']['zh-cn'] = "选择排队等候时可以听到的等待音乐。";
+$text['description-fifo_music']['zh-cn'] = "选择主叫方排队等候时听到的保持音乐。";
 $text['description-fifo_music']['ja-jp'] = "キューで待機中に聞く保留音を選択します。";
 $text['description-fifo_music']['ko-kr'] = "대기열에서 기다리는 동안 들을 수 있는 대기 음악을 선택하세요.";
 
@@ -535,7 +535,7 @@ $text['label-fifo_timeout_seconds']['ru-ru'] = '';
 $text['label-fifo_timeout_seconds']['sv-se'] = '';
 $text['label-fifo_timeout_seconds']['uk-ua'] = '';
 $text['label-fifo_timeout_seconds']['tr-tr'] = '';
-$text['label-fifo_timeout_seconds']['zh-cn'] = '';
+$text['label-fifo_timeout_seconds']['zh-cn'] = '超时时间';
 $text['label-fifo_timeout_seconds']['ja-jp'] = '';
 $text['label-fifo_timeout_seconds']['ko-kr'] = '';
 
@@ -561,7 +561,7 @@ $text['description-fifo_timeout_seconds']['ru-ru'] = '';
 $text['description-fifo_timeout_seconds']['sv-se'] = '';
 $text['description-fifo_timeout_seconds']['uk-ua'] = '';
 $text['description-fifo_timeout_seconds']['tr-tr'] = '';
-$text['description-fifo_timeout_seconds']['zh-cn'] = '';
+$text['description-fifo_timeout_seconds']['zh-cn'] = '输入排队超时时间，单位为秒。设为 0 表示不限时。';
 $text['description-fifo_timeout_seconds']['ja-jp'] = '';
 $text['description-fifo_timeout_seconds']['ko-kr'] = '';
 
@@ -587,7 +587,7 @@ $text['label-fifo_exit_key']['ru-ru'] = '';
 $text['label-fifo_exit_key']['sv-se'] = '';
 $text['label-fifo_exit_key']['uk-ua'] = '';
 $text['label-fifo_exit_key']['tr-tr'] = '';
-$text['label-fifo_exit_key']['zh-cn'] = '';
+$text['label-fifo_exit_key']['zh-cn'] = '退出键';
 $text['label-fifo_exit_key']['ja-jp'] = '';
 $text['label-fifo_exit_key']['ko-kr'] = '';
 
@@ -613,7 +613,7 @@ $text['description-fifo_exit_key']['ru-ru'] = '';
 $text['description-fifo_exit_key']['sv-se'] = '';
 $text['description-fifo_exit_key']['uk-ua'] = '';
 $text['description-fifo_exit_key']['tr-tr'] = '';
-$text['description-fifo_exit_key']['zh-cn'] = '';
+$text['description-fifo_exit_key']['zh-cn'] = '输入退出队列时要按的数字键。';
 $text['description-fifo_exit_key']['ja-jp'] = '';
 $text['description-fifo_exit_key']['ko-kr'] = '';
 
@@ -639,7 +639,7 @@ $text['label-fifo_exit_action']['ru-ru'] = '';
 $text['label-fifo_exit_action']['sv-se'] = '';
 $text['label-fifo_exit_action']['uk-ua'] = '';
 $text['label-fifo_exit_action']['tr-tr'] = '';
-$text['label-fifo_exit_action']['zh-cn'] = '';
+$text['label-fifo_exit_action']['zh-cn'] = '退出操作';
 $text['label-fifo_exit_action']['ja-jp'] = '';
 $text['label-fifo_exit_action']['ko-kr'] = '';
 
@@ -665,7 +665,7 @@ $text['description-fifo_exit_action']['ru-ru'] = '';
 $text['description-fifo_exit_action']['sv-se'] = '';
 $text['description-fifo_exit_action']['uk-ua'] = '';
 $text['description-fifo_exit_action']['tr-tr'] = '';
-$text['description-fifo_exit_action']['zh-cn'] = '';
+$text['description-fifo_exit_action']['zh-cn'] = '选择主叫方退出队列后的呼叫目的地。';
 $text['description-fifo_exit_action']['ja-jp'] = '';
 $text['description-fifo_exit_action']['ko-kr'] = '';
 
@@ -692,7 +692,7 @@ $text['label-fifo_order']['ru-ru'] = "Заказ";
 $text['label-fifo_order']['sv-se'] = "Beställa";
 $text['label-fifo_order']['uk-ua'] = "порядок";
 $text['label-fifo_order']['tr-tr'] = "Emir";
-$text['label-fifo_order']['zh-cn'] = "命令";
+$text['label-fifo_order']['zh-cn'] = "顺序";
 $text['label-fifo_order']['ja-jp'] = "注文";
 $text['label-fifo_order']['ko-kr'] = "주문하다";
 
@@ -719,7 +719,7 @@ $text['description-fifo_order']['ru-ru'] = "Выберите заказ.";
 $text['description-fifo_order']['sv-se'] = "Välj beställning.";
 $text['description-fifo_order']['uk-ua'] = "Виберіть замовлення.";
 $text['description-fifo_order']['tr-tr'] = "Siparişi seçin.";
-$text['description-fifo_order']['zh-cn'] = "选择订单。";
+$text['description-fifo_order']['zh-cn'] = "选择顺序。";
 $text['description-fifo_order']['ja-jp'] = "注文を選択してください。";
 $text['description-fifo_order']['ko-kr'] = "주문을 선택하세요.";
 
@@ -773,7 +773,7 @@ $text['description-fifo_enabled']['ru-ru'] = "Включите или отклю
 $text['description-fifo_enabled']['sv-se'] = "Aktivera eller inaktivera denna kö.";
 $text['description-fifo_enabled']['uk-ua'] = "Увімкніть або вимкніть цю чергу.";
 $text['description-fifo_enabled']['tr-tr'] = "Bu kuyruğu etkinleştirin veya devre dışı bırakın.";
-$text['description-fifo_enabled']['zh-cn'] = "启用或禁用此队列。";
+$text['description-fifo_enabled']['zh-cn'] = "启用或禁用此先进先出（FIFO）队列。";
 $text['description-fifo_enabled']['ja-jp'] = "このキューを有効または無効にします。";
 $text['description-fifo_enabled']['ko-kr'] = "이 대기열을 활성화하거나 비활성화합니다.";
 
@@ -800,7 +800,7 @@ $text['label-fifo_description']['ru-ru'] = "Описание";
 $text['label-fifo_description']['sv-se'] = "Beskrivning";
 $text['label-fifo_description']['uk-ua'] = "опис";
 $text['label-fifo_description']['tr-tr'] = "Tanım";
-$text['label-fifo_description']['zh-cn'] = "描述";
+$text['label-fifo_description']['zh-cn'] = "说明";
 $text['label-fifo_description']['ja-jp'] = "説明";
 $text['label-fifo_description']['ko-kr'] = "설명";
 
@@ -827,7 +827,7 @@ $text['description-fifo_description']['ru-ru'] = "Введите описани�
 $text['description-fifo_description']['sv-se'] = "Ange köbeskrivningen.";
 $text['description-fifo_description']['uk-ua'] = "Введіть опис черги.";
 $text['description-fifo_description']['tr-tr'] = "Kuyruk açıklamasını girin.";
-$text['description-fifo_description']['zh-cn'] = "输入队列描述。";
+$text['description-fifo_description']['zh-cn'] = "输入 FIFO 队列说明。";
 $text['description-fifo_description']['ja-jp'] = "キューの説明を入力します。";
 $text['description-fifo_description']['ko-kr'] = "대기열 설명을 입력합니다.";
 
@@ -854,7 +854,7 @@ $text['label-member_contact']['ru-ru'] = "Контакт";
 $text['label-member_contact']['sv-se'] = "Kontakt";
 $text['label-member_contact']['uk-ua'] = "контакт";
 $text['label-member_contact']['tr-tr'] = "Temas etmek";
-$text['label-member_contact']['zh-cn'] = "接触";
+$text['label-member_contact']['zh-cn'] = "接听号码";
 $text['label-member_contact']['ja-jp'] = "接触";
 $text['label-member_contact']['ko-kr'] = "연락하다";
 
@@ -881,7 +881,7 @@ $text['description-member_contact']['ru-ru'] = "Введите контакт у
 $text['description-member_contact']['sv-se'] = "Ange medlemskontakten.";
 $text['description-member_contact']['uk-ua'] = "Введіть контакт учасника.";
 $text['description-member_contact']['tr-tr'] = "Üye kişisini girin.";
-$text['description-member_contact']['zh-cn'] = "输入会员联系方式。";
+$text['description-member_contact']['zh-cn'] = "输入成员的联系号码。";
 $text['description-member_contact']['ja-jp'] = "メンバーの連絡先を入力します。";
 $text['description-member_contact']['ko-kr'] = "회원연락처를 입력하세요.";
 
@@ -908,7 +908,7 @@ $text['label-member_call_timeout']['ru-ru'] = "Тайм-аут вызова";
 $text['label-member_call_timeout']['sv-se'] = "Samtalstidsgräns";
 $text['label-member_call_timeout']['uk-ua'] = "Час очікування виклику";
 $text['label-member_call_timeout']['tr-tr'] = "Arama Zaman Aşımı";
-$text['label-member_call_timeout']['zh-cn'] = "呼叫超时";
+$text['label-member_call_timeout']['zh-cn'] = "呼叫超时时间";
 $text['label-member_call_timeout']['ja-jp'] = "通話タイムアウト";
 $text['label-member_call_timeout']['ko-kr'] = "통화 시간 초과";
 
@@ -935,7 +935,7 @@ $text['description-member_call_timeout']['ru-ru'] = "Введите тайм-а�
 $text['description-member_call_timeout']['sv-se'] = "Ange tidsgränsen för medlemssamtal.";
 $text['description-member_call_timeout']['uk-ua'] = "Введіть час очікування виклику учасника.";
 $text['description-member_call_timeout']['tr-tr'] = "Üye arama zaman aşımını girin.";
-$text['description-member_call_timeout']['zh-cn'] = "输入成员呼叫超时时间。";
+$text['description-member_call_timeout']['zh-cn'] = "输入呼叫成员的超时时间。";
 $text['description-member_call_timeout']['ja-jp'] = "メンバー呼び出しのタイムアウトを入力します。";
 $text['description-member_call_timeout']['ko-kr'] = "회원 통화 시간 초과를 입력하세요.";
 
@@ -962,12 +962,12 @@ $text['label-member_simultaneous']['ru-ru'] = "Одновременный";
 $text['label-member_simultaneous']['sv-se'] = "Samtidig";
 $text['label-member_simultaneous']['uk-ua'] = "Одночасний";
 $text['label-member_simultaneous']['tr-tr'] = "Eş zamanlı";
-$text['label-member_simultaneous']['zh-cn'] = "同时";
+$text['label-member_simultaneous']['zh-cn'] = "同时呼叫数";
 $text['label-member_simultaneous']['ja-jp'] = "同時";
 $text['label-member_simultaneous']['ko-kr'] = "동시";
 
-$text['description-member_simultaneous']['en-us'] = "Enter the member simultaneous.";
-$text['description-member_simultaneous']['en-gb'] = "Enter the member simultaneous.";
+$text['description-member_simultaneous']['en-us'] = "Enter the maximum number of simultaneous calls to this member.";
+$text['description-member_simultaneous']['en-gb'] = "Enter the maximum number of simultaneous calls to this member.";
 $text['description-member_simultaneous']['ar-eg'] = "أدخل العضو في وقت واحد.";
 $text['description-member_simultaneous']['de-at'] = "Geben Sie das Mitglied gleichzeitig ein.";
 $text['description-member_simultaneous']['de-ch'] = "Geben Sie das Mitglied gleichzeitig ein.";
@@ -989,7 +989,7 @@ $text['description-member_simultaneous']['ru-ru'] = "Введите члена �
 $text['description-member_simultaneous']['sv-se'] = "Ange medlemmen samtidigt.";
 $text['description-member_simultaneous']['uk-ua'] = "Введіть учасника одночасно.";
 $text['description-member_simultaneous']['tr-tr'] = "Eş zamanlı olarak üyeyi girin.";
-$text['description-member_simultaneous']['zh-cn'] = "同时输入成员。";
+$text['description-member_simultaneous']['zh-cn'] = "输入可同时呼叫此成员的呼叫数上限。";
 $text['description-member_simultaneous']['ja-jp'] = "メンバー同時入力。";
 $text['description-member_simultaneous']['ko-kr'] = "회원을 동시 입력하세요.";
 
@@ -1015,7 +1015,7 @@ $text['option-longest_idle_agent']['ro-ro'] = "Cel mai lung agent inactiv";
 $text['option-longest_idle_agent']['ru-ru'] = "Максимально незанятый оператор";
 $text['option-longest_idle_agent']['sv-se'] = "Agent Längst Ledig";
 $text['option-longest_idle_agent']['uk-ua'] = "Найдовше бездіяльний агент";
-$text['option-longest_idle_agent']['zh-cn'] = "最长空闲代理";
+$text['option-longest_idle_agent']['zh-cn'] = "优先选择空闲时间最长的座席";
 $text['option-longest_idle_agent']['ja-jp'] = "最長アイドル エージェント";
 $text['option-longest_idle_agent']['ko-kr'] = "가장 긴 유휴 에이전트";
 
@@ -1042,7 +1042,7 @@ $text['option-simultaneous']['ru-ru'] = "Одновременное";
 $text['option-simultaneous']['sv-se'] = "Samtidig";
 $text['option-simultaneous']['uk-ua'] = "Симулятор";
 $text['option-simultaneous']['tr-tr'] = "Eş zamanlı";
-$text['option-simultaneous']['zh-cn'] = "同时";
+$text['option-simultaneous']['zh-cn'] = "同时振铃";
 $text['option-simultaneous']['ja-jp'] = "同時に";
 $text['option-simultaneous']['ko-kr'] = "동시";
 
@@ -1069,7 +1069,7 @@ $text['label-member_wrap_up_time']['ru-ru'] = "Время подведения �
 $text['label-member_wrap_up_time']['sv-se'] = "Avslutningstid";
 $text['label-member_wrap_up_time']['uk-ua'] = "Час завершення";
 $text['label-member_wrap_up_time']['tr-tr'] = "Bitirme Zamanı";
-$text['label-member_wrap_up_time']['zh-cn'] = "总结时间";
+$text['label-member_wrap_up_time']['zh-cn'] = "话后处理时间";
 $text['label-member_wrap_up_time']['ja-jp'] = "まとめの時間";
 $text['label-member_wrap_up_time']['ko-kr'] = "마무리 시간";
 
@@ -1096,7 +1096,7 @@ $text['description-member_wrap_up_time']['ru-ru'] = "Введите время �
 $text['description-member_wrap_up_time']['sv-se'] = "Ange medlemsavslutningstiden.";
 $text['description-member_wrap_up_time']['uk-ua'] = "Введіть час завершення роботи учасників.";
 $text['description-member_wrap_up_time']['tr-tr'] = "Üye tamamlama süresini girin.";
-$text['description-member_wrap_up_time']['zh-cn'] = "输入成员结束时间。";
+$text['description-member_wrap_up_time']['zh-cn'] = "输入成员的话后处理时间。";
 $text['description-member_wrap_up_time']['ja-jp'] = "メンバーの終了時間を入力します。";
 $text['description-member_wrap_up_time']['ko-kr'] = "회원의 마무리 시간을 입력하세요.";
 
@@ -1127,8 +1127,8 @@ $text['label-member_enabled']['zh-cn'] = "已启用";
 $text['label-member_enabled']['ja-jp'] = "有効";
 $text['label-member_enabled']['ko-kr'] = "활성화됨";
 
-$text['description-agents']['en-us'] = "Select the agent, set the call timeout, wrap up time, and enabled.";
-$text['description-agents']['en-gb'] = "Select the agent, set the call timeout, wrap up time, and enabled.";
+$text['description-agents']['en-us'] = "Select an agent, set the call timeout and wrap-up time, and choose whether to enable the agent.";
+$text['description-agents']['en-gb'] = "Select an agent, set the call timeout and wrap-up time, and choose whether to enable the agent.";
 $text['description-agents']['ar-eg'] = "حدد وكيل التحول، و 설정 الدخول، و الزمن المحدد، و التفعيل.";
 $text['description-agents']['de-at'] = "Wählen Sie den Agenten, stellen Sie die Anruferwartungszeit, die Abschlusszeit und den Status ein.";
 $text['description-agents']['de-ch'] = "Wählen Sie den Agenten, stellen Sie die Anruferwartungszeit, die Abschlusszeit und den Status ein.";
@@ -1150,7 +1150,14 @@ $text['description-agents']['ru-ru'] = "Выберите агента, уста�
 $text['description-agents']['sv-se'] = "Välj agenten, ställ in väntetid, avslutningstid och status.";
 $text['description-agents']['uk-ua'] = "Оберіть агента, встановіть час очікування, час закінчення та включіть.";
 $text['description-agents']['tr-tr'] = "Ağcın seçin, bekletme süresini, sona erme süresini ve durumunu ayarlayın.";
-$text['description-agents']['zh-cn'] = "选择代理，设置等待时间，结束时间，并启用。";
+$text['description-agents']['zh-cn'] = "选择座席，设置呼叫超时时间、话后处理时间及启用状态。";
 $text['description-agents']['ja-jp'] = "アーカイブを選択し、待ち時間、終了時間、有効化を設定します。";
 $text['description-agents']['ko-kr'] = "대리자를 선택하고 대기 시간, 종료 시간, 활성화를 설정하세요.";
 
+$text['label-fifo_strategy']['en-us'] = "Strategy";
+$text['label-fifo_strategy']['en-gb'] = "Strategy";
+$text['label-fifo_strategy']['zh-cn'] = "振铃策略";
+
+$text['select-global']['en-us'] = "Global";
+$text['select-global']['en-gb'] = "Global";
+$text['select-global']['zh-cn'] = "全局";

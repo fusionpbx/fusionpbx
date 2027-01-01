@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "System Status";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Стан системи ";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Sistem durumu";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "系统状况";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "系统状态";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "システムステータス";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "시스템 상태";
 	$apps[$x]['menu'][$y]['uuid'] = "5243e0d2-0e8b-277a-912e-9d8b5fcdb41d";

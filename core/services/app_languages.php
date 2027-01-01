@@ -74,7 +74,7 @@ $text['title_description-services']['ru-ru'] = 'Список сервисов п
 $text['title_description-services']['sv-se'] = 'Lista över applikationsservice med deras nuvarande status. Ge flera alternativ för tjänsten, såsom att ladda om inställningarna för tjänsten utan att starta om tjänsten. Inaktivera outnyttjade tjänster så att de inte startas av uppgraderingsverktyget i kommandoraden.';
 $text['title_description-services']['uk-ua'] = 'Список сервісів застосунку з їхнім поточним станом. Надайте кілька опцій для сервісу, таких як перезавантаження налаштувань для сервісу без перезапуску сервісу. Відключіть невикористані сервіси, щоб вони не запускалися інструментом оновлення з командного рядка.';
 $text['title_description-services']['tr-tr'] = 'Uygulama hizmetlerinin mevcut durumlarıyla hizmetler listesi. Hizmet için birden fazla seçenek sağlayın, örneğin hizmeti yeniden başlatmadan hizmet ayarlarını yeniden yükleyin. Kullanılmayan hizmetleri devre dışı bırakın, böylece komut satırı yükseltme aracı tarafından başlatılmayacaklar.';
-$text['title_description-services']['zh-cn'] = '应用程序服务列表及其当前状态。为服务提供多个选项，例如在不重新启动服务的情况下重新加载服务的设置。禁用未使用的服务，以便它们不会被命令行升级工具启动。';
+$text['title_description-services']['zh-cn'] = '查看应用服务及其当前状态。可执行多种操作，例如在服务运行期间重新加载设置。禁用不使用的服务可防止命令行升级工具启动这些服务。';
 $text['title_description-services']['ja-jp'] = 'アプリケーションのサービス一覧とその現在のステータス。サービスの設定をサービスを再起動せずにリロードするなど、サービスの複数のオプションを提供します。使用されていないサービスを無効にして、コマンドラインのアップグレードツールによって開始されないようにします。';
 $text['title_description-services']['ko-kr'] = '현재 상태와 함께 애플리케이션 서비스 목록. 서비스 재시작 없이 서비스 설정 재로드와 같은 서비스에 대한 여러 옵션 제공. 명령 줄 업그레이드 도구에 의해 시작되지 않도록 사용되지 않는 서비스 비활성화.';
 
@@ -152,7 +152,7 @@ $text['label-service_status']['ru-ru'] = 'Активный';
 $text['label-service_status']['sv-se'] = 'Aktiv';
 $text['label-service_status']['uk-ua'] = 'Активний';
 $text['label-service_status']['tr-tr'] = 'Aktif';
-$text['label-service_status']['zh-cn'] = '活跃';
+$text['label-service_status']['zh-cn'] = '运行中';
 $text['label-service_status']['ja-jp'] = 'アクティブ';
 $text['label-service_status']['ko-kr'] = '활성화';
 
@@ -256,7 +256,7 @@ $text['label-service_runtime']['ru-ru'] = 'Время выполнения';
 $text['label-service_runtime']['sv-se'] = 'Körtid';
 $text['label-service_runtime']['uk-ua'] = 'Час виконання';
 $text['label-service_runtime']['tr-tr'] = 'Çalışma zamanı';
-$text['label-service_runtime']['zh-cn'] = '运行时间';
+$text['label-service_runtime']['zh-cn'] = '运行时长';
 $text['label-service_runtime']['ja-jp'] = '実行時間';
 $text['label-service_runtime']['ko-kr'] = '실행 시간';
 
@@ -282,7 +282,7 @@ $text['label-service_parent_uuid']['ru-ru'] = 'Родитель';
 $text['label-service_parent_uuid']['sv-se'] = 'Förälder';
 $text['label-service_parent_uuid']['uk-ua'] = 'Батько';
 $text['label-service_parent_uuid']['tr-tr'] = 'Ebeveyn';
-$text['label-service_parent_uuid']['zh-cn'] = '父母';
+$text['label-service_parent_uuid']['zh-cn'] = '上级';
 $text['label-service_parent_uuid']['ja-jp'] = '親';
 $text['label-service_parent_uuid']['ko-kr'] = '부모';
 
@@ -308,7 +308,7 @@ $text['description-service_parent_uuid']['ru-ru'] = 'UUID родительско
 $text['description-service_parent_uuid']['sv-se'] = 'UUID för föräldertjänsten.';
 $text['description-service_parent_uuid']['uk-ua'] = 'UUID служби батька.';
 $text['description-service_parent_uuid']['tr-tr'] = 'Ebeveyn hizmetinin UUID\'si.';
-$text['description-service_parent_uuid']['zh-cn'] = '父服务的UUID。';
+$text['description-service_parent_uuid']['zh-cn'] = '上级服务的 UUID。';
 $text['description-service_parent_uuid']['ja-jp'] = '親サービスのUUID。';
 $text['description-service_parent_uuid']['ko-kr'] = '부모 서비스 UUID.';
 
@@ -334,7 +334,7 @@ $text['label-service_enabled']['ru-ru'] = 'Включено';
 $text['label-service_enabled']['sv-se'] = 'Aktiverat';
 $text['label-service_enabled']['uk-ua'] = 'Увімкнено';
 $text['label-service_enabled']['tr-tr'] = 'Etkin';
-$text['label-service_enabled']['zh-cn'] = '启用';
+$text['label-service_enabled']['zh-cn'] = '已启用';
 $text['label-service_enabled']['ja-jp'] = '有効';
 $text['label-service_enabled']['ko-kr'] = '활성화';
 
@@ -360,7 +360,7 @@ $text['description-service_enabled']['ru-ru'] = 'Введите включенн
 $text['description-service_enabled']['sv-se'] = 'Ange den aktiverade tjänsten.';
 $text['description-service_enabled']['uk-ua'] = 'Введіть увімкнену службу.';
 $text['description-service_enabled']['tr-tr'] = 'Etkin hizmeti girin.';
-$text['description-service_enabled']['zh-cn'] = '输入启用的服务。';
+$text['description-service_enabled']['zh-cn'] = '设置是否启用服务。';
 $text['description-service_enabled']['ja-jp'] = '有効なサービスを入力してください。';
 $text['description-service_enabled']['ko-kr'] = '활성화된 서비스를 입력하세요.';
 
@@ -386,7 +386,7 @@ $text['label-service_description']['ru-ru'] = 'Описание';
 $text['label-service_description']['sv-se'] = 'Beskrivning';
 $text['label-service_description']['uk-ua'] = 'Опис';
 $text['label-service_description']['tr-tr'] = 'Açıklama';
-$text['label-service_description']['zh-cn'] = '描述';
+$text['label-service_description']['zh-cn'] = '说明';
 $text['label-service_description']['ja-jp'] = '説明';
 $text['label-service_description']['ko-kr'] = '설명';
 
@@ -412,7 +412,7 @@ $text['description-service_description']['ru-ru'] = 'Введите описан
 $text['description-service_description']['sv-se'] = 'Ange tjänstbeskrivningen.';
 $text['description-service_description']['uk-ua'] = 'Введіть опис служби.';
 $text['description-service_description']['tr-tr'] = 'Servis açıklamasını girin.';
-$text['description-service_description']['zh-cn'] = '输入服务描述。';
+$text['description-service_description']['zh-cn'] = '输入服务说明。';
 $text['description-service_description']['ja-jp'] = 'サービスの説明を入力してください。';
 $text['description-service_description']['ko-kr'] = '서비스 설명을 입력하세요.';
 
@@ -464,6 +464,6 @@ $text['message-added_new_services']['ru-ru'] = 'Добавлены новые с
 $text['message-added_new_services']['sv-se'] = 'Nya tjänster tillagda';
 $text['message-added_new_services']['uk-ua'] = 'Додано нові послуги';
 $text['message-added_new_services']['tr-tr'] = 'Yeni Hizmetler Eklendi';
-$text['message-added_new_services']['zh-cn'] = '添加了新服务';
+$text['message-added_new_services']['zh-cn'] = '已添加新服务';
 $text['message-added_new_services']['ja-jp'] = '新しいサービスが追加されました';
 $text['message-added_new_services']['ko-kr'] = '새로운 서비스가 추가되었습니다';

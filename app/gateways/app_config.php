@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "网关用于接入其他话音网络，例如话音服务提供商的网络或需要 SIP 注册的其他系统。";
 
 	//destination details
 		$y=0;

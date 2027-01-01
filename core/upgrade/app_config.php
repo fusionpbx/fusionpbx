@@ -28,6 +28,7 @@
 		$apps[$x]['description']['ru-ru'] = "Обновление или восстановление настроек системы";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "更新或恢复各项系统设置。";
 
 	//permission details
 		$y=0;

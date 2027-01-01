@@ -8,8 +8,8 @@
 		$apps[$x]['version'] = '2.1';
 		$apps[$x]['license'] = 'Mozilla Public License 1.1';
 		$apps[$x]['url'] = 'http://www.fusionpbx.com';
-		$apps[$x]['description']['en-us'] = "Queues are used to setup waiting lines for callers. Also known as FIFO Queues.";
-		$apps[$x]['description']['en-gb'] = "Queues are used to setup waiting lines for callers. Also known as FIFO Queues.";
+		$apps[$x]['description']['en-us'] = "Callers wait in a queue in the order in which their calls arrive. These queues are also known as first-in, first-out (FIFO) queues.";
+		$apps[$x]['description']['en-gb'] = "Callers wait in a queue in the order in which their calls arrive. These queues are also known as first-in, first-out (FIFO) queues.";
 		$apps[$x]['description']['ar-eg'] = "";
 		$apps[$x]['description']['de-at'] = "Warteschlangen werden verwendet um Warteschleifen für Anrufer bereit zu stellen. Diese sind auch als FIFO-Warteschlangen bekannt.";
 		$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "来电按到达顺序排队等候接听，这类队列也称为先进先出（FIFO）队列。";
 
 	//destination details
 		$y=0;

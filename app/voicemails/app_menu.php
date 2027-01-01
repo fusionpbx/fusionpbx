@@ -24,7 +24,7 @@
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Röstbrevlåda";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Голосова пошта";
 	$apps[$x]['menu'][$y]['title']['tr-tr'] = "Sesli mesaj";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "语音信箱";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "话音信箱";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "ボイスメール";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "음성사서함";
 	$apps[$x]['menu'][$y]['uuid'] = "0347f82a-62a0-49d0-bacd-511d080c46d5";

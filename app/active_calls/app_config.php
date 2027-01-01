@@ -8,8 +8,8 @@
 	$apps[$x]['version'] = "1.1";
 	$apps[$x]['license'] = "Mozilla Public License 1.1";
 	$apps[$x]['url'] = "http://www.fusionpbx.com";
-	$apps[$x]['description']['en-us'] = "Show realtime view of active calls.";
-	$apps[$x]['description']['en-gb'] = "Show realtime view of active calls.";
+	$apps[$x]['description']['en-us'] = "Show a real-time view of active calls.";
+	$apps[$x]['description']['en-gb'] = "Show a real-time view of active calls.";
 	$apps[$x]['description']['ar-eg'] = "";
 	$apps[$x]['description']['de-at'] = "";
 	$apps[$x]['description']['de-ch'] = "";
@@ -29,6 +29,7 @@
 	$apps[$x]['description']['ru-ru'] = "";
 	$apps[$x]['description']['sv-se'] = "";
 	$apps[$x]['description']['uk-ua'] = "";
+	$apps[$x]['description']['zh-cn'] = "实时查看当前通话。";
 
 	//default settings
 	$y=0;

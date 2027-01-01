@@ -30,6 +30,7 @@
 		$apps[$x]['description']['ru-ru'] = "";
 		$apps[$x]['description']['sv-se'] = "";
 		$apps[$x]['description']['uk-ua'] = "";
+		$apps[$x]['description']['zh-cn'] = "模块可扩展系统功能。在此页面启用或禁用模块。";
 
 	//permission details
 		$y=0;

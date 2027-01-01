@@ -22,7 +22,7 @@
 	$apps[$x]['menu'][$y]['title']['ru-ru'] = "Переключатель вызовов";
 	$apps[$x]['menu'][$y]['title']['sv-se'] = "Samtalsflöden";
 	$apps[$x]['menu'][$y]['title']['uk-ua'] = "Потоки дзвінків";
-	$apps[$x]['menu'][$y]['title']['zh-cn'] = "通话流程";
+	$apps[$x]['menu'][$y]['title']['zh-cn'] = "呼叫流程";
 	$apps[$x]['menu'][$y]['title']['ja-jp'] = "コールフロー";
 	$apps[$x]['menu'][$y]['title']['ko-kr'] = "통화 흐름";
 	$apps[$x]['menu'][$y]['uuid'] = "b0939384-7055-44e8-8b4c-9f72293e1878";

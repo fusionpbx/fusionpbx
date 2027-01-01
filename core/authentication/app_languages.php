@@ -50,7 +50,7 @@ $text['label-verify']['ru-ru'] = "Проверять";
 $text['label-verify']['sv-se'] = "Verifiera";
 $text['label-verify']['uk-ua'] = "Підтвердити";
 $text['label-verify']['tr-tr'] = "Doğrulamak";
-$text['label-verify']['zh-cn'] = "核实";
+$text['label-verify']['zh-cn'] = "验证";
 $text['label-verify']['ja-jp'] = "確認";
 $text['label-verify']['ko-kr'] = "확인하다";
 
@@ -77,7 +77,7 @@ $text['label-email_description']['ru-ru'] = "Проверьте свою эле�
 $text['label-email_description']['sv-se'] = "Kontrollera din e-post för verifieringskoden.";
 $text['label-email_description']['uk-ua'] = "Перевірте свою електронну пошту на наявність коду підтвердження.";
 $text['label-email_description']['tr-tr'] = "Doğrulama kodu için e-postanızı kontrol edin.";
-$text['label-email_description']['zh-cn'] = "检查您的电子邮件以获取验证码。";
+$text['label-email_description']['zh-cn'] = "请查收邮件中的验证码。";
 $text['label-email_description']['ja-jp'] = "メールで確認コードを確認してください。";
 $text['label-email_description']['ko-kr'] = "이메일에서 확인 코드를 확인하세요.";
 
@@ -104,7 +104,7 @@ $text['label-totp_description']['ru-ru'] = "Введите Ваш верифик
 $text['label-totp_description']['sv-se'] = "Skriv In Din Verifikationskod.";
 $text['label-totp_description']['uk-ua'] = "Введіть код підтвердження.";
 $text['label-totp_description']['tr-tr'] = "Doğrulama kodunuzu girin.";
-$text['label-totp_description']['zh-cn'] = "輸入您的驗證碼。";
+$text['label-totp_description']['zh-cn'] = "请输入身份验证器生成的验证码。";
 $text['label-totp_description']['ja-jp'] = "確認コードを入力してください。";
 $text['label-totp_description']['ko-kr'] = "인증 코드를 입력하세요.";
 
@@ -131,7 +131,7 @@ $text['label-username_or_email']['ru-ru'] = "Имя пользователя и�
 $text['label-username_or_email']['sv-se'] = "Användarnamn eller e-post";
 $text['label-username_or_email']['uk-ua'] = "Ім'я користувача або email";
 $text['label-username_or_email']['tr-tr'] = "Kullanıcı Adı veya E-posta";
-$text['label-username_or_email']['zh-cn'] = "用户名或邮箱";
+$text['label-username_or_email']['zh-cn'] = "用户名或电子邮箱地址";
 $text['label-username_or_email']['ja-jp'] = "ユーザー名またはメール";
 $text['label-username_or_email']['ko-kr'] = "사용자 이름 또는 이메일";
 
@@ -158,7 +158,7 @@ $text['label-password_description']['ru-ru'] = "Введите ваш парол
 $text['label-password_description']['sv-se'] = "Ange ditt lösenord.";
 $text['label-password_description']['uk-ua'] = "Введіть ваш пароль.";
 $text['label-password_description']['tr-tr'] = "Şifrenizi girin.";
-$text['label-password_description']['zh-cn'] = "輸入您的密碼。";
+$text['label-password_description']['zh-cn'] = "请输入密码。";
 $text['label-password_description']['ja-jp'] = "パスワードを入力してください。";
 $text['label-password_description']['ko-kr'] = "비밀번호를 입력하세요.";
 
@@ -212,7 +212,7 @@ $text['description-totp']['ru-ru'] = "Отсканируйте код с пом�
 $text['description-totp']['sv-se'] = "Skanna koden med en autentiseringsapplikation eller lösenordshanterare. Använd sedan den för att generera token för inloggningen.";
 $text['description-totp']['uk-ua'] = "Відскануйте код за допомогою програми автентифікації або менеджера паролів. Потім використовуйте його, щоб створити маркер для входу.";
 $text['description-totp']['tr-tr'] = "Kodu bir kimlik doğrulama uygulaması veya parola yöneticisi ile tarayın. Ardından, oturum açma için belirteci oluşturmak için kullanın.";
-$text['description-totp']['zh-cn'] = "载有认证申请或密码管理员的编码。 然后使用该标识生成标识。";
+$text['description-totp']['zh-cn'] = "请用身份验证应用或密码管理器扫描二维码，然后用它生成登录验证码。";
 $text['description-totp']['ja-jp'] = "認証アプリケーションまたはパスワードマネージャでコードをスキャンします。 ログイン時にトークンを生成します。";
 $text['description-totp']['ko-kr'] = "인증 신청서 또는 비밀번호 관리자로 코드를 스캔합니다. 그런 다음 로그인 토큰을 생성합니다.";
 
@@ -347,7 +347,7 @@ $text['description-passkey_sign_in']['ru-ru'] = "Войдите с помощь�
 $text['description-passkey_sign_in']['sv-se'] = "Logga in med din säkerhetsnyckel, fingeravtryck, ansikte eller enhetens passkey.";
 $text['description-passkey_sign_in']['uk-ua'] = "Увійдіть за допомогою ключа безпеки, відбитка пальця, обличчя або passkey пристрою.";
 $text['description-passkey_sign_in']['tr-tr'] = "Güvenlik anahtarınız, parmak iziniz, yüzünüz veya cihaz passkey'iniz ile giriş yapın.";
-$text['description-passkey_sign_in']['zh-cn'] = "使用您的安全密钥、指纹、面部或设备通行密钥登录。";
+$text['description-passkey_sign_in']['zh-cn'] = "使用安全密钥、指纹、人脸识别或设备上的通行密钥登录。";
 $text['description-passkey_sign_in']['ja-jp'] = "セキュリティキー、指紋、顔、またはデバイスのパスキーでサインインします。";
 $text['description-passkey_sign_in']['ko-kr'] = "보안 키, 지문, 얼굴 또는 디바이스 패스키로 로그인하세요.";
 
@@ -374,7 +374,7 @@ $text['description-passkey_register']['ru-ru'] = "Зарегистрируйте
 $text['description-passkey_register']['sv-se'] = "Registrera en säkerhetsnyckel, fingeravtryck, ansikte eller enhets passkey för att logga in på det här kontot.";
 $text['description-passkey_register']['uk-ua'] = "Зареєструйте ключ безпеки, відбиток пальця, обличчя або passkey пристрою для входу в цей акаунт.";
 $text['description-passkey_register']['tr-tr'] = "Bu hesaba giriş yapmak için bir güvenlik anahtarı, parmak izi, yüz veya cihaz passkey kaydedin.";
-$text['description-passkey_register']['zh-cn'] = "注册安全密钥、指纹、人脸或设备通行密钥以登录此账户。";
+$text['description-passkey_register']['zh-cn'] = "注册安全密钥、指纹、人脸识别或设备上的通行密钥，以便登录此账户。";
 $text['description-passkey_register']['ja-jp'] = "このアカウントにログインするために、セキュリティキー、指紋、顔、またはデバイスパスキーを登録してください。";
 $text['description-passkey_register']['ko-kr'] = "이 계정에 로그인하려면 보안 키, 지문, 얼굴 또는 기기 패스키를 등록하세요.";
 
@@ -455,7 +455,7 @@ $text['message-passkey_not_registered']['ru-ru'] = "Для этой учётно
 $text['message-passkey_not_registered']['sv-se'] = "Ingen passkey är registrerad för det här kontot. Logga in med ditt användarnamn och lösenord.";
 $text['message-passkey_not_registered']['uk-ua'] = "Для цього облікового запису не зареєстровано passkey. Увійдіть за допомогою імені користувача та пароля.";
 $text['message-passkey_not_registered']['tr-tr'] = "Bu hesap için kayıtlı bir passkey yok. Lütfen kullanıcı adınız ve şifrenizle oturum açın.";
-$text['message-passkey_not_registered']['zh-cn'] = "此账户未注册任何通行密钥（Passkey）。请使用用户名和密码登录。";
+$text['message-passkey_not_registered']['zh-cn'] = "此账户尚未注册通行密钥。请使用用户名和密码登录。";
 $text['message-passkey_not_registered']['ja-jp'] = "このアカウントには passkey が登録されていません。ユーザー名とパスワードでログインしてください。";
 $text['message-passkey_not_registered']['ko-kr'] = "이 계정에 등록된 Passkey가 없습니다. 사용자 이름과 비밀번호로 로그인해 주세요.";
 
@@ -509,7 +509,7 @@ $text['message-passkey_assertion_failed']['ru-ru'] = "Проверка Passkey �
 $text['message-passkey_assertion_failed']['sv-se'] = "Passkey-verifieringen misslyckades. Försök igen.";
 $text['message-passkey_assertion_failed']['uk-ua'] = "Перевірка Passkey не вдалася. Спробуйте ще раз.";
 $text['message-passkey_assertion_failed']['tr-tr'] = "Passkey doğrulaması başarısız oldu. Lütfen tekrar deneyin.";
-$text['message-passkey_assertion_failed']['zh-cn'] = "Passkey 验证失败，请重试。";
+$text['message-passkey_assertion_failed']['zh-cn'] = "通行密钥验证失败，请重试。";
 $text['message-passkey_assertion_failed']['ja-jp'] = "Passkeyの検証に失敗しました。もう一度お試しください。";
 $text['message-passkey_assertion_failed']['ko-kr'] = "패스키 인증에 실패했습니다. 다시 시도해 주세요.";
 
@@ -563,7 +563,7 @@ $text['message-passkey_unsupported']['ru-ru'] = "Ваш браузер не по
 $text['message-passkey_unsupported']['sv-se'] = "Din webbläsare stödjer inte passkeys. Använd en annan webbläsare eller enhet.";
 $text['message-passkey_unsupported']['uk-ua'] = "Ваш браузер не підтримує passkeys. Використовуйте інший браузер або пристрій.";
 $text['message-passkey_unsupported']['tr-tr'] = "Tarayıcınız passkey'leri desteklemiyor. Lütfen farklı bir tarayıcı veya cihaz kullanın.";
-$text['message-passkey_unsupported']['zh-cn'] = "您的浏览器不支持通行密钥（Passkeys），请使用其他浏览器或设备。";
+$text['message-passkey_unsupported']['zh-cn'] = "当前浏览器不支持通行密钥，请换用其他浏览器或设备。";
 $text['message-passkey_unsupported']['ja-jp'] = "お使いのブラウザはパスキー（Passkey）に対応していません。別のブラウザまたはデバイスをご使用ください。";
 $text['message-passkey_unsupported']['ko-kr'] = "브라우저가 패스키(Passkey)를 지원하지 않습니다. 다른 브라우저나 장치를 사용하십시오.";
 
@@ -619,7 +619,7 @@ $text['template-email_heading']['ru-ru'] = 'Код безопасности';
 $text['template-email_heading']['sv-se'] = 'Säkerhetskod';
 $text['template-email_heading']['uk-ua'] = 'Код безпеки';
 $text['template-email_heading']['tr-tr'] = 'Güvenlik Kodu';
-$text['template-email_heading']['zh-cn'] = '安全码';
+$text['template-email_heading']['zh-cn'] = '安全验证码';
 $text['template-email_heading']['ja-jp'] = 'セキュリティコード';
 $text['template-email_heading']['ko-kr'] = '보안 코드';
 
@@ -673,7 +673,7 @@ $text['template-email_domain_note']['ru-ru'] = 'Этот код был запр�
 $text['template-email_domain_note']['sv-se'] = 'Denna kod begärdes för ${domain_name}. Om du inte begärde den kan du utan problem ignorera detta e-postmeddelande.';
 $text['template-email_domain_note']['uk-ua'] = 'Цей код був запитаний для ${domain_name}. Якщо ви його не запитували, ви можете безпечно проігнорувати цей лист.';
 $text['template-email_domain_note']['tr-tr'] = 'Bu kod ${domain_name} için istendi. Siz istemediyseniz bu e-postayı güvenle yok sayabilirsiniz.';
-$text['template-email_domain_note']['zh-cn'] = '此验证码是为 ${domain_name} 请求的。如果您没有提出请求，可以放心忽略此电子邮件。';
+$text['template-email_domain_note']['zh-cn'] = '有人申请了用于 ${domain_name} 的验证码。若非您本人操作，请忽略此邮件。';
 $text['template-email_domain_note']['ja-jp'] = 'このコードは ${domain_name} でリクエストされました。リクエストしていない場合は、このメールを無視して構いません。';
 $text['template-email_domain_note']['ko-kr'] = '이 코드는 ${domain_name}에서 요청되었습니다. 요청하지 않은 경우 이 이메일을 무시하셔도 됩니다.';
 
@@ -700,6 +700,6 @@ $text['template-email_footer']['ru-ru'] = 'Автоматическое сооб
 $text['template-email_footer']['sv-se'] = 'Automatiskt säkerhetsmeddelande från <a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a>';
 $text['template-email_footer']['uk-ua'] = 'Автоматичне повідомлення безпеки від <a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a>';
 $text['template-email_footer']['tr-tr'] = '<a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a> tarafından otomatik güvenlik mesajı';
-$text['template-email_footer']['zh-cn'] = '来自 <a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a> 的自动安全消息';
+$text['template-email_footer']['zh-cn'] = '此安全通知由 <a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a> 自动发送';
 $text['template-email_footer']['ja-jp'] = '<a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a> からの自動セキュリティメッセージ';
 $text['template-email_footer']['ko-kr'] = '<a href="https://${domain_name}" style="color: #2e82d0; text-decoration: none;">${domain_name}</a>의 자동 보안 메시지';

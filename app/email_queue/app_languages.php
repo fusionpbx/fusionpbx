@@ -23,7 +23,7 @@ $text['title-email_queue']['ru-ru'] = "Очередь электронной п�
 $text['title-email_queue']['sv-se'] = "e-post kö";
 $text['title-email_queue']['uk-ua'] = "Електронна пошта";
 $text['title-email_queue']['tr-tr'] = "E-posta Kuyruğu";
-$text['title-email_queue']['zh-cn'] = "电子邮件队列";
+$text['title-email_queue']['zh-cn'] = "邮件队列";
 $text['title-email_queue']['ja-jp'] = "電子メールキュー";
 $text['title-email_queue']['ko-kr'] = "이메일 대기열";
 
@@ -50,7 +50,7 @@ $text['title_description-email_queue']['ru-ru'] = "Описание очеред
 $text['title_description-email_queue']['sv-se'] = "E-postköbeskrivning";
 $text['title_description-email_queue']['uk-ua'] = "Опис черги електронної пошти";
 $text['title_description-email_queue']['tr-tr'] = "Περιγραφή ουράς email";
-$text['title_description-email_queue']['zh-cn'] = "电子邮件队列描述";
+$text['title_description-email_queue']['zh-cn'] = "邮件队列说明";
 $text['title_description-email_queue']['ja-jp'] = "電子メールキューの説明";
 $text['title_description-email_queue']['ko-kr'] = "이메일 대기열 설명";
 
@@ -104,7 +104,7 @@ $text['description-email_date']['ru-ru'] = "Введите дату электр
 $text['description-email_date']['sv-se'] = "Ange e-postdatumet.";
 $text['description-email_date']['uk-ua'] = "Введіть дату електронної пошти.";
 $text['description-email_date']['tr-tr'] = "E-posta tarihini girin.";
-$text['description-email_date']['zh-cn'] = "输入电子邮件日期。";
+$text['description-email_date']['zh-cn'] = "输入邮件日期。";
 $text['description-email_date']['ja-jp'] = "メールの日付を入力します。";
 $text['description-email_date']['ko-kr'] = "이메일 날짜를 입력합니다.";
 
@@ -131,12 +131,12 @@ $text['label-email_from']['ru-ru'] = "Из";
 $text['label-email_from']['sv-se'] = "Från";
 $text['label-email_from']['uk-ua'] = "Від";
 $text['label-email_from']['tr-tr'] = "İtibaren";
-$text['label-email_from']['zh-cn'] = "从";
+$text['label-email_from']['zh-cn'] = "发件人";
 $text['label-email_from']['ja-jp'] = "から";
 $text['label-email_from']['ko-kr'] = "에서";
 
-$text['description-email_from']['en-us'] = "Enter the email from.";
-$text['description-email_from']['en-gb'] = "Enter the email from.";
+$text['description-email_from']['en-us'] = "Enter the sender's email address.";
+$text['description-email_from']['en-gb'] = "Enter the sender's email address.";
 $text['description-email_from']['ar-eg'] = "أدخل الرسالة من";
 $text['description-email_from']['de-at'] = "Geben Sie die E-Mail ein.";
 $text['description-email_from']['de-ch'] = "Geben Sie die E-Mail ein.";
@@ -158,7 +158,7 @@ $text['description-email_from']['ru-ru'] = "Введите письмо.";
 $text['description-email_from']['sv-se'] = "Ange e-post från.";
 $text['description-email_from']['uk-ua'] = "Введіть електронну пошту.";
 $text['description-email_from']['tr-tr'] = "Gönderen e-postayı girin.";
-$text['description-email_from']['zh-cn'] = "输入发件人的电子邮件。";
+$text['description-email_from']['zh-cn'] = "输入发件人地址。";
 $text['description-email_from']['ja-jp'] = "からのメールを入力します。";
 $text['description-email_from']['ko-kr'] = "보낸 이메일을 입력합니다.";
 
@@ -185,12 +185,12 @@ $text['label-email_to']['ru-ru'] = "в";
 $text['label-email_to']['sv-se'] = "för att";
 $text['label-email_to']['uk-ua'] = "до";
 $text['label-email_to']['tr-tr'] = "Προς την";
-$text['label-email_to']['zh-cn'] = "到";
+$text['label-email_to']['zh-cn'] = "收件人";
 $text['label-email_to']['ja-jp'] = "に";
 $text['label-email_to']['ko-kr'] = "에게";
 
-$text['description-email_to']['en-us'] = "Enter the email to.";
-$text['description-email_to']['en-gb'] = "Enter the email to.";
+$text['description-email_to']['en-us'] = "Enter the recipient's email address.";
+$text['description-email_to']['en-gb'] = "Enter the recipient's email address.";
 $text['description-email_to']['ar-eg'] = "أدخل البريد الإلكتروني إلى.";
 $text['description-email_to']['de-at'] = "Geben Sie die E-Mail an.";
 $text['description-email_to']['de-ch'] = "Geben Sie die E-Mail an.";
@@ -212,7 +212,7 @@ $text['description-email_to']['ru-ru'] = "Введите письмо.";
 $text['description-email_to']['sv-se'] = "Ange e-post till.";
 $text['description-email_to']['uk-ua'] = "Введіть адресу електронної пошти.";
 $text['description-email_to']['tr-tr'] = "E-postayı girin.";
-$text['description-email_to']['zh-cn'] = "输入电子邮件至。";
+$text['description-email_to']['zh-cn'] = "输入收件人地址。";
 $text['description-email_to']['ja-jp'] = "宛先のメールアドレスを入力してください。";
 $text['description-email_to']['ko-kr'] = "이메일 주소를 입력하세요.";
 
@@ -239,12 +239,12 @@ $text['label-email_cc']['ru-ru'] = "CC";
 $text['label-email_cc']['sv-se'] = "CC";
 $text['label-email_cc']['uk-ua'] = "CC";
 $text['label-email_cc']['tr-tr'] = "CC";
-$text['label-email_cc']['zh-cn'] = "CC";
+$text['label-email_cc']['zh-cn'] = "抄送";
 $text['label-email_cc']['ja-jp'] = "CC";
 $text['label-email_cc']['ko-kr'] = "CC";
 
-$text['description-email_cc']['en-us'] = "Enter the email cc.";
-$text['description-email_cc']['en-gb'] = "Enter the email cc.";
+$text['description-email_cc']['en-us'] = "Enter the CC email addresses.";
+$text['description-email_cc']['en-gb'] = "Enter the CC email addresses.";
 $text['description-email_cc']['ar-eg'] = "أدخلي البريد الإلكتروني";
 $text['description-email_cc']['de-at'] = "Geben Sie die E-Mail cc.";
 $text['description-email_cc']['de-ch'] = "Geben Sie die E-Mail cc.";
@@ -266,7 +266,7 @@ $text['description-email_cc']['ru-ru'] = "Введите адрес электр
 $text['description-email_cc']['sv-se'] = "Ange e-post cc.";
 $text['description-email_cc']['uk-ua'] = "Введіть електронну пошту cc.";
 $text['description-email_cc']['tr-tr'] = "E-posta cc'sini girin.";
-$text['description-email_cc']['zh-cn'] = "输入电子邮件抄送。";
+$text['description-email_cc']['zh-cn'] = "输入抄送地址。";
 $text['description-email_cc']['ja-jp'] = "メールアドレス「CC」を入力します。";
 $text['description-email_cc']['ko-kr'] = "이메일 참조를 입력하십시오.";
 
@@ -293,12 +293,12 @@ $text['label-email_bcc']['ru-ru'] = "BCC";
 $text['label-email_bcc']['sv-se'] = "BCC";
 $text['label-email_bcc']['uk-ua'] = "BCC";
 $text['label-email_bcc']['tr-tr'] = "BCC";
-$text['label-email_bcc']['zh-cn'] = "BCC";
+$text['label-email_bcc']['zh-cn'] = "密送";
 $text['label-email_bcc']['ja-jp'] = "BCC";
 $text['label-email_bcc']['ko-kr'] = "BCC";
 
-$text['description-email_bcc']['en-us'] = "Enter the email bcc.";
-$text['description-email_bcc']['en-gb'] = "Enter the email bcc.";
+$text['description-email_bcc']['en-us'] = "Enter the BCC email addresses.";
+$text['description-email_bcc']['en-gb'] = "Enter the BCC email addresses.";
 $text['description-email_bcc']['ar-eg'] = "أدخلي كاميرا البريد الإلكتروني";
 $text['description-email_bcc']['de-at'] = "Geben Sie die E-Mail bcc ein.";
 $text['description-email_bcc']['de-ch'] = "Geben Sie die E-Mail bcc ein.";
@@ -320,7 +320,7 @@ $text['description-email_bcc']['ru-ru'] = "Введите e-mail bcc.";
 $text['description-email_bcc']['sv-se'] = "Ange e-post bcc.";
 $text['description-email_bcc']['uk-ua'] = "Введіть електронну пошту bcc.";
 $text['description-email_bcc']['tr-tr'] = "E-posta bcc'yi girin.";
-$text['description-email_bcc']['zh-cn'] = "输入电子邮件密件抄送。";
+$text['description-email_bcc']['zh-cn'] = "输入密送地址。";
 $text['description-email_bcc']['ja-jp'] = "メールアドレスのBCCを入力してください。";
 $text['description-email_bcc']['ko-kr'] = "이메일 숨은 참조를 입력하십시오.";
 
@@ -347,7 +347,7 @@ $text['label-email_subject']['ru-ru'] = "Тема";
 $text['label-email_subject']['sv-se'] = "Subjekt";
 $text['label-email_subject']['uk-ua'] = "Головна";
 $text['label-email_subject']['tr-tr'] = "Ders";
-$text['label-email_subject']['zh-cn'] = "主題";
+$text['label-email_subject']['zh-cn'] = "主题";
 $text['label-email_subject']['ja-jp'] = "コンテンツ";
 $text['label-email_subject']['ko-kr'] = "주제";
 
@@ -374,7 +374,7 @@ $text['description-email_subject']['ru-ru'] = "Введите тему элек�
 $text['description-email_subject']['sv-se'] = "Ange e-postämnet.";
 $text['description-email_subject']['uk-ua'] = "Введіть тему електронної пошти.";
 $text['description-email_subject']['tr-tr'] = "E-posta konusunu girin.";
-$text['description-email_subject']['zh-cn'] = "输入电子邮件主题。";
+$text['description-email_subject']['zh-cn'] = "输入邮件主题。";
 $text['description-email_subject']['ja-jp'] = "メールの件名を入力します。";
 $text['description-email_subject']['ko-kr'] = "이메일 제목을 입력하세요.";
 
@@ -401,7 +401,7 @@ $text['label-email_body']['ru-ru'] = "Тело";
 $text['label-email_body']['sv-se'] = "Kropp";
 $text['label-email_body']['uk-ua'] = "Тіло";
 $text['label-email_body']['tr-tr'] = "Vücut";
-$text['label-email_body']['zh-cn'] = "身体";
+$text['label-email_body']['zh-cn'] = "正文";
 $text['label-email_body']['ja-jp'] = "体";
 $text['label-email_body']['ko-kr'] = "몸";
 
@@ -428,7 +428,7 @@ $text['description-email_body']['ru-ru'] = "Введите тело электр
 $text['description-email_body']['sv-se'] = "Ange e-postkroppen.";
 $text['description-email_body']['uk-ua'] = "Введіть тіло електронної пошти.";
 $text['description-email_body']['tr-tr'] = "E-posta gövdesini girin.";
-$text['description-email_body']['zh-cn'] = "输入电子邮件正文。";
+$text['description-email_body']['zh-cn'] = "输入邮件正文。";
 $text['description-email_body']['ja-jp'] = "メール本文を入力します。";
 $text['description-email_body']['ko-kr'] = "이메일 본문을 입력합니다.";
 
@@ -455,7 +455,7 @@ $text['label-email_status']['ru-ru'] = "Статус";
 $text['label-email_status']['sv-se'] = "status";
 $text['label-email_status']['uk-ua'] = "Статус на сервери";
 $text['label-email_status']['tr-tr'] = "Durum";
-$text['label-email_status']['zh-cn'] = "地位";
+$text['label-email_status']['zh-cn'] = "状态";
 $text['label-email_status']['ja-jp'] = "スターテス";
 $text['label-email_status']['ko-kr'] = "상태";
 
@@ -482,7 +482,7 @@ $text['description-email_status']['ru-ru'] = "Введите статус эле
 $text['description-email_status']['sv-se'] = "Ange e-poststatus.";
 $text['description-email_status']['uk-ua'] = "Введіть статус електронної пошти.";
 $text['description-email_status']['tr-tr'] = "E-posta durumunu girin.";
-$text['description-email_status']['zh-cn'] = "输入电子邮件状态。";
+$text['description-email_status']['zh-cn'] = "选择邮件状态。";
 $text['description-email_status']['ja-jp'] = "メールのステータスを入力します。";
 $text['description-email_status']['ko-kr'] = "이메일 상태를 입력합니다.";
 
@@ -509,7 +509,7 @@ $text['label-email_action_before']['ru-ru'] = "До Email";
 $text['label-email_action_before']['sv-se'] = "Innan e-post";
 $text['label-email_action_before']['uk-ua'] = "До електронної пошти";
 $text['label-email_action_before']['tr-tr'] = "E-postadan Önce";
-$text['label-email_action_before']['zh-cn'] = "电子邮件之前";
+$text['label-email_action_before']['zh-cn'] = "发送前";
 $text['label-email_action_before']['ja-jp'] = "メールの前に";
 $text['label-email_action_before']['ko-kr'] = "이메일 전";
 
@@ -536,7 +536,7 @@ $text['description-email_action_before']['ru-ru'] = "Введите действ
 $text['description-email_action_before']['sv-se'] = "Ange åtgärden innan du skickar e-post.";
 $text['description-email_action_before']['uk-ua'] = "Введіть дію перед відправкою електронної пошти.";
 $text['description-email_action_before']['tr-tr'] = "E-postayı göndermeden önce eylemi girin.";
-$text['description-email_action_before']['zh-cn'] = "在发送电子邮件之前输入操作。";
+$text['description-email_action_before']['zh-cn'] = "输入发送邮件前要执行的操作。";
 $text['description-email_action_before']['ja-jp'] = "メールを送信する前にアクションを入力します。";
 $text['description-email_action_before']['ko-kr'] = "이메일을 보내기 전에 조치를 입력하십시오.";
 
@@ -563,7 +563,7 @@ $text['label-email_action_after']['ru-ru'] = "После Email";
 $text['label-email_action_after']['sv-se'] = "Efter e-post";
 $text['label-email_action_after']['uk-ua'] = "Після електронної пошти";
 $text['label-email_action_after']['tr-tr'] = "E-postadan sonra";
-$text['label-email_action_after']['zh-cn'] = "电子邮件后";
+$text['label-email_action_after']['zh-cn'] = "发送后";
 $text['label-email_action_after']['ja-jp'] = "メール送信後";
 $text['label-email_action_after']['ko-kr'] = "이메일 후";
 
@@ -590,7 +590,7 @@ $text['description-email_action_after']['ru-ru'] = "Введите действ�
 $text['description-email_action_after']['sv-se'] = "Ange åtgärden efter att ha skickat e-postmeddelandet.";
 $text['description-email_action_after']['uk-ua'] = "Введіть дію після відправлення електронної пошти.";
 $text['description-email_action_after']['tr-tr'] = "E-postayı gönderdikten sonra eylemi girin.";
-$text['description-email_action_after']['zh-cn'] = "输入发送电子邮件后的操作。";
+$text['description-email_action_after']['zh-cn'] = "输入发送邮件后要执行的操作。";
 $text['description-email_action_after']['ja-jp'] = "メール送信後のアクションを入力します。";
 $text['description-email_action_after']['ko-kr'] = "이메일을 보낸 후 작업을 입력합니다.";
 
@@ -617,7 +617,7 @@ $text['label-email_response']['ru-ru'] = "Ответ";
 $text['label-email_response']['sv-se'] = "Svar";
 $text['label-email_response']['uk-ua'] = "Відправити";
 $text['label-email_response']['tr-tr'] = "Cevap";
-$text['label-email_response']['zh-cn'] = "回复";
+$text['label-email_response']['zh-cn'] = "响应";
 $text['label-email_response']['ja-jp'] = "応答";
 $text['label-email_response']['ko-kr'] = "응답";
 
@@ -644,12 +644,12 @@ $text['label-email_retry_count']['ru-ru'] = "Rery";
 $text['label-email_retry_count']['sv-se'] = "Retry";
 $text['label-email_retry_count']['uk-ua'] = "Ретри";
 $text['label-email_retry_count']['tr-tr'] = "Yeniden dene";
-$text['label-email_retry_count']['zh-cn'] = "重试";
+$text['label-email_retry_count']['zh-cn'] = "重试次数";
 $text['label-email_retry_count']['ja-jp'] = "リトライ";
 $text['label-email_retry_count']['ko-kr'] = "다시 해 보다";
 
-$text['description-email_retry_count']['en-us'] = "Enter the email retry.";
-$text['description-email_retry_count']['en-gb'] = "Enter the email retry.";
+$text['description-email_retry_count']['en-us'] = "Enter the email retry count.";
+$text['description-email_retry_count']['en-gb'] = "Enter the email retry count.";
 $text['description-email_retry_count']['ar-eg'] = "أدخلي إعادة البريد الإلكتروني";
 $text['description-email_retry_count']['de-at'] = "Geben Sie die E-Mail-Retry ein.";
 $text['description-email_retry_count']['de-ch'] = "Geben Sie die E-Mail-Retry ein.";
@@ -671,7 +671,7 @@ $text['description-email_retry_count']['ru-ru'] = "Введите электро
 $text['description-email_retry_count']['sv-se'] = "Ange e-post retry.";
 $text['description-email_retry_count']['uk-ua'] = "Введіть адресу електронної пошти.";
 $text['description-email_retry_count']['tr-tr'] = "E-posta yeniden denemesini girin.";
-$text['description-email_retry_count']['zh-cn'] = "输入电子邮件重试。";
+$text['description-email_retry_count']['zh-cn'] = "输入邮件重试次数。";
 $text['description-email_retry_count']['ja-jp'] = "メールの再試行を入力します。";
 $text['description-email_retry_count']['ko-kr'] = "이메일 재시도를 입력하십시오.";
 
@@ -698,7 +698,7 @@ $text['label-waiting']['ru-ru'] = "ждать";
 $text['label-waiting']['sv-se'] = "väntar";
 $text['label-waiting']['uk-ua'] = "Зареєструватися";
 $text['label-waiting']['tr-tr'] = "beklemek";
-$text['label-waiting']['zh-cn'] = "等待";
+$text['label-waiting']['zh-cn'] = "等待发送";
 $text['label-waiting']['ja-jp'] = "待っている";
 $text['label-waiting']['ko-kr'] = "대기 중";
 
@@ -725,7 +725,7 @@ $text['label-failed']['ru-ru'] = "неудача";
 $text['label-failed']['sv-se'] = "Misslyckades";
 $text['label-failed']['uk-ua'] = "не вдалося";
 $text['label-failed']['tr-tr'] = "arızalı";
-$text['label-failed']['zh-cn'] = "失败的";
+$text['label-failed']['zh-cn'] = "发送失败";
 $text['label-failed']['ja-jp'] = "失敗した";
 $text['label-failed']['ko-kr'] = "실패한";
 
@@ -752,7 +752,7 @@ $text['label-sent']['ru-ru'] = "отправление";
 $text['label-sent']['sv-se'] = "skickas";
 $text['label-sent']['uk-ua'] = "Увійти";
 $text['label-sent']['tr-tr'] = "gönderilmiş";
-$text['label-sent']['zh-cn'] = "发送";
+$text['label-sent']['zh-cn'] = "已发送";
 $text['label-sent']['ja-jp'] = "送信済";
 $text['label-sent']['ko-kr'] = "전송된";
 
@@ -779,7 +779,7 @@ $text['label-trying']['ru-ru'] = "попробовать";
 $text['label-trying']['sv-se'] = "försöker försöka";
 $text['label-trying']['uk-ua'] = "Навігація";
 $text['label-trying']['tr-tr'] = "denemek";
-$text['label-trying']['zh-cn'] = "试";
+$text['label-trying']['zh-cn'] = "正在尝试发送";
 $text['label-trying']['ja-jp'] = "試しています";
 $text['label-trying']['ko-kr'] = "견딜 수 없는";
 
@@ -833,7 +833,7 @@ $text['header-email_test']['ru-ru'] = "Тест электронной почт�
 $text['header-email_test']['sv-se'] = "E-posttest";
 $text['header-email_test']['uk-ua'] = "Тест електронної пошти";
 $text['header-email_test']['tr-tr'] = "E-posta Testi";
-$text['header-email_test']['zh-cn'] = "电子邮件测试";
+$text['header-email_test']['zh-cn'] = "邮件测试";
 $text['header-email_test']['ja-jp'] = "メールテスト";
 $text['header-email_test']['ko-kr'] = "이메일 테스트";
 
@@ -887,7 +887,7 @@ $text['header-connection']['ru-ru'] = "Подключение";
 $text['header-connection']['sv-se'] = "Anslutning";
 $text['header-connection']['uk-ua'] = "Підключення";
 $text['header-connection']['tr-tr'] = "Bağlantı";
-$text['header-connection']['zh-cn'] = "联系";
+$text['header-connection']['zh-cn'] = "SMTP 连接日志";
 $text['header-connection']['ja-jp'] = "繋がり";
 $text['header-connection']['ko-kr'] = "연결";
 
@@ -941,7 +941,7 @@ $text['description-email_test']['ru-ru'] = "Это простая проверк
 $text['description-email_test']['sv-se'] = "Detta är ett enkelt test av dina SMTP-inställningar som för närvarande är konfigurerade i standard- eller domäninställningar. Obs: Det skickade meddelandet kommer inte att visas i e-postkön.";
 $text['description-email_test']['uk-ua'] = "Це проста перевірка ваших налаштувань SMTP, налаштованих у параметрах за замовчуванням або в параметрах домену. Примітка: надіслане повідомлення не відображатиметься в черзі електронної пошти.";
 $text['description-email_test']['tr-tr'] = "Bu, halihazırda Varsayılan veya Etki Alanı Ayarlarında yapılandırılmış olan SMTP ayarlarınızın basit bir testidir. Not: Gönderilen mesaj E-posta Kuyruğunda görünmez.";
-$text['description-email_test']['zh-cn'] = "这是对默认或域设置中当前配置的 SMTP 设置的简单测试。 注意：已发送的消息不会显示在电子邮件队列中。";
+$text['description-email_test']['zh-cn'] = "测试“默认设置”或“域设置”中当前的 SMTP 配置。测试邮件不会显示在邮件队列中。";
 $text['description-email_test']['ja-jp'] = "これは、現在デフォルト設定またはドメイン設定で構成されている SMTP 設定の簡単なテストです。 注: 送信されたメッセージは電子メール キューには表示されません。";
 $text['description-email_test']['ko-kr'] = "이는 현재 기본 또는 도메인 설정에 구성된 SMTP 설정에 대한 간단한 테스트입니다. 참고: 전송된 메시지는 이메일 대기열에 표시되지 않습니다.";
 
@@ -968,7 +968,7 @@ $text['button-resend']['ru-ru'] = "Отправить";
 $text['button-resend']['sv-se'] = "Skicka igen";
 $text['button-resend']['uk-ua'] = "Надіслати повторно";
 $text['button-resend']['tr-tr'] = "Yeniden gönder";
-$text['button-resend']['zh-cn'] = "重发";
+$text['button-resend']['zh-cn'] = "重新发送";
 $text['button-resend']['ja-jp'] = "再送信";
 $text['button-resend']['ko-kr'] = "재전송";
 
@@ -995,7 +995,7 @@ $text['modal_title-resend']['ru-ru'] = "Отправить письмо повт
 $text['modal_title-resend']['sv-se'] = "Skicka email igen";
 $text['modal_title-resend']['uk-ua'] = "Повторно надіслати електронний лист";
 $text['modal_title-resend']['tr-tr'] = "Elektronik postayı tekrar gönder";
-$text['modal_title-resend']['zh-cn'] = "重发电子邮件";
+$text['modal_title-resend']['zh-cn'] = "重新发送邮件";
 $text['modal_title-resend']['ja-jp'] = "メールを再送";
 $text['modal_title-resend']['ko-kr'] = "이메일 재전송";
 
@@ -1022,7 +1022,7 @@ $text['modal_message-resend']['ru-ru'] = "Вы собираетесь повто
 $text['modal_message-resend']['sv-se'] = "Du ska skicka om de markerade meddelandena i e-postkön.";
 $text['modal_message-resend']['uk-ua'] = "Ви збираєтеся повторно надіслати вибрані повідомлення з черги електронної пошти.";
 $text['modal_message-resend']['tr-tr'] = "E-posta kuyruğundaki seçili mesajları yeniden göndermek üzeresiniz.";
-$text['modal_message-resend']['zh-cn'] = "您即将重新发送电子邮件队列中选定的消息。";
+$text['modal_message-resend']['zh-cn'] = "即将重新发送邮件队列中选中的邮件。";
 $text['modal_message-resend']['ja-jp'] = "電子メール キュー内の選択したメッセージを再送信しようとしています。";
 $text['modal_message-resend']['ko-kr'] = "이메일 대기열에서 선택한 메시지를 다시 보내려고 합니다.";
 
@@ -1049,7 +1049,7 @@ $text['message-resending_messages']['ru-ru'] = "Повторная отправ�
 $text['message-resending_messages']['sv-se'] = "Skicka meddelanden igen";
 $text['message-resending_messages']['uk-ua'] = "Повторне надсилання повідомлень";
 $text['message-resending_messages']['tr-tr'] = "Mesajları Yeniden Gönderme";
-$text['message-resending_messages']['zh-cn'] = "Mesajları Yeniden Gönderme";
+$text['message-resending_messages']['zh-cn'] = "正在重新发送邮件";
 $text['message-resending_messages']['ja-jp'] = "メッセージの再送信";
 $text['message-resending_messages']['ko-kr'] = "메시지 재전송";
 
@@ -1078,7 +1078,7 @@ $text['template-subject_test']['ru-ru'] = 'Тестовое сообщение';
 $text['template-subject_test']['sv-se'] = 'Testmeddelande';
 $text['template-subject_test']['uk-ua'] = 'Тестове повідомлення';
 $text['template-subject_test']['tr-tr'] = 'Test mesajı';
-$text['template-subject_test']['zh-cn'] = '测试消息';
+$text['template-subject_test']['zh-cn'] = '测试邮件';
 $text['template-subject_test']['ja-jp'] = 'テストメッセージ';
 $text['template-subject_test']['ko-kr'] = '테스트 메시지';
 
@@ -1105,7 +1105,7 @@ $text['template-test_heading']['ru-ru'] = 'Тестовое сообщение S
 $text['template-test_heading']['sv-se'] = 'SMTP-testmeddelande';
 $text['template-test_heading']['uk-ua'] = 'Тестове повідомлення SMTP';
 $text['template-test_heading']['tr-tr'] = 'SMTP test mesajı';
-$text['template-test_heading']['zh-cn'] = 'SMTP测试消息';
+$text['template-test_heading']['zh-cn'] = 'SMTP 测试邮件';
 $text['template-test_heading']['ja-jp'] = 'SMTPテストメッセージ';
 $text['template-test_heading']['ko-kr'] = 'SMTP 테스트 메시지';
 
@@ -1132,7 +1132,7 @@ $text['template-test_intro']['ru-ru'] = 'Это сообщение являет�
 $text['template-test_intro']['sv-se'] = 'Detta meddelande är ett test av de SMTP-inställningar som konfigurerats i din PBX.';
 $text['template-test_intro']['uk-ua'] = 'Це повідомлення є тестом налаштувань SMTP, налаштованих у вашій PBX.';
 $text['template-test_intro']['tr-tr'] = 'Bu mesaj, PBX\'inizde yapılandırılmış SMTP ayarlarının bir testidir.';
-$text['template-test_intro']['zh-cn'] = '此消息用于测试您的 PBX 中配置的 SMTP 设置。';
+$text['template-test_intro']['zh-cn'] = '这封邮件用于测试电话系统的 SMTP 设置。';
 $text['template-test_intro']['ja-jp'] = 'このメッセージは、PBX 内で設定されている SMTP 設定のテストです。';
 $text['template-test_intro']['ko-kr'] = '이 메시지는 PBX에 구성된 SMTP 설정에 대한 테스트입니다.';
 
@@ -1159,7 +1159,7 @@ $text['template-test_note']['ru-ru'] = 'Если вы получили это с
 $text['template-test_note']['sv-se'] = 'Om du har tagit emot detta meddelande är dina aktuella SMTP-inställningar giltiga.';
 $text['template-test_note']['uk-ua'] = 'Якщо ви отримали це повідомлення, ваші поточні налаштування SMTP дійсні.';
 $text['template-test_note']['tr-tr'] = 'Bu mesajı aldıysanız, mevcut SMTP ayarlarınız geçerlidir.';
-$text['template-test_note']['zh-cn'] = '如果您收到此消息，说明您当前的 SMTP 设置有效。';
+$text['template-test_note']['zh-cn'] = '收到此邮件说明当前的 SMTP 设置有效。';
 $text['template-test_note']['ja-jp'] = 'このメッセージが届いた場合、現在の SMTP 設定は有効です。';
 $text['template-test_note']['ko-kr'] = '이 메시지를 받으셨다면 현재 SMTP 설정이 유효합니다.';
 
@@ -1186,6 +1186,6 @@ $text['template-footer']['ru-ru'] = 'Это автоматическое уве�
 $text['template-footer']['sv-se'] = 'Detta är ett automatiskt meddelande från ditt telesystem.';
 $text['template-footer']['uk-ua'] = 'Це автоматичне сповіщення від вашої телефонної системи.';
 $text['template-footer']['tr-tr'] = 'Bu, telefon sisteminizden otomatik bir bildirimdir.';
-$text['template-footer']['zh-cn'] = '这是来自您电话系统的自动通知。';
+$text['template-footer']['zh-cn'] = '本邮件由电话系统自动发送。';
 $text['template-footer']['ja-jp'] = 'これは電話システムからの自動通知です。';
 $text['template-footer']['ko-kr'] = '이 메시지는 전화 시스템에서 보낸 자동 알림입니다.';

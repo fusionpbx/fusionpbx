@@ -77,7 +77,7 @@ $text['select-global']['ru-ru'] = "Глобальный";
 $text['select-global']['sv-se'] = "Global";
 $text['select-global']['uk-ua'] = "Глобальний";
 $text['select-global']['tr-tr'] = "Küresel";
-$text['select-global']['zh-cn'] = "全球的";
+$text['select-global']['zh-cn'] = "全局";
 $text['select-global']['ja-jp'] = "グローバル";
 $text['select-global']['ko-kr'] = "글로벌";
 
@@ -104,7 +104,7 @@ $text['message-maximum_gateways']['ru-ru'] = "Максимум Шлюзов:";
 $text['message-maximum_gateways']['sv-se'] = "Max antal Gateways:";
 $text['message-maximum_gateways']['uk-ua'] = "Максимальна кількість шлюзів";
 $text['message-maximum_gateways']['tr-tr'] = "Maksimum Ağ Geçitleri:";
-$text['message-maximum_gateways']['zh-cn'] = "最大网关：";
+$text['message-maximum_gateways']['zh-cn'] = "网关数量上限：";
 $text['message-maximum_gateways']['ja-jp'] = "最大ゲートウェイ数:";
 $text['message-maximum_gateways']['ko-kr'] = "최대 게이트웨이:";
 
@@ -185,7 +185,7 @@ $text['confirm-start_gateways']['ru-ru'] = "Вы уверены, что хоти
 $text['confirm-start_gateways']['sv-se'] = "Är du säker på att du vill STARTA dessa gateways?";
 $text['confirm-start_gateways']['uk-ua'] = "Ви впевнені, що бажаєте ЗАПУСТИТИ ці шлюзи?";
 $text['confirm-start_gateways']['tr-tr'] = "Bu ağ geçitlerini BAŞLATMAK istediğinizden emin misiniz?";
-$text['confirm-start_gateways']['zh-cn'] = "您确定要启动这些网关吗？";
+$text['confirm-start_gateways']['zh-cn'] = "确定要启动这些网关吗？";
 $text['confirm-start_gateways']['ja-jp'] = "これらのゲートウェイを開始してもよろしいですか?";
 $text['confirm-start_gateways']['ko-kr'] = "이 게이트웨이를 시작하시겠습니까?";
 
@@ -212,7 +212,7 @@ $text['confirm-start_gateway']['ru-ru'] = "Вы уверены, что хоти�
 $text['confirm-start_gateway']['sv-se'] = "Är du säker på att du vill STARTA detta gateway?";
 $text['confirm-start_gateway']['uk-ua'] = "Ви впевнені, що бажаєте ЗАПУСТИТИ цей шлюз?";
 $text['confirm-start_gateway']['tr-tr'] = "Bu ağ geçidini BAŞLATMAK istediğinizden emin misiniz?";
-$text['confirm-start_gateway']['zh-cn'] = "您确定要启动这个网关吗？";
+$text['confirm-start_gateway']['zh-cn'] = "确定要启动此网关吗？";
 $text['confirm-start_gateway']['ja-jp'] = "このゲートウェイを開始してもよろしいですか?";
 $text['confirm-start_gateway']['ko-kr'] = "이 게이트웨이를 시작하시겠습니까?";
 
@@ -239,7 +239,7 @@ $text['confirm-stop_gateways']['ru-ru'] = "Вы уверены, что хоти�
 $text['confirm-stop_gateways']['sv-se'] = "Är du säker på att du vill STOPPA dessa gateways?";
 $text['confirm-stop_gateways']['uk-ua'] = "Ви впевнені, що бажаєте ЗУПИНИТИ ці шлюзи?";
 $text['confirm-stop_gateways']['tr-tr'] = "Bu ağ geçitlerini DURDURMAK istediğinizden emin misiniz?";
-$text['confirm-stop_gateways']['zh-cn'] = "您确定要停止这些网关吗？";
+$text['confirm-stop_gateways']['zh-cn'] = "确定要停止这些网关吗？";
 $text['confirm-stop_gateways']['ja-jp'] = "これらのゲートウェイを停止してもよろしいですか?";
 $text['confirm-stop_gateways']['ko-kr'] = "이 게이트웨이를 중지하시겠습니까?";
 
@@ -266,7 +266,7 @@ $text['confirm-stop_gateway']['ru-ru'] = "Вы уверены, что хотит
 $text['confirm-stop_gateway']['sv-se'] = "Är du säker på att du vill STOPPA detta gateway?";
 $text['confirm-stop_gateway']['uk-ua'] = "Ви впевнені, що бажаєте ЗУПИНИТИ цей шлюз?";
 $text['confirm-stop_gateway']['tr-tr'] = "Bu ağ geçidini DURDURMAK istediğinizden emin misiniz?";
-$text['confirm-stop_gateway']['zh-cn'] = "您确定要停止这个网关吗？";
+$text['confirm-stop_gateway']['zh-cn'] = "确定要停止此网关吗？";
 $text['confirm-stop_gateway']['ja-jp'] = "このゲートウェイを停止してもよろしいですか?";
 $text['confirm-stop_gateway']['ko-kr'] = "이 게이트웨이를 중지하시겠습니까?";
 
@@ -297,8 +297,8 @@ $text['label-username']['zh-cn'] = "用户名";
 $text['label-username']['ja-jp'] = "ユーザー名";
 $text['label-username']['ko-kr'] = "사용자 이름";
 
-$text['label-supress_cng']['en-us'] = "Supress CNG";
-$text['label-supress_cng']['en-gb'] = "Supress CNG";
+$text['label-supress_cng']['en-us'] = "Suppress CNG";
+$text['label-supress_cng']['en-gb'] = "Suppress CNG";
 $text['label-supress_cng']['ar-eg'] = "قمع CNG";
 $text['label-supress_cng']['de-at'] = "CNG unterdrücken";
 $text['label-supress_cng']['de-ch'] = "CNG unterdrücken";
@@ -320,7 +320,7 @@ $text['label-supress_cng']['ru-ru'] = "Подавление CNG";
 $text['label-supress_cng']['sv-se'] = "Dämpa CNG";
 $text['label-supress_cng']['uk-ua'] = "Придушити CNG";
 $text['label-supress_cng']['tr-tr'] = "CNG'yi bastır";
-$text['label-supress_cng']['zh-cn'] = "抑制压缩天然气";
+$text['label-supress_cng']['zh-cn'] = "抑制舒适噪声生成（CNG）";
 $text['label-supress_cng']['ja-jp'] = "CNGを抑制する";
 $text['label-supress_cng']['ko-kr'] = "CNG 억제";
 
@@ -347,7 +347,7 @@ $text['label-status-stopped']['ru-ru'] = "Остановлен";
 $text['label-status-stopped']['sv-se'] = "Slutade";
 $text['label-status-stopped']['uk-ua'] = "Зупинено";
 $text['label-status-stopped']['tr-tr'] = "Durduruldu";
-$text['label-status-stopped']['zh-cn'] = "停止";
+$text['label-status-stopped']['zh-cn'] = "已停止";
 $text['label-status-stopped']['ja-jp'] = "停止";
 $text['label-status-stopped']['ko-kr'] = "중지됨";
 
@@ -374,7 +374,7 @@ $text['label-status-running']['ru-ru'] = "Запущено";
 $text['label-status-running']['sv-se'] = "Löpning";
 $text['label-status-running']['uk-ua'] = "Запущено";
 $text['label-status-running']['tr-tr'] = "Koşma";
-$text['label-status-running']['zh-cn'] = "跑步";
+$text['label-status-running']['zh-cn'] = "运行中";
 $text['label-status-running']['ja-jp'] = "ランニング";
 $text['label-status-running']['ko-kr'] = "달리기";
 
@@ -401,7 +401,7 @@ $text['label-status']['ru-ru'] = "Статус";
 $text['label-status']['sv-se'] = "Status";
 $text['label-status']['uk-ua'] = "Статус";
 $text['label-status']['tr-tr'] = "Durum";
-$text['label-status']['zh-cn'] = "地位";
+$text['label-status']['zh-cn'] = "运行状态";
 $text['label-status']['ja-jp'] = "スターテス";
 $text['label-status']['ko-kr'] = "상태";
 
@@ -428,7 +428,7 @@ $text['label-state']['ru-ru'] = "Cостояние";
 $text['label-state']['sv-se'] = "Status";
 $text['label-state']['uk-ua'] = "Стан";
 $text['label-state']['tr-tr'] = "Durum";
-$text['label-state']['zh-cn'] = "状态";
+$text['label-state']['zh-cn'] = "注册状态";
 $text['label-state']['ja-jp'] = "州";
 $text['label-state']['ko-kr'] = "상태";
 
@@ -455,7 +455,7 @@ $text['label-sip_cid_type']['ru-ru'] = "Тип CID SIP";
 $text['label-sip_cid_type']['sv-se'] = "Sip CID Typ";
 $text['label-sip_cid_type']['uk-ua'] = "Sip CID Type";
 $text['label-sip_cid_type']['tr-tr'] = "Sip CID Türü";
-$text['label-sip_cid_type']['zh-cn'] = "Sip CID 类型";
+$text['label-sip_cid_type']['zh-cn'] = "SIP 主叫标识类型";
 $text['label-sip_cid_type']['ja-jp'] = "SIP CID タイプ";
 $text['label-sip_cid_type']['ko-kr'] = "SIP CID 유형";
 
@@ -482,7 +482,7 @@ $text['label-retry_seconds']['ru-ru'] = "Повтор попытки регис�
 $text['label-retry_seconds']['sv-se'] = "Försök igen sekunder";
 $text['label-retry_seconds']['uk-ua'] = "Повторити секунди ";
 $text['label-retry_seconds']['tr-tr'] = "Saniyeler İçinde Yeniden Dene";
-$text['label-retry_seconds']['zh-cn'] = "重试秒数";
+$text['label-retry_seconds']['zh-cn'] = "重试间隔（秒）";
 $text['label-retry_seconds']['ja-jp'] = "再試行秒数";
 $text['label-retry_seconds']['ko-kr'] = "재시도(초)";
 
@@ -509,7 +509,7 @@ $text['label-register_transport']['ru-ru'] = "Регистрация Транс�
 $text['label-register_transport']['sv-se'] = "Register Transport";
 $text['label-register_transport']['uk-ua'] = "Транспорт для реєстрації";
 $text['label-register_transport']['tr-tr'] = "Taşımayı Kaydet";
-$text['label-register_transport']['zh-cn'] = "注册运输";
+$text['label-register_transport']['zh-cn'] = "注册传输协议";
 $text['label-register_transport']['ja-jp'] = "トランスポートの登録";
 $text['label-register_transport']['ko-kr'] = "운송 등록";
 
@@ -536,7 +536,7 @@ $text['label-contact_params']['ru-ru'] = "Парамы контактов";
 $text['label-contact_params']['sv-se'] = "Kontakta Params";
 $text['label-contact_params']['uk-ua'] = "Параметри контактів";
 $text['label-contact_params']['tr-tr'] = "İletişim Parametreleri";
-$text['label-contact_params']['zh-cn'] = "接触参数";
+$text['label-contact_params']['zh-cn'] = "Contact 参数";
 $text['label-contact_params']['ja-jp'] = "パラムスに連絡する";
 $text['label-contact_params']['ko-kr'] = "연락처 매개변수";
 
@@ -563,7 +563,7 @@ $text['label-register_proxy']['ru-ru'] = "Прокси-сервер регист
 $text['label-register_proxy']['sv-se'] = "Registrera proxy";
 $text['label-register_proxy']['uk-ua'] = "Проксі для реєстрації";
 $text['label-register_proxy']['tr-tr'] = "Proxy'yi Kaydet";
-$text['label-register_proxy']['zh-cn'] = "注册代理";
+$text['label-register_proxy']['zh-cn'] = "注册代理服务器";
 $text['label-register_proxy']['ja-jp'] = "プロキシの登録";
 $text['label-register_proxy']['ko-kr'] = "프록시 등록";
 
@@ -590,7 +590,7 @@ $text['label-register']['ru-ru'] = "Регистрация";
 $text['label-register']['sv-se'] = "Registrera";
 $text['label-register']['uk-ua'] = "Реєстрація";
 $text['label-register']['tr-tr'] = "Kayıt olmak";
-$text['label-register']['zh-cn'] = "登记";
+$text['label-register']['zh-cn'] = "注册";
 $text['label-register']['ja-jp'] = "登録";
 $text['label-register']['ko-kr'] = "등록하다";
 
@@ -617,7 +617,7 @@ $text['label-realm']['ru-ru'] = "Область";
 $text['label-realm']['sv-se'] = "Realm";
 $text['label-realm']['uk-ua'] = "Королівство";
 $text['label-realm']['tr-tr'] = "Diyar";
-$text['label-realm']['zh-cn'] = "领域";
+$text['label-realm']['zh-cn'] = "认证域（Realm）";
 $text['label-realm']['ja-jp'] = "レルム";
 $text['label-realm']['ko-kr'] = "왕국";
 
@@ -644,7 +644,7 @@ $text['label-proxy']['ru-ru'] = "Прокси";
 $text['label-proxy']['sv-se'] = "Ombud";
 $text['label-proxy']['uk-ua'] = "Проксі";
 $text['label-proxy']['tr-tr'] = "vekil";
-$text['label-proxy']['zh-cn'] = "代理人";
+$text['label-proxy']['zh-cn'] = "代理服务器";
 $text['label-proxy']['ja-jp'] = "プロキシー";
 $text['label-proxy']['ko-kr'] = "대리";
 
@@ -671,7 +671,7 @@ $text['label-profile']['ru-ru'] = "Профиль";
 $text['label-profile']['sv-se'] = "Profil";
 $text['label-profile']['uk-ua'] = "Профіль";
 $text['label-profile']['tr-tr'] = "Profil";
-$text['label-profile']['zh-cn'] = "轮廓";
+$text['label-profile']['zh-cn'] = "SIP 配置";
 $text['label-profile']['ja-jp'] = "プロフィール";
 $text['label-profile']['ko-kr'] = "프로필";
 
@@ -698,7 +698,7 @@ $text['label-ping']['ru-ru'] = "Пинг";
 $text['label-ping']['sv-se'] = "Ping";
 $text['label-ping']['uk-ua'] = "Пінг";
 $text['label-ping']['tr-tr'] = "ping";
-$text['label-ping']['zh-cn'] = "平";
+$text['label-ping']['zh-cn'] = "探测间隔";
 $text['label-ping']['ja-jp'] = "ピン";
 $text['label-ping']['ko-kr'] = "핑";
 
@@ -725,7 +725,7 @@ $text['label-ping_min']['ru-ru'] = "Мин. пинг";
 $text['label-ping_min']['sv-se'] = "Ping min";
 $text['label-ping_min']['uk-ua'] = "Пінг Мін";
 $text['label-ping_min']['tr-tr'] = "Ping Min";
-$text['label-ping_min']['zh-cn'] = "平敏";
+$text['label-ping_min']['zh-cn'] = "探测成功次数下限";
 $text['label-ping_min']['ja-jp'] = "ピン・ミン";
 $text['label-ping_min']['ko-kr'] = "핑 민";
 
@@ -752,7 +752,7 @@ $text['label-ping_max']['ru-ru'] = "Пинг Макс";
 $text['label-ping_max']['sv-se'] = "Ping max";
 $text['label-ping_max']['uk-ua'] = "Пінг Макс";
 $text['label-ping_max']['tr-tr'] = "Maksimum ping";
-$text['label-ping_max']['zh-cn'] = "平最大";
+$text['label-ping_max']['zh-cn'] = "探测成功次数上限";
 $text['label-ping_max']['ja-jp'] = "最大ピン数";
 $text['label-ping_max']['ko-kr'] = "핑 맥스";
 
@@ -779,7 +779,7 @@ $text['label-contact_in_ping']['ru-ru'] = "Контакты в Пинг";
 $text['label-contact_in_ping']['sv-se'] = "Kontakt i ping";
 $text['label-contact_in_ping']['uk-ua'] = "Контакти";
 $text['label-contact_in_ping']['tr-tr'] = "Ping'de iletişim";
-$text['label-contact_in_ping']['zh-cn'] = "联系人在平";
+$text['label-contact_in_ping']['zh-cn'] = "探测请求携带 Contact";
 $text['label-contact_in_ping']['ja-jp'] = "Pingで連絡する";
 $text['label-contact_in_ping']['ko-kr'] = "핑에서 연락";
 
@@ -833,7 +833,7 @@ $text['label-outbound_proxy']['ru-ru'] = "Исходящий прокси-сер
 $text['label-outbound_proxy']['sv-se'] = "Utgående Proxy";
 $text['label-outbound_proxy']['uk-ua'] = "Вихідний проксі";
 $text['label-outbound_proxy']['tr-tr'] = "Giden Proxy";
-$text['label-outbound_proxy']['zh-cn'] = "出站代理";
+$text['label-outbound_proxy']['zh-cn'] = "出站代理服务器";
 $text['label-outbound_proxy']['ja-jp'] = "アウトバウンドプロキシ";
 $text['label-outbound_proxy']['ko-kr'] = "아웃바운드 프록시";
 
@@ -887,7 +887,7 @@ $text['label-from_user']['ru-ru'] = "От пользователя";
 $text['label-from_user']['sv-se'] = "Från användare";
 $text['label-from_user']['uk-ua'] = "Від користувача";
 $text['label-from_user']['tr-tr'] = "Kullanıcıdan";
-$text['label-from_user']['zh-cn'] = "来自用户";
+$text['label-from_user']['zh-cn'] = "From 用户名";
 $text['label-from_user']['ja-jp'] = "ユーザーから";
 $text['label-from_user']['ko-kr'] = "사용자로부터";
 
@@ -914,7 +914,7 @@ $text['label-from_domain']['ru-ru'] = "Из домена";
 $text['label-from_domain']['sv-se'] = "Från domän";
 $text['label-from_domain']['uk-ua'] = "З домену";
 $text['label-from_domain']['tr-tr'] = "Alan Adından";
-$text['label-from_domain']['zh-cn'] = "从域";
+$text['label-from_domain']['zh-cn'] = "From 域名";
 $text['label-from_domain']['ja-jp'] = "ドメインから";
 $text['label-from_domain']['ko-kr'] = "도메인에서";
 
@@ -941,7 +941,7 @@ $text['label-extension_in_contact']['ru-ru'] = "Внутренний нмер д
 $text['label-extension_in_contact']['sv-se'] = "Anknytning i kontakt";
 $text['label-extension_in_contact']['uk-ua'] = "Розширення у контакта";
 $text['label-extension_in_contact']['tr-tr'] = "Uzantı İletişimde";
-$text['label-extension_in_contact']['zh-cn'] = "联系分机";
+$text['label-extension_in_contact']['zh-cn'] = "在 Contact 中使用分机号";
 $text['label-extension_in_contact']['ja-jp'] = "連絡中の内線番号";
 $text['label-extension_in_contact']['ko-kr'] = "내선 연락 중";
 
@@ -968,7 +968,7 @@ $text['label-extension']['ru-ru'] = "Внутренний Номер";
 $text['label-extension']['sv-se'] = "Anknytning";
 $text['label-extension']['uk-ua'] = "Розширення";
 $text['label-extension']['tr-tr'] = "Eklenti";
-$text['label-extension']['zh-cn'] = "扩大";
+$text['label-extension']['zh-cn'] = "分机";
 $text['label-extension']['ja-jp'] = "拡大";
 $text['label-extension']['ko-kr'] = "확대";
 
@@ -995,7 +995,7 @@ $text['label-expire_seconds']['ru-ru'] = "Время жизни регистра
 $text['label-expire_seconds']['sv-se'] = "Utgår sekunder";
 $text['label-expire_seconds']['uk-ua'] = "Термін дії секунд";
 $text['label-expire_seconds']['tr-tr'] = "Saniye Sonu";
-$text['label-expire_seconds']['zh-cn'] = "过期秒数";
+$text['label-expire_seconds']['zh-cn'] = "注册有效期（秒）";
 $text['label-expire_seconds']['ja-jp'] = "有効期限切れ秒数";
 $text['label-expire_seconds']['ko-kr'] = "만료 초";
 
@@ -1049,7 +1049,7 @@ $text['label-domain']['ru-ru'] = "Домен";
 $text['label-domain']['sv-se'] = "Domän";
 $text['label-domain']['uk-ua'] = "Домен";
 $text['label-domain']['tr-tr'] = "İhtisas";
-$text['label-domain']['zh-cn'] = "领域";
+$text['label-domain']['zh-cn'] = "域";
 $text['label-domain']['ja-jp'] = "ドメイン";
 $text['label-domain']['ko-kr'] = "도메인";
 
@@ -1076,7 +1076,7 @@ $text['label-distinct_to']['ru-ru'] = "Отличный";
 $text['label-distinct_to']['sv-se'] = "Distinkt Till";
 $text['label-distinct_to']['uk-ua'] = "Відмінний До";
 $text['label-distinct_to']['tr-tr'] = "Farklı";
-$text['label-distinct_to']['zh-cn'] = "区别于";
+$text['label-distinct_to']['zh-cn'] = "独立的 To 头字段";
 $text['label-distinct_to']['ja-jp'] = "別の宛先";
 $text['label-distinct_to']['ko-kr'] = "구별";
 
@@ -1103,7 +1103,7 @@ $text['label-context']['ru-ru'] = "Контекст";
 $text['label-context']['sv-se'] = "Sammanhang";
 $text['label-context']['uk-ua'] = "Контекст";
 $text['label-context']['tr-tr'] = "Bağlam";
-$text['label-context']['zh-cn'] = "语境";
+$text['label-context']['zh-cn'] = "上下文";
 $text['label-context']['ja-jp'] = "コンテクスト";
 $text['label-context']['ko-kr'] = "문맥";
 
@@ -1130,7 +1130,7 @@ $text['label-codec_prefs']['ru-ru'] = "Параметры Кодека";
 $text['label-codec_prefs']['sv-se'] = "Codec Preferences";
 $text['label-codec_prefs']['uk-ua'] = "Codec Preferences";
 $text['label-codec_prefs']['tr-tr'] = "Codec Tercihleri";
-$text['label-codec_prefs']['zh-cn'] = "编解码器首选项";
+$text['label-codec_prefs']['zh-cn'] = "编解码器优先顺序";
 $text['label-codec_prefs']['ja-jp'] = "コーデックの設定";
 $text['label-codec_prefs']['ko-kr'] = "코덱 기본 설정";
 
@@ -1157,7 +1157,7 @@ $text['label-channels']['ru-ru'] = "Каналы";
 $text['label-channels']['sv-se'] = "Kanaler";
 $text['label-channels']['uk-ua'] = "Канали";
 $text['label-channels']['tr-tr'] = "Kanallar";
-$text['label-channels']['zh-cn'] = "频道";
+$text['label-channels']['zh-cn'] = "通道";
 $text['label-channels']['ja-jp'] = "チャンネル";
 $text['label-channels']['ko-kr'] = "채널";
 
@@ -1184,7 +1184,7 @@ $text['label-caller_id_in_from']['ru-ru'] = "Идентификтор (Caller ID
 $text['label-caller_id_in_from']['sv-se'] = "Nummerpresentation in från";
 $text['label-caller_id_in_from']['uk-ua'] = "ідентифікатор абонента у від";
 $text['label-caller_id_in_from']['tr-tr'] = "Arayanın Kimliği Kimden?";
-$text['label-caller_id_in_from']['zh-cn'] = "来电显示来自";
+$text['label-caller_id_in_from']['zh-cn'] = "在 From 中使用主叫标识";
 $text['label-caller_id_in_from']['ja-jp'] = "発信者ID 受信者";
 $text['label-caller_id_in_from']['ko-kr'] = "발신자 표시";
 
@@ -1211,7 +1211,7 @@ $text['label-auth_username']['ru-ru'] = "Имя Пользователя для 
 $text['label-auth_username']['sv-se'] = "Auth användarnamn";
 $text['label-auth_username']['uk-ua'] = "Авторизоване ім'я користувача ";
 $text['label-auth_username']['tr-tr'] = "Kimlik Doğrulama Kullanıcı Adı";
-$text['label-auth_username']['zh-cn'] = "授权用户名";
+$text['label-auth_username']['zh-cn'] = "认证用户名";
 $text['label-auth_username']['ja-jp'] = "認証ユーザー名";
 $text['label-auth_username']['ko-kr'] = "인증 사용자 이름";
 
@@ -1265,7 +1265,7 @@ $text['label-action-start']['ru-ru'] = "Старт";
 $text['label-action-start']['sv-se'] = "Start";
 $text['label-action-start']['uk-ua'] = "Запустити";
 $text['label-action-start']['tr-tr'] = "Başlangıç";
-$text['label-action-start']['zh-cn'] = "开始";
+$text['label-action-start']['zh-cn'] = "启动";
 $text['label-action-start']['ja-jp'] = "始める";
 $text['label-action-start']['ko-kr'] = "시작";
 
@@ -1292,7 +1292,7 @@ $text['label-action']['ru-ru'] = "Действие";
 $text['label-action']['sv-se'] = "Åtgärd";
 $text['label-action']['uk-ua'] = "Дія";
 $text['label-action']['tr-tr'] = "Aksiyon";
-$text['label-action']['zh-cn'] = "复制";
+$text['label-action']['zh-cn'] = "操作";
 $text['label-action']['ja-jp'] = "コピー";
 $text['label-action']['ko-kr'] = "복사";
 
@@ -1346,12 +1346,12 @@ $text['description-username']['ru-ru'] = "Введите здесь имя по�
 $text['description-username']['sv-se'] = "Ange användarnamn här.";
 $text['description-username']['uk-ua'] = "Введіть ім’я користувача";
 $text['description-username']['tr-tr'] = "Kullanıcı adını buraya girin.";
-$text['description-username']['zh-cn'] = "在此处输入用户名。";
+$text['description-username']['zh-cn'] = "输入用户名。";
 $text['description-username']['ja-jp'] = "ここにユーザー名を入力します。";
 $text['description-username']['ko-kr'] = "여기에 사용자 이름을 입력합니다.";
 
-$text['description-supress_cng']['en-us'] = "Enter the supress-cng";
-$text['description-supress_cng']['en-gb'] = "Enter the supress-cng";
+$text['description-supress_cng']['en-us'] = "Choose whether to suppress comfort noise generation (CNG).";
+$text['description-supress_cng']['en-gb'] = "Choose whether to suppress comfort noise generation (CNG).";
 $text['description-supress_cng']['ar-eg'] = "ادخلي الاكتئاب";
 $text['description-supress_cng']['de-at'] = "Geben Sie suppress-cng ein";
 $text['description-supress_cng']['de-ch'] = "Geben Sie suppress-cng ein";
@@ -1373,12 +1373,12 @@ $text['description-supress_cng']['ru-ru'] = "Введите подавление
 $text['description-supress_cng']['sv-se'] = "Ange 'supress-cng'";
 $text['description-supress_cng']['uk-ua'] = "Введіть supress-cng";
 $text['description-supress_cng']['tr-tr'] = "Supress-cng'yi girin";
-$text['description-supress_cng']['zh-cn'] = "输入抑制cng";
+$text['description-supress_cng']['zh-cn'] = "选择是否抑制舒适噪声的生成。";
 $text['description-supress_cng']['ja-jp'] = "「supress-cng」と入力します。";
 $text['description-supress_cng']['ko-kr'] = "억제 cng를 입력하십시오";
 
-$text['description-sip_cid_type']['en-us'] = "Enter the sip cid type: none, pid, and rpid.";
-$text['description-sip_cid_type']['en-gb'] = "Enter the sip cid type: none, pid, and rpid.";
+$text['description-sip_cid_type']['en-us'] = "Enter the SIP caller ID type (none, pid, or rpid).";
+$text['description-sip_cid_type']['en-gb'] = "Enter the SIP caller ID type (none, pid, or rpid).";
 $text['description-sip_cid_type']['ar-eg'] = "أدخلي من النوع السيبي: لا شيء، رطبة، رطبة.";
 $text['description-sip_cid_type']['de-at'] = "eben Sie den Wert für die SIP Anruferkennung (CID) an: none, pid, rpid.";
 $text['description-sip_cid_type']['de-ch'] = "Geben Sie den Wert für die SIP Anruferkennung (CID) an: none, pid, rpid.";
@@ -1400,7 +1400,7 @@ $text['description-sip_cid_type']['ru-ru'] = "Введите тип sip cid: non
 $text['description-sip_cid_type']['sv-se'] = "Ange sip cid type: none, pid, and rpid";
 $text['description-sip_cid_type']['uk-ua'] = "Введіть sip cid тип: ні, pid і rpid.";
 $text['description-sip_cid_type']['tr-tr'] = "Sip cid türünü girin: yok, pid ve rpid.";
-$text['description-sip_cid_type']['zh-cn'] = "输入 sip cid 类型：none、pid 和 rpid。";
+$text['description-sip_cid_type']['zh-cn'] = "输入 SIP 主叫标识类型，可选 none、pid 或 rpid。";
 $text['description-sip_cid_type']['ja-jp'] = "SIP CID タイプを入力します: none、pid、および rpid。";
 $text['description-sip_cid_type']['ko-kr'] = "sip cid 유형(없음, pid 및 rpid)을 입력합니다.";
 
@@ -1427,12 +1427,12 @@ $text['description-retry_seconds']['ru-ru'] = "Введите здесь кол�
 $text['description-retry_seconds']['sv-se'] = "Ange 'retry-sekunder' här.";
 $text['description-retry_seconds']['uk-ua'] = "Введіть тут кількість повторних спроб.";
 $text['description-retry_seconds']['tr-tr'] = "Yeniden deneme saniyesini buraya girin.";
-$text['description-retry_seconds']['zh-cn'] = "在此处输入重试秒数。";
+$text['description-retry_seconds']['zh-cn'] = "输入重试间隔，单位为秒。";
 $text['description-retry_seconds']['ja-jp'] = "ここに再試行秒数を入力します。";
 $text['description-retry_seconds']['ko-kr'] = "여기에 재시도 시간을 입력하십시오.";
 
-$text['description-register_transport']['en-us'] = "Choose whether to register-transport.";
-$text['description-register_transport']['en-gb'] = "Choose whether to register-transport.";
+$text['description-register_transport']['en-us'] = "Select the transport protocol for SIP registration.";
+$text['description-register_transport']['en-gb'] = "Select the transport protocol for SIP registration.";
 $text['description-register_transport']['ar-eg'] = "اختر ما إذا كان سيسجل النقل";
 $text['description-register_transport']['de-at'] = "Wählen Sie, ob der Transport registriert werden soll.";
 $text['description-register_transport']['de-ch'] = "Wählen Sie, ob der Transport registriert werden soll.";
@@ -1454,7 +1454,7 @@ $text['description-register_transport']['ru-ru'] = "Выберите предп�
 $text['description-register_transport']['sv-se'] = "Välj om registrera transport eller ej.";
 $text['description-register_transport']['uk-ua'] = "Виберіть, чи реєструвати транспорт.";
 $text['description-register_transport']['tr-tr'] = "Taşımanın kaydedilip kaydedilmeyeceğini seçin.";
-$text['description-register_transport']['zh-cn'] = "选择是否注册传输。";
+$text['description-register_transport']['zh-cn'] = "选择 SIP 注册使用的传输协议。";
 $text['description-register_transport']['ja-jp'] = "登録転送するかどうかを選択します。";
 $text['description-register_transport']['ko-kr'] = "등록-운송 여부를 선택합니다.";
 
@@ -1481,7 +1481,7 @@ $text['description-contact_params']['ru-ru'] = "Введите контактн�
 $text['description-contact_params']['sv-se'] = "Ange kontaktparam här.";
 $text['description-contact_params']['uk-ua'] = "Введіть контактні дані тут.";
 $text['description-contact_params']['tr-tr'] = "İletişim parametrelerini buraya girin.";
-$text['description-contact_params']['zh-cn'] = "在此处输入联系人参数。";
+$text['description-contact_params']['zh-cn'] = "输入 Contact 头字段的参数。";
 $text['description-contact_params']['ja-jp'] = "ここに連絡先パラメータを入力します。";
 $text['description-contact_params']['ko-kr'] = "여기에 연락처 매개변수를 입력합니다.";
 
@@ -1508,7 +1508,7 @@ $text['description-register_proxy']['ru-ru'] = "Введите IP-адрес и�
 $text['description-register_proxy']['sv-se'] = "Ange värdprofilens värdnamn eller IP-adress. (Detta kan ta formatet för värd:port)";
 $text['description-register_proxy']['uk-ua'] = "Введіть ім'я хоста або IP-адресу зареєстрованого проксі. (Це може мати формат host:port)";
 $text['description-register_proxy']['tr-tr'] = "Kayıt proxy'sinin ana bilgisayar adını veya IP adresini girin. ana bilgisayar bağlantı noktası]";
-$text['description-register_proxy']['zh-cn'] = "输入注册代理的主机名或 IP 地址。 主机[：端口]";
+$text['description-register_proxy']['zh-cn'] = "输入注册代理服务器的主机名或 IP 地址，格式为 host[:port]。";
 $text['description-register_proxy']['ja-jp'] = "レジスタプロキシのホスト名またはIPアドレスを入力します。 ホスト[:port]";
 $text['description-register_proxy']['ko-kr'] = "등록 프록시의 호스트 이름 또는 IP 주소를 입력하십시오. 호스트[:port]";
 
@@ -1562,7 +1562,7 @@ $text['description-realm']['ru-ru'] = "Войдите в царство здес
 $text['description-realm']['sv-se'] = "Gå in i riket här.";
 $text['description-realm']['uk-ua'] = "Увійдіть у царство тут.";
 $text['description-realm']['tr-tr'] = "Buraya bölgeye girin.";
-$text['description-realm']['zh-cn'] = "进入这里的境界。";
+$text['description-realm']['zh-cn'] = "输入认证域。";
 $text['description-realm']['ja-jp'] = "ここからレルムに入ります。";
 $text['description-realm']['ko-kr'] = "여기에 영역을 입력합니다.";
 
@@ -1589,7 +1589,7 @@ $text['description-proxy']['ru-ru'] = "Введите IP-адрес или на�
 $text['description-proxy']['sv-se'] = "Ange värdnamn eller IP-adress för proxyn. (Detta kan ta formatet för värd:port)";
 $text['description-proxy']['uk-ua'] = "Введіть ім’я хоста або IP-адресу проксі-сервера. хост[:порт]";
 $text['description-proxy']['tr-tr'] = "Proxy'nin ana bilgisayar adını veya IP adresini girin. ana bilgisayar bağlantı noktası]";
-$text['description-proxy']['zh-cn'] = "输入代理的主机名或 IP 地址。 主机[：端口]";
+$text['description-proxy']['zh-cn'] = "输入代理服务器的主机名或 IP 地址，格式为 host[:port]。";
 $text['description-proxy']['ja-jp'] = "プロキシのホスト名または IP アドレスを入力します。 ホスト[:ポート]";
 $text['description-proxy']['ko-kr'] = "프록시의 호스트 이름 또는 IP 주소를 입력합니다. 호스트[:포트]";
 
@@ -1616,7 +1616,7 @@ $text['description-profile']['ru-ru'] = "Выберите профиль, исп
 $text['description-profile']['sv-se'] = "Definiera inställningar för denna profil.";
 $text['description-profile']['uk-ua'] = "Введіть профіль тут.";
 $text['description-profile']['tr-tr'] = "Profili buraya girin.";
-$text['description-profile']['zh-cn'] = "在此处输入个人资料。";
+$text['description-profile']['zh-cn'] = "选择 SIP 配置。";
 $text['description-profile']['ja-jp'] = "ここにプロフィールを入力します。";
 $text['description-profile']['ko-kr'] = "여기에 프로필을 입력하세요.";
 
@@ -1643,7 +1643,7 @@ $text['description-ping']['ru-ru'] = "Введите интервал ping зд�
 $text['description-ping']['sv-se'] = "Ange interval för ping i sekunder.";
 $text['description-ping']['uk-ua'] = "Введіть інтервал пінгування в секундах.";
 $text['description-ping']['tr-tr'] = "Ping aralığını buraya saniye cinsinden girin.";
-$text['description-ping']['zh-cn'] = "在此处输入 ping 间隔（以秒为单位）。";
+$text['description-ping']['zh-cn'] = "输入探测间隔，单位为秒。";
 $text['description-ping']['ja-jp'] = "ここに ping 間隔を秒単位で入力します。";
 $text['description-ping']['ko-kr'] = "여기에 핑 간격을 초 단위로 입력하십시오.";
 
@@ -1670,7 +1670,7 @@ $text['description-ping_min']['ru-ru'] = "Введите количество м
 $text['description-ping_min']['sv-se'] = "Ange antalet pingmin. Det här är mängden framgångsrika pingar vi måste ha innan vi deklarerar en gateway upp.";
 $text['description-ping_min']['uk-ua'] = "Введіть кількість хвилин ping. Це кількість успішних запитів ping, яку ми повинні мати перед тим, як оголосити про відкриття шлюзу.";
 $text['description-ping_min']['tr-tr'] = "Ping min sayısını girin. Bu, bir ağ geçidi açmadan önce sahip olmamız gereken başarılı ping miktarıdır.";
-$text['description-ping_min']['zh-cn'] = "输入 ping 分钟计数。 这是我们在声明网关之前必须获得的成功 ping 数量。";
+$text['description-ping_min']['zh-cn'] = "输入判定网关可用所需的最少探测成功次数。";
 $text['description-ping_min']['ja-jp'] = "ping の最小数を入力します。 これは、ゲートウェイの稼働を宣言する前に必要な成功した ping の数です。";
 $text['description-ping_min']['ko-kr'] = "핑 분 횟수를 입력합니다. 이것은 게이트웨이 작동을 선언하기 전에 우리가 가져야 하는 성공적인 핑의 양입니다.";
 
@@ -1697,7 +1697,7 @@ $text['description-ping_max']['ru-ru'] = "Введите максимально�
 $text['description-ping_max']['sv-se'] = "Ange max ping-antalet. När ping-max-värdet har nåtts med framgångsrika pingar kommer räknaren att stanna. Om framgångsrika pingar faller under 3 kommer gatewayen att anses vara nedlagd.";
 $text['description-ping_max']['uk-ua'] = "Введіть максимальну кількість пінгів. Після досягнення максимального значення ping за допомогою успішних ping лічильник зупиниться. Якщо успішні ping-запити опустяться нижче 3, шлюз вважатиметься непрацюючим.";
 $text['description-ping_max']['tr-tr'] = "Maksimum ping sayısını girin. Başarılı pinglerle maksimum ping değerine ulaşıldığında sayaç duracaktır. Başarılı pingler 3'ün altına düşerse ağ geçidi kapalı kabul edilecektir.";
-$text['description-ping_max']['zh-cn'] = "输入 ping 最大计数。 一旦成功 ping 达到 ping-max 值，计数器就会停止。 如果成功的 ping 值低于 3，则网关将被视为已关闭。";
+$text['description-ping_max']['zh-cn'] = "输入探测成功计数的上限。计数达到 ping-max 后不再增加，降至 3 以下时网关将被判定为不可用。";
 $text['description-ping_max']['ja-jp'] = "ping の最大数を入力します。 ping が成功して ping 最大値に達すると、カウンターは停止します。 成功した ping が 3 を下回った場合、ゲートウェイはダウンしていると見なされます。";
 $text['description-ping_max']['ko-kr'] = "핑 최대 횟수를 입력합니다. 성공적인 ping으로 ping-max 값에 도달하면 카운터가 중지됩니다. 성공적인 핑이 3 미만으로 떨어지면 게이트웨이가 다운된 것으로 간주됩니다.";
 
@@ -1724,7 +1724,7 @@ $text['description-password']['ru-ru'] = "Введите здесь пароль
 $text['description-password']['sv-se'] = "Fyll i lösenord.";
 $text['description-password']['uk-ua'] = "Введіть пароль";
 $text['description-password']['tr-tr'] = "Şifreyi buraya girin.";
-$text['description-password']['zh-cn'] = "加入前言。";
+$text['description-password']['zh-cn'] = "输入密码。";
 $text['description-password']['ja-jp'] = "ここにパスワードを入力します。";
 $text['description-password']['ko-kr'] = "여기에 비밀번호를 입력하세요.";
 
@@ -1751,7 +1751,7 @@ $text['description-outbound_proxy']['ru-ru'] = "Введите IP-адрес и�
 $text['description-outbound_proxy']['sv-se'] = "Ange värdnamn eller IP-adress för utgående proxy. (Detta kan ta formatet för värd:port)";
 $text['description-outbound_proxy']['uk-ua'] = "Введіть ім'я хоста або IP-адресу вихідного проксі. (Це може мати формат host:port)";
 $text['description-outbound_proxy']['tr-tr'] = "Giden proxy'nin ana bilgisayar adını veya IP adresini girin. ana bilgisayar bağlantı noktası]";
-$text['description-outbound_proxy']['zh-cn'] = "输入出站代理的主机名或 IP 地址。 主机[：端口]";
+$text['description-outbound_proxy']['zh-cn'] = "输入出站代理服务器的主机名或 IP 地址，格式为 host[:port]。";
 $text['description-outbound_proxy']['ja-jp'] = "送信プロキシのホスト名または IP アドレスを入力します。 ホスト[:ポート]";
 $text['description-outbound_proxy']['ko-kr'] = "아웃바운드 프록시의 호스트 이름 또는 IP 주소를 입력합니다. 호스트[:포트]";
 
@@ -1778,12 +1778,12 @@ $text['description-gateway-name']['ru-ru'] = "Введите здесь имя �
 $text['description-gateway-name']['sv-se'] = "Ange gateway namn här.";
 $text['description-gateway-name']['uk-ua'] = "Введіть назву шлюзу";
 $text['description-gateway-name']['tr-tr'] = "Ağ geçidi adını buraya girin.";
-$text['description-gateway-name']['zh-cn'] = "在此处输入网关名称。";
+$text['description-gateway-name']['zh-cn'] = "输入网关名称。";
 $text['description-gateway-name']['ja-jp'] = "ここにゲートウェイ名を入力します。";
 $text['description-gateway-name']['ko-kr'] = "여기에 게이트웨이 이름을 입력합니다.";
 
-$text['description-gateway-edit']['en-us'] = "Defines a connections to a SIP Provider or another SIP server.";
-$text['description-gateway-edit']['en-gb'] = "Defines a connections to a SIP Provider or another SIP server.";
+$text['description-gateway-edit']['en-us'] = "Configure a connection to a SIP provider or another SIP server.";
+$text['description-gateway-edit']['en-gb'] = "Configure a connection to a SIP provider or another SIP server.";
 $text['description-gateway-edit']['ar-eg'] = "يُحدّدُ a وصلات إلى a مُقدّمِ SIP أَو خادم آخر SIP.";
 $text['description-gateway-edit']['de-at'] = "Definiert Verbindungen zu einem SIP-Provider oder einem anderen SIP-Server.";
 $text['description-gateway-edit']['de-ch'] = "Definiert Verbindungen zu einem SIP-Provider oder einem anderen SIP-Server.";
@@ -1805,7 +1805,7 @@ $text['description-gateway-edit']['ru-ru'] = "Определяет подклю�
 $text['description-gateway-edit']['sv-se'] = "Definierar anslutning till en SIP Provider eller annan SIP -server.";
 $text['description-gateway-edit']['uk-ua'] = "Визначає підключення до провайдера SIP або іншого SIP-сервера.";
 $text['description-gateway-edit']['tr-tr'] = "Define conexiones a un proveedor SIP u otro servidor SIP.";
-$text['description-gateway-edit']['zh-cn'] = "定义与 SIP 提供商或其他 SIP 服务器的连接。";
+$text['description-gateway-edit']['zh-cn'] = "配置到 SIP 服务提供商或其他 SIP 服务器的连接。";
 $text['description-gateway-edit']['ja-jp'] = "SIP プロバイダーまたは別の SIP サーバーへの接続を定義します。";
 $text['description-gateway-edit']['ko-kr'] = "SIP 공급자 또는 다른 SIP 서버에 대한 연결을 정의합니다.";
 
@@ -1832,7 +1832,7 @@ $text['description-gateway']['ru-ru'] = "Шлюзы обеспечивают д�
 $text['description-gateway']['sv-se'] = "Gateways ger tillgång till andra röstnätverk. Dessa kan vara telefoni leverantörer eller andra system som kräver SIP registrering.";
 $text['description-gateway']['uk-ua'] = "Шлюзи забезпечують доступ до інших голосових мереж. Це можуть бути голосові провайдери або інші системи, які вимагають реєстрації SIP.";
 $text['description-gateway']['tr-tr'] = "Ağ geçitleri diğer ses ağlarına erişim sağlar. Bunlar ses sağlayıcıları veya SIP kaydı gerektiren diğer sistemler olabilir.";
-$text['description-gateway']['zh-cn'] = "网关提供对其他语音网络的访问。 这些可以是语音提供商或其他需要 SIP 注册的系统。";
+$text['description-gateway']['zh-cn'] = "网关用于接入其他话音网络，例如话音服务提供商的网络或需要 SIP 注册的其他系统。";
 $text['description-gateway']['ja-jp'] = "ゲートウェイは、他の音声ネットワークへのアクセスを提供します。 これらは、SIP 登録を必要とする音声プロバイダーまたはその他のシステムです。";
 $text['description-gateway']['ko-kr'] = "게이트웨이는 다른 음성 네트워크에 대한 액세스를 제공합니다. 이들은 SIP 등록이 필요한 음성 공급자 또는 기타 시스템일 수 있습니다.";
 
@@ -1859,7 +1859,7 @@ $text['description-from_user']['ru-ru'] = "Введите  Имя пользов
 $text['description-from_user']['sv-se'] = "Ange 'from-user' här.";
 $text['description-from_user']['uk-ua'] = "Введіть тут користувача від.";
 $text['description-from_user']['tr-tr'] = "Kullanıcıyı buraya girin.";
-$text['description-from_user']['zh-cn'] = "在此处输入来自用户。";
+$text['description-from_user']['zh-cn'] = "输入 From 头字段中的用户名。";
 $text['description-from_user']['ja-jp'] = "ここに送信者ユーザーを入力します。";
 $text['description-from_user']['ko-kr'] = "여기에 from-user를 입력합니다.";
 
@@ -1886,12 +1886,12 @@ $text['description-from_domain']['ru-ru'] = "Введите Домен отпр�
 $text['description-from_domain']['sv-se'] = "Ange 'from-domain' här.";
 $text['description-from_domain']['uk-ua'] = "Введіть тут домен відправника.";
 $text['description-from_domain']['tr-tr'] = "Alan adını buraya girin.";
-$text['description-from_domain']['zh-cn'] = "在此处输入发件人域。";
+$text['description-from_domain']['zh-cn'] = "输入 From 头字段中的域名。";
 $text['description-from_domain']['ja-jp'] = "ここに from ドメインを入力します。";
 $text['description-from_domain']['ko-kr'] = "여기에 발신 도메인을 입력하세요.";
 
-$text['description-extension_in_contact']['en-us'] = "Enter the Extension In Contact";
-$text['description-extension_in_contact']['en-gb'] = "Enter the Extension In Contact";
+$text['description-extension_in_contact']['en-us'] = "Choose whether to include the extension in the Contact header.";
+$text['description-extension_in_contact']['en-gb'] = "Choose whether to include the extension in the Contact header.";
 $text['description-extension_in_contact']['ar-eg'] = "أدخل الامتداد في الاتصال";
 $text['description-extension_in_contact']['de-at'] = "Geben Sie die Durchwahl unter „Kontakt“ ein";
 $text['description-extension_in_contact']['de-ch'] = "Geben Sie die Durchwahl unter „Kontakt“ ein";
@@ -1913,7 +1913,7 @@ $text['description-extension_in_contact']['ru-ru'] = "Введите конта�
 $text['description-extension_in_contact']['sv-se'] = "Ange 'Extension In Contact'";
 $text['description-extension_in_contact']['uk-ua'] = "Введіть розширення в Контакті";
 $text['description-extension_in_contact']['tr-tr'] = "Uzantıyı İletişime Girin";
-$text['description-extension_in_contact']['zh-cn'] = "输入联系人的分机号";
+$text['description-extension_in_contact']['zh-cn'] = "设置是否在 Contact 头字段中使用分机号。";
 $text['description-extension_in_contact']['ja-jp'] = "連絡先に内線番号を入力してください";
 $text['description-extension_in_contact']['ko-kr'] = "내선 번호를 입력하세요.";
 
@@ -1940,7 +1940,7 @@ $text['description-extension']['ru-ru'] = "Введите внутренний �
 $text['description-extension']['sv-se'] = "Ange anknytningen här.";
 $text['description-extension']['uk-ua'] = "Введіть розширення";
 $text['description-extension']['tr-tr'] = "Uzantıyı buraya girin.";
-$text['description-extension']['zh-cn'] = "在此处输入扩展名。";
+$text['description-extension']['zh-cn'] = "输入分机号。";
 $text['description-extension']['ja-jp'] = "ここに拡張子を入力します。";
 $text['description-extension']['ko-kr'] = "여기에 확장자를 입력합니다.";
 
@@ -1967,7 +1967,7 @@ $text['description-expire_seconds']['ru-ru'] = "Введите здесь вре
 $text['description-expire_seconds']['sv-se'] = "Ange utgångssekunderna här.";
 $text['description-expire_seconds']['uk-ua'] = "Введіть тут термін дії в секундах.";
 $text['description-expire_seconds']['tr-tr'] = "Sona erme saniyelerini buraya girin.";
-$text['description-expire_seconds']['zh-cn'] = "在此处输入过期秒数。";
+$text['description-expire_seconds']['zh-cn'] = "输入注册有效期，单位为秒。";
 $text['description-expire_seconds']['ja-jp'] = "ここに有効期限を入力します。";
 $text['description-expire_seconds']['ko-kr'] = "만료 시간을 여기에 입력하십시오.";
 
@@ -1994,7 +1994,7 @@ $text['description-hostname']['ru-ru'] = "Введите Имя хоста / к�
 $text['description-hostname']['sv-se'] = "Fyll i hostname / switchname.";
 $text['description-hostname']['uk-ua'] = "Введіть назву хоста / switchname.";
 $text['description-hostname']['tr-tr'] = "Ana bilgisayar adını / anahtar adını girin.";
-$text['description-hostname']['zh-cn'] = "输入主机名/交换机名。";
+$text['description-hostname']['zh-cn'] = "输入主机名或交换机名称。";
 $text['description-hostname']['ja-jp'] = "ホスト名/スイッチ名を入力します。";
 $text['description-hostname']['ko-kr'] = "호스트 이름/스위치 이름을 입력합니다.";
 
@@ -2021,12 +2021,12 @@ $text['description-enabled']['ru-ru'] = "Включение и выключен�
 $text['description-enabled']['sv-se'] = "Aktivera eller In-aktivera Gateway";
 $text['description-enabled']['uk-ua'] = "Увімкніть або вимкніть шлюз";
 $text['description-enabled']['tr-tr'] = "Ağ Geçidini Etkinleştirme veya Devre Dışı Bırakma";
-$text['description-enabled']['zh-cn'] = "启用或禁用网关";
+$text['description-enabled']['zh-cn'] = "启用或禁用网关。";
 $text['description-enabled']['ja-jp'] = "ゲートウェイを有効または無効にする";
 $text['description-enabled']['ko-kr'] = "게이트웨이 활성화 또는 비활성화";
 
-$text['description-distinct_to']['en-us'] = "Enter the distinct_to here.";
-$text['description-distinct_to']['en-gb'] = "Enter the distinct_to here.";
+$text['description-distinct_to']['en-us'] = "Choose whether to enable distinct_to.";
+$text['description-distinct_to']['en-gb'] = "Choose whether to enable distinct_to.";
 $text['description-distinct_to']['ar-eg'] = "أدخل المميز إلى هنا";
 $text['description-distinct_to']['de-at'] = "Geben Sie hier das „distinct_to“ ein.";
 $text['description-distinct_to']['de-ch'] = "Geben Sie hier das „distinct_to“ ein.";
@@ -2048,7 +2048,7 @@ $text['description-distinct_to']['ru-ru'] = "Enter the distinct_to here.";
 $text['description-distinct_to']['sv-se'] = "Ange 'distinct_to' här. ";
 $text['description-distinct_to']['uk-ua'] = "Введіть distinct_to тут.";
 $text['description-distinct_to']['tr-tr'] = "Different_to'yu buraya girin.";
-$text['description-distinct_to']['zh-cn'] = "在此处输入 distinct_to。";
+$text['description-distinct_to']['zh-cn'] = "设置是否启用 distinct_to。";
 $text['description-distinct_to']['ja-jp'] = "ここに「distinct_to」を入力します。";
 $text['description-distinct_to']['ko-kr'] = "여기에 distinct_to를 입력합니다.";
 
@@ -2075,7 +2075,7 @@ $text['description-context']['ru-ru'] = "Введите здесь контек�
 $text['description-context']['sv-se'] = "Ange 'context' här.";
 $text['description-context']['uk-ua'] = "Введіть контекст тут.";
 $text['description-context']['tr-tr'] = "Bağlamı buraya girin.";
-$text['description-context']['zh-cn'] = "在此处输入上下文。";
+$text['description-context']['zh-cn'] = "输入上下文。";
 $text['description-context']['ja-jp'] = "ここにコンテキストを入力します。";
 $text['description-context']['ko-kr'] = "여기에 컨텍스트를 입력합니다.";
 
@@ -2102,7 +2102,7 @@ $text['description-codec_prefs']['ru-ru'] = "Задайте список код�
 $text['description-codec_prefs']['sv-se'] = "Ange codec preferenser som en lista . Ex : PCMA , PCMU , G722";
 $text['description-codec_prefs']['uk-ua'] = "Введіть параметри кодека як список. Ex: PCMA, PCMU,G722";
 $text['description-codec_prefs']['tr-tr'] = "Codec tercihlerini liste halinde girin. Örn: PCMA,PCMU,G722";
-$text['description-codec_prefs']['zh-cn'] = "输入编解码器首选项作为列表。 例如：PCMA、PCMU、G722";
+$text['description-codec_prefs']['zh-cn'] = "按优先顺序输入编解码器列表，例如 PCMA,PCMU,G722。";
 $text['description-codec_prefs']['ja-jp'] = "コーデック設定をリストとして入力します。 例: PCMA、PCMU、G722";
 $text['description-codec_prefs']['ko-kr'] = "코덱 기본 설정을 목록으로 입력합니다. 예: PCMA, PCMU, G722";
 
@@ -2129,7 +2129,7 @@ $text['description-contact_in_ping']['ru-ru'] = "Выберите, добави�
 $text['description-contact_in_ping']['sv-se'] = "Välj om du vill lägga till kontakt i pingen.";
 $text['description-contact_in_ping']['uk-ua'] = "Виберіть, чи можна додати контакт в пінг.";
 $text['description-contact_in_ping']['tr-tr'] = "Ping'e kişi eklenip eklenmeyeceğini seçin.";
-$text['description-contact_in_ping']['zh-cn'] = "选择是否在 ping 中添加联系人。";
+$text['description-contact_in_ping']['zh-cn'] = "选择是否在探测请求中加入 Contact 头字段。";
 $text['description-contact_in_ping']['ja-jp'] = "ping に連絡先を追加するかどうかを選択します。";
 $text['description-contact_in_ping']['ko-kr'] = "ping에 연락처를 추가할지 여부를 선택합니다.";
 
@@ -2156,12 +2156,12 @@ $text['description-channels']['ru-ru'] = "Максимальное количе�
 $text['description-channels']['sv-se'] = "Max antal samtidiga kanaler för gateway.";
 $text['description-channels']['uk-ua'] = "Максимальна кількість одночасних каналів, доступних у шлюзі.";
 $text['description-channels']['tr-tr'] = "Ağ geçidinde mevcut maksimum eşzamanlı kanal sayısı.";
-$text['description-channels']['zh-cn'] = "网关中可用的最大并发通道数。";
+$text['description-channels']['zh-cn'] = "网关允许同时使用的最大通道数。";
 $text['description-channels']['ja-jp'] = "ゲートウェイで使用できる同時チャネルの最大数。";
 $text['description-channels']['ko-kr'] = "게이트웨이에서 사용 가능한 최대 동시 채널 수입니다.";
 
-$text['description-caller_id_in_from']['en-us'] = "Enter the caller-id-in-from.";
-$text['description-caller_id_in_from']['en-gb'] = "Enter the caller-id-in-from.";
+$text['description-caller_id_in_from']['en-us'] = "Choose whether to include the caller ID in the From header.";
+$text['description-caller_id_in_from']['en-gb'] = "Choose whether to include the caller ID in the From header.";
 $text['description-caller_id_in_from']['ar-eg'] = "أدخلي جهاز الاتصال";
 $text['description-caller_id_in_from']['de-at'] = "Geben Sie den Wert für 'Caller ID in From' an.";
 $text['description-caller_id_in_from']['de-ch'] = "Geben Sie den Wert für 'Caller ID in From' an.";
@@ -2183,7 +2183,7 @@ $text['description-caller_id_in_from']['ru-ru'] = "Введите идентиф
 $text['description-caller_id_in_from']['sv-se'] = "Ange 'caller-id-in-from'.";
 $text['description-caller_id_in_from']['uk-ua'] = "Введіть ідентифікатор абонента-в-від.";
 $text['description-caller_id_in_from']['tr-tr'] = "Kimden arayanın kimliğini girin.";
-$text['description-caller_id_in_from']['zh-cn'] = "输入来电显示来源。";
+$text['description-caller_id_in_from']['zh-cn'] = "设置是否在 From 头字段中使用主叫标识。";
 $text['description-caller_id_in_from']['ja-jp'] = "発信者番号を入力します。";
 $text['description-caller_id_in_from']['ko-kr'] = "발신자 ID를 입력합니다.";
 
@@ -2210,7 +2210,10 @@ $text['description-auth_username']['ru-ru'] = "Введите здесь имя 
 $text['description-auth_username']['sv-se'] = "Ange 'uth-username' här.";
 $text['description-auth_username']['uk-ua'] = "Введіть тут ім'я користувача auth.";
 $text['description-auth_username']['tr-tr'] = "Auth-kullanıcı adını buraya girin.";
-$text['description-auth_username']['zh-cn'] = "在此处输入授权用户名。";
+$text['description-auth_username']['zh-cn'] = "输入认证用户名。";
 $text['description-auth_username']['ja-jp'] = "ここに認証ユーザー名を入力します。";
 $text['description-auth_username']['ko-kr'] = "여기에 인증 사용자 이름을 입력합니다.";
 
+$text['message-sip_profile_name_invalid']['en-us'] = "Invalid SIP Profile Name";
+$text['message-sip_profile_name_invalid']['en-gb'] = "Invalid SIP Profile Name";
+$text['message-sip_profile_name_invalid']['zh-cn'] = "SIP 配置名称无效";
