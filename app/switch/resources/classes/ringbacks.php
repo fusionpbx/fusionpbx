@@ -184,6 +184,10 @@ class ringbacks {
 	 * @return bool True if the value is valid, false otherwise
 	 */
 	public function valid($value) {
+		if ($value === 'silence') {
+			return true;
+		}
+
 		foreach ($this->ringtones_list as $ringtone_value => $ringtone_name) {
 			if ($value == "\${" . $ringtone_value . "}") {
 				return true;
@@ -286,7 +290,7 @@ class ringbacks {
 				$select .= "		<option value='\${" . $ringtone_value . "}'" . (($selected_ringtone == $ringtone_value) ? ' selected="selected"' : null) . ">" . $ringtone_name . "</option>\n";
 			}
 			//add silence option
-			$select .= "		<option value='silence'>Silence</option>\n";
+			$select .= "		<option value='silence'" . (($selected === 'silence') ? ' selected="selected"' : null) . ">Silence</option>\n";
 			$select .= "	</optgroup>\n";
 			unset($selected_ringtone);
 		}
