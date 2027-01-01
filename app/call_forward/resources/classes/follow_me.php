@@ -364,7 +364,7 @@
 										$extensions[$row['uuid']]['forward_busy_destination'] = $row['forward_busy_destination'];
 										$extensions[$row['uuid']]['forward_no_answer_enabled'] = $row['forward_no_answer_enabled'];
 										$extensions[$row['uuid']]['forward_no_answer_destination'] = $row['forward_no_answer_destination'];
-										$extensions[$row['uuid']]['state'] = $row['toggle'];
+										$extensions[$row['uuid']]['state'] = filter_var($row['toggle'], FILTER_VALIDATE_BOOLEAN) ? $this->toggle_values[0] : $this->toggle_values[1];
 										$extensions[$row['uuid']]['follow_me_uuid'] = $row['follow_me_uuid'];
 									}
 								}
@@ -372,6 +372,7 @@
 							}
 
 						//build update array
+							$array = [];
 							$x = 0;
 							foreach ($extensions as $uuid => $extension) {
 
