@@ -1264,7 +1264,11 @@
 
 <!-- Primary SIP Server -->
 <!-- String: serveraddress -->
+{if isset($grandstream_sip_server_2) }
+<P747>{$grandstream_sip_server_2}</P747>
+{else}
 <P747>{$server_address_2}</P747>
+{/if}
 
 <!-- Failover SIP Server -->
 <!-- String: serveraddress -->
@@ -1303,7 +1307,11 @@
 <!-- NAT Traversal (STUN). 0 - No, 2 - No but send keep-alive, 1 - Yes -->
 <!-- Number: 0,1,2 -->
 <!-- Mandatory -->
+{if isset($grandstream_nat_traversal_2) }
+<P730>{$grandstream_nat_traversal_2}</P730>
+{else}
 <P730>0</P730>
+{/if}
 
 <!-- Use NAT IP.  This will enable our SIP client to use this IP in the SIP message. Example 64.3.153.50. -->
 <!-- String: ipaddress -->
@@ -1322,7 +1330,11 @@
 <!-- SIP Transport. 0 - UDP, 1 - TCP, 2 - TLS -->
 <!-- Number: 0,1,2 -->
 <!-- Mandatory -->
+{if isset($grandstream_sip_transport_2) }
+<P830>{$grandstream_sip_transport_2}</P830>
+{else}
 <P830>0</P830>
+{/if}
 
 <!-- SIP Registration. 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
@@ -1332,7 +1344,11 @@
 <!-- Unregister On Reboot. 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
 <!-- Mandatory -->
+{if isset($grandstream_unregister_on_reboot_2) }
+<P752>{$grandstream_unregister_on_reboot_2}</P752>
+{else}
 <P752>0</P752>
+{/if}
 
 <!-- Outgoing call without Registration. 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
@@ -1357,7 +1373,11 @@
 <!-- Local SIP port (default 5060) -->
 <!-- Number: 1 to 65535 -->
 <!-- Mandatory -->
+{if isset($grandstream_local_sip_port_2) }
+<P740>{$grandstream_local_sip_port_2}</P740>
+{else}
 <P740>5060</P740>
+{/if}
 
 <!-- Use Random SIP Port 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
@@ -1522,7 +1542,11 @@
 <!-- Disable DTMF Negotiation. 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
 <!-- Mandatory -->
+{if isset($grandstream_disable_dtmf_negotiation_2) }
+<P4826>{$grandstream_disable_dtmf_negotiation_2}</P4826>
+{else}
 <P4826>0</P4826>
+{/if}
 
 <!-- DTMF Payload Type -->
 <!-- Number: 96 to 127 -->
@@ -1628,12 +1652,20 @@
 <!-- Jitter Buffer Type. 0 - Fixed, 1 - Adaptive -->
 <!-- Number: 0,1 -->
 <!-- Mandatory -->
+{if isset($grandstream_jitter_buffer_type_2) }
+<P831>{$grandstream_jitter_buffer_type_2}</P831>
+{else}
 <P831>1</P831>
+{/if}
 
 <!-- Jitter Buffer Length. 0 - Low, 1 - Medium, 2 - High -->
 <!-- Number: 0,1,2 -->
 <!-- Mandatory -->
+{if isset($grandstream_jitter_buffer_length_2) }
+<P832>{$grandstream_jitter_buffer_length_2}</P832>
+{else}
 <P832>1</P832>
+{/if}
 
 <!-- SLIC Setting -->
 <!-- 0 - USA, 1 - AUSTRIA, 2 - BELGIUM, 3 - FINELAND, 4 - FRANCE, 5 - GERMANY -->
@@ -1759,7 +1791,11 @@
 <!-- Enable Call Features.  0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
 <!-- Mandatory -->
+{if isset($grandstream_enable_call_features_2) }
+<P751>{$grandstream_enable_call_features_2}</P751>
+{else}
 <P751>1</P751>
+{/if}
 
 <!-- Disable Call Waiting. 0 - no, 1 - yes -->
 <!-- Number: 0,1 -->
@@ -3294,7 +3330,11 @@
 <P4090>{$account.1.user_id}</P4090>
 <P4120>{$account.1.password}</P4120>
 <P4180>{$account.1.display_name}</P4180>
+{if isset($grandstream_fxs_profile_1) }
+<P4150>{$grandstream_fxs_profile_1}</P4150>
+{else}
 <P4150>0</P4150>
+{/if}
 {if !isset($account.1.user_id) && $grandstream_fxs_enabled == 0}
 <P4595>0</P4595>
 {else}
@@ -3317,7 +3357,11 @@
 <P4091>{$account.2.user_id}</P4091>
 <P4121>{$account.2.password}</P4121>
 <P4181>{$account.2.display_name}</P4181>
+{if isset($grandstream_fxs_profile_2) }
+<P4151>{$grandstream_fxs_profile_2}</P4151>
+{else}
 <P4151>0</P4151>
+{/if}
 {if !isset($account.2.user_id) && $grandstream_fxs_enabled == 0}
 <P4596>0</P4596>
 {else}
@@ -3340,7 +3384,11 @@
 <P4092>{$account.3.user_id}</P4092>
 <P4122>{$account.3.password}</P4122>
 <P4182>{$account.3.display_name}</P4182>
+{if isset($grandstream_fxs_profile_3) }
+<P4152>{$grandstream_fxs_profile_3}</P4152>
+{else}
 <P4152>0</P4152>
+{/if}
 {if !isset($account.3.user_id) && $grandstream_fxs_enabled == 0}
 <P4597>0</P4597>
 {else}
@@ -3363,7 +3411,11 @@
 <P4093>{$account.4.user_id}</P4093>
 <P4123>{$account.4.password}</P4123>
 <P4183>{$account.4.display_name}</P4183>
-<P4153></P4153>
+{if isset($grandstream_fxs_profile_4) }
+<P4153>{$grandstream_fxs_profile_4}</P4153>
+{else}
+<P4153>0</P4153>
+{/if}
 {if !isset($account.4.user_id) && $grandstream_fxs_enabled == 0}
 <P4598>0</P4598>
 {else}
@@ -3386,7 +3438,11 @@
 <P4094>{$account.5.user_id}</P4094>
 <P4124>{$account.5.password}</P4124>
 <P4184>{$account.5.display_name}</P4184>
+{if isset($grandstream_fxs_profile_5) }
+<P4154>{$grandstream_fxs_profile_5}</P4154>
+{else}
 <P4154>0</P4154>
+{/if}
 {if !isset($account.5.user_id) && $grandstream_fxs_enabled == 0}
 <P4599>0</P4599>
 {else}
@@ -3409,7 +3465,11 @@
 <P4095>{$account.6.user_id}</P4095>
 <P4125>{$account.6.password}</P4125>
 <P4185>{$account.6.display_name}</P4185>
+{if isset($grandstream_fxs_profile_6) }
+<P4155>{$grandstream_fxs_profile_6}</P4155>
+{else}
 <P4155>0</P4155>
+{/if}
 {if !isset($account.6.user_id) && $grandstream_fxs_enabled == 0}
 <P4600>0</P4600>
 {else}
@@ -3432,7 +3492,11 @@
 <P4096>{$account.7.user_id}</P4096>
 <P4126>{$account.7.password}</P4126>
 <P4186>{$account.7.display_name}</P4186>
+{if isset($grandstream_fxs_profile_7) }
+<P4156>{$grandstream_fxs_profile_7}</P4156>
+{else}
 <P4156>0</P4156>
+{/if}
 {if !isset($account.7.user_id) && $grandstream_fxs_enabled == 0}
 <P4601>0</P4601>
 {else}
@@ -3455,7 +3519,11 @@
 <P4097>{$account.8.user_id}</P4097>
 <P4127>{$account.8.password}</P4127>
 <P4187>{$account.8.display_name}</P4187>
+{if isset($grandstream_fxs_profile_8) }
+<P4157>{$grandstream_fxs_profile_8}</P4157>
+{else}
 <P4157>0</P4157>
+{/if}
 {if !isset($account.8.user_id) && $grandstream_fxs_enabled == 0}
 <P4602>0</P4602>
 {else}
@@ -3478,7 +3546,11 @@
 <P4098>{$account.9.user_id}</P4098>
 <P4128>{$account.9.password}</P4128>
 <P4188>{$account.9.display_name}</P4188>
+{if isset($grandstream_fxs_profile_9) }
+<P4158>{$grandstream_fxs_profile_9}</P4158>
+{else}
 <P4158>0</P4158>
+{/if}
 {if !isset($account.9.user_id) && $grandstream_fxs_enabled == 0}
 <P4603>0</P4603>
 {else}
@@ -3501,7 +3573,11 @@
 <P4099>{$account.10.user_id}</P4099>
 <P4129>{$account.10.password}</P4129>
 <P4189>{$account.10.display_name}</P4189>
+{if isset($grandstream_fxs_profile_10) }
+<P4159>{$grandstream_fxs_profile_10}</P4159>
+{else}
 <P4159>0</P4159>
+{/if}
 {if !isset($account.10.user_id) && $grandstream_fxs_enabled == 0}
 <P4604>0</P4604>
 {else}
@@ -3524,7 +3600,11 @@
 <P4100>{$account.11.user_id}</P4100>
 <P4130>{$account.11.password}</P4130>
 <P4190>{$account.11.display_name}</P4190>
+{if isset($grandstream_fxs_profile_11) }
+<P4160>{$grandstream_fxs_profile_11}</P4160>
+{else}
 <P4160>0</P4160>
+{/if}
 {if !isset($account.11.user_id) && $grandstream_fxs_enabled == 0}
 <P4605>0</P4605>
 {else}
@@ -3547,7 +3627,11 @@
 <P4101>{$account.12.user_id}</P4101>
 <P4131>{$account.12.password}</P4131>
 <P4191>{$account.12.display_name}</P4191>
+{if isset($grandstream_fxs_profile_12) }
+<P4161>{$grandstream_fxs_profile_12}</P4161>
+{else}
 <P4161>0</P4161>
+{/if}
 {if !isset($account.12.user_id) && $grandstream_fxs_enabled == 0}
 <P4606>0</P4606>
 {else}
@@ -3570,7 +3654,11 @@
 <P4102>{$account.13.user_id}</P4102>
 <P4132>{$account.13.password}</P4132>
 <P4192>{$account.13.display_name}</P4192>
+{if isset($grandstream_fxs_profile_13) }
+<P4162>{$grandstream_fxs_profile_13}</P4162>
+{else}
 <P4162>0</P4162>
+{/if}
 {if !isset($account.13.user_id) && $grandstream_fxs_enabled == 0}
 <P4607>0</P4607>
 {else}
@@ -3593,7 +3681,11 @@
 <P4103>{$account.14.user_id}</P4103>
 <P4133>{$account.14.password}</P4133>
 <P4193>{$account.14.display_name}</P4193>
+{if isset($grandstream_fxs_profile_14) }
+<P4163>{$grandstream_fxs_profile_14}</P4163>
+{else}
 <P4163>0</P4163>
+{/if}
 {if !isset($account.14.user_id) && $grandstream_fxs_enabled == 0}
 <P4608>0</P4608>
 {else}
@@ -3616,7 +3708,11 @@
 <P4104>{$account.15.user_id}</P4104>
 <P4134>{$account.15.password}</P4134>
 <P4194>{$account.15.display_name}</P4194>
+{if isset($grandstream_fxs_profile_15) }
+<P4164>{$grandstream_fxs_profile_15}</P4164>
+{else}
 <P4164>0</P4164>
+{/if}
 {if !isset($account.15.user_id) && $grandstream_fxs_enabled == 0}
 <P4609>0</P4609>
 {else}
@@ -3639,7 +3735,11 @@
 <P4105>{$account.16.user_id}</P4105>
 <P4135>{$account.16.password}</P4135>
 <P4195>{$account.16.display_name}</P4195>
+{if isset($grandstream_fxs_profile_16) }
+<P4165>{$grandstream_fxs_profile_16}</P4165>
+{else}
 <P4165>0</P4165>
+{/if}
 {if !isset($account.16.user_id) && $grandstream_fxs_enabled == 0}
 <P4610>0</P4610>
 {else}
@@ -3662,7 +3762,11 @@
 <P4106>{$account.17.user_id}</P4106>
 <P4136>{$account.17.password}</P4136>
 <P4196>{$account.17.display_name}</P4196>
+{if isset($grandstream_fxs_profile_17) }
+<P4166>{$grandstream_fxs_profile_17}</P4166>
+{else}
 <P4166>0</P4166>
+{/if}
 {if !isset($account.17.user_id) && $grandstream_fxs_enabled == 0}
 <P4611>0</P4611>
 {else}
@@ -3685,7 +3789,11 @@
 <P4107>{$account.18.user_id}</P4107>
 <P4137>{$account.18.password}</P4137>
 <P4197>{$account.18.display_name}</P4197>
+{if isset($grandstream_fxs_profile_18) }
+<P4167>{$grandstream_fxs_profile_18}</P4167>
+{else}
 <P4167>0</P4167>
+{/if}
 {if !isset($account.18.user_id) && $grandstream_fxs_enabled == 0}
 <P4612>0</P4612>
 {else}
@@ -3708,7 +3816,11 @@
 <P4108>{$account.19.user_id}</P4108>
 <P4138>{$account.19.password}</P4138>
 <P4198>{$account.19.display_name}</P4198>
+{if isset($grandstream_fxs_profile_19) }
+<P4168>{$grandstream_fxs_profile_19}</P4168>
+{else}
 <P4168>0</P4168>
+{/if}
 {if !isset($account.19.user_id) && $grandstream_fxs_enabled == 0}
 <P4613>0</P4613>
 {else}
@@ -3731,7 +3843,11 @@
 <P4109>{$account.20.user_id}</P4109>
 <P4139>{$account.20.password}</P4139>
 <P4199>{$account.20.display_name}</P4199>
+{if isset($grandstream_fxs_profile_20) }
+<P4169>{$grandstream_fxs_profile_20}</P4169>
+{else}
 <P4169>0</P4169>
+{/if}
 {if !isset($account.20.user_id) && $grandstream_fxs_enabled == 0}
 <P4614>0</P4614>
 {else}
@@ -3754,7 +3870,11 @@
 <P4110>{$account.21.user_id}</P4110>
 <P4140>{$account.21.password}</P4140>
 <P4252>{$account.21.display_name}</P4252>
+{if isset($grandstream_fxs_profile_21) }
+<P4170>{$grandstream_fxs_profile_21}</P4170>
+{else}
 <P4170>0</P4170>
+{/if}
 {if !isset($account.21.user_id) && $grandstream_fxs_enabled == 0}
 <P4615>0</P4615>
 {else}
@@ -3777,7 +3897,11 @@
 <P4111>{$account.22.user_id}</P4111>
 <P4141>{$account.22.password}</P4141>
 <P4253>{$account.22.display_name}</P4253>
+{if isset($grandstream_fxs_profile_22) }
+<P4171>{$grandstream_fxs_profile_22}</P4171>
+{else}
 <P4171>0</P4171>
+{/if}
 {if !isset($account.22.user_id) && $grandstream_fxs_enabled == 0}
 <P4616>0</P4616>
 {else}
@@ -3800,7 +3924,11 @@
 <P4112>{$account.23.user_id}</P4112>
 <P4142>{$account.23.password}</P4142>
 <P4254>{$account.23.display_name}</P4254>
+{if isset($grandstream_fxs_profile_23) }
+<P4172>{$grandstream_fxs_profile_23}</P4172>
+{else}
 <P4172>0</P4172>
+{/if}
 {if !isset($account.23.user_id) && $grandstream_fxs_enabled == 0}
 <P4617>0</P4617>
 {else}
@@ -3823,7 +3951,11 @@
 <P4113>{$account.24.user_id}</P4113>
 <P4143>{$account.24.password}</P4143>
 <P4255>{$account.24.display_name}</P4255>
+{if isset($grandstream_fxs_profile_24) }
+<P4173>{$grandstream_fxs_profile_24}</P4173>
+{else}
 <P4173>0</P4173>
+{/if}
 {if !isset($account.24.user_id) && $grandstream_fxs_enabled == 0}
 <P4618>0</P4618>
 {else}
@@ -3846,7 +3978,11 @@
 <P4114>{$account.25.user_id}</P4114>
 <P4144>{$account.25.password}</P4144>
 <P4256>{$account.25.display_name}</P4256>
+{if isset($grandstream_fxs_profile_25) }
+<P4174>{$grandstream_fxs_profile_25}</P4174>
+{else}
 <P4174>0</P4174>
+{/if}
 {if !isset($account.25.user_id) && $grandstream_fxs_enabled == 0}
 <P4619>0</P4619>
 {else}
@@ -3870,7 +4006,11 @@
 <P4115>{$account.26.user_id}</P4115>
 <P4145>{$account.26.password}</P4145>
 <P4257>{$account.26.display_name}</P4257>
+{if isset($grandstream_fxs_profile_26) }
+<P4175>{$grandstream_fxs_profile_26}</P4175>
+{else}
 <P4175>0</P4175>
+{/if}
 {if !isset($account.26.user_id) && $grandstream_fxs_enabled == 0}
 <P4620>0</P4620>
 {else}
@@ -3893,7 +4033,11 @@
 <P4116>{$account.27.user_id}</P4116>
 <P4146>{$account.27.password}</P4146>
 <P4258>{$account.27.display_name}</P4258>
+{if isset($grandstream_fxs_profile_27) }
+<P4176>{$grandstream_fxs_profile_27}</P4176>
+{else}
 <P4176>0</P4176>
+{/if}
 {if !isset($account.27.user_id) && $grandstream_fxs_enabled == 0}
 <P4621>0</P4621>
 {else}
@@ -3916,7 +4060,11 @@
 <P4117>{$account.28.user_id}</P4117>
 <P4147>{$account.28.password}</P4147>
 <P4259>{$account.28.display_name}</P4259>
+{if isset($grandstream_fxs_profile_28) }
+<P4177>{$grandstream_fxs_profile_28}</P4177>
+{else}
 <P4177>0</P4177>
+{/if}
 {if !isset($account.28.user_id) && $grandstream_fxs_enabled == 0}
 <P4622>0</P4622>
 {else}
@@ -3939,7 +4087,11 @@
 <P4118>{$account.29.user_id}</P4118>
 <P4148>{$account.29.password}</P4148>
 <P4260>{$account.29.display_name}</P4260>
+{if isset($grandstream_fxs_profile_29) }
+<P4178>{$grandstream_fxs_profile_29}</P4178>
+{else}
 <P4178>0</P4178>
+{/if}
 {if !isset($account.29.user_id) && $grandstream_fxs_enabled == 0}
 <P4623>0</P4623>
 {else}
@@ -3962,7 +4114,11 @@
 <P4119>{$account.30.user_id}</P4119>
 <P4149>{$account.30.password}</P4149>
 <P4261>{$account.30.display_name}</P4261>
+{if isset($grandstream_fxs_profile_30) }
+<P4179>{$grandstream_fxs_profile_30}</P4179>
+{else}
 <P4179>0</P4179>
+{/if}
 {if !isset($account.30.user_id) && $grandstream_fxs_enabled == 0}
 <P4624>0</P4624>
 {else}
@@ -3985,7 +4141,11 @@
 <P4242>{$account.31.user_id}</P4242>
 <P4244>{$account.31.password}</P4244>
 <P4262>{$account.31.display_name}</P4262>
+{if isset($grandstream_fxs_profile_31) }
+<P4246>{$grandstream_fxs_profile_31}</P4246>
+{else}
 <P4246>0</P4246>
+{/if}
 {if !isset($account.31.user_id) && $grandstream_fxs_enabled == 0}
 <P4625>0</P4625>
 {else}
@@ -4008,7 +4168,11 @@
 <P4243>{$account.32.user_id}</P4243>
 <P4245>{$account.32.password}</P4245>
 <P4263>{$account.32.display_name}</P4263>
+{if isset($grandstream_fxs_profile_32) }
+<P4247>{$grandstream_fxs_profile_32}</P4247>
+{else}
 <P4247>0</P4247>
+{/if}
 {if !isset($account.32.user_id) && $grandstream_fxs_enabled == 0}
 <P4626>0</P4626>
 {else}
@@ -4031,7 +4195,11 @@
 <P21064>{$account.33.user_id}</P21064>
 <P21128>{$account.33.password}</P21128>
 <P21192>{$account.33.display_name}</P21192>
+{if isset($grandstream_fxs_profile_33) }
+<P21256>{$grandstream_fxs_profile_33}</P21256>
+{else}
 <P21256>0</P21256>
+{/if}
 {if !isset($account.33.user_id) && $grandstream_fxs_enabled == 0}
 <P21384>0</P21384>
 {else}
@@ -4054,7 +4222,11 @@
 <P21065>{$account.34.user_id}</P21065>
 <P21129>{$account.34.password}</P21129>
 <P21193>{$account.34.display_name}</P21193>
+{if isset($grandstream_fxs_profile_34) }
+<P21257>{$grandstream_fxs_profile_34}</P21257>
+{else}
 <P21257>0</P21257>
+{/if}
 {if !isset($account.34.user_id) && $grandstream_fxs_enabled == 0}
 <P21385>0</P21385>
 {else}
@@ -4077,7 +4249,11 @@
 <P21066>{$account.35.user_id}</P21066>
 <P21130>{$account.35.password}</P21130>
 <P21194>{$account.35.display_name}</P21194>
+{if isset($grandstream_fxs_profile_35) }
+<P21258>{$grandstream_fxs_profile_35}</P21258>
+{else}
 <P21258>0</P21258>
+{/if}
 {if !isset($account.35.user_id) && $grandstream_fxs_enabled == 0}
 <P21386>0</P21386>
 {else}
@@ -4100,7 +4276,11 @@
 <P21067>{$account.36.user_id}</P21067>
 <P21131>{$account.36.password}</P21131>
 <P21195>{$account.36.display_name}</P21195>
+{if isset($grandstream_fxs_profile_36) }
+<P21259>{$grandstream_fxs_profile_36}</P21259>
+{else}
 <P21259>0</P21259>
+{/if}
 {if !isset($account.36.user_id) && $grandstream_fxs_enabled == 0}
 <P21387>0</P21387>
 {else}
@@ -4123,7 +4303,11 @@
 <P21068>{$account.37.user_id}</P21068>
 <P21132>{$account.37.password}</P21132>
 <P21196>{$account.37.display_name}</P21196>
+{if isset($grandstream_fxs_profile_37) }
+<P21260>{$grandstream_fxs_profile_37}</P21260>
+{else}
 <P21260>0</P21260>
+{/if}
 {if !isset($account.37.user_id) && $grandstream_fxs_enabled == 0}
 <P21388>0</P21388>
 {else}
@@ -4146,7 +4330,11 @@
 <P21069>{$account.38.user_id}</P21069>
 <P21133>{$account.38.password}</P21133>
 <P21197>{$account.38.display_name}</P21197>
+{if isset($grandstream_fxs_profile_38) }
+<P21261>{$grandstream_fxs_profile_38}</P21261>
+{else}
 <P21261>0</P21261>
+{/if}
 {if !isset($account.38.user_id) && $grandstream_fxs_enabled == 0}
 <P21389>0</P21389>
 {else}
@@ -4169,7 +4357,11 @@
 <P21070>{$account.39.user_id}</P21070>
 <P21134>{$account.39.password}</P21134>
 <P21198>{$account.39.display_name}</P21198>
+{if isset($grandstream_fxs_profile_39) }
+<P21262>{$grandstream_fxs_profile_39}</P21262>
+{else}
 <P21262>0</P21262>
+{/if}
 {if !isset($account.39.user_id) && $grandstream_fxs_enabled == 0}
 <P21390>0</P21390>
 {else}
@@ -4192,7 +4384,11 @@
 <P21071>{$account.40.user_id}</P21071>
 <P21135>{$account.40.password}</P21135>
 <P21199>{$account.40.display_name}</P21199>
+{if isset($grandstream_fxs_profile_40) }
+<P21263>{$grandstream_fxs_profile_40}</P21263>
+{else}
 <P21263>0</P21263>
+{/if}
 {if !isset($account.40.user_id) && $grandstream_fxs_enabled == 0}
 <P21391>0</P21391>
 {else}
@@ -4215,7 +4411,11 @@
 <P21072>{$account.41.user_id}</P21072>
 <P21136>{$account.41.password}</P21136>
 <P21200>{$account.41.display_name}</P21200>
+{if isset($grandstream_fxs_profile_41) }
+<P21264>{$grandstream_fxs_profile_41}</P21264>
+{else}
 <P21264>0</P21264>
+{/if}
 {if !isset($account.41.user_id) && $grandstream_fxs_enabled == 0}
 <P21392>0</P21392>
 {else}
@@ -4238,7 +4438,11 @@
 <P21073>{$account.42.user_id}</P21073>
 <P21137>{$account.42.password}</P21137>
 <P21201>{$account.42.display_name}</P21201>
+{if isset($grandstream_fxs_profile_42) }
+<P21265>{$grandstream_fxs_profile_42}</P21265>
+{else}
 <P21265>0</P21265>
+{/if}
 {if !isset($account.42.user_id) && $grandstream_fxs_enabled == 0}
 <P21393>0</P21393>
 {else}
@@ -4261,7 +4465,11 @@
 <P21074>{$account.43.user_id}</P21074>
 <P21138>{$account.43.password}</P21138>
 <P21202>{$account.43.display_name}</P21202>
+{if isset($grandstream_fxs_profile_43) }
+<P21266>{$grandstream_fxs_profile_43}</P21266>
+{else}
 <P21266>0</P21266>
+{/if}
 {if !isset($account.43.user_id) && $grandstream_fxs_enabled == 0}
 <P21394>0</P21394>
 {else}
@@ -4284,7 +4492,11 @@
 <P21075>{$account.44.user_id}</P21075>
 <P21139>{$account.44.password}</P21139>
 <P21203>{$account.44.display_name}</P21203>
+{if isset($grandstream_fxs_profile_44) }
+<P21267>{$grandstream_fxs_profile_44}</P21267>
+{else}
 <P21267>0</P21267>
+{/if}
 {if !isset($account.44.user_id) && $grandstream_fxs_enabled == 0}
 <P21395>0</P21395>
 {else}
@@ -4307,7 +4519,11 @@
 <P21076>{$account.45.user_id}</P21076>
 <P21140>{$account.45.password}</P21140>
 <P21204>{$account.45.display_name}</P21204>
+{if isset($grandstream_fxs_profile_45) }
+<P21268>{$grandstream_fxs_profile_45}</P21268>
+{else}
 <P21268>0</P21268>
+{/if}
 {if !isset($account.45.user_id) && $grandstream_fxs_enabled == 0}
 <P21396>0</P21396>
 {else}
@@ -4330,7 +4546,11 @@
 <P21077>{$account.46.user_id}</P21077>
 <P21141>{$account.46.password}</P21141>
 <P21205>{$account.46.display_name}</P21205>
+{if isset($grandstream_fxs_profile_46) }
+<P21269>{$grandstream_fxs_profile_46}</P21269>
+{else}
 <P21269>0</P21269>
+{/if}
 {if !isset($account.46.user_id) && $grandstream_fxs_enabled == 0}
 <P21397>0</P21397>
 {else}
@@ -4353,7 +4573,11 @@
 <P21078>{$account.47.user_id}</P21078>
 <P21142>{$account.47.password}</P21142>
 <P21206>{$account.47.display_name}</P21206>
+{if isset($grandstream_fxs_profile_47) }
+<P21270>{$grandstream_fxs_profile_47}</P21270>
+{else}
 <P21270>0</P21270>
+{/if}
 {if !isset($account.47.user_id) && $grandstream_fxs_enabled == 0}
 <P21398>0</P21398>
 {else}
@@ -4376,7 +4600,11 @@
 <P21079>{$account.48.user_id}</P21079>
 <P21143>{$account.48.password}</P21143>
 <P21207>{$account.48.display_name}</P21207>
+{if isset($grandstream_fxs_profile_48) }
+<P21271>{$grandstream_fxs_profile_48}</P21271>
+{else}
 <P21271>0</P21271>
+{/if}
 {if !isset($account.48.user_id) && $grandstream_fxs_enabled == 0}
 <P21399>0</P21399>
 {else}
